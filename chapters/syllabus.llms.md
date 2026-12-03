@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-11-23 14:14:21 (PST)
+Last modified: 2026-12-02 23:36:51 (PST)
 
 > **NOTE:**
 >
@@ -336,9 +336,19 @@ Reasonable accommodation for persons with documented disabilities should be esta
 Western encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.
 
 - In the case of a medical concern or question, please contact the Health Center: 360-650-3400, or visit [Student Health](https://studenthealth.wwu.edu/).
+
 - In the case of an emotional or psychological concern or question, please contact the Counseling and Wellness Center: 360-650-3164, or visit [Counseling and Wellness Center](https://cwc.wwu.edu/).
+
+- For support with executive function skills, any WWU student can use [Brain Studio](https://chss.wwu.edu/slhs/brain-studio), a free service of the Department of Speech, Language, and Hearing Sciences. It requires no diagnosis or documentation, and it offers:
+
+  - weekly small groups;
+  - short one-on-one drop-in sessions with a peer leader;
+  - a monthly peer group.
+
 - In the case of a health and safety concern, please contact the University Police: 360-650-3555, or visit [University Police](https://police.wwu.edu/).
+
 - In the case of a family or personal crisis or emergency, please contact the [Dean of Students](https://www.wwu.edu/dean-students).
+
 - To seek confidential support related to sexual violence, please contact CASAS (360-650-3700), the Student Health Center, and/or the Counseling and Wellness Center. To report sexual violence, please contact University Police, Bellingham Police, and/or the Title IX Coordinator in Western’s [Civil Rights and Title IX Compliance](https://crtc.wwu.edu/) office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.
 
 ### Career Advising
