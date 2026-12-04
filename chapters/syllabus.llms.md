@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-03 14:07:18 (PST)
+Last modified: 2026-12-03 23:59:51 (PST)
 
 > **NOTE:**
 >
@@ -99,6 +99,7 @@ For the functional programming half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the Racket website, is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing functions. It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
+- [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language R, so its code will not run in the labs.
 
 Other useful references for discrete mathematics:
 
