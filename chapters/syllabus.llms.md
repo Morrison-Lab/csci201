@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-03 23:59:51 (PST)
+Last modified: 2026-12-04 14:48:33 (PST)
 
 > **NOTE:**
 >
@@ -105,6 +105,9 @@ Other useful references for discrete mathematics:
 
 - *Discrete Mathematics and Its Applications*, by Kenneth Rosen; any recent edition.
 - *Building Blocks for Theoretical Computer Science*, by Margaret Fleck, which can be read at no cost on [the author’s webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
+- [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on sets, induction, number theory, relations, functions and logic.
+- [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735), by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.
+- *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in Python; its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 
 ### Similar Courses
 
