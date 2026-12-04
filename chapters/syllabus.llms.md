@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 15:09:23 (PST)
+Last modified: 2026-12-04 15:25:56 (PST)
 
 > **NOTE:**
 >
@@ -99,6 +99,7 @@ For the functional programming half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the Racket website, is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing functions. It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
+- [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in Scheme, the language Racket grew from; its first two chapters fit this course.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language R, so its code will not run in the labs.
 
 Other useful references for discrete mathematics:
@@ -108,6 +109,9 @@ Other useful references for discrete mathematics:
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on sets, induction, number theory, relations, functions and logic.
 - [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735), by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.
 - *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in Python; its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
+- [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
+- [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
+- [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
 
 ### Similar Courses
 
