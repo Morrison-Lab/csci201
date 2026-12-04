@@ -25,6 +25,10 @@ For the functional programming half of the course:
   free online, teaches a step-by-step recipe for designing functions.
   It uses its own teaching languages rather than `#lang racket`,
   so its code may need small changes to run in the labs.
+- [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1),
+  by Thomas Mailund (Apress), is an optional reading.
+  It applies the same ideas to statistical programming in the language R,
+  so its code will not run in the labs.
 
 Other useful references for discrete mathematics:
 
