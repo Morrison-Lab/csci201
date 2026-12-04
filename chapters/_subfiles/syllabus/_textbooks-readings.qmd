@@ -25,6 +25,10 @@ For the functional programming half of the course:
   free online, teaches a step-by-step recipe for designing functions.
   It uses its own teaching languages rather than `#lang racket`,
   so its code may need small changes to run in the labs.
+- [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.),
+  by Harold Abelson and Gerald Jay Sussman with Julie Sussman,
+  free online, is a classic introduction to programming in Scheme, the language Racket grew from;
+  its first two chapters fit this course.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1),
   by Thomas Mailund (Apress), is an optional reading.
   It applies the same ideas to statistical programming in the language R,
@@ -48,3 +52,10 @@ Other useful references for discrete mathematics:
   by Ryan White and Archana Tikayat Ray (Packt, 2021),
   which works through sets, logic, counting, graphs and trees in Python;
   its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
+- [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.),
+  by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
+- [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf),
+  by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018),
+  a free and more advanced textbook, which also covers asymptotics and probability.
+- [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.),
+  by Richard Hammack, a free textbook on writing proofs.
