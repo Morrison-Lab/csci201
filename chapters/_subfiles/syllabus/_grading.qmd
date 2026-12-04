@@ -57,6 +57,8 @@ When writing up your work:
 - Show your work.
   An answer alone will not get full credit,
   on homework or on exams.
+  Clarity and organization count,
+  and an answer I cannot read cannot earn credit.
 
 #### Labs {.unnumbered}
 
