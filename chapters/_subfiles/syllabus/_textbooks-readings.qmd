@@ -32,8 +32,9 @@ For the functional programming half of the course:
 
 Other useful references for discrete mathematics:
 
-- *Discrete Mathematics and Its Applications*, by Kenneth Rosen;
-  any recent edition.
+- [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/),
+  by Kenneth Rosen (8th ed., McGraw Hill, 2019);
+  any recent edition will do.
 - *Building Blocks for Theoretical Computer Science*, by Margaret Fleck,
   which can be read at no cost on
   [the author's webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
