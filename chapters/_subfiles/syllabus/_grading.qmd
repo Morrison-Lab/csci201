@@ -2,13 +2,13 @@
 
 Course grades are letter grades, based on:
 
-| Category                         | Weight                                  |
-|:---------------------------------|:----------------------------------------|
-| Homework                         | 10%                                     |
-| Programming labs                 | 15%                                     |
-| Worksheets                       | 15%                                     |
-| Three midterm exams (10%, 25%, 25%) | 60%                                   |
-| Final exam (optional)            | replaces the midterm average, if higher |
+| Category                            | Weight                                           |
+|:------------------------------------|:-------------------------------------------------|
+| Homework                            | 10%                                              |
+| Programming labs                    | 15%                                              |
+| Worksheets                          | 15%                                              |
+| Three midterm exams (10%, 25%, 25%) | 60%                                              |
+| Final exam (optional)               | replaces the weighted midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above,
 by the standard scale:
@@ -96,7 +96,8 @@ both 10:30am--12:30pm.
 - Each midterm lasts 50 minutes.
   Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade,
   unless your final exam grade replaces them.
-  Midterm 1 counts least because it comes earliest,
+  Midterm 1 counts least
+  because it comes earliest,
   while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
 
