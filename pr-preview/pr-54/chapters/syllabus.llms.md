@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 15:49:50 (PST)
+Last modified: 2026-12-04 16:45:21 (PST)
 
 > **NOTE:**
 >
@@ -114,6 +114,7 @@ Other useful references for discrete mathematics:
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
+- [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building truth tables and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
 
 ### Similar Courses
 
@@ -166,7 +167,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
-| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; Lab 1 | 1.1, 2.1–2.3, 3.1 |
+| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; syllabus quiz; Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | Proofs: [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | Proofs, continued; sets and functions | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
 | 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27 | 5.1–5.2 |
@@ -240,13 +241,14 @@ Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.g
 
 Course grades are letter grades, based on:
 
-| Category                       | Weight                                  |
-|:-------------------------------|:----------------------------------------|
-| Homework                       | 10%                                     |
-| Programming labs               | 30%                                     |
-| Worksheets                     | 15%                                     |
-| Three midterm exams (15% each) | 45%                                     |
-| Final exam (optional)          | replaces the midterm average, if higher |
+| Category | Weight |
+|:---|:---|
+| Homework | 10% |
+| Programming labs | 15% |
+| Worksheets | 14% |
+| Syllabus quiz | 1% |
+| Three midterm exams (10%, 25%, 25%) | 60% |
+| Final exam (optional) | replaces the weighted midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above, by the standard scale:
 
@@ -259,6 +261,10 @@ I will assign final letter grades based on the weighted average of the categorie
 | under 60%             | F            |
 
 Thresholds for plus and minus grades are at my discretion. The overall grade Canvas displays may be inaccurate; the weights above are the ones that count.
+
+#### Syllabus Quiz
+
+The syllabus quiz is a short take-home quiz on Canvas about this syllabus, due Friday, January 8, at 10pm. You may take it as many times as you like before the deadline, and your highest score counts.
 
 #### Homework and Worksheets
 
@@ -296,12 +302,12 @@ The course has three in-class midterm exams, tentatively on Wednesday, January 2
 - Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.
 - Midterm 3 covers relations and functions, graphs, finite automata and trees.
 - The final exam covers the whole course.
-- Each midterm lasts 50 minutes and is worth 15% of the course grade, unless your final exam grade replaces it.
+- Each midterm lasts 50 minutes. Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade, unless your final exam grade replaces them. Midterm 1 counts least because it comes earliest, while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
 
-The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
+The final exam is optional. If your grade on the final is higher than the weighted average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
 
-For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 45% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
+For example, suppose your midterm grades are 60%, 70% and 80%, a weighted average of 72.5%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 60% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
 
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
 
@@ -327,7 +333,7 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 **Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an algorithm or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
 
-**AI tools.** AI tools such as large language model chatbots are **allowed on homework and worksheets only**. Use them like a collaborator, not as a source of answers: you must still write your answer in your own words, and you are responsible for understanding it. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. AI tools are not allowed on lab work, including lab work you finish after the lab period. I have used AI tools to help prepare some of the course materials.
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
 
 **Exams** are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
