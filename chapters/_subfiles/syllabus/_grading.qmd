@@ -5,9 +5,9 @@ Course grades are letter grades, based on:
 | Category                         | Weight                                  |
 |:---------------------------------|:----------------------------------------|
 | Homework                         | 10%                                     |
-| Programming labs                 | 30%                                     |
+| Programming labs                 | 15%                                     |
 | Worksheets                       | 15%                                     |
-| Three midterm exams (15% each)   | 45%                                     |
+| Three midterm exams (10%, 25%, 25%) | 60%                                   |
 | Final exam (optional)            | replaces the midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above,
@@ -93,22 +93,26 @@ both 10:30am--12:30pm.
 - Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.
 - Midterm 3 covers relations and functions, graphs, finite automata and trees.
 - The final exam covers the whole course.
-- Each midterm lasts 50 minutes and is worth 15% of the course grade,
-  unless your final exam grade replaces it.
+- Each midterm lasts 50 minutes.
+  Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade,
+  unless your final exam grade replaces them.
+  Midterm 1 counts least because it comes earliest,
+  while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
 
 The final exam is optional.
-If your grade on the final is higher than the average of your three midterm grades,
+If your grade on the final is higher than the weighted average of your three midterm grades,
 I will use your final grade to replace all three of your midterm grades.
 The final can only improve your grade.
 If you are satisfied with your grade before the final,
 you are welcome to skip it;
 doing so will not affect your course grade.
 
-For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%.
+For example, suppose your midterm grades are 60%, 70% and 80%,
+a weighted average of 72.5%.
 If you score 85% on the final,
 all three midterms count as 85%,
-so your exam grade, worth 45% of the course grade, is 85%.
+so your exam grade, worth 60% of the course grade, is 85%.
 If you score 65% on the final, or skip it,
 your midterm grades stand.
 
