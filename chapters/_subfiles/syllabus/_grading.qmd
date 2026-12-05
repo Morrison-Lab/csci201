@@ -2,13 +2,14 @@
 
 Course grades are letter grades, based on:
 
-| Category                         | Weight                                  |
-|:---------------------------------|:----------------------------------------|
-| Homework                         | 10%                                     |
-| Programming labs                 | 30%                                     |
-| Worksheets                       | 15%                                     |
-| Three midterm exams (15% each)   | 45%                                     |
-| Final exam (optional)            | replaces the midterm average, if higher |
+| Category                            | Weight                                           |
+|:------------------------------------|:-------------------------------------------------|
+| Homework                            | 10%                                              |
+| Programming labs                    | 15%                                              |
+| Worksheets                          | 14%                                              |
+| Syllabus quiz                       | 1%                                               |
+| Three midterm exams (10%, 25%, 25%) | 60%                                              |
+| Final exam (optional)               | replaces the weighted midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above,
 by the standard scale:
@@ -24,6 +25,13 @@ by the standard scale:
 Thresholds for plus and minus grades are at my discretion.
 The overall grade Canvas displays may be inaccurate;
 the weights above are the ones that count.
+
+#### Syllabus Quiz {.unnumbered}
+
+The syllabus quiz is a short take-home quiz on Canvas about this syllabus,
+due Friday, January 8, at 10pm.
+You may take it as many times as you like before the deadline,
+and your highest score counts.
 
 #### Homework and Worksheets {.unnumbered}
 
@@ -57,6 +65,8 @@ When writing up your work:
 - Show your work.
   An answer alone will not get full credit,
   on homework or on exams.
+  Clarity and organization count,
+  and an answer I cannot read cannot earn credit.
 
 #### Labs {.unnumbered}
 
@@ -72,7 +82,8 @@ which will typically be 10pm on the Monday after the lab
   if you have a legitimate reason to miss more,
   contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
-- Late lab submissions are not accepted.
+- Late lab submissions are not accepted,
+  so a lab deliverable submitted after its deadline scores 0.
 
 #### Exams {.unnumbered #exams}
 
@@ -83,30 +94,35 @@ and an optional final exam during finals week,
 in our classroom at the time WWU's
 [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns,
 which is set by the lecture time:
-Tuesday, March 16 for the 11:00 sections (CRNs 13745 and 13746)
-and Thursday, March 18 for the 9:00 sections (CRNs 13747 and 13748),
+Tuesday, March 16 for the 11:00 section (CRN 13746)
+and Thursday, March 18 for the 9:00 section (CRN 13748),
 both 10:30am--12:30pm.
 
 - Midterm 1 covers logic, proofs, sets and induction.
 - Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.
 - Midterm 3 covers relations and functions, graphs, finite automata and trees.
 - The final exam covers the whole course.
-- Each midterm lasts 50 minutes and is worth 15% of the course grade,
-  unless your final exam grade replaces it.
+- Each midterm lasts 50 minutes.
+  Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade,
+  unless your final exam grade replaces them.
+  Midterm 1 counts least
+  because it comes earliest,
+  while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
 
 The final exam is optional.
-If your grade on the final is higher than the average of your three midterm grades,
+If your grade on the final is higher than the weighted average of your three midterm grades,
 I will use your final grade to replace all three of your midterm grades.
 The final can only improve your grade.
 If you are satisfied with your grade before the final,
 you are welcome to skip it;
 doing so will not affect your course grade.
 
-For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%.
+For example, suppose your midterm grades are 60%, 70% and 80%,
+a weighted average of 72.5%.
 If you score 85% on the final,
 all three midterms count as 85%,
-so your exam grade, worth 45% of the course grade, is 85%.
+so your exam grade, worth 60% of the course grade, is 85%.
 If you score 65% on the final, or skip it,
 your midterm grades stand.
 

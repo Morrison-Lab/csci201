@@ -30,6 +30,7 @@ Canvas lists every due date and is the place to submit work.
 - Each lab is due at 10pm on the Monday after the lab,
   or on the next class day when that Monday is a holiday.
 - Quiz 0 is given in week 1.
+- The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
 Midterms 1, 2 and 3 are in class,
 tentatively on Wednesday, January 27, Wednesday, February 17 and Friday, March 12.
@@ -44,9 +45,9 @@ on a day set by your section's lecture time.
 WWU's [finals schedule](https://registrar.wwu.edu/calendars/finals)
 sets the slot for classes that meet on neither Tuesday nor Thursday:
 
-- Lectures starting between 10:30 and 11:29am (our 11:00 sections)
+- Lectures starting between 10:30 and 11:29am (our 11:00 section)
   take their final on Tuesday, March 16.
-- Lectures starting between 8:30 and 9:29am (our 9:00 sections)
+- Lectures starting between 8:30 and 9:29am (our 9:00 section)
   take their final on Thursday, March 18.
 - A class's lab does not change its exam slot.
 
@@ -56,7 +57,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 | **Week 1**               | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | [Predicates and              | Lab 1                        |
 |                          | 5*                           |                              | quantifiers][pq]             |                              |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              |                              |
-|                          |                              |                              |                              |                              |
+|                          |                              |                              | **Syllabus quiz due**        |                              |
 | **Quiz 0** this week     |                              | [Propositional logic][prop]  |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 2**               | [Logical equivalence and     | [Inference and direct        | [Contrapositive and          | Lab 2                        |
@@ -108,9 +109,9 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 | **Finals week**          | **Final exam** (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals                             |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
 | Mar 14 -- Mar 20         |                                                                                                                           |
-|                          | Sections 13745 and 13746 (11:00 lecture): **Tuesday, Mar 16**                                                             |
+|                          | Section 13746 (11:00 lecture): **Tuesday, Mar 16**                                                                        |
 |                          |                                                                                                                           |
-|                          | Sections 13747 and 13748 (9:00 lecture): **Thursday, Mar 18**                                                             |
+|                          | Section 13748 (9:00 lecture): **Thursday, Mar 18**                                                                        |
 |                          |                                                                                                                           |
 |                          | **Lab 8 due** Monday, Mar 15                                                                                              |
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
