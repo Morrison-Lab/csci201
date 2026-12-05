@@ -94,8 +94,8 @@ and an optional final exam during finals week,
 in our classroom at the time WWU's
 [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns,
 which is set by the lecture time:
-Tuesday, March 16 for the 11:00 sections (CRNs 13745 and 13746)
-and Thursday, March 18 for the 9:00 sections (CRNs 13747 and 13748),
+Tuesday, March 16 for the 11:00 section (CRN 13746)
+and Thursday, March 18 for the 9:00 section (CRN 13748),
 both 10:30am--12:30pm.
 
 - Midterm 1 covers logic, proofs, sets and induction.
