@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 17:00:57 (PST)
+Last modified: 2026-12-04 19:42:55 (PST)
 
 > **NOTE:**
 >
@@ -49,12 +49,10 @@ Each section pairs a lecture time with a lab time. Attend the lecture and the la
 
 | CRN | Lecture (Monday, Wednesday, Friday) | Lab |
 |:---|:---|:---|
-| 13745 | 11:00–11:50am, Environmental Studies Center 313 | Friday 8:00–9:50am, Communication Facility 164 |
 | 13746 | 11:00–11:50am, Environmental Studies Center 313 | Friday 12:00–1:50pm, Communication Facility 164 |
-| 13747 | 9:00–9:50am, Communication Facility 023 | Thursday 2:00–3:50pm, Communication Facility 164 |
 | 13748 | 9:00–9:50am, Communication Facility 023 | Thursday 12:00–1:50pm, Communication Facility 026 |
 
-The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-10-23; check there for any change. The lab teaching assistants (TAs) and their office hours are **TBD**.
+The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. The lab teaching assistants (TAs) and their office hours are **TBD**.
 
 Office hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one.
 
@@ -177,7 +175,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 6; Homework 5 | 10.1, 10.3, class notes |
 | 9 | Mar 1–5 | State machines and finite automata | Lab 7; Homework 6 | 12.2 |
 | 10 | Mar 8–12 | Trees and their traversal | Lab 8; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
-| Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRNs 13745, 13746) or Thursday, Mar 18 (CRNs 13747, 13748), 10:30am–12:30pm |  |
+| Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
@@ -296,7 +294,7 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 
 #### Exams
 
-The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 sections (CRNs 13745 and 13746) and Thursday, March 18 for the 9:00 sections (CRNs 13747 and 13748), both 10:30am–12:30pm.
+The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers logic, proofs, sets and induction.
 - Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.

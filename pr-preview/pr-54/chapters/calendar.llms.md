@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 17:00:57 (PST)
+Last modified: 2026-12-04 19:42:55 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan.
 
@@ -23,8 +23,8 @@ Midterms 1, 2 and 3 are in class, tentatively on Wednesday, January 27, Wednesda
 
 The final exam is optional (see [Exams](../chapters/syllabus.llms.md#exams) in the syllabus). It is 10:30am to 12:30pm in finals week, in your lecture classroom, on a day set by your section’s lecture time. WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) sets the slot for classes that meet on neither Tuesday nor Thursday:
 
-- Lectures starting between 10:30 and 11:29am (our 11:00 sections) take their final on Tuesday, March 16.
-- Lectures starting between 8:30 and 9:29am (our 9:00 sections) take their final on Thursday, March 18.
+- Lectures starting between 10:30 and 11:29am (our 11:00 section) take their final on Tuesday, March 16.
+- Lectures starting between 8:30 and 9:29am (our 9:00 section) take their final on Thursday, March 18.
 - A class’s lab does not change its exam slot.
 
 [TABLE]
