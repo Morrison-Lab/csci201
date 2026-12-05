@@ -82,7 +82,8 @@ which will typically be 10pm on the Monday after the lab
   if you have a legitimate reason to miss more,
   contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
-- Late lab submissions are not accepted.
+- Late lab submissions are not accepted,
+  so a lab deliverable submitted after its deadline scores 0.
 
 #### Exams {.unnumbered #exams}
 

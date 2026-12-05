@@ -4,6 +4,8 @@ Canvas lists every due date.
 
 - Homework is due Friday at 10pm,
   with no-penalty extensions until Sunday at 10pm.
+  The extension is automatic;
+  you do not need to ask for it.
   I will not be available for help on weekends.
 - The last homework, Homework 6, is due before finals week and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
