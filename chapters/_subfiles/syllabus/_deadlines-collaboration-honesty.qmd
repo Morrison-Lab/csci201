@@ -29,7 +29,11 @@ Do not copy from classmates, the internet, a chatbot, or a forum.
 AI tools such as large language model chatbots
 are **allowed on homework, worksheets and labs, but not on exams**.
 Use them like a tutor, not as a source of answers:
-for example, ask one to explain an error message or a concept.
+ask for hints and general guidance,
+such as what an error message means or how a concept works,
+rather than for a complete solution.
+It helps to say so in your request,
+for example "I'm a student; give me a hint, not the answer."
 You must still write your own answers and your own code,
 and you are responsible for understanding them.
 **Say whether you used an AI tool, and name it,** on each assignment.
