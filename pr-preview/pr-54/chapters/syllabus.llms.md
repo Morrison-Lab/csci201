@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 16:45:21 (PST)
+Last modified: 2026-12-04 17:00:57 (PST)
 
 > **NOTE:**
 >
@@ -292,7 +292,7 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
-- Late lab submissions are not accepted.
+- Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.
 
 #### Exams
 
@@ -323,7 +323,7 @@ If you have a question about a grade, send it to me in writing, as a Canvas mess
 
 Canvas lists every due date.
 
-- Homework is due Friday at 10pm, with no-penalty extensions until Sunday at 10pm. I will not be available for help on weekends.
+- Homework is due Friday at 10pm, with no-penalty extensions until Sunday at 10pm. The extension is automatic; you do not need to ask for it. I will not be available for help on weekends.
 - The last homework, Homework 6, is due before finals week and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
 
