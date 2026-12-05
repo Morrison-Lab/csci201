@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 16:36:05 (PST)
+Last modified: 2026-12-04 20:07:47 (PST)
 
 > **NOTE:**
 >
@@ -49,12 +49,12 @@ Each section pairs a lecture time with a lab time. Attend the lecture and the la
 
 | CRN | Lecture (Monday, Wednesday, Friday) | Lab |
 |:---|:---|:---|
-| 13745 | 11:00–11:50am, Environmental Studies Center 313 | Friday 8:00–9:50am, Communication Facility 164 |
 | 13746 | 11:00–11:50am, Environmental Studies Center 313 | Friday 12:00–1:50pm, Communication Facility 164 |
-| 13747 | 9:00–9:50am, Communication Facility 023 | Thursday 2:00–3:50pm, Communication Facility 164 |
 | 13748 | 9:00–9:50am, Communication Facility 023 | Thursday 12:00–1:50pm, Communication Facility 026 |
 
-The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-10-23; check there for any change. The lab teaching assistants (TAs) and their office hours are **TBD**.
+The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. The lab teaching assistants (TAs) and their office hours are **TBD**.
+
+Office hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one.
 
 ### Contact Information
 
@@ -165,7 +165,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
-| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; Lab 1 | 1.1, 2.1–2.3, 3.1 |
+| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; syllabus quiz; Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | Proofs: [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | Proofs, continued; sets and functions | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
 | 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27 | 5.1–5.2 |
@@ -175,7 +175,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 6; Homework 5 | 10.1, 10.3, class notes |
 | 9 | Mar 1–5 | State machines and finite automata | Lab 7; Homework 6 | 12.2 |
 | 10 | Mar 8–12 | Trees and their traversal | Lab 8; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
-| Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRNs 13745, 13746) or Thursday, Mar 18 (CRNs 13747, 13748), 10:30am–12:30pm |  |
+| Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
@@ -186,6 +186,10 @@ The midterm dates are tentative. If a midterm’s date changes, I will announce 
 **Inbound.** All course-related correspondence goes through Canvas. Post nearly all questions and comments for me or the TAs on the class discussion forum, Canvas Discussions (link **TBD**). Anything that should not be posted there, such as a grading question or objection, goes in a Canvas message to me.
 
 Confidential matters, such as information about your health, also go in a Canvas message to me, not to my email.
+
+Neither I nor the TAs will answer course-related messages sent any other way, such as by email or Teams chat. If you send one by mistake, that is fine: resend it through Canvas, and we will answer it there. Keeping every course question in Canvas means none gets lost and each one reaches the right person.
+
+I check Canvas during working hours, Monday to Friday, and I expect you to check it on weekdays too, so that you see announcements and replies in time.
 
 ### Questions and Corrections
 
@@ -235,13 +239,14 @@ Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.g
 
 Course grades are letter grades, based on:
 
-| Category                       | Weight                                  |
-|:-------------------------------|:----------------------------------------|
-| Homework                       | 10%                                     |
-| Programming labs               | 30%                                     |
-| Worksheets                     | 15%                                     |
-| Three midterm exams (15% each) | 45%                                     |
-| Final exam (optional)          | replaces the midterm average, if higher |
+| Category | Weight |
+|:---|:---|
+| Homework | 10% |
+| Programming labs | 15% |
+| Worksheets | 14% |
+| Syllabus quiz | 1% |
+| Three midterm exams (10%, 25%, 25%) | 60% |
+| Final exam (optional) | replaces the weighted midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above, by the standard scale:
 
@@ -254,6 +259,10 @@ I will assign final letter grades based on the weighted average of the categorie
 | under 60%             | F            |
 
 Thresholds for plus and minus grades are at my discretion. The overall grade Canvas displays may be inaccurate; the weights above are the ones that count.
+
+#### Syllabus Quiz
+
+The syllabus quiz is a short take-home quiz on Canvas about this syllabus, due Friday, January 8, at 10pm. You may take it as many times as you like before the deadline, and your highest score counts.
 
 #### Homework and Worksheets
 
@@ -273,7 +282,7 @@ When writing up your work:
 - Type all written work, in any tool you like. I recommend Markdown with LaTeX math (`$x^2$` for $x^2$), for example in a Quarto document or a Jupyter notebook, which you can then render to PDF. A full LaTeX document also works.
 - Hand-drawn diagrams are welcome when they help illustrate a concept, as long as they are legible.
 - Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
-- Show your work. An answer alone will not get full credit, on homework or on exams.
+- Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.
 
 #### Labs
 
@@ -281,22 +290,22 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
-- Late lab submissions are not accepted.
+- Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.
 
 #### Exams
 
-The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 sections (CRNs 13745 and 13746) and Thursday, March 18 for the 9:00 sections (CRNs 13747 and 13748), both 10:30am–12:30pm.
+The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers logic, proofs, sets and induction.
 - Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.
 - Midterm 3 covers relations and functions, graphs, finite automata and trees.
 - The final exam covers the whole course.
-- Each midterm lasts 50 minutes and is worth 15% of the course grade, unless your final exam grade replaces it.
+- Each midterm lasts 50 minutes. Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade, unless your final exam grade replaces them. Midterm 1 counts least because it comes earliest, while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
 
-The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
+The final exam is optional. If your grade on the final is higher than the weighted average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
 
-For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 45% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
+For example, suppose your midterm grades are 60%, 70% and 80%, a weighted average of 72.5%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 60% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
 
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
 
@@ -312,7 +321,7 @@ If you have a question about a grade, send it to me in writing, as a Canvas mess
 
 Canvas lists every due date.
 
-- Homework is due Friday at 10pm, with no-penalty extensions until Sunday at 10pm. I will not be available for help on weekends.
+- Homework is due Friday at 10pm, with no-penalty extensions until Sunday at 10pm. The extension is automatic; you do not need to ask for it. I will not be available for help on weekends.
 - The last homework, Homework 6, is due before finals week and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
 
@@ -322,13 +331,13 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 **Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an algorithm or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
 
-**AI tools.** AI tools such as large language model chatbots are **allowed on homework and worksheets only**. Use them like a collaborator, not as a source of answers: you must still write your answer in your own words, and you are responsible for understanding it. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. AI tools are not allowed on lab work, including lab work you finish after the lab period.
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
 
 **Exams** are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
 ### Academic Honesty
 
-As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the Western Washington University Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
+As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the Western Washington University Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Credit every source you use in your work, such as open-source code or a website. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
 
 ## University Policies and Services
 
