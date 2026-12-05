@@ -6,7 +6,8 @@ Course grades are letter grades, based on:
 |:------------------------------------|:-------------------------------------------------|
 | Homework                            | 10%                                              |
 | Programming labs                    | 15%                                              |
-| Worksheets                          | 15%                                              |
+| Worksheets                          | 14%                                              |
+| Syllabus quiz                       | 1%                                               |
 | Three midterm exams (10%, 25%, 25%) | 60%                                              |
 | Final exam (optional)               | replaces the weighted midterm average, if higher |
 
@@ -24,6 +25,13 @@ by the standard scale:
 Thresholds for plus and minus grades are at my discretion.
 The overall grade Canvas displays may be inaccurate;
 the weights above are the ones that count.
+
+#### Syllabus Quiz {.unnumbered}
+
+The syllabus quiz is a short take-home quiz on Canvas about this syllabus,
+due Friday, January 8, at 10pm.
+You may take it as many times as you like before the deadline,
+and your highest score counts.
 
 #### Homework and Worksheets {.unnumbered}
 
