@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 15:25:56 (PST)
+Last modified: 2026-12-04 16:36:05 (PST)
 
 > **NOTE:**
 >
@@ -112,6 +112,7 @@ Other useful references for discrete mathematics:
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
+- [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building truth tables and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
 
 ### Similar Courses
 
