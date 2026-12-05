@@ -27,15 +27,14 @@ Do not copy from classmates, the internet, a chatbot, or a forum.
 
 **AI tools.**
 AI tools such as large language model chatbots
-are **allowed on homework and worksheets only**.
-Use them like a collaborator, not as a source of answers:
-you must still write your answer in your own words,
-and you are responsible for understanding it.
+are **allowed on homework, worksheets and labs, but not on exams**.
+Use them like a tutor, not as a source of answers:
+for example, ask one to explain an error message or a concept.
+You must still write your own answers and your own code,
+and you are responsible for understanding them.
 **Say whether you used an AI tool, and name it,** on each assignment.
 Students who rely heavily on AI tools often struggle on exams,
 where the tools are not available.
-AI tools are not allowed on lab work,
-including lab work you finish after the lab period.
 I have used AI tools to help prepare some of the course materials.
 
 **Exams** are solo:
