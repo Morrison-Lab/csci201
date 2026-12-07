@@ -6,7 +6,7 @@ The whole course: the tables of the three midterm sheets
 
 Published
 
-Last modified: 2026-12-07 14:53:08 (PST)
+Last modified: 2026-12-07 14:55:46 (PST)
 
 This sheet comes printed with the final exam. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](final.pdf) to print it.
 

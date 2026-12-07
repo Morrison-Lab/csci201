@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-07 14:53:08 (PST)
+Last modified: 2026-12-07 14:55:46 (PST)
 
 > **NOTE:**
 >
@@ -142,6 +142,8 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 
 The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.
 
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through a game that runs in a web browser, with nothing to install.
+
 ### Computer Labs
 
 Each section’s weekly lab meets in a department computer lab (see [Sections](#sections)). Outside your lab time, you should be able to use any of the department’s open labs, most of which run the Linux operating system. Racket is free, so you can also install it on your own computer (see [Software](#software)).
@@ -168,13 +170,13 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; syllabus quiz; Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | Proofs: [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | Proofs, continued; sets and functions | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
-| 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27 | 5.1–5.2 |
-| 5 | Feb 1–5 | Induction, continued; recurrence relations | Lab 4; Homework 3 | 5.4–5.6 |
-| 6 | Feb 8–12 | Growth rates of functions (big-O and asymptotic notation) | Lab 5; Homework 4 | 11.2–11.3 |
-| 7 | Feb 15–19 | Relations; graphs: paths, cycles, and connectivity | **Midterm 2**, Wednesday, Feb 17 | 1.4, 8.1–8.3, 10.1 |
-| 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 6; Homework 5 | 10.1, 10.3, class notes |
-| 9 | Mar 1–5 | State machines and finite automata | Lab 7; Homework 6 | 12.2 |
-| 10 | Mar 8–12 | Trees and their traversal | Lab 8; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
+| 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27; Lab 4 (Lean) | 5.1–5.2 |
+| 5 | Feb 1–5 | Induction, continued; recurrence relations | Lab 5; Homework 3 | 5.4–5.6 |
+| 6 | Feb 8–12 | Growth rates of functions (big-O and asymptotic notation) | Lab 6; Homework 4 | 11.2–11.3 |
+| 7 | Feb 15–19 | Relations; graphs: paths, cycles, and connectivity | **Midterm 2**, Wednesday, Feb 17; Lab 7 (Lean) | 1.4, 8.1–8.3, 10.1 |
+| 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 8; Homework 5 | 10.1, 10.3, class notes |
+| 9 | Mar 1–5 | State machines and finite automata | Lab 9; Homework 6 | 12.2 |
+| 10 | Mar 8–12 | Trees and their traversal | Lab 10; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
@@ -310,7 +312,7 @@ When writing up your work:
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
