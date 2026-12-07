@@ -7,6 +7,14 @@ Sometimes you may be asked to write on the board.
 I will give you time to think things through before you are put on the spot.
 Please give me feedback about the structure of the class, the activities, or group dynamics.
 
+The course notes are written so that you can read them on your own,
+but they are not a substitute for class:
+much of the learning happens in the activities and group work,
+so please plan to attend every session.
+(This advice is adapted from John Martin's
+[Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc),
+University of Cincinnati, Fall 2011.)
+
 #### ABCD Cards {.unnumbered}
 
 On the first day of class, I will give each student an ABCD card,
