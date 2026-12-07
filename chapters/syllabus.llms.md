@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-04 20:07:47 (PST)
+Last modified: 2026-12-07 14:53:08 (PST)
 
 > **NOTE:**
 >
@@ -205,6 +205,26 @@ If you are sick with something that could be communicable, let me know ahead of 
 
 Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.
 
+The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
+
+#### Accountability Partners
+
+You and I are accountability partners in this course: each of us makes commitments the other can check.
+
+I commit to:
+
+- giving you time to think before you are put on the spot;
+- posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
+- summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
+
+You commit to:
+
+- coming to every class, with your ABCD card and your earlier worksheets;
+- working through the activities with your group, and writing your own answers;
+- filling in the reflection when a midterm comes back;
+- telling me when something is not working, in person, in a Canvas message or on the anonymous form.
+
 #### ABCD Cards
 
 On the first day of class, I will give each student an ABCD card, which you will use to vote on answers to questions in class. They work like electronic clickers, but they are free and need no batteries. They let both you and me quickly see how well you understand the material, so that I can adjust what I emphasize in class and you can adjust what you study outside it. Please bring this card to class each day. If you lose your card, print a new, landscape-mode color copy of the [ABCD card](../images/abcd-card.pdf).
@@ -228,6 +248,10 @@ The same holds for proofs, which are the writing this course asks of you most.
 ### Start-of-Quarter Survey
 
 Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/forms/d/e/1FAIpQLSeR4g368PE_HCeyF2IVcyVmSFBxhTfrTP69BX8ZCSfB6_R80A/viewform) before class on Friday, January 8. Every question is optional. A few more optional questions need your name, so they are not on the form; answer them in a Canvas message to me instead.
+
+### Mid-Quarter Survey
+
+In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
 
 ### Anonymous Feedback
 
@@ -308,6 +332,8 @@ The final exam is optional. If your grade on the final is higher than the weight
 For example, suppose your midterm grades are 60%, 70% and 80%, a weighted average of 72.5%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 60% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
 
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
+
+When Midterms 1 and 2 come back, you will fill in a short, ungraded reflection in class, on how you prepared, what kind of mistake cost each point, and what you will do differently before the next exam. I read every one to decide what to review. Before the final, an optional review sheet asks you to sort worksheet problems into ones that feel easy and ones that feel hard, and to write new problems like the hard ones.
 
 You do not bring your own notes to an exam. Instead, I hand out a printed note sheet with each exam, which gives the definitions, laws and notation that the exam uses. The same sheets are on this site ahead of time, on the [exam note sheets](../chapters/note-sheets.llms.md) page, so you can study with the sheet you will have in the exam.
 
