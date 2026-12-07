@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-07 14:00:37 (PST)
+Last modified: 2026-12-07 14:24:27 (PST)
 
 > **NOTE:**
 >
@@ -206,6 +206,24 @@ If you are sick with something that could be communicable, let me know ahead of 
 Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.
 
 The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
+
+#### Accountability Partners
+
+You and I are accountability partners in this course: each of us makes commitments the other can check.
+
+I commit to:
+
+- giving you time to think before you are put on the spot;
+- posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
+- summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
+
+You commit to:
+
+- coming to every class, with your ABCD card and your earlier worksheets;
+- working through the activities with your group, and writing your own answers;
+- filling in the reflection when a midterm comes back;
+- telling me when something is not working, in person, in a Canvas message or on the anonymous form.
 
 #### ABCD Cards
 
