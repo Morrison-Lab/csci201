@@ -54,8 +54,8 @@ and its main purpose is to show you (and me) what to review.
 When writing up your work:
 
 - Type all written work, in any tool you like.
-  I recommend Markdown with LaTeX math (`$x^2$` for $x^2$),
-  for example in a Quarto document or a Jupyter notebook,
+  I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$),
+  for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook,
   which you can then render to PDF.
   A full LaTeX document also works.
 - Hand-drawn diagrams are welcome when they help illustrate a concept,
@@ -106,9 +106,9 @@ Tuesday, March 16 for the 11:00 section (CRN 13746)
 and Thursday, March 18 for the 9:00 section (CRN 13748),
 both 10:30am--12:30pm.
 
-- Midterm 1 covers logic, proofs, sets and induction.
-- Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.
-- Midterm 3 covers relations and functions, graphs, finite automata and trees.
+- Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+- Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
+- Midterm 3 covers [relations](https://morrison-lab.github.io/mcs/chapters/relations.html) and [functions](https://morrison-lab.github.io/mcs/chapters/relations.html#sec-functions-relations), [graphs](https://morrison-lab.github.io/mcs/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/mcs/chapters/automata.html) and [trees](https://morrison-lab.github.io/mcs/chapters/trees.html).
 - The final exam covers the whole course.
 - Each midterm lasts 50 minutes.
   Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade,
