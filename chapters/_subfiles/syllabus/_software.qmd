@@ -6,6 +6,6 @@ Racket is free, and it comes with the DrRacket editor.
 For any software that comes pre-installed in the department labs,
 please use the default installed version.
 
-The one lab that does not use Racket is the week 4 Lean Lab,
-which uses [Lean](https://lean-lang.org/), a language that checks proofs,
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7,
+use [Lean](https://lean-lang.org/), a language that checks proofs,
 through a game that runs in a web browser, with nothing to install.
