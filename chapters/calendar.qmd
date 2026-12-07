@@ -74,14 +74,16 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 |                          |                              |                              |                              |                              |
 |                          |                              |                              | **Homework 2 due**           |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 4**               | [Mathematical                | **Midterm 1**                | [Loop invariants][li]        | No lab assignment            |
-|                          | induction][ind]              |                              |                              |                              |
+| **Week 4**               | [Mathematical                | **Midterm 1**                | [Loop invariants][li]        | Lean Lab: the Natural        |
+|                          | induction][ind]              |                              |                              | Number Game                  |
 | Jan 24 -- Jan 30         |                              |                              |                              |                              |
 |                          | **Lab 3 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 5**               | [Mathematical                | [Recursive functions][rec]   | [Recurrence relations][rg]   | Lab 4                        |
 |                          | induction][ind], continued   |                              |                              |                              |
 | Jan 31 -- Feb 6          |                              |                              | **Homework 3 due**           |                              |
+|                          |                              |                              |                              |                              |
+|                          | **Lean Lab due**             |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | [Asymptotic notation][rg]    | Lab 5                        |
 |                          | continued                    | functions][rg]: big-O        |                              |                              |

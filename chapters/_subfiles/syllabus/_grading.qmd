@@ -72,6 +72,9 @@ When writing up your work:
 
 Weekly labs give hands-on programming practice,
 with a TA available to answer questions during the lab period.
+The week 4 Lean Lab practices proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4),
+which runs in a web browser;
+the other labs use Racket.
 To get full credit, **you must both attend lab and submit the deliverable by its deadline**,
 which will typically be 10pm on the Monday after the lab
 (or the next class day, when that Monday is a holiday).

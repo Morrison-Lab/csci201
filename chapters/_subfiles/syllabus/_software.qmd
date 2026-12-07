@@ -2,6 +2,9 @@
 
 The labs and the programming parts of homework use [Racket](https://racket-lang.org/),
 a functional programming language.
+The one exception is the week 4 Lean Lab,
+which uses [Lean](https://lean-lang.org/), a language that checks proofs,
+through a game that runs in a web browser, with nothing to install.
 Racket is free, and it comes with the DrRacket editor.
 For any software that comes pre-installed in the department labs,
 please use the default installed version.
