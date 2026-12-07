@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-07 13:39:44 (PST)
+Last modified: 2026-12-07 14:53:58 (PST)
 
 > **NOTE:**
 >
@@ -142,7 +142,7 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 
 The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.
 
-The one lab that does not use Racket is the week 4 Lean Lab, which uses [Lean](https://lean-lang.org/), a language that checks proofs, through a game that runs in a web browser, with nothing to install.
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through a game that runs in a web browser, with nothing to install.
 
 ### Computer Labs
 
@@ -170,13 +170,13 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; syllabus quiz; Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | Proofs: [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | Proofs, continued; sets and functions | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
-| 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27; Lean Lab | 5.1–5.2 |
-| 5 | Feb 1–5 | Induction, continued; recurrence relations | Lab 4; Homework 3 | 5.4–5.6 |
-| 6 | Feb 8–12 | Growth rates of functions (big-O and asymptotic notation) | Lab 5; Homework 4 | 11.2–11.3 |
-| 7 | Feb 15–19 | Relations; graphs: paths, cycles, and connectivity | **Midterm 2**, Wednesday, Feb 17 | 1.4, 8.1–8.3, 10.1 |
-| 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 6; Homework 5 | 10.1, 10.3, class notes |
-| 9 | Mar 1–5 | State machines and finite automata | Lab 7; Homework 6 | 12.2 |
-| 10 | Mar 8–12 | Trees and their traversal | Lab 8; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
+| 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27; Lab 4 (Lean) | 5.1–5.2 |
+| 5 | Feb 1–5 | Induction, continued; recurrence relations | Lab 5; Homework 3 | 5.4–5.6 |
+| 6 | Feb 8–12 | Growth rates of functions (big-O and asymptotic notation) | Lab 6; Homework 4 | 11.2–11.3 |
+| 7 | Feb 15–19 | Relations; graphs: paths, cycles, and connectivity | **Midterm 2**, Wednesday, Feb 17; Lab 7 (Lean) | 1.4, 8.1–8.3, 10.1 |
+| 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 8; Homework 5 | 10.1, 10.3, class notes |
+| 9 | Mar 1–5 | State machines and finite automata | Lab 9; Homework 6 | 12.2 |
+| 10 | Mar 8–12 | Trees and their traversal | Lab 10; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
@@ -207,6 +207,26 @@ If you are sick with something that could be communicable, let me know ahead of 
 
 Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.
 
+The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
+
+#### Accountability Partners
+
+You and I are accountability partners in this course: each of us makes commitments the other can check.
+
+I commit to:
+
+- giving you time to think before you are put on the spot;
+- posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
+- summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
+
+You commit to:
+
+- coming to every class, with your ABCD card and your earlier worksheets;
+- working through the activities with your group, and writing your own answers;
+- filling in the reflection when a midterm comes back;
+- telling me when something is not working, in person, in a Canvas message or on the anonymous form.
+
 #### ABCD Cards
 
 On the first day of class, I will give each student an ABCD card, which you will use to vote on answers to questions in class. They work like electronic clickers, but they are free and need no batteries. They let both you and me quickly see how well you understand the material, so that I can adjust what I emphasize in class and you can adjust what you study outside it. Please bring this card to class each day. If you lose your card, print a new, landscape-mode color copy of the [ABCD card](../images/abcd-card.pdf).
@@ -230,6 +250,10 @@ The same holds for proofs, which are the writing this course asks of you most.
 ### Start-of-Quarter Survey
 
 Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/forms/d/e/1FAIpQLSeR4g368PE_HCeyF2IVcyVmSFBxhTfrTP69BX8ZCSfB6_R80A/viewform) before class on Friday, January 8. Every question is optional. A few more optional questions need your name, so they are not on the form; answer them in a Canvas message to me instead.
+
+### Mid-Quarter Survey
+
+In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
 
 ### Anonymous Feedback
 
@@ -288,7 +312,7 @@ When writing up your work:
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. The week 4 Lean Lab practices proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The Lean Lab’s deliverable is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. The Lean Lab counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
@@ -310,6 +334,8 @@ The final exam is optional. If your grade on the final is higher than the weight
 For example, suppose your midterm grades are 60%, 70% and 80%, a weighted average of 72.5%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 60% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
 
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
+
+When Midterms 1 and 2 come back, you will fill in a short, ungraded reflection in class, on how you prepared, what kind of mistake cost each point, and what you will do differently before the next exam. I read every one to decide what to review. Before the final, an optional review sheet asks you to sort worksheet problems into ones that feel easy and ones that feel hard, and to write new problems like the hard ones.
 
 You do not bring your own notes to an exam. Instead, I hand out a printed note sheet with each exam, which gives the definitions, laws and notation that the exam uses. The same sheets are on this site ahead of time, on the [exam note sheets](../chapters/note-sheets.llms.md) page, so you can study with the sheet you will have in the exam.
 
