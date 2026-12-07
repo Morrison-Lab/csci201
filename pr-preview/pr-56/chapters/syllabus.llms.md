@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-07 13:02:08 (PST)
+Last modified: 2026-12-07 13:39:44 (PST)
 
 > **NOTE:**
 >
@@ -140,7 +140,9 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 
 ### Software
 
-The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. The one exception is the week 4 Lean Lab, which uses [Lean](https://lean-lang.org/), a language that checks proofs, through a game that runs in a web browser, with nothing to install. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.
+The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.
+
+The one lab that does not use Racket is the week 4 Lean Lab, which uses [Lean](https://lean-lang.org/), a language that checks proofs, through a game that runs in a web browser, with nothing to install.
 
 ### Computer Labs
 
@@ -286,7 +288,7 @@ When writing up your work:
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. The week 4 Lean Lab practices proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. The week 4 Lean Lab practices proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The Lean Lab’s deliverable is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. The Lean Lab counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
