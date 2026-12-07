@@ -74,39 +74,39 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 |                          |                              |                              |                              |                              |
 |                          |                              |                              | **Homework 2 due**           |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 4**               | [Mathematical                | **Midterm 1**                | [Loop invariants][li]        | Lean Lab: the Natural        |
-|                          | induction][ind]              |                              |                              | Number Game                  |
+| **Week 4**               | [Mathematical                | **Midterm 1**                | [Loop invariants][li]        | Lab 4: the Natural Number    |
+|                          | induction][ind]              |                              |                              | Game                         |
 | Jan 24 -- Jan 30         |                              |                              |                              |                              |
 |                          | **Lab 3 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 5**               | [Mathematical                | [Recursive functions][rec]   | [Recurrence relations][rg]   | Lab 4                        |
+| **Week 5**               | [Mathematical                | [Recursive functions][rec]   | [Recurrence relations][rg]   | Lab 5                        |
 |                          | induction][ind], continued   |                              |                              |                              |
 | Jan 31 -- Feb 6          |                              |                              | **Homework 3 due**           |                              |
 |                          |                              |                              |                              |                              |
-|                          | **Lean Lab due**             |                              |                              |                              |
-+--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | [Asymptotic notation][rg]    | Lab 5                        |
-|                          | continued                    | functions][rg]: big-O        |                              |                              |
-| Feb 7 -- Feb 13          |                              |                              | **Homework 4 due**           |                              |
 |                          | **Lab 4 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 7**               | **No class: Presidents'      | **Midterm 2**                | [Relations][rel]             | No lab assignment            |
-|                          | Day**                        |                              |                              |                              |
-| Feb 14 -- Feb 20         |                              | **Lab 5 due**                |                              |                              |
+| **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | [Asymptotic notation][rg]    | Lab 6                        |
+|                          | continued                    | functions][rg]: big-O        |                              |                              |
+| Feb 7 -- Feb 13          |                              |                              | **Homework 4 due**           |                              |
+|                          | **Lab 5 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 8**               | [Equivalence relations;      | [Graphs][gr]: paths, cycles, | [Graphs][gr]: breadth-first  | Lab 6                        |
+| **Week 7**               | **No class: Presidents'      | **Midterm 2**                | [Relations][rel]             | Lab 7: multiplication in     |
+|                          | Day**                        |                              |                              | the Natural Number Game      |
+| Feb 14 -- Feb 20         |                              | **Lab 6 due**                |                              |                              |
++--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
+| **Week 8**               | [Equivalence relations;      | [Graphs][gr]: paths, cycles, | [Graphs][gr]: breadth-first  | Lab 8                        |
 |                          | functions][rel]              | connectivity                 | and depth-first traversal    |                              |
 | Feb 21 -- Feb 27         |                              |                              |                              |                              |
-|                          |                              |                              | **Homework 5 due**           |                              |
+|                          | **Lab 7 due**                |                              | **Homework 5 due**           |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | [Finite automata][aut]       | Lab 7                        |
+| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | [Finite automata][aut]       | Lab 9                        |
 |                          | continued                    |                              |                              |                              |
 | Feb 28 -- Mar 6          |                              |                              | **Homework 6 due** (no       |                              |
-|                          | **Lab 6 due**                |                              | extension)                   |                              |
+|                          | **Lab 8 due**                |                              | extension)                   |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [Trees][tr]                  | [Tree traversal][tr]         | **Midterm 3**                | Lab 8                        |
+| **Week 10**              | [Trees][tr]                  | [Tree traversal][tr]         | **Midterm 3**                | Lab 10                       |
 |                          |                              |                              |                              |                              |
-| Mar 7 -- Mar 13          | **Lab 7 due**                |                              |                              |                              |
+| Mar 7 -- Mar 13          | **Lab 9 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | **Final exam** (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals                             |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
@@ -115,7 +115,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 |                          |                                                                                                                           |
 |                          | Section 13748 (9:00 lecture): **Thursday, Mar 18**                                                                        |
 |                          |                                                                                                                           |
-|                          | **Lab 8 due** Monday, Mar 15                                                                                              |
+|                          | **Lab 10 due** Monday, Mar 15                                                                                             |
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
