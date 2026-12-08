@@ -188,10 +188,12 @@ I read it as that reader and ask:
   write the step instead
   ([don't skip steps](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-dont-skip-steps)).
 - **Can I follow the plan?**
-  Say at the start what you will show and how,
+  Say at the start
+  what you will show and how,
   for example "We prove the contrapositive"
-  or "We use induction on $n$",
-  and introduce each variable before you use it.
+  or "We use induction on $n$".
+  Introduce each variable
+  before you use it.
 - **Is it written in sentences?**
   Symbols are welcome inside sentences,
   but a proof made only of symbols and arrows,
