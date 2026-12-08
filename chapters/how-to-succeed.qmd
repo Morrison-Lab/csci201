@@ -109,7 +109,7 @@ When you meet a new definition,
 try it on examples before you try to prove anything with it.
 
 For example,
-an integer $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$
+the notes say that an integer $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$
 if $b = ac$ for some integer $c$.
 Try it:
 does $3$ divide $12$?
@@ -124,12 +124,16 @@ and the definition, not your intuition, decides each one.
 A good question to ask of any definition or rule is:
 why is it this way, and not some other way?
 
-- Why does the definition of divides require $c$ to be an integer?
+- Why does the definition of
+  [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides)
+  require $c$ to be an integer?
   (What would divide what if $c$ could be any real number?)
 - Why does the definition of
   [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime)
   leave out $1$?
-- Why is "if $p$, then $q$" true whenever $p$ is false?
+- Why is the
+  [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies)
+  "if $p$, then $q$" true whenever $p$ is false?
 
 Sometimes the answer is that the other way would break something important.
 Sometimes there were several equally good choices,
