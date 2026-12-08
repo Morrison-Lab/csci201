@@ -304,8 +304,8 @@ In Word or Google Docs, use Insert > Image.
 The [syllabus](syllabus.qmd#homework-and-worksheets) says what to do
 if a disability makes typing hard
 or your tools break before a deadline.
-Typing applies to homework and worksheets;
-you write exams by hand, in class.
+Typing applies to homework and worksheets.
+You write exams by hand, in class.
 
 ## Acknowledgments
 
