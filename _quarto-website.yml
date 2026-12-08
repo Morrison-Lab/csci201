@@ -45,6 +45,8 @@ website:
         href: index.qmd
       - text: "Syllabus"
         href: chapters/syllabus.qmd
+      - text: "Typesetting Homework"
+        href: chapters/typesetting.qmd
       - text: "Prerequisite Self-Test"
         href: chapters/prerequisite-self-test.qmd
       - text: "Calendar"
@@ -85,6 +87,8 @@ website:
       - text: "Home"
         href: index.qmd
       - chapters/syllabus.qmd
+      - text: "Typesetting Homework"
+        href: chapters/typesetting.qmd
       - chapters/prerequisite-self-test.qmd
       - chapters/calendar.qmd
       - section: "Exam Note Sheets"

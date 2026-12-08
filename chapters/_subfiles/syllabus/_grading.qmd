@@ -57,7 +57,14 @@ When writing up your work:
   I recommend Markdown with LaTeX math (`$x^2$` for $x^2$),
   for example in a Quarto document or a Jupyter notebook,
   which you can then render to PDF.
-  A full LaTeX document also works.
+  A full LaTeX document or the equation editor in Word or Google Docs also works.
+  [Typesetting Your Homework](typesetting.qmd) shows how to set each of these up,
+  with a cheat sheet of the math notation this course uses.
+- If a disability makes typing hard,
+  arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)).
+  If your tools break before a deadline,
+  submit a clear scan of handwritten work and say so in the submission comment.
+  Exams are written by hand, in class.
 - Hand-drawn diagrams are welcome when they help illustrate a concept,
   as long as they are legible.
 - Format code and pseudocode in a fixed-width font.
