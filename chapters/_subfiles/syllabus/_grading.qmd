@@ -63,7 +63,8 @@ When writing up your work:
 - If a disability makes typing hard,
   arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)).
   If your tools break before a deadline,
-  submit a clear scan of handwritten work and say so in the submission comment.
+  submit a clear scan of handwritten work,
+  and say so in the submission comment.
   Exams are written by hand, in class.
 - Hand-drawn diagrams are welcome when they help illustrate a concept,
   as long as they are legible.

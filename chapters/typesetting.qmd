@@ -31,8 +31,10 @@ then type the clean version.
 
 I suggest submitting one PDF per assignment on Canvas,
 with the problems in order and each one labeled with its number.
-Draw diagrams by hand if that is easier (see [Diagrams](#diagrams)),
-and put code in a fixed-width font, not in a screenshot.
+You can draw diagrams by hand
+(see [Diagrams](#diagrams)).
+Put code in a fixed-width font,
+not in a screenshot.
 
 ## Quarto (recommended) {#quarto}
 
@@ -41,17 +43,20 @@ in which you write math with LaTeX notation between dollar signs.
 Quarto renders it to PDF.
 I recommend it because:
 
-- the source is mostly plain text, so there is little to learn before you can start;
+- the source is mostly plain text,
+  so there is little to learn before you can start;
 - the math notation is the same LaTeX notation that every other tool on this page uses;
 - it highlights Racket code in a fixed-width font;
 - the course notes and this site are written in it,
-  so you can look at their source on GitHub (the "View source" link on each page) to see how anything is typed.
+  so you can see how anything is typed
+  through the "View source" link on each page.
 
 ### Set it up
 
 1. Install Quarto from [quarto.org/docs/get-started](https://quarto.org/docs/get-started/).
-2. Install a small LaTeX distribution, which Quarto uses to make PDFs,
-   by running this once in a terminal:
+2. Install TinyTeX,
+   a small LaTeX distribution that Quarto uses to make PDFs.
+   Run this once in a terminal:
 
    ```{.bash}
    quarto install tinytex
@@ -60,14 +65,17 @@ I recommend it because:
 3. Pick an editor.
    [VS Code](https://code.visualstudio.com/) with the Quarto extension,
    [Positron](https://positron.posit.co/) and
-   [RStudio](https://posit.co/download/rstudio-desktop/) all work,
-   and each has a Render or Preview button.
-   Any text editor also works:
-   run `quarto render hw1.qmd` in a terminal to make the PDF.
+   [RStudio](https://posit.co/download/rstudio-desktop/) all work.
+   Each has a Render or Preview button.
+   Any text editor also works.
+   To make the PDF from a terminal,
+   run `quarto render hw1.qmd`.
 
 ### A homework template
 
-Save this as `hw1.qmd`, change the title and name, and render it:
+Save this as `hw1.qmd`.
+Change the title and name,
+then render it:
 
 ````{.markdown}
 ---
@@ -101,10 +109,12 @@ A few things to notice:
 
 - `$...$` puts math inside a sentence,
   and `$$...$$` puts it on its own line.
-- `##` starts a heading; use one per problem.
+- `##` starts a heading.
+  Use one per problem.
 - A blank line starts a new paragraph.
   A single line break does not,
-  so you can put each sentence on its own line, as I do,
+  so you can put each sentence on its own line,
+  as I do,
   which makes a long proof easier to revise.
 - Code goes between lines of three backticks,
   with the language name after the first.
@@ -115,20 +125,25 @@ page covers lists, tables, bold and italics, and images.
 ## Other tools
 
 Use whichever of these you already know.
-The math notation in [the cheat sheet below](#cheat-sheet) works in all of them,
-except where noted for Word and Google Docs.
+The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto and Jupyter.
+Word and Google Docs accept most of it.
 
 ### LaTeX
 
-If you already use LaTeX, keep using it.
-[Overleaf](https://www.overleaf.com/) runs LaTeX in a web browser, with nothing to install.
-Load the `amsmath`, `amssymb` and `amsthm` packages for the notation and the `proof` environment,
-and put code in a `verbatim` environment or use the `listings` package.
+If you already use LaTeX,
+keep using it.
+[Overleaf](https://www.overleaf.com/) runs LaTeX in a web browser,
+with nothing to install.
+Load the `amsmath`, `amssymb` and `amsthm` packages
+for the notation and the `proof` environment.
+Put code in a `verbatim` environment,
+or use the `listings` package.
 
 ### Jupyter notebooks
 
 Markdown cells in a Jupyter notebook accept the same `$...$` and `$$...$$` math as Quarto.
-Put each problem in its own Markdown cell, and code in code cells or fenced code blocks.
+Put each problem in its own Markdown cell.
+Put code in code cells or fenced code blocks.
 To make a PDF, use File > Save and Export Notebook As > PDF
 (it needs a LaTeX installation),
 or export to HTML and print that to PDF from your browser.
@@ -138,15 +153,20 @@ Quarto can also render a notebook directly: `quarto render hw1.ipynb --to pdf`.
 
 Both have an equation editor:
 
-- **Word:** Insert > Equation, or press <kbd>Alt</kbd>+<kbd>=</kbd>.
-  Recent versions accept most LaTeX commands, such as `\forall` and `\in`, typed into the equation box.
+- **Word:** Insert > Equation, or press Alt and = together.
+  Recent versions accept most LaTeX commands,
+  such as `\forall` and `\in`,
+  typed into the equation box.
 - **Google Docs:** Insert > Equation.
   Typing a command such as `\forall` followed by a space inserts the symbol.
 
-Both editors know fewer commands than LaTeX does,
-so look for a missing symbol in the editor's symbol menu.
-Put code in a fixed-width font such as Consolas or Courier New,
-and export to PDF (File > Save As or File > Download) before you submit.
+Both editors know fewer commands than LaTeX does.
+If a command from the cheat sheet does nothing,
+look for the symbol in the editor's symbol menu.
+Put code in a fixed-width font,
+such as Consolas or Courier New.
+Before you submit,
+export to PDF (File > Save As or File > Download).
 
 ## Math cheat sheet {#cheat-sheet}
 
@@ -178,7 +198,9 @@ Each row shows what to type between dollar signs and what you get.
 | `A \times B`, `\mathcal{P}(A)`, `\lvert A \rvert` | $A \times B$, $\mathcal{P}(A)$, $\lvert A \rvert$ |
 | `\mathbb{N}`, `\mathbb{Z}`, `\mathbb{Q}`, `\mathbb{R}` | $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
 
-Plain `{` and `}` are invisible in LaTeX math, so set braces need the backslash: `\{` and `\}`.
+Plain `{` and `}` are invisible in LaTeX math,
+so set braces need the backslash:
+`\{` and `\}`.
 
 ### Numbers and functions
 
@@ -249,8 +271,9 @@ which tells you the LaTeX command for it.
 ## Diagrams {#diagrams}
 
 Graphs, trees and automata are often quicker to draw by hand.
-Draw them neatly on paper or a tablet, take a photo or scan,
-and put the image in your document:
+Draw them neatly on paper or a tablet.
+Take a photo or scan,
+then put the image in your document:
 
 ```{.markdown}
 ![The graph for Problem 3.](problem-3.jpg)
@@ -262,7 +285,8 @@ In Word or Google Docs, use Insert > Image.
 
 - **Text runs together in math.**
   Math mode ignores spaces and sets letters in italics.
-  Wrap words in `\text{...}`, and add a space with `\ ` or `\quad`.
+  Wrap words in `\text{...}`.
+  Add a space with `\ ` or `\quad`.
 - **A superscript or subscript covers only one character.**
   `x^n+1` gives $x^n+1$.
   Use braces for more: `x^{n+1}` gives $x^{n+1}$.
