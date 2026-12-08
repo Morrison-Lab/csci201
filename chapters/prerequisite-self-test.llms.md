@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-07 14:55:46 (PST)
+Last modified: 2026-12-08 13:22:28 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -98,7 +98,7 @@ Your results tell you what to do next:
 >
 > *Solution 5*. `p(3, 4)` returns 81. The calls are `p(3, 4) = 3 * p(3, 3)`, `p(3, 3) = 3 * p(3, 2)`, `p(3, 2) = 3 * p(3, 1)`, `p(3, 1) = 3 * p(3, 0)` and `p(3, 0) = 1`. So `p(3, 4)` is $3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 >
-> The course writes functions like this one in Racket, starting in [Functional Programming](https://morrison-lab.github.io/mcs/chapters/functional-programming.html) and continuing in [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
+> The course writes functions like this one in Racket, starting in [Functional Programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) and continuing in [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
 
 > **NOTE:**
 >
@@ -169,7 +169,7 @@ Your results tell you what to do next:
 >
 > *Solution 9*. The removes return 5, 8 and 2, in that order. A queue is first in, first out: each remove takes the value that has waited longest. After the three removes, the queue holds only 7.
 >
-> The course uses queues for breadth-first search on [Graphs](https://morrison-lab.github.io/mcs/chapters/graphs.html).
+> The course uses queues for breadth-first search on [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html).
 
 # Math
 
@@ -227,7 +227,7 @@ Your results tell you what to do next:
 >
 > *Solution 14*. The value is 11. First, $g(2) = 4$, so $f(g(2)) = f(4) = 3 \cdot 4 - 1 = 11$.
 >
-> The course writes $f(g(x))$ as $(f \circ g)(x)$ and uses composition throughout. To review, read the definition of [composition](https://morrison-lab.github.io/mcs/chapters/relations.html#def-composition).
+> The course writes $f(g(x))$ as $(f \circ g)(x)$ and uses composition throughout. To review, read the definition of [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition).
 
 > **NOTE:**
 >
@@ -239,7 +239,7 @@ Your results tell you what to do next:
 >
 > *Solution 15*. The value is 25. First, $f(2) = 5$, so $g(f(2)) = g(5) = 25$. Composing in the other order gives $f(g(2)) = 11$ instead, so the order of a composition matters.
 >
-> To review, read the definition of [composition](https://morrison-lab.github.io/mcs/chapters/relations.html#def-composition).
+> To review, read the definition of [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition).
 
 > **NOTE:**
 >
