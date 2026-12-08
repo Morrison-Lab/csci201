@@ -7,6 +7,6 @@ Composing in the other order gives $f(g(2)) = 11$ instead,
 so the order of a composition matters.
 
 To review,
-read the definition of [composition](https://morrison-lab.github.io/mcs/chapters/relations.html#def-composition).
+read the definition of [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition).
 
 :::

@@ -6,10 +6,13 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 `csci201` is the logistics shell for CSCI 201, Math for Computer Science:
 the syllabus, the calendar and the Canvas calendar sync.
-The topic notes (logic, proofs, sets, relations, graphs, automata, trees, functional programming)
-live in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs),
-and assessments in the private `Morrison-Lab/mcsg`;
-link to mcs chapters with absolute URLs.
+The topic notes live in three sites:
+logic, proofs, sets, functions, induction and recursion in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs),
+functional programming in [`Morrison-Lab/fp`](https://github.com/Morrison-Lab/fp),
+and relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc)
+(split out of mcs on 2026-12-08).
+Assessments are in the private `Morrison-Lab/mcsg`;
+link to the notes' chapters with absolute URLs.
 It was created from the [`qwt`](https://github.com/Morrison-Lab/qwt) website template on 2026-11-05
 ([mcs#60](https://github.com/Morrison-Lab/mcs/issues/60),
 [mcs#94](https://github.com/Morrison-Lab/mcs/issues/94)).

@@ -6,6 +6,6 @@ each remove takes the value that has waited longest.
 After the three removes,
 the queue holds only 7.
 
-The course uses queues for breadth-first search on [Graphs](https://morrison-lab.github.io/mcs/chapters/graphs.html).
+The course uses queues for breadth-first search on [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html).
 
 :::
