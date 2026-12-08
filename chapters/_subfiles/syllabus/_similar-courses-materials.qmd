@@ -18,7 +18,7 @@ Functional programming:
 
 - Stanford's [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107)
   (Spring 2008, on Stanford Engineering Everywhere),
-  whose recorded lectures 19 to 23 and handouts introduce Scheme, Racket's parent language.
+  whose recorded lectures 19 to 23 and handouts introduce [Scheme](https://www.scheme.org/), [Racket](https://racket-lang.org/)'s parent language.
 - Stanford's [CS 242 *Programming Languages*](https://stanford-cs242.github.io/f19/) (Fall 2019),
   with lecture notes on the lambda calculus and functional programming.
 - Stanford's [CS 99 *Functional Programming and Theorem Proving in Lean 4*](https://web.stanford.edu/class/cs99/),

@@ -10,7 +10,7 @@ These notes are the required text;
 you do not need to buy a textbook.
 
 The readings in the [schedule](#schedule) are sections of
-*Discrete Mathematics with Applications* (5th ed.), by Susanna Epp.
+[*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), by Susanna Epp.
 This book is recommended, not required:
 its readings and exercises give more practice,
 but nothing graded depends on it.
@@ -18,7 +18,7 @@ but nothing graded depends on it.
 For the functional programming half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/),
-  free on the Racket website,
+  free on the [Racket](https://racket-lang.org/) website,
   is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.),
   by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi,
@@ -27,11 +27,11 @@ For the functional programming half of the course:
   so its code may need small changes to run in the labs.
 - [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.),
   by Harold Abelson and Gerald Jay Sussman with Julie Sussman,
-  free online, is a classic introduction to programming in Scheme, the language Racket grew from;
+  free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from;
   its first two chapters fit this course.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1),
   by Thomas Mailund (Apress), is an optional reading.
-  It applies the same ideas to statistical programming in the language R,
+  It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
   so its code will not run in the labs.
 
 Other useful references for discrete mathematics:
@@ -39,7 +39,7 @@ Other useful references for discrete mathematics:
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/),
   by Kenneth Rosen (8th ed., McGraw Hill, 2019);
   any recent edition will do.
-- *Building Blocks for Theoretical Computer Science*, by Margaret Fleck,
+- [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html), by Margaret Fleck,
   which can be read at no cost on
   [the author's webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf),
@@ -50,7 +50,7 @@ Other useful references for discrete mathematics:
   which presents logic, sets, functions, counting and probability with data science applications.
 - *Practical Discrete Mathematics*,
   by Ryan White and Archana Tikayat Ray (Packt, 2021),
-  which works through sets, logic, counting, graphs and trees in Python;
+  which works through sets, logic, counting, graphs and trees in [Python](https://www.python.org/);
   its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.),
   by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
