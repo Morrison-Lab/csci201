@@ -54,6 +54,8 @@ If you miss a lecture or lab,
 first work through its posted notes and materials,
 then bring your specific questions to office hours,
 rather than asking us to re-teach the session one-on-one.
+For when to ask for help, and how to study for a proof-based course,
+see [How to Succeed in CSCI 201](how-to-succeed.qmd).
 
 ### Contact Information {.unnumbered}
 
