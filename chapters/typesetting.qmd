@@ -21,16 +21,15 @@ It pays off in a few ways:
   so you are more likely to fix the step that bothers you.
 - I can read every symbol,
   so my feedback is about your reasoning, not your handwriting.
-- Typeset math is how computer scientists write papers, documentation and answers on sites like Stack Overflow,
+- Typeset math is how computer scientists write papers and documentation,
   so the skill outlasts this course.
 
-You can still work problems out on paper first.
-Many people find that the best way to write a proof:
-draft by hand, then type the clean version.
+You can still work problems out on paper first,
+then type the clean version.
 
 ## What to submit
 
-Submit one PDF per assignment on Canvas,
+I suggest submitting one PDF per assignment on Canvas,
 with the problems in order and each one labeled with its number.
 Draw diagrams by hand if that is easier (see [Diagrams](#diagrams)),
 and put code in a fixed-width font, not in a screenshot.
@@ -44,7 +43,7 @@ I recommend it because:
 
 - the source is mostly plain text, so there is little to learn before you can start;
 - the math notation is the same LaTeX notation that every other tool on this page uses;
-- it formats Racket code for you;
+- it highlights Racket code in a fixed-width font;
 - the course notes and this site are written in it,
   so you can look at their source on GitHub (the "View source" link on each page) to see how anything is typed.
 
@@ -276,15 +275,10 @@ In Word or Google Docs, use Insert > Image.
 
 ## If typing is a barrier
 
-If a disability makes typing your work hard,
-arrange an accommodation through the [Disability Access Center](https://disability.wwu.edu/),
-as the [syllabus](syllabus.qmd#disabilities) describes.
-If your tools break before a deadline,
-submit a clear scan of handwritten work
-and tell me in the Canvas submission comment.
-
-This applies to homework and worksheets.
-Exams are on paper, in class, and you write them by hand.
+The [syllabus](syllabus.qmd#homework-and-worksheets) says what to do
+if a disability makes typing hard or your tools break before a deadline.
+Typing applies to homework and worksheets;
+you write exams by hand, in class.
 
 ## Acknowledgments
 
