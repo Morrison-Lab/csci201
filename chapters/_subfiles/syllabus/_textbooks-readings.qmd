@@ -18,7 +18,7 @@ but nothing graded depends on it.
 For the functional programming half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/),
-  free on the Racket website,
+  free on the [Racket](https://racket-lang.org/) website,
   is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.),
   by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi,
@@ -39,7 +39,7 @@ Other useful references for discrete mathematics:
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/),
   by Kenneth Rosen (8th ed., McGraw Hill, 2019);
   any recent edition will do.
-- *Building Blocks for Theoretical Computer Science*, by Margaret Fleck,
+- [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html), by Margaret Fleck,
   which can be read at no cost on
   [the author's webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf),
