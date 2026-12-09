@@ -2,12 +2,15 @@
 flowchart LR
   subgraph c_csci201["CSCI 201"]
     direction TB
-    t_logic["logic, predicates and quantifiers"]
-    t_proofs["direct, contrapositive and contradiction proofs"]
+    t_logic["propositional logic"]
+    t_proof_direct["direct proofs"]
+    t_proof_contrapositive["contrapositive proofs"]
+    t_proof_contradiction["proofs by contradiction"]
     t_recurrences["recurrence relations"]
-    t_growth["growth rates and asymptotic notation"]
-    t_graphs["graphs, paths and connectivity"]
-    t_graph_search["breadth-first and depth-first search"]
+    t_growth["growth rates"]
+    t_asymptotic["asymptotic notation"]
+    t_graphs["graphs"]
+    t_bfs["breadth-first search"]
     t_spanning_trees["spanning trees"]
   end
   subgraph c_csci305["CSCI 305"]
@@ -17,18 +20,51 @@ flowchart LR
   end
   subgraph c_csci405["CSCI 405"]
     direction TB
-    t_t405_complexity["time and space complexity"]
-    t_t405_networks["shortest paths, spanning trees and flows"]
-    t_t405_strategies["dynamic programming, greedy and randomized algorithms"]
+    t_t405_time["time complexity"]
+    t_t405_space["space complexity"]
+    t_t405_paths["shortest paths"]
+    t_t405_spanning["spanning trees"]
+    t_t405_flows["flows"]
+    t_t405_dp["dynamic programming"]
+    t_t405_greedy["greedy algorithms"]
+    t_t405_random["randomized algorithms"]
     t_t405_proofs["formal proofs of correctness"]
     t_t405_np["NP-completeness"]
   end
-  t_t305_runtime --> t_t405_complexity
-  t_growth -.-> t_t405_complexity
-  t_graphs -.-> t_t405_networks
-  t_graph_search -.-> t_t405_networks
-  t_spanning_trees --> t_t405_networks
-  t_recurrences -.-> t_t405_strategies
+  t_t305_runtime --> t_t405_time
+  t_growth -.-> t_t405_time
+  t_growth -.-> t_t405_space
+  t_asymptotic -.-> t_t405_time
+  t_asymptotic -.-> t_t405_space
+  t_graphs -.-> t_t405_paths
+  t_graphs -.-> t_t405_flows
+  t_bfs -.-> t_t405_paths
+  t_spanning_trees --> t_t405_spanning
+  t_recurrences -.-> t_t405_dp
   t_t305_correctness --> t_t405_proofs
-  t_proofs -.-> t_t405_proofs
+  t_proof_direct -.-> t_t405_proofs
+  t_proof_contrapositive -.-> t_t405_proofs
+  t_proof_contradiction -.-> t_t405_proofs
   t_logic -.-> t_t405_np
+  click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
+  click t_proof_direct "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
+  click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+  click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
+  click t_spanning_trees "https://morrison-lab.github.io/dsc/chapters/spanning-trees.html" "Open the notes" _blank
+  click t_t305_correctness "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_runtime "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t405_time "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_space "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_paths "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_spanning "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_flows "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_dp "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_greedy "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_random "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_proofs "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_np "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
