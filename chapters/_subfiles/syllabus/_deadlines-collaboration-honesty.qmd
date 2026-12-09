@@ -43,7 +43,7 @@ Students who rely heavily on AI tools often struggle on exams,
 where the tools are not available.
 I have used AI tools to help prepare some of the course materials.
 
-**Exams** are solo:
+Exams are solo:
 work alone, without help from anyone else and without AI tools;
 the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
