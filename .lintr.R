@@ -28,3 +28,9 @@ exclusions <- list(
     pipe_consistency_linter = Inf
   )
 )
+
+# `{mermaid}` diagram cells (chapters/course-connections.qmd) are drawn by
+# Quarto, not run by knitr. lintr skips a chunk whose engine knitr knows and
+# lints every other chunk as R, so register the name here for lintr alone,
+# as mcs's .lintr.R does for `{racket}`.
+knitr::knit_engines$set(mermaid = function(options) NULL)
