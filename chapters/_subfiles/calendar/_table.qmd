@@ -36,14 +36,14 @@
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5                        | [Recurrence relations][rg]   |
 |                          |                              |                              |                              |                              |
-| Jan 31 -- Feb 6          | **Lab 4 due**                |                              |                              | **Homework 3 due**           |
+| Jan 31 -- Feb 6          | **Lab 4 due**                | Mid-quarter survey opens     |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 4 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | Lab 6                        | [Asymptotic notation][rg]    |
 |                          | continued                    | functions][rg]: big-O        |                              |                              |
 | Feb 7 -- Feb 13          |                              |                              |                              | **Homework 4 due**           |
-|                          | **Lab 5 due**                |                              |                              |                              |
+|                          | **Lab 5 due**                | Mid-quarter survey closes    |                              |                              |
 |                          |                              |                              |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 7**               | **No class: Presidents'      | **Midterm 2**                | Lab 7: multiplication in the | [Relations][rel]             |
