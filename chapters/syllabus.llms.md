@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-08 15:58:37 (PST)
+Last modified: 2026-12-08 16:01:17 (PST)
 
 > **NOTE:**
 >
@@ -212,6 +212,8 @@ The course notes are written so that you can read them on your own, but they are
 #### Accountability Partners
 
 You and I are accountability partners in this course: each of us makes commitments the other can check.
+
+This is not a model where you are a candidate and I am a judge. In that model, you try to persuade me that you deserve a grade, and I look for reasons to take points off. In this course, we have the same goal: your learning. Homework, worksheets and exams measure what you have learned so far, so that both of us know what to work on next. That is why the [final exam](#exams) can replace your midterm grades, and why you never lose points for asking about a grade. I still grade honestly, because a grade that overstates what you can do does not help you.
 
 I commit to:
 
