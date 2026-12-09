@@ -52,7 +52,11 @@ Authoritative style guides:
   so edit the YAML and rerun it (`check-course-connections.yml` fails on stale output)
 - `data/calendar.yml`, `tools/calendar.py` --- the one place the course's dates are written.
   The script writes the Calendar page's table (`chapters/_subfiles/calendar/_table.qmd`),
-  `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools)
+  `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools),
+  `chapters/_subfiles/syllabus/_exam-coverage.qmd`
+  (what each exam covers, from the YAML's `exams`;
+  each exam's calendar cell links to its line,
+  and the script fails when an exam covers a page that no earlier class links)
   and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`).
   Never type a course date into a page: add a key in the YAML and use its variable.
   `check-course-connections.yml` also fails when these outputs are stale
