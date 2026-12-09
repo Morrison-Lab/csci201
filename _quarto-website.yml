@@ -104,6 +104,9 @@ website:
       - chapters/prerequisite-self-test.qmd
       - chapters/course-connections.qmd
       - chapters/calendar.qmd
+      # The sidebar lists the Labs page and not each lab: a glob over
+      # chapters/labs/*.qmd stops the render while that folder holds no page,
+      # and the lab pages arrive only by the automated sync.
       - chapters/labs.qmd
       - section: "Exam Note Sheets"
         href: chapters/note-sheets.qmd
