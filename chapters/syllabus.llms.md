@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 00:00:00 (PST)
+Last modified: 2026-12-09 00:14:58 (PST)
 
 > **NOTE:**
 >
@@ -259,6 +259,10 @@ Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/
 
 In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
 
+> **NOTE:**
+>
+> The mid-quarter survey, and summarizing it in class with what will change, is adapted from the Assessment for Learning indicators of the [BETTER in STEM](https://sites.google.com/view/betterstem/home) instructional framework (Building Educational Theory Through Enacting Reforms in STEM, [NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
+
 ### Anonymous Feedback
 
 Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdGo-31iMGMyFMAMxgwGkPVa2mK4vK8lGEBN6fxCGwuZcfV-w/viewform) stays open all quarter, so you can use it at any time. Tell me what is working, what is not, and how I could improve the course. I read every response.
@@ -341,6 +345,10 @@ For example, suppose your midterm grades are 60%, 70% and 80%, a weighted averag
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
 
 When Midterms 1 and 2 come back, you will fill in a short, ungraded reflection in class, on how you prepared, what kind of mistake cost each point, and what you will do differently before the next exam. I read every one to decide what to review. Before the final, an optional review sheet asks you to sort worksheet problems into ones that feel easy and ones that feel hard, and to write new problems like the hard ones.
+
+> **NOTE:**
+>
+> The midterm reflections and the review sheet are adapted from the Assessment for Learning indicators of the [BETTER in STEM](https://sites.google.com/view/betterstem/home) instructional framework (Building Educational Theory Through Enacting Reforms in STEM, [NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
 
 You do not bring your own notes to an exam. Instead, I hand out a printed note sheet with each exam, which gives the definitions, laws and notation that the exam uses. The same sheets are on this site ahead of time, on the [exam note sheets](../chapters/note-sheets.llms.md) page, so you can study with the sheet you will have in the exam.
 
