@@ -6,6 +6,11 @@ each pop removes the last value pushed that is still on the stack.
 After the three pops,
 the stack holds only 5.
 
+To score yourself,
+count the exercise as correct only if all three values are right and in order.
+To review,
+reread your CSCI 145 notes on stacks and queues.
+
 The course uses stacks to explain how recursive calls run.
 
 :::

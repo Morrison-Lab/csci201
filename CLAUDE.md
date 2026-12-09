@@ -9,7 +9,7 @@ the syllabus and the calendar.
 No Canvas sync is here yet: Canvas holds the due dates, and moving the calendar into a data file that a sync could read is [csci201#14](https://github.com/Morrison-Lab/csci201/issues/14).
 The topic notes live in three sites:
 logic, proofs, sets, functions, induction and recursion in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs),
-functional programming in [`Morrison-Lab/fp`](https://github.com/Morrison-Lab/fp),
+functional programming in [`Morrison-Lab/ifp`](https://github.com/Morrison-Lab/ifp),
 and relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc)
 (split out of mcs on 2026-12-08).
 Assessments are in the private `Morrison-Lab/mcsg`;
@@ -60,6 +60,9 @@ Authoritative style guides:
   and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`).
   Never type a course date into a page: add a key in the YAML and use its variable.
   `check-course-connections.yml` also fails when these outputs are stale
+- `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
+  Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
+  Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows

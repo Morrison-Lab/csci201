@@ -10,6 +10,7 @@ project:
     - "chapters/*.qmd"
     # "chapters/*.qmd" does not recurse, so the exam note sheets need their own glob.
     - "chapters/note-sheets/*.qmd"
+    - "chapters/labs/*.qmd"
     - "!README.md"
     - "!appendix-document-metadata.qmd"
     - "!references.qmd"
@@ -59,6 +60,8 @@ website:
         href: chapters/course-connections.qmd
       - text: "Calendar"
         href: chapters/calendar.qmd
+      - text: "Labs"
+        href: chapters/labs.qmd
       - text: "Exam Note Sheets"
         menu:
           - text: "All note sheets"
@@ -101,6 +104,10 @@ website:
       - chapters/prerequisite-self-test.qmd
       - chapters/course-connections.qmd
       - chapters/calendar.qmd
+      # The sidebar lists the Labs page and not each lab: a glob over
+      # chapters/labs/*.qmd stops the render while that folder holds no page,
+      # and the lab pages arrive only by the automated sync.
+      - chapters/labs.qmd
       - section: "Exam Note Sheets"
         href: chapters/note-sheets.qmd
         contents:
