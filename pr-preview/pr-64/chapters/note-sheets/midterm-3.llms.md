@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees
 
 Published
 
-Last modified: 2026-12-08 15:42:25 (PST)
+Last modified: 2026-12-08 16:01:27 (PST)
 
 This sheet comes printed with Midterm 3. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-3.pdf) to print it.
 
