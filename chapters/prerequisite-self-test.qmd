@@ -64,7 +64,8 @@ Your score tells you what to do next:
 
 - If you scored 19 to 21,
   you are ready.
-- If you scored 15 to 18,
+- If you scored 15 to 18
+  and got more than half of each part right,
   read the review pages that the solutions of the exercises you missed name
   before the first week.
 - If you scored 14 or less,
