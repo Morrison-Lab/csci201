@@ -59,6 +59,18 @@ Other useful references for discrete mathematics:
   a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.),
   by Richard Hammack, a free textbook on writing proofs.
+- [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.),
+  by Daniel Solow (Wiley, 2014),
+  which teaches how to start a proof you have not seen before:
+  how to choose a technique from the form of the statement,
+  and how to work forward from the hypothesis and backward from the conclusion.
+- [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.),
+  by Michael Sipser (Cengage, 2012),
+  a standard upper-division textbook.
+  Its Chapter 0 reviews proofs,
+  and its Chapter 1 covers finite automata and regular languages
+  in more depth than this course;
+  the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.),
   by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications),
   an optional reading for the logic weeks,
