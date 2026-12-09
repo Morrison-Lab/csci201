@@ -189,3 +189,26 @@ dates:
   term-end:
     long: "Friday, March 19"
     short: "Friday, Mar 19"
+weeks:  # each week's class days, as {{< var weeks.w4.days >}}
+  w1:
+    days: "Jan 5--8"
+  w2:
+    days: "Jan 11--15"
+  w3:
+    days: "Jan 18--22"
+  w4:
+    days: "Jan 25--29"
+  w5:
+    days: "Feb 1--5"
+  w6:
+    days: "Feb 8--12"
+  w7:
+    days: "Feb 15--19"
+  w8:
+    days: "Feb 22--26"
+  w9:
+    days: "Mar 1--5"
+  w10:
+    days: "Mar 8--12"
+  finals:
+    days: "Mar 15--19"

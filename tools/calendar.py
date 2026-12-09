@@ -8,7 +8,8 @@ This script writes:
 - data/dates.yml: every keyed date, which the Canvas setup reads
 - _variables.yml: the same dates as text for prose,
   used as {{< var dates.<key>.long >}} ("Friday, January 29")
-  or {{< var dates.<key>.short >}} ("Friday, Jan 29")
+  or {{< var dates.<key>.short >}} ("Friday, Jan 29"),
+  and each week's class days as {{< var weeks.w4.days >}} ("Jan 25--29")
 
 Run from the repository root:
 
@@ -18,6 +19,7 @@ Run from the repository root:
 
 import argparse
 import datetime as dt
+import re
 import sys
 import textwrap
 from pathlib import Path
@@ -86,6 +88,7 @@ def collect(data):
         add(key, as_date(day, f"dates.{key}"), f"dates.{key}")
 
     rows = []
+    spans = {}
     for n, week in enumerate(data["weeks"], start=1):
         start = as_date(week["start"], f"week {n}")
         if start.weekday() != 6:
@@ -105,8 +108,9 @@ def collect(data):
                     if day is None:
                         raise ValueError(f"{where}: lab items have no single date, so no key")
                     add(item["key"], day, where)
-            cells.append([fill(i["text"], day) for i in items if i.get("show", True)])
+            cells.append([(i["text"], day) for i in items if i.get("show", True)])
         rows.append((f"**Week {n}**", week_range(start), cells))
+        spans[f"w{n}"] = class_days(start, data)
 
     finals = data.get("finals")
     if finals:
@@ -118,18 +122,38 @@ def collect(data):
                     raise ValueError("finals: a keyed item needs a date")
                 add(item["key"], item["date"], "finals")
             if item.get("show", True):
-                texts.append(fill(item["text"], item.get("date")))
+                texts.append((item["text"], item.get("date")))
         rows.append(("**Finals week**", week_range(start), texts))
+        spans["finals"] = class_days(start, data)
 
-    return dict(sorted(dates.items(), key=lambda kv: (kv[1], kv[0]))), rows
+    # Fill the text only now, so {day:KEY} can name a date set anywhere in the file.
+    for n, (label, span, cells) in enumerate(rows):
+        if label == "**Finals week**":
+            rows[n] = (label, span, [fill(t, d, dates) for t, d in cells])
+        else:
+            rows[n] = (label, span, [[fill(t, d, dates) for t, d in c] for c in cells])
+    return dict(sorted(dates.items(), key=lambda kv: (kv[1], kv[0]))), rows, spans
 
 
-def fill(text, day):
+def fill(text, day, dates):
+    def other(match):
+        if match.group(1) not in dates:
+            raise ValueError(f"{text!r} names unknown key {match.group(1)!r}")
+        return short_day(dates[match.group(1)])
+    text = re.sub(r"\{day:([A-Za-z0-9_-]+)\}", other, text)
     if "{day}" in text:
         if day is None:
             raise ValueError(f"{text!r} uses {{day}} but has no date")
         text = text.replace("{day}", short_day(day))
     return text
+
+
+def class_days(start, data):
+    """Monday to Friday of the week from Sunday `start`, within the term, as "Jan 5--8"."""
+    first = max(start + dt.timedelta(days=1), data["term"]["first-day"])
+    last = min(start + dt.timedelta(days=5), data["term"]["last-day"])
+    end = f"{last.day}" if last.month == first.month else f"{last:%b} {last.day}"
+    return f"{first:%b} {first.day}--{end}"
 
 
 def week_range(start):
@@ -187,10 +211,13 @@ def dates_yaml(dates):
     return "\n".join(lines) + "\n"
 
 
-def variables_yaml(dates):
+def variables_yaml(dates, spans):
     lines = [f"# {HEADER}", "dates:"]
     for key, day in dates.items():
         lines += [f"  {key}:", f'    long: "{long_day(day)}"', f'    short: "{short_day(day)}"']
+    lines.append("weeks:  # each week's class days, as {{< var weeks.w4.days >}}")
+    for key, span in spans.items():
+        lines += [f'  {key}:', f'    days: "{span}"']
     return "\n".join(lines) + "\n"
 
 
@@ -200,11 +227,11 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     data = yaml.safe_load(DATA.read_text())
-    dates, rows = collect(data)
+    dates, rows, spans = collect(data)
     outputs = {
         TABLE: table(rows, data.get("links") or {}),
         DATES: dates_yaml(dates),
-        VARIABLES: variables_yaml(dates),
+        VARIABLES: variables_yaml(dates, spans),
     }
     stale = []
     for path, text in outputs.items():
