@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-08 17:30:22 (PST)
+Last modified: 2026-12-09 00:00:00 (PST)
 
 > **NOTE:**
 >
@@ -345,6 +345,18 @@ When Midterms 1 and 2 come back, you will fill in a short, ungraded reflection i
 You do not bring your own notes to an exam. Instead, I hand out a printed note sheet with each exam, which gives the definitions, laws and notation that the exam uses. The same sheets are on this site ahead of time, on the [exam note sheets](../chapters/note-sheets.llms.md) page, so you can study with the sheet you will have in the exam.
 
 If you know in advance that you will be unable to take an exam at the scheduled time, let me know at least one week before the exam, and we may be able to reschedule it.
+
+#### What I Look for in a Proof
+
+A proof is written for a reader, so when I grade a proof on an exam, or comment on one in your homework, I read it as that reader and ask:
+
+- **Does it prove the statement asked?** A proof of a different statement, such as the converse or one special case, does not count as a proof of the one asked, even if every step is right.
+- **Does each step follow?** Every line should follow from earlier lines, the hypotheses, a definition or a result from class, and it should be clear which one ([annotate each step](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-annotate-each-step)).
+- **Are any steps missing?** Words like “clearly” and “obviously” often stand in for a step; write the step instead ([don’t skip steps](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-dont-skip-steps)).
+- **Can I follow the plan?** Say at the start what you will show and how, for example “We prove the contrapositive” or “We use induction on $n$”. Introduce each variable before you use it.
+- **Is it written in sentences?** Symbols are welcome inside sentences, but a proof made only of symbols and arrows, or of private shorthand, leaves the reader to guess how the lines connect. Extra material that the proof does not need makes it harder to follow, too.
+
+The course notes treat these points in more depth, under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule). (The idea of listing these points is adapted from the [CS103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University, Fall 2026.)
 
 #### Grading Questions
 
