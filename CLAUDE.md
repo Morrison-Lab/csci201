@@ -50,6 +50,9 @@ Authoritative style guides:
 - `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Where 201 Fits" page (`chapters/course-connections.qmd`);
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
   so edit the YAML and rerun it (`check-course-connections.yml` fails on stale output)
+- `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
+  Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
+  Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows
