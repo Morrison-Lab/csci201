@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 13:35:10 (PST)
+Last modified: 2026-12-09 13:43:04 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan.
 
@@ -20,7 +20,7 @@ Canvas lists every due date and is the place to submit work.
 - Quiz 0 is given in class on Friday, January 8.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
-Midterms 1, 2 and 3 are in class, tentatively on Friday, January 29, Wednesday, February 17 and Friday, March 12. If a midterm’s date changes, I will announce the change at least two weeks before that exam. The second half of the class meeting before each midterm is a review session, so the review is the same for both sections. Labs stay on Racket and Lean, since one section’s lab follows a Friday midterm.
+Midterms 1, 2 and 3 are in class, tentatively on Friday, January 29, Wednesday, February 17 and Friday, March 12. If a midterm’s date changes, I will announce the change at least two weeks before that exam. The second half of the lecture before each midterm is a review session, so both lecture sections (9:00 and 11:00) get the same review. Labs do not review for exams: the Friday lab section meets after Midterm 1 and Midterm 3, while the Thursday section meets before them.
 
 The final exam is optional (see [Exams](../chapters/syllabus.llms.md#exams) in the syllabus). It is 10:30am to 12:30pm in finals week, in your lecture classroom, on a day set by your section’s lecture time. WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) sets the slot for classes that meet on neither Tuesday nor Thursday:
 
