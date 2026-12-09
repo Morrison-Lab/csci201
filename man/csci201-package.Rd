@@ -6,7 +6,7 @@
 \alias{csci201-package}
 \title{csci201: CSCI 201 Course Logistics}
 \description{
-Syllabus, calendar and Canvas calendar sync for CSCI 201, Math for Computer Science.
+Syllabus and calendar for CSCI 201, Math for Computer Science.
 }
 \seealso{
 Useful links:

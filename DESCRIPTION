@@ -3,7 +3,7 @@ Title: CSCI 201 Course Logistics
 Version: 0.1.0
 Authors@R: 
     person(c("Douglas", "Ezra"), "Morrison", role = c("aut", "cre"))
-Description: Syllabus, calendar and Canvas calendar sync for CSCI 201, Math for Computer Science.
+Description: Syllabus and calendar for CSCI 201, Math for Computer Science.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)

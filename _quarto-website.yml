@@ -18,7 +18,7 @@ project:
 website:
   title: "CSCI 201 Course Logistics"
   site-url: https://morrison-lab.github.io/csci201/
-  description: "Syllabus, calendar and Canvas sync for CSCI 201, Math for Computer Science"
+  description: "Syllabus and calendar for CSCI 201, Math for Computer Science"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
