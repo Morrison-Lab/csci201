@@ -1,6 +1,6 @@
 # CSCI 201 Course Logistics
 
-> Syllabus, calendar and Canvas sync for CSCI 201, Math for Computer Science
+> Syllabus and calendar for CSCI 201, Math for Computer Science
 
 ## Pages
 
