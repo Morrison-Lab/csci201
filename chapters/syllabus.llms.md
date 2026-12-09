@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-08 16:07:06 (PST)
+Last modified: 2026-12-08 17:03:20 (PST)
 
 > **NOTE:**
 >
@@ -309,7 +309,8 @@ The lowest worksheet score is dropped.
 
 When writing up your work:
 
-- Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. A full LaTeX document also works.
+- Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. A full LaTeX document or the equation editor in Word or Google Docs also works. [Typesetting Your Homework](../chapters/typesetting.llms.md) shows how to set each of these up, with a cheat sheet of the math notation this course uses.
+- If a disability makes typing hard, arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)). If your tools break before a deadline, submit a clear scan of handwritten work, and say so in the submission comment. Exams are written by hand, in class.
 - Hand-drawn diagrams are welcome when they help illustrate a concept, as long as they are legible.
 - Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
 - Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.
