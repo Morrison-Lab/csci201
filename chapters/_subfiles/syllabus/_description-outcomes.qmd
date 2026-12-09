@@ -5,7 +5,7 @@ Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [f
 with an emphasis on formal definitions and logical precision.
 You will learn to write mathematical proofs
 using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
-[Functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)
+[Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)
 within a mathematically grounded framework.
 
 ### Course Outcomes {.unnumbered}
@@ -21,4 +21,4 @@ On completion of CSCI 201, students will demonstrate:
 - A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
 - The ability to prove basic theorems involving these concepts
   using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
-- The ability to use functional style effectively in a [functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) language.
+- The ability to use functional style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.

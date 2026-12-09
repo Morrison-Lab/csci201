@@ -6,6 +6,13 @@ Each call multiplies by `b` once,
 and the calls stop after `n` multiplications,
 when `n` reaches 0.
 
+To score yourself,
+count the exercise as correct if your sentence says
+that the function raises `b` to the power `n`,
+or multiplies `b` by itself `n` times.
+"It multiplies" or "it recurses" is not enough:
+the sentence must say what quantity comes out.
+
 If this exercise was hard,
 review recursion from CSCI 145
 before the course reaches [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
