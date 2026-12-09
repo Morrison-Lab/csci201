@@ -9,7 +9,7 @@ the syllabus and the calendar.
 No Canvas sync is here yet: Canvas holds the due dates, and moving the calendar into a data file that a sync could read is [csci201#14](https://github.com/Morrison-Lab/csci201/issues/14).
 The topic notes live in three sites:
 logic, proofs, sets, functions, induction and recursion in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs),
-functional programming in [`Morrison-Lab/fp`](https://github.com/Morrison-Lab/fp),
+functional programming in [`Morrison-Lab/ifp`](https://github.com/Morrison-Lab/ifp),
 and relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc)
 (split out of mcs on 2026-12-08).
 Assessments are in the private `Morrison-Lab/mcsg`;
