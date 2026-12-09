@@ -13,7 +13,8 @@ I will post a short, anonymous mid-quarter survey on Canvas
 about the pace of the class and which activities help you learn.
 It opens on {{< var dates.mid-quarter-survey-open.long >}}
 and closes at 10pm on {{< var dates.mid-quarter-survey-close.long >}}.
-Every question is optional, and it is not graded.
+Every question is optional,
+and it is not graded.
 The next week, I will summarize the responses in class,
 with what I will change, and what I will keep and why.
 
