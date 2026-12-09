@@ -50,6 +50,12 @@ Authoritative style guides:
 - `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Where 201 Fits" page (`chapters/course-connections.qmd`);
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
   so edit the YAML and rerun it (`check-course-connections.yml` fails on stale output)
+- `data/calendar.yml`, `tools/calendar.py` --- the one place the course's dates are written.
+  The script writes the Calendar page's table (`chapters/_subfiles/calendar/_table.qmd`),
+  `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools)
+  and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`).
+  Never type a course date into a page: add a key in the YAML and use its variable.
+  `check-course-connections.yml` also fails when these outputs are stale
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows

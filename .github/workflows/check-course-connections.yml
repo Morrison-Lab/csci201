@@ -1,12 +1,21 @@
-# Fails when the diagrams and tables that chapters/course-connections.qmd
-# includes no longer match data/course-connections.yml, or when that file
-# names an unknown course or topic or leaves an inferred link without a reason.
-# Fix: edit the YAML, then run `python3 tools/course_connections.py`.
+# Fails when a file generated from a data file is stale:
+# - the diagrams and tables that chapters/course-connections.qmd includes no
+#   longer match data/course-connections.yml, or that file names an unknown
+#   course or topic or leaves an inferred link without a reason
+#   (fix: edit the YAML, then run `python3 tools/course_connections.py`);
+# - the calendar table, data/dates.yml or _variables.yml no longer match
+#   data/calendar.yml, or that file reuses a key or gives a lab item a key
+#   (fix: edit the YAML, then run `python3 tools/calendar.py`).
 name: Check course connections
 
 on:
   pull_request:
     paths:
+      - data/calendar.yml
+      - data/dates.yml
+      - _variables.yml
+      - tools/calendar.py
+      - chapters/_subfiles/calendar/**
       - data/course-connections.yml
       - tools/course_connections.py
       - chapters/_subfiles/course-connections/**
@@ -15,6 +24,11 @@ on:
     branches:
       - main
     paths:
+      - data/calendar.yml
+      - data/dates.yml
+      - _variables.yml
+      - tools/calendar.py
+      - chapters/_subfiles/calendar/**
       - data/course-connections.yml
       - tools/course_connections.py
       - chapters/_subfiles/course-connections/**
@@ -36,3 +50,4 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq python3-yaml
           python3 tools/course_connections.py --check
+          python3 tools/calendar.py --check
