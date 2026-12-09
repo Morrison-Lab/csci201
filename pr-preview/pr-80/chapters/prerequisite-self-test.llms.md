@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-09 13:43:04 (PST)
+Last modified: 2026-12-09 13:58:45 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -14,11 +14,13 @@ Work each exercise on paper, without notes or a calculator, before you open its 
 
 The whole test takes about 45 minutes. Only your final answers need checking, but work that you can follow helps you find a mistake. Each solution explains the answer and names a page to review if you missed the exercise. The code is in Python. The course itself programs in Racket, which it teaches from the start.
 
-Your results tell you what to do next:
+There are 21 exercises: 9 in Programming and 12 in Math. Score yourself by giving one point for each exercise you got right, with no partial credit. Each solution says what a correct answer includes. Your score tells you what to do next:
 
-- If you got almost everything right, you are ready.
-- If you missed a few exercises, read the review pages that their solutions name before the first week.
-- If you missed several exercises in one part, send me a message through the Canvas inbox in the first week, and we will plan how you can catch up.
+- If you scored 19 to 21, you are ready.
+- If you scored 15 to 18 and got more than half of each part right, read the review pages that the solutions of the exercises you missed name before the first week.
+- If you scored 14 or less, or you got at most half of one part right, send me a message through the Canvas inbox in the first week, and we will plan how you can catch up.
+
+The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group of exercises to the material to review.
 
 # Programming
 
@@ -117,6 +119,8 @@ Your results tell you what to do next:
 >
 > *Solution 6*. `p(b, n)` computes $b^n$, the `n`th power of `b`. Each call multiplies by `b` once, and the calls stop after `n` multiplications, when `n` reaches 0.
 >
+> To score yourself, count the exercise as correct if your sentence says that the function raises `b` to the power `n`, or multiplies `b` by itself `n` times. “It multiplies” or “it recurses” is not enough: the sentence must say what quantity comes out.
+>
 > If this exercise was hard, review recursion from CSCI 145 before the course reaches [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
 
 > **NOTE:**
@@ -141,6 +145,8 @@ Your results tell you what to do next:
 > - a base case: the sum of the empty list is 0;
 > - a recursive case that adds the first element to `total` of the rest of the list.
 >
+> To score yourself, count the exercise as correct if both parts are there and the recursive call is on a shorter list. If the base case is missing, or the function calls itself on the whole list, the function never stops, so count the exercise as missed. If only a detail is wrong, such as `xs[1]` where `xs[1:]` was meant, count it as correct and fix the detail.
+>
 > Pseudocode or another language is fine, as long as the base case and the recursive call are clear. In Racket, `first` and `rest` play the parts of `xs[0]` and `xs[1:]` (see [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)).
 
 > **NOTE:**
@@ -154,6 +160,8 @@ Your results tell you what to do next:
 > **NOTE:**
 >
 > *Solution 8*. The pops return 2, 7 and 8, in that order. A stack is last in, first out: each pop removes the last value pushed that is still on the stack. After the three pops, the stack holds only 5.
+>
+> To score yourself, count the exercise as correct only if all three values are right and in order. To review, reread your CSCI 145 notes on stacks and queues.
 >
 > The course uses stacks to explain how recursive calls run.
 
@@ -259,6 +267,8 @@ Your results tell you what to do next:
 >
 > *Solution 17*. One answer is $\sum_{k=1}^{10} 3k$. Other correct forms are fine, such as $\sum_{k=0}^{9} 3(k + 1)$ or $3 \sum_{k=1}^{10} k$.
 >
+> To score yourself, check that the index runs over 10 values and that the summand gives 3, 6, and so on up to 30 at those values. Count the exercise as correct only if both hold.
+>
 > To review, read the definition of [summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation).
 
 > **NOTE:**
@@ -306,6 +316,23 @@ Your results tell you what to do next:
 > *Solution 21*. The statement is false. Multiplying both sides of an inequality by a negative number reverses it, so $a < b$ gives $-a > -b$. For example, $1 < 2$, but $-1 > -2$.
 >
 > To review, read the rule for [negating both sides of an inequality](https://morrison-lab.github.io/mds/algebra-basics.html#thm-neg-ineq).
+
+# Scoring guide
+
+The table groups the exercises by topic. If you missed most of a group, start with the material listed for it. The cutoffs on this page are rules of thumb for planning your review, not a grade.
+
+| Group | Exercise numbers | Where to review |
+|:---|:---|:---|
+| Boolean expressions, integer division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and operators |
+| Loops and counting | 4 | [Recurrences and growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) |
+| Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) |
+| Stacks and queues | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
+| Exponents and logarithms | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) |
+| Function composition | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
+| Summation notation | 16 and 17 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) |
+| Algebra and inequalities | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |
+
+If you are unsure whether you are ready for the course, the exercises you missed matter more than the total: a miss in recursion (exercises 5 to 7) or in exponents, logarithms and composition (exercises 10 to 15) is the one to fix first, because the first weeks build on them.
 
 # References
 
