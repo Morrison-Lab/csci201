@@ -49,6 +49,8 @@ website:
         href: chapters/how-to-succeed.qmd
       - text: "Prerequisite Self-Test"
         href: chapters/prerequisite-self-test.qmd
+      - text: "Where 201 Fits"
+        href: chapters/course-connections.qmd
       - text: "Calendar"
         href: chapters/calendar.qmd
       - text: "Exam Note Sheets"
@@ -89,6 +91,7 @@ website:
       - chapters/syllabus.qmd
       - chapters/how-to-succeed.qmd
       - chapters/prerequisite-self-test.qmd
+      - chapters/course-connections.qmd
       - chapters/calendar.qmd
       - section: "Exam Note Sheets"
         href: chapters/note-sheets.qmd
