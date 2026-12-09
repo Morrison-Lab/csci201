@@ -163,6 +163,15 @@ Before the final, an optional review sheet asks you to sort worksheet problems
 into ones that feel easy and ones that feel hard,
 and to write new problems like the hard ones.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The midterm reflections and the review sheet are adapted from the Assessment for Learning indicators of the
+[BETTER in STEM](https://sites.google.com/view/betterstem/home) instructional framework
+(Building Educational Theory Through Enacting Reforms in STEM,
+[NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
+:::
+
 You do not bring your own notes to an exam.
 Instead, I hand out a printed note sheet with each exam,
 which gives the definitions, laws and notation that the exam uses.

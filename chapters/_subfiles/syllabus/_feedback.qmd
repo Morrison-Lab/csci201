@@ -15,6 +15,16 @@ Every question is optional.
 The next week, I will summarize the responses in class,
 with what I will change, and what I will keep and why.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The mid-quarter survey, and summarizing it in class with what will change,
+is adapted from the Assessment for Learning indicators of the
+[BETTER in STEM](https://sites.google.com/view/betterstem/home) instructional framework
+(Building Educational Theory Through Enacting Reforms in STEM,
+[NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
+:::
+
 ### Anonymous Feedback {.unnumbered}
 
 Unlike the start-of-quarter survey,
