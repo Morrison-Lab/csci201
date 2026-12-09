@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 12:01:14 (PST)
+Last modified: 2026-12-09 12:13:10 (PST)
 
 > **NOTE:**
 >
@@ -47,12 +47,12 @@ Prerequisites
 
 Each section pairs a lecture time with a lab time. Attend the lecture and the lab of the section you registered for.
 
-| CRN | Lecture (Monday, Wednesday, Friday) | Lab |
-|:---|:---|:---|
-| 13746 | 11:00–11:50am, Environmental Studies Center 313 | Friday 12:00–1:50pm, Communication Facility 164 |
-| 13748 | 9:00–9:50am, Communication Facility 023 | Thursday 12:00–1:50pm, Communication Facility 026 |
+| CRN | Lecture (Monday, Wednesday, Friday) | Lab | Lab TA |
+|:---|:---|:---|:---|
+| 13746 | 11:00–11:50am, Environmental Studies Center 313 | Friday 12:00–1:50pm, Communication Facility 164 | Bryce Richmond |
+| 13748 | 9:00–9:50am, Communication Facility 023 | Thursday 12:00–1:50pm, Communication Facility 026 | Maria Iliescu |
 
-The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. The lab teaching assistants (TAs) and their office hours are **TBD**.
+The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. Bryce Richmond and Maria Iliescu are the lab teaching assistants (TAs), and each leads the lab of the section in the table. Both also help me grade. Message a TA through Canvas, like all course messages. The TAs’ office hours are **TBD**.
 
 Office hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one. For when to ask for help, and how to study for a proof-based course, see [How to Succeed in CSCI 201](../chapters/how-to-succeed.llms.md).
 
