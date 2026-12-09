@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 12:13:10 (PST)
+Last modified: 2026-12-09 13:04:57 (PST)
 
 > **NOTE:**
 >
@@ -310,7 +310,7 @@ Homework assignments combine written work and programming. Homework and workshee
 
 The lowest worksheet score is dropped.
 
-Quiz 0 is a short quiz in the first week that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet, and its main purpose is to show you (and me) what to review.
+Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet, and its main purpose is to show you (and me) what to review.
 
 When writing up your work:
 
