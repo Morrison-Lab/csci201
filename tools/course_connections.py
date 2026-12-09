@@ -59,6 +59,40 @@ def course_url(course, term):
     return BANNER.format(term=term, subj=m[1], num=m[2])
 
 
+def as_list(x):
+    return x if isinstance(x, list) else [x]
+
+
+def expand_links(d):
+    """One link per (from, to) pair; a link may name several of each."""
+    return [{**link, "from": a, "to": b}
+            for link in d["links"]
+            for a in as_list(link["from"])
+            for b in as_list(link["to"])]
+
+
+def topic_url(d, topic):
+    """The page a topic links to: its own `url`, else its course's catalog entry."""
+    course = next(c for c in d["courses"] if c["id"] == topic["course"])
+    return topic.get("url") or course_url(course, d["banner_term"])
+
+
+def click(node, url, what):
+    """A Mermaid click directive that opens `url` in a new tab, or None."""
+    return f'  click {node} "{url}" "{what}" _blank' if url else None
+
+
+def click_lines(d, topics):
+    """Click directives for the topics that have a page to link to."""
+    lines = []
+    for t in topics:
+        what = "Open the notes" if t.get("url") else "Open the catalog entry"
+        line = click(nid("t", t["id"]), topic_url(d, t), what)
+        if line:
+            lines.append(line)
+    return lines
+
+
 def mermaid_course_chain(d):
     def c(ident):
         return nid("c", ident)
@@ -80,6 +114,10 @@ def mermaid_course_chain(d):
     lines.append(f"  {c('csci305')} --> {c('others')}")
     this = next(course["id"] for course in d["courses"] if course["role"] == "this")
     lines.append(f"  style {c(this)} stroke-width:3px")
+    for course in d["courses"]:
+        line = click(c(course["id"]), course_url(course, d["banner_term"]), "Open the catalog entry")
+        if line:
+            lines.append(line)
     return "\n".join(lines) + "\n"
 
 
@@ -97,19 +135,22 @@ def mermaid_topics(d, courses_in):
         for t in topics:
             lines.append(f'    {nid("t", t["id"])}{label(t["label"])}')
         lines.append("  end")
-    for link in d["links"]:
+    for link in expand_links(d):
         if link["from"] in shown and link["to"] in shown:
             lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
     this = next(c["id"] for c in d["courses"] if c["role"] == "this")
     lines.append(f'  style {nid("c", this)} stroke-width:3px')
+    lines += click_lines(d, [t for t in d["topics"] if t["id"] in shown])
     return "\n".join(lines) + "\n"
 
 
 def mermaid_into(d, targets):
     """The topics of the courses in `targets`, and the topics that link into them."""
     by_topic = {t["id"]: t for t in d["topics"]}
-    links = [l for l in d["links"] if by_topic[l["to"]]["course"] in targets]
-    shown = {l["from"] for l in links} | {l["to"] for l in links}
+    links = [l for l in expand_links(d) if by_topic[l["to"]]["course"] in targets]
+    # Every topic of a target course is drawn, linked or not.
+    shown = ({l["from"] for l in links} | {l["to"] for l in links}
+             | {t["id"] for t in d["topics"] if t["course"] in targets})
     lines = [f"%% {HEADER}", "flowchart LR"]
     for c in d["courses"]:
         topics = [t for t in d["topics"] if t["course"] == c["id"] and t["id"] in shown]
@@ -122,6 +163,7 @@ def mermaid_into(d, targets):
         lines.append("  end")
     for link in links:
         lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
+    lines += click_lines(d, [t for t in d["topics"] if t["id"] in shown])
     return "\n".join(lines) + "\n"
 
 
@@ -132,7 +174,7 @@ def links_table(d):
     def cell(tid):
         t = by_topic[tid]
         c = by_course[t["course"]]
-        url = t.get("url") or course_url(c, d["banner_term"])
+        url = topic_url(d, t)
         name = f'{c["code"]}: {t["label"]}'
         return f"[{name}]({url})" if url else name
 
@@ -142,7 +184,7 @@ def links_table(d):
         "| From | To | Basis | Why |",
         "|:-----|:---|:------|:----|",
     ]
-    for link in d["links"]:
+    for link in expand_links(d):
         rows.append(
             f'| {cell(link["from"])} | {cell(link["to"])} | {link["basis"]} | {link.get("why", "")} |'
         )
@@ -192,8 +234,8 @@ def check_data(d):
                for t in d["topics"] if t["course"] not in courses]
     for link in d["links"]:
         for end in ("from", "to"):
-            if link[end] not in topics:
-                errors.append(f"link {link}: unknown topic {link[end]}")
+            errors += [f"link {link}: unknown topic {t}"
+                       for t in as_list(link[end]) if t not in topics]
         if link["basis"] not in ARROW:
             errors.append(f"link {link}: basis must be one of {sorted(ARROW)}")
         if link["basis"] == "inferred" and not link.get("why"):
