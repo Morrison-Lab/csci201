@@ -16,6 +16,7 @@ on:
       - _variables.yml
       - tools/calendar.py
       - chapters/_subfiles/calendar/**
+      - chapters/_subfiles/syllabus/_exam-coverage.qmd
       - data/course-connections.yml
       - tools/course_connections.py
       - chapters/_subfiles/course-connections/**
@@ -29,6 +30,7 @@ on:
       - _variables.yml
       - tools/calendar.py
       - chapters/_subfiles/calendar/**
+      - chapters/_subfiles/syllabus/_exam-coverage.qmd
       - data/course-connections.yml
       - tools/course_connections.py
       - chapters/_subfiles/course-connections/**
