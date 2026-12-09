@@ -18,7 +18,8 @@ jobs:
     uses: Morrison-Lab/gha/.github/workflows/check-template-identity.yml@v3
     with:
       template: Morrison-Lab/qwt
+      # "Your Name" is left out: chapters/typesetting.qmd shows students a
+      # homework header with that placeholder for them to fill in.
       strings: |
         Quarto Website Template
-        Your Name
         your.email@example.com
