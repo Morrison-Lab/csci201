@@ -70,7 +70,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 3**               | **No class: Martin Luther    | [Sets][sets]                 | Lab 3                        | [Sets][sets]: subsets, power |
 |                          | King Jr. Day**               |                              |                              | sets, Cartesian products;    |
-| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setp]     |
+| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -127,7 +127,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 [cc]: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
 [ncs]: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
 [sets]: https://morrison-lab.github.io/mcs/chapters/sets.html
-[setp]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
+[setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
 [li]: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
 [rec]: https://morrison-lab.github.io/mcs/chapters/recursion.html
