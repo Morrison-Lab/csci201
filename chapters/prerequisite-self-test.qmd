@@ -56,16 +56,26 @@ The code is in Python.
 The course itself programs in Racket,
 which it teaches from the start.
 
-Your results tell you what to do next:
+There are 21 exercises: 9 in Programming and 12 in Math.
+Score yourself by giving one point for each exercise you got right,
+with no partial credit.
+Each solution says what a correct answer includes.
+Your score tells you what to do next:
 
-- If you got almost everything right,
+- If you scored 19 to 21,
   you are ready.
-- If you missed a few exercises,
-  read the review pages that their solutions name
+- If you scored 15 to 18,
+  read the review pages that the solutions of the exercises you missed name
   before the first week.
-- If you missed several exercises in one part,
+- If you scored 14 or less,
+  or you got at most half of one part right,
   send me a message through the Canvas inbox in the first week,
   and we will plan how you can catch up.
+
+::: {.content-visible when-format="html"}
+The [scoring guide](#sec-prereq-scoring) at the end of this page
+maps each group of exercises to the material to review.
+:::
 
 # Programming
 
@@ -237,6 +247,34 @@ Your results tell you what to do next:
 
 {{< include _subfiles/prerequisite-self-test/_inequality-negate_sol.qmd >}}
 
+:::
+
+::: {.content-visible when-format="html"}
+# Scoring guide {#sec-prereq-scoring .unnumbered}
+
+The table groups the exercises by topic.
+If you missed most of a group,
+start with the material listed for it.
+The cutoffs on this page are rules of thumb for planning your review,
+not a grade.
+
+| Group | Exercise numbers | Where to review |
+|:------|:----------|:----------------|
+| Boolean expressions, integer division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and operators |
+| Loops and counting | 4 | [Recurrences and growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) |
+| Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) |
+| Stacks and queues | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
+| Exponents and logarithms | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) |
+| Function composition | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
+| Summation notation | 16 and 17 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) |
+| Algebra and inequalities | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |
+
+If you are unsure whether you are ready for the course,
+the exercises you missed matter more than the total:
+a miss in recursion (exercises 5 to 7)
+or in exponents, logarithms and composition (exercises 10 to 15)
+is the one to fix first,
+because the first weeks build on them.
 :::
 
 ::: {.content-visible when-format="html"}
