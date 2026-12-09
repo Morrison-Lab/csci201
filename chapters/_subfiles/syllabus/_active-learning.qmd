@@ -1,5 +1,9 @@
 ### Active Learning {.unnumbered}
 
+You are all on your way to becoming professional computer scientists,
+and I want every one of you to succeed,
+whatever your race, gender, ethnicity, background, personality or learning style.
+
 Class time is for working on problems, not only for listening.
 You will be asked to think about questions on your own, write down answers,
 discuss them in small groups, and share your answers with the class.
@@ -15,6 +19,14 @@ so please plan to attend every session.
 (This advice is adapted from John Martin's
 [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc),
 University of Cincinnati, Fall 2011.)
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The first two paragraphs of this section are adapted from the "Culture and Environment" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::
 
 #### Accountability Partners {.unnumbered}
 
@@ -74,3 +86,10 @@ but each student submits their own work and should be able to explain it.
 I will post selected worksheet solutions after the submission deadline,
 and review common mistakes at the start of the next class.
 Most midterm and final exam questions will be adapted from worksheet problems.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+This description of the worksheets is adapted from the "Weekly Worksheets" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
