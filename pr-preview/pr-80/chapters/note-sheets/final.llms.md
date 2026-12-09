@@ -6,7 +6,7 @@ The whole course: the tables of the three midterm sheets
 
 Published
 
-Last modified: 2026-12-09 13:58:45 (PST)
+Last modified: 2026-12-09 15:11:19 (PST)
 
 This sheet comes printed with the final exam. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](final.pdf) to print it.
 
@@ -113,8 +113,8 @@ Table 8: Loop invariants.
 
 |  |  |
 |----|----|
-| [Define a function](https://morrison-lab.github.io/fp/chapters/functional-programming.html#def-racket-define) | `(define (f x y) body)` |
-| [Conditionals](https://morrison-lab.github.io/fp/chapters/functional-programming.html#def-if-cond) | `(if test then-expr else-expr)` |
+| [Define a function](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-racket-define) | `(define (f x y) body)` |
+| [Conditionals](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-if-cond) | `(if test then-expr else-expr)` |
 |  | `(cond [test1 expr1] [test2 expr2] [else expr3])` |
 | [Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) | `'()` empty, `(list 1 2 3)` gives `'(1 2 3)` |
 |  | `(cons x lst)` puts `x` in front, `(empty? lst)` is `#t` if `lst` is `'()` |

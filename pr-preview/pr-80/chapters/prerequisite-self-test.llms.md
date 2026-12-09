@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-09 13:58:45 (PST)
+Last modified: 2026-12-09 15:11:19 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -100,7 +100,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > *Solution 5*. `p(3, 4)` returns 81. The calls are `p(3, 4) = 3 * p(3, 3)`, `p(3, 3) = 3 * p(3, 2)`, `p(3, 2) = 3 * p(3, 1)`, `p(3, 1) = 3 * p(3, 0)` and `p(3, 0) = 1`. So `p(3, 4)` is $3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 >
-> The course writes functions like this one in Racket, starting in [Functional Programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) and continuing in [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
+> The course writes functions like this one in Racket, starting in [Functional Programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) and continuing in [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
 
 > **NOTE:**
 >
@@ -325,7 +325,7 @@ The table groups the exercises by topic. If you missed most of a group, start wi
 |:---|:---|:---|
 | Boolean expressions, integer division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and operators |
 | Loops and counting | 4 | [Recurrences and growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) |
-| Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) |
+| Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) |
 | Stacks and queues | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
 | Exponents and logarithms | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) |
 | Function composition | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
