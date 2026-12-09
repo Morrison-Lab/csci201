@@ -1,0 +1,9 @@
+::: {#sol-pm1-quantifier-truth}
+
+It is false, because its negation is true.
+Given any real number $x$, take $y = x^2$.
+Then $y$ is a real number and $x^2 \le y$.
+
+[Predicates and Quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) shows how to show a "for every" statement true.
+
+:::

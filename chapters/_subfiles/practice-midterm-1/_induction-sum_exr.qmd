@@ -1,0 +1,9 @@
+::: {#exr-pm1-induction-sum answer-space="4in"}
+#### A proof by induction (8 points)
+
+Prove by induction that for every integer $n \ge 1$,
+$$
+\sumto{i}{n} (4i - 3) = n(2n - 1).
+$$
+
+:::

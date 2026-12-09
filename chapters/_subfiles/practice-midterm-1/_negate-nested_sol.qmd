@@ -1,0 +1,12 @@
+::: {#sol-pm1-negate-nested}
+
+(c).
+Negating a statement flips each quantifier and negates the predicate,
+so $\forall n \in \bbZ, \exists m \in \bbZ, m + n = 0$
+becomes $\exists n \in \bbZ, \forall m \in \bbZ, m + n \neq 0$.
+Option (a) flips no quantifier,
+and options (b) and (d) flip only one.
+
+[Equivalence and Negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) works through negating quantified statements.
+
+:::

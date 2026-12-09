@@ -1,0 +1,7 @@
+::: {#exr-pm1-contrapositive-statement answer-space="1in"}
+#### The contrapositive (2 points)
+
+Write the contrapositive of this statement:
+"for every integer $n$, if $n^3 + 5$ is odd, then $n$ is even."
+
+:::

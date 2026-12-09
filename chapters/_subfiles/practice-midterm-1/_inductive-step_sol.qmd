@@ -1,0 +1,12 @@
+::: {#sol-pm1-inductive-step}
+
+(b).
+The inductive step assumes the claim for one integer $k$
+and shows it for $k + 1$.
+Option (a) assumes what the proof sets out to show,
+option (c) runs the step backwards,
+and option (d) is the base case.
+
+[Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) sets out the parts of a proof by induction.
+
+:::

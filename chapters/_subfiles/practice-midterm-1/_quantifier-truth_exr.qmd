@@ -1,0 +1,7 @@
+::: {#exr-pm1-quantifier-truth answer-space="1.5in"}
+#### True or false (2 points)
+
+Is the statement in @exr-pm1-quantifier-symbols true or false?
+Give a reason.
+
+:::

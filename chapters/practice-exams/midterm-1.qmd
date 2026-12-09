@@ -1,0 +1,182 @@
+---
+title: "Practice Midterm 1"
+subtitle: "Logic, integers, sets and induction, with solutions"
+number-sections: false
+format:
+  html: default
+  pdf:
+    output-file: midterm-1-exercises.pdf
+    toc: false
+    # Room to work each exercise by hand on a printed copy.
+    filters:
+      - Morrison-Lab/callouty-theorem
+      # custom-callout is listed by path, not as an extension name: Quarto looks
+      # extensions up before a `pre-render` script runs, so the copy that
+      # tools/install-extensions.py fetches would not be found by name.
+      - ../../_extensions/coatless-quarto/custom-callout/customcallout.lua
+      - ../../_extensions/coatless-quarto/custom-callout/fa.lua
+      - Morrison-Lab/answer-space
+    # Number the exercises 1, 2, 3 rather than 0.1, 0.2:
+    # Quarto numbers them within sections, which this page leaves unnumbered.
+    include-before-body:
+      text: '\counterwithout{exercise}{section}'
+answer-space: 2in
+---
+
+{{< include ../../latex-macros/macros.qmd >}}
+
+This practice exam has the length and point total of Midterm 1:
+15 exercises worth 52 points,
+to finish in 50 minutes.
+It covers the same topics,
+and its exercises are new ones of the same kinds.
+It is not graded.
+
+::: {.content-visible when-format="html"}
+Take it on paper first,
+in 50 minutes,
+with only the [Midterm 1 note sheet](../note-sheets/midterm-1.qmd),
+as you will in the exam.
+Download the [exercises as a PDF](midterm-1-exercises.pdf),
+which has no solutions.
+Then check your answers against the solution after each exercise.
+:::
+
+::: {.content-visible when-format="pdf"}
+Take it in 50 minutes,
+with only the Midterm 1 note sheet.
+The solutions are on the web page
+<https://morrison-lab.github.io/csci201/chapters/practice-exams/midterm-1.html>.
+:::
+
+Each solution says what a full-credit answer includes
+and names the chapter of the notes to review if you missed the exercise.
+
+# Multiple choice
+
+Exercises 1 to 5 are worth 2 points each.
+Circle one answer for each.
+
+{{< include ../_subfiles/practice-midterm-1/_negate-nested_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_negate-nested_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_converse_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_converse_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_subset-membership_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_subset-membership_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_divides_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_divides_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_inductive-step_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_inductive-step_sol.qmd >}}
+
+:::
+
+# Written exercises
+
+Show your work and give reasons for each answer.
+
+{{< include ../_subfiles/practice-midterm-1/_truth-table_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_truth-table_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_equivalent_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_equivalent_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_quantifier-symbols_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_quantifier-symbols_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_quantifier-negation_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_quantifier-negation_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_quantifier-truth_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_quantifier-truth_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_contrapositive-statement_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_contrapositive-statement_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_contrapositive-proof_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_contrapositive-proof_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_contradiction-proof_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_contradiction-proof_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_set-identity_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_set-identity_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-1/_induction-sum_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-1/_induction-sum_sol.qmd >}}
+
+:::

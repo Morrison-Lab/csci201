@@ -1,0 +1,27 @@
+::: {#sol-pm1-set-identity}
+
+We show that each side is a subset of the other.
+
+($\subseteq$)
+Let $x \in (A \cup B) \setminus C$.
+Then $x \in A \cup B$ and $x \notin C$.
+If $x \in A$, then $x \in A \setminus C$, since $x \notin C$.
+If $x \in B$, then $x \in B \setminus C$, for the same reason.
+In either case $x \in (A \setminus C) \cup (B \setminus C)$.
+
+($\supseteq$)
+Let $x \in (A \setminus C) \cup (B \setminus C)$.
+If $x \in A \setminus C$, then $x \in A$ and $x \notin C$.
+If $x \in B \setminus C$, then $x \in B$ and $x \notin C$.
+In either case $x \in A \cup B$ and $x \notin C$,
+so $x \in (A \cup B) \setminus C$.
+
+Each side is a subset of the other,
+so the two sets are equal.
+
+Full credit needs both inclusions,
+each with the two cases.
+
+[Set Proofs](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) works proofs of set identities by element chasing.
+
+:::

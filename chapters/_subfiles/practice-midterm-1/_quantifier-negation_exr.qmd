@@ -1,0 +1,7 @@
+::: {#exr-pm1-quantifier-negation answer-space="1in"}
+#### Negating the statement in symbols (2 points)
+
+Write the negation of your answer to @exr-pm1-quantifier-symbols in symbols,
+with no $\neg$ in front of a quantifier.
+
+:::

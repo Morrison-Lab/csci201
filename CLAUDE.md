@@ -50,6 +50,10 @@ Authoritative style guides:
 - `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Where 201 Fits" page (`chapters/course-connections.qmd`);
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
   so edit the YAML and rerun it (`check-course-connections.yml` fails on stale output)
+- `chapters/practice-exams.qmd`, `chapters/practice-exams/`, `chapters/_subfiles/practice-midterm-*/` --- the ungraded practice midterms and their solutions
+  ([csci201#91](https://github.com/Morrison-Lab/csci201/issues/91)).
+  They are public, so their sources live here and not in the grading repository;
+  write each item new, and keep the graded exams' items out of them
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows

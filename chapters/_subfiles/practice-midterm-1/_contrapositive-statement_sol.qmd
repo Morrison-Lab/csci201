@@ -1,0 +1,10 @@
+::: {#sol-pm1-contrapositive-statement}
+
+For every integer $n$, if $n$ is odd, then $n^3 + 5$ is even.
+The contrapositive of $P \Rightarrow Q$ is $\neg Q \Rightarrow \neg P$,
+and an integer that is not even is odd.
+The quantifier "for every integer $n$" stays as it is.
+
+[Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) defines the contrapositive.
+
+:::

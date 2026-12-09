@@ -1,0 +1,7 @@
+::: {#exr-pm1-quantifier-symbols answer-space="1in"}
+#### Writing a statement in symbols (2 points)
+
+Write this statement in symbols, with quantifiers:
+"there is a real number whose square is greater than every real number."
+
+:::

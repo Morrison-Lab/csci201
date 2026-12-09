@@ -1,0 +1,14 @@
+::: {#exr-pm1-negate-nested answer-space="0.5in"}
+#### Negating a nested quantifier (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Which statement is the negation of
+"for every integer $n$, there is an integer $m$ such that $m + n = 0$"?
+
+a. For every integer $n$, there is an integer $m$ such that $m + n \neq 0$.
+b. There is an integer $n$ and an integer $m$ such that $m + n \neq 0$.
+c. There is an integer $n$ such that for every integer $m$, $m + n \neq 0$.
+d. For every integer $n$ and every integer $m$, $m + n \neq 0$.
+
+:::

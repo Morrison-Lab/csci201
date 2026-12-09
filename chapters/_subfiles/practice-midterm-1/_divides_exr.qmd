@@ -1,0 +1,13 @@
+::: {#exr-pm1-divides answer-space="0.5in"}
+#### Divisibility (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Which statement is true?
+
+a. $3 \mid 10$
+b. $0 \mid 6$
+c. $-4 \mid 12$
+d. $12 \mid 4$
+
+:::
