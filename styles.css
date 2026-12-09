@@ -322,9 +322,3 @@ pre.sourceCode:not(.number-lines) > code > span::before {
 :is(h1, h2, h3, h4, h5, h6, div, section, figure, table, span)[id] {
   scroll-margin-top: 30vh;
 }
-
-/* A diagram wider than the window scrolls sideways instead of shrinking. */
-div.quarto-figure:has(svg[id^="mermaid"]),
-div.cell-output-display:has(svg[id^="mermaid"]) {
-  overflow-x: auto;
-}

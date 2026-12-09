@@ -4,16 +4,11 @@ subtitle: "How its topics build on earlier courses and feed later ones"
 number-sections: false
 format:
   html:
-    # The topic diagrams are wide; use the whole window so they shrink less.
-    page-layout: full
+    include-after-body: ../diagram-natural-size.html
     # The site theme's Mermaid colors put blue text on gray boxes;
     # the neutral theme stays readable in every theme of the picker.
     mermaid:
       theme: neutral
-      # Keep each diagram at its natural size, so its labels stay readable,
-      # and let the page scroll it sideways when it is wider than the window.
-      flowchart:
-        useMaxWidth: false
 ---
 
 This page shows where the topics of CSCI 201 come from
