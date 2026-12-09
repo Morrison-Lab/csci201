@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-08 13:22:28 (PST)
+Last modified: 2026-12-08 15:58:37 (PST)
 
 > **NOTE:**
 >
@@ -41,7 +41,7 @@ Office hours
 **TBD**, in my office (Communication Facility 463) unless otherwise noted
 
 Prerequisites  
-CSCI 145, and one of MATH 124, 125, 134, 135, or 138 (or a score of 3 or higher on the AP Calculus AB or BC exam), each with a grade of C- or better.
+[CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145), and one of [MATH 124](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20124), [125](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20125), [134](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20134), [135](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20135), or [138](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20138) (or a score of 3 or higher on the AP Calculus AB or BC exam), each with a grade of C- or better.
 
 #### Sections
 
@@ -59,7 +59,7 @@ Office hours, mine and the TAs’, add to lecture and lab; they do not replace t
 ### Contact Information
 
 Name  
-Ezra Morrison
+[Ezra Morrison](https://d-morrison.github.io/)
 
 Office  
 Communication Facility 463
@@ -71,19 +71,19 @@ All course-related correspondence goes through Canvas, including confidential ma
 
 ### Course Description
 
-This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include sets, functions, relations, graphs, trees, and finite automata, with an emphasis on formal definitions and logical precision. You will learn to write mathematical proofs using direct proof, contrapositive, contradiction, and induction. Functional programming is introduced as a way to express computation and recursion within a mathematically grounded framework.
+This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical proofs using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework.
 
 ### Course Outcomes
 
 Homework, labs, and exams test and measure the outcomes below. On completion of CSCI 201, students will demonstrate:
 
-- A thorough understanding of the mathematical definitions of concepts important to computer science, including sets, tuples, functions, and relations.
-- A basic understanding of graphs, trees, and their traversals.
-- A basic understanding of the mathematical definition of finite automata.
-- A basic understanding of asymptotic notation.
-- A basic understanding of recurrence relations and loop invariants.
-- The ability to prove basic theorems involving these concepts using direct proof, contradiction, contrapositive, and mathematical induction.
-- The ability to use functional style effectively in a functional programming language.
+- A thorough understanding of the mathematical definitions of concepts important to computer science, including [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation).
+- A basic understanding of [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and their traversals.
+- A basic understanding of the mathematical definition of [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
+- A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation).
+- A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
+- The ability to prove basic theorems involving these concepts using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+- The ability to use functional style effectively in a [functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html) language.
 
 ## Materials and Resources
 
@@ -93,22 +93,22 @@ The course notes are this site, [*Math for Computer Science* (mcs)](https://morr
 
 These notes are the required text; you do not need to buy a textbook.
 
-The readings in the [schedule](#schedule) are sections of *Discrete Mathematics with Applications* (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.
+The readings in the [schedule](#schedule) are sections of [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.
 
 For the functional programming half of the course:
 
-- [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the Racket website, is the reference for the language the labs use (`#lang racket`).
+- [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the [Racket](https://racket-lang.org/) website, is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing functions. It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
-- [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in Scheme, the language Racket grew from; its first two chapters fit this course.
-- [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language R, so its code will not run in the labs.
+- [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from; its first two chapters fit this course.
+- [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/), so its code will not run in the labs.
 
 Other useful references for discrete mathematics:
 
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/), by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.
-- *Building Blocks for Theoretical Computer Science*, by Margaret Fleck, which can be read at no cost on [the author’s webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
+- [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html), by Margaret Fleck, which can be read at no cost on [the author’s webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on sets, induction, number theory, relations, functions and logic.
 - [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735), by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.
-- *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in Python; its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
+- *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in [Python](https://www.python.org/); its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
@@ -126,7 +126,7 @@ Discrete mathematics and proofs:
 
 Functional programming:
 
-- Stanford’s [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107) (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce Scheme, Racket’s parent language.
+- Stanford’s [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107) (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce [Scheme](https://www.scheme.org/), [Racket](https://racket-lang.org/)’s parent language.
 - Stanford’s [CS 242 *Programming Languages*](https://stanford-cs242.github.io/f19/) (Fall 2019), with lecture notes on the lambda calculus and functional programming.
 - Stanford’s [CS 99 *Functional Programming and Theorem Proving in Lean 4*](https://web.stanford.edu/class/cs99/), which carries functional programming over to writing proofs.
 
@@ -140,9 +140,9 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 
 ### Software
 
-The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.
+The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor. For any software that comes pre-installed in the department labs, please use the default installed version.
 
-The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through a game that runs in a web browser, with nothing to install.
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install.
 
 ### Computer Labs
 
@@ -150,7 +150,7 @@ Each section’s weekly lab meets in a department computer lab (see [Sections](#
 
 ### Library Writing Resources
 
-The Hacherl Research & Writing Studio supports almost anything that involves words: group projects, essays, posters, podcasts, lab reports, applications, grad theses and more. You can work with them just like an open art studio or lab space, where you get work done with feedback along the way. Drop into the Studio on the second level of Haggard Hall or use their online chat to:
+The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws) supports almost anything that involves words: group projects, essays, posters, podcasts, lab reports, applications, grad theses and more. You can work with them just like an open art studio or lab space, where you get work done with feedback along the way. Drop into the Studio on the second level of Haggard Hall or use their online chat to:
 
 - stay focused and get things done;
 - discuss ideas with someone;
@@ -163,20 +163,20 @@ See <https://library.wwu.edu/rws> for details.
 
 ### Schedule
 
-The topics and dates of future lectures may change. The [course calendar](../chapters/calendar.llms.md) gives the day-by-day agenda, including every deadline; the table below gives the topics and readings week by week. Readings are sections of Epp’s *Discrete Mathematics with Applications* (5th ed.), which is recommended, not required. Classes begin on Tuesday, January 5, so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr. Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.
+The topics and dates of future lectures may change. The [course calendar](../chapters/calendar.llms.md) gives the day-by-day agenda, including every deadline; the table below gives the topics and readings week by week. Readings are sections of Epp’s [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), which is recommended, not required. Classes begin on Tuesday, January 5, so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr. Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
-| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; syllabus quiz; Lab 1 | 1.1, 2.1–2.3, 3.1 |
+| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | Proofs: [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
-| 3 | Jan 18–22 | Proofs, continued; sets and functions | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
-| 4 | Jan 25–29 | Mathematical induction; loop invariants | **Midterm 1**, Wednesday, Jan 27; Lab 4 (Lean) | 5.1–5.2 |
-| 5 | Feb 1–5 | Induction, continued; recurrence relations | Lab 5; Homework 3 | 5.4–5.6 |
-| 6 | Feb 8–12 | Growth rates of functions (big-O and asymptotic notation) | Lab 6; Homework 4 | 11.2–11.3 |
-| 7 | Feb 15–19 | Relations; graphs: paths, cycles, and connectivity | **Midterm 2**, Wednesday, Feb 17; Lab 7 (Lean) | 1.4, 8.1–8.3, 10.1 |
-| 8 | Feb 22–26 | Graphs: breadth-first and depth-first traversal | Lab 8; Homework 5 | 10.1, 10.3, class notes |
-| 9 | Mar 1–5 | State machines and finite automata | Lab 9; Homework 6 | 12.2 |
-| 10 | Mar 8–12 | Trees and their traversal | Lab 10; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
+| 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
+| 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html); [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | **Midterm 1**, Wednesday, Jan 27; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
+| 5 | Feb 1–5 | [Induction, continued](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | 5.4–5.6 |
+| 6 | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | 11.2–11.3 |
+| 7 | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 ([Lean](https://lean-lang.org/)) | 1.4, 8.1–8.3, 10.1 |
+| 8 | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | 10.1, 10.3, class notes |
+| 9 | Mar 1–5 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 9; Homework 6 | 12.2 |
+| 10 | Mar 8–12 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 10; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
@@ -239,7 +239,7 @@ Most classes include a worksheet: guided practice that reinforces the day’s co
 
 When you are stuck in this course, try putting your question into words in writing. Write it in full sentences, with the definitions, proof steps or code you used and what you have already tried.
 
-Writing the question down helps in two ways. A written question can be posted on Canvas Discussions (see [Communication](#communication)) so I and others can help. Writing your thoughts down also helps clarify your question, and that sometimes answers it. In an interview on the *5 Minute Mentor* podcast, [Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport) says:
+Writing the question down helps in two ways. A written question can be posted on Canvas Discussions (see [Communication](#communication)) so I and others can help. Writing your thoughts down also helps clarify your question, and that sometimes answers it. In [an interview on the *5 Minute Mentor* podcast](https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/), [Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport) says:
 
 > As someone said, “Writing is nature’s way of showing you how fuzzy your thinking is.” If you think you understand something, and don’t write down your ideas, you only think you’re thinking.
 >
@@ -301,18 +301,18 @@ Homework assignments combine written work and programming. Homework and workshee
 
 The lowest worksheet score is dropped.
 
-**Quiz 0** is a short quiz in the first week that checks the CSCI 145 and precalculus material this course assumes. It is graded on completion and counts as one worksheet, and its main purpose is to show you (and me) what to review.
+**Quiz 0** is a short quiz in the first week that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet, and its main purpose is to show you (and me) what to review.
 
 When writing up your work:
 
-- Type all written work, in any tool you like. I recommend Markdown with LaTeX math (`$x^2$` for $x^2$), for example in a Quarto document or a Jupyter notebook, which you can then render to PDF. A full LaTeX document also works.
+- Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. A full LaTeX document also works.
 - Hand-drawn diagrams are welcome when they help illustrate a concept, as long as they are legible.
 - Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
 - Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice proof by induction in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
@@ -322,9 +322,9 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 
 The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
-- Midterm 1 covers logic, proofs, sets and induction.
-- Midterm 2 covers loop invariants, strong induction, recursion, recurrence relations and growth rates.
-- Midterm 3 covers relations and functions, graphs, finite automata and trees.
+- Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+- Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
+- Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
 - The final exam covers the whole course.
 - Each midterm lasts 50 minutes. Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade, unless your final exam grade replaces them. Midterm 1 counts least because it comes earliest, while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
@@ -365,7 +365,7 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 ### Academic Honesty
 
-As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the Western Washington University Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Credit every source you use in your work, such as open-source code or a website. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
+As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the [Western Washington University](https://www.wwu.edu/) Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Credit every source you use in your work, such as open-source code or a website. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
 
 ## University Policies and Services
 
@@ -385,7 +385,7 @@ Western encourages students to seek assistance and support at the onset of an il
 
 - In the case of an emotional or psychological concern or question, please contact the Counseling and Wellness Center: 360-650-3164, or visit [Counseling and Wellness Center](https://cwc.wwu.edu/).
 
-- For support with executive function skills, any WWU student can use [Brain Studio](https://chss.wwu.edu/slhs/brain-studio), a free service of the Department of Speech, Language, and Hearing Sciences. It requires no diagnosis or documentation, and it offers:
+- For support with executive function skills, any WWU student can use [Brain Studio](https://chss.wwu.edu/slhs/brain-studio), a free service of the [Department of Speech, Language, and Hearing Sciences](https://chss.wwu.edu/slhs). It requires no diagnosis or documentation, and it offers:
 
   - weekly small groups;
   - short one-on-one drop-in sessions with a peer leader;
@@ -395,7 +395,7 @@ Western encourages students to seek assistance and support at the onset of an il
 
 - In the case of a family or personal crisis or emergency, please contact the [Dean of Students](https://www.wwu.edu/dean-students).
 
-- To seek confidential support related to sexual violence, please contact CASAS (360-650-3700), the Student Health Center, and/or the Counseling and Wellness Center. To report sexual violence, please contact University Police, Bellingham Police, and/or the Title IX Coordinator in Western’s [Civil Rights and Title IX Compliance](https://crtc.wwu.edu/) office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.
+- To seek confidential support related to sexual violence, please contact CASAS (360-650-3700), the Student Health Center, and/or the Counseling and Wellness Center. To report sexual violence, please contact University Police, [Bellingham Police](https://cob.org/gov/dept/police), and/or the Title IX Coordinator in Western’s [Civil Rights and Title IX Compliance](https://crtc.wwu.edu/) office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.
 
 ### Career Advising
 
