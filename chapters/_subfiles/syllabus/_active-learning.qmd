@@ -11,6 +11,14 @@ Sometimes you may be asked to write on the board.
 I will give you time to think things through before you are put on the spot.
 Please give me feedback about the structure of the class, the activities, or group dynamics.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The two paragraphs above are adapted from the "Culture and Environment" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::
+
 The course notes are written
 so that you can read them on your own,
 but they are not a substitute for class:
@@ -19,14 +27,6 @@ so please plan to attend every session.
 (This advice is adapted from John Martin's
 [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc),
 University of Cincinnati, Fall 2011.)
-
-::: {.callout-note collapse="true"}
-#### Source
-
-The first two paragraphs of this section are adapted from the "Culture and Environment" section of
-the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
-[Western Washington University](https://www.wwu.edu/).
-:::
 
 #### Accountability Partners {.unnumbered}
 
