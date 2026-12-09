@@ -45,6 +45,8 @@ website:
         href: index.qmd
       - text: "Syllabus"
         href: chapters/syllabus.qmd
+      - text: "How to Succeed"
+        href: chapters/how-to-succeed.qmd
       - text: "Typesetting Homework"
         href: chapters/typesetting.qmd
       - text: "Prerequisite Self-Test"
@@ -87,6 +89,7 @@ website:
       - text: "Home"
         href: index.qmd
       - chapters/syllabus.qmd
+      - chapters/how-to-succeed.qmd
       - text: "Typesetting Homework"
         href: chapters/typesetting.qmd
       - chapters/prerequisite-self-test.qmd

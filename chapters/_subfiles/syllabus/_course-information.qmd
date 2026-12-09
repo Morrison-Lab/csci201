@@ -27,8 +27,8 @@ Office hours
 : **TBD**, in my office (Communication Facility 463) unless otherwise noted
 
 Prerequisites
-: CSCI 145,
-  and one of MATH 124, 125, 134, 135, or 138
+: [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145),
+  and one of [MATH 124](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20124), [125](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20125), [134](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20134), [135](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20135), or [138](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20138)
   (or a score of 3 or higher on the AP Calculus AB or BC exam),
   each with a grade of C- or better.
 
@@ -54,11 +54,13 @@ If you miss a lecture or lab,
 first work through its posted notes and materials,
 then bring your specific questions to office hours,
 rather than asking us to re-teach the session one-on-one.
+For when to ask for help, and how to study for a proof-based course,
+see [How to Succeed in CSCI 201](how-to-succeed.qmd).
 
 ### Contact Information {.unnumbered}
 
 Name
-: Ezra Morrison
+: [Ezra Morrison](https://d-morrison.github.io/)
 
 Office
 : Communication Facility 463
