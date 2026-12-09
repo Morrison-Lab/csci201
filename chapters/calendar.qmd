@@ -33,7 +33,7 @@ Canvas lists every due date and is the place to submit work.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
 Midterms 1, 2 and 3 are in class,
-tentatively on Wednesday, January 27, Wednesday, February 17 and Friday, March 12.
+tentatively on Friday, January 29, Wednesday, February 17 and Friday, March 12.
 If a midterm's date changes,
 I will announce the change at least two weeks before that exam.
 
@@ -74,13 +74,13 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 |                          |                              |                              |                              |                              |
 |                          |                              |                              | **Homework 2 due**           |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 4**               | [Mathematical                | **Midterm 1**                | [Loop invariants][li]        | Lab 4: the Natural Number    |
-|                          | induction][ind]              |                              |                              | Game                         |
+| **Week 4**               | [Mathematical                | [Mathematical                | **Midterm 1**                | Lab 4: the Natural Number    |
+|                          | induction][ind]              | induction][ind], continued   |                              | Game                         |
 | Jan 24 -- Jan 30         |                              |                              |                              |                              |
 |                          | **Lab 3 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 5**               | [Mathematical                | [Recursive functions][rec]   | [Recurrence relations][rg]   | Lab 5                        |
-|                          | induction][ind], continued   |                              |                              |                              |
+| **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | [Recurrence relations][rg]   | Lab 5                        |
+|                          |                              |                              |                              |                              |
 | Jan 31 -- Feb 6          |                              |                              | **Homework 3 due**           |                              |
 |                          |                              |                              |                              |                              |
 |                          | **Lab 4 due**                |                              |                              |                              |
