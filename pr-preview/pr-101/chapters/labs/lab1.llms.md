@@ -1,0 +1,358 @@
+# Lab 1
+
+Code
+
+Racket basics and functions
+
+Published
+
+Last modified: 2026-12-09 15:20:30 (PST)
+
+CSCI 201, Winter 2027. Week 1 lab.
+
+## The big idea
+
+A mathematical function can be written as a Racket function. This course uses functional programming to express computation, functions, predicates and recursion in a way that matches the mathematics.
+
+## First, Worksheet 0
+
+The lab starts with Worksheet 0, on paper, for about 20 minutes. Work it with your classmates before you open DrRacket, and then use DrRacket to check your answers.
+
+## What you submit
+
+Submit one file, `lab1.rkt`, on Canvas by the deadline. Start from [`lab1.rkt`](lab1/lab1.rkt), which begins with the line
+
+``` racket
+#lang racket
+```
+
+Write your written answers and reflections as comments in that file, under its label for each task, such as `;; Task 1`. The examples on this page that are not tasks, such as `above-zero?`, are for trying out; you need not copy them into your file. A comment in Racket starts with a semicolon and runs to the end of the line.
+
+## Checking your work
+
+Download [`lab1-test.rkt`](lab1/lab1-test.rkt), put it in the same folder as your `lab1.rkt`, open it in DrRacket and click **Run**. It runs your functions on the examples below and more. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+
+## Learning goals
+
+After this lab you should be able to:
+
+- use DrRacket to write, run and save a Racket program;
+- evaluate simple Racket expressions written in prefix notation;
+- define simple Racket functions;
+- write predicates, functions that return true or false;
+- use the list operations `first`, `rest`, `cons`, `list` and `append`;
+- explain how a Racket function relates to a mathematical function.
+
+## The DrRacket window
+
+DrRacket has two main areas:
+
+- the **definitions window**, where you write and save your program;
+- the **interactions window**, where you evaluate expressions and try out your functions.
+
+For example, if the definitions window holds
+
+``` racket
+#lang racket
+
+(define (square x)
+  (* x x))
+```
+
+then after you click **Run**, typing `(square 5)` in the interactions window displays `25`.
+
+The usual way to work is:
+
+1.  write function definitions in the definitions window;
+2.  click **Run**;
+3.  try your functions in the interactions window;
+4.  fix any errors, and repeat.
+
+If you change the definitions window, click **Run** again before you test: until you do, DrRacket keeps using the old version of your code.
+
+## Part 0: getting started
+
+Open DrRacket, type `#lang racket` in the definitions window, and click **Run**. Then try each of these expressions in the interactions window:
+
+``` racket
+(+ 3 5)
+(* 2 4)
+(+ (* 3 2) 4)
+(- 10 3)
+(/ 12 4)
+```
+
+Racket writes the operation first, before its operands: this is called **prefix notation**. So $3 + 5$ is written `(+ 3 5)`.
+
+### Task 1
+
+In comments in your `lab1.rkt`, write the value of each expression above, for example `;; (+ 3 5) is 8`.
+
+### Task 2
+
+Try this expression, which is not correct:
+
+``` racket
+(10 + 20)
+```
+
+In one or two sentences in comments, explain why it gives an error.
+
+### Task 3
+
+Try this expression, which is not correct either:
+
+``` racket
+(+ (10) 20)
+```
+
+In one or two sentences in comments, explain why it gives an error.
+
+## Part 1: expressions and functions
+
+In mathematics we might write the function $f(x) = x + 1$. In Racket we write
+
+``` racket
+(define (add-one x)
+  (+ x 1))
+```
+
+After clicking **Run**, try `(add-one 5)` and `(add-one -1)`.
+
+Here is another example, which takes one input $x$ and returns $2x$:
+
+``` racket
+(define (double x)
+  (* 2 x))
+```
+
+### Task 4
+
+Define a function `square`, which returns $x^2$.
+
+For example:
+
+``` racket
+(square 5)     ; returns 25
+```
+
+### Task 5
+
+Define a function `triple`, which returns $3x$.
+
+For example:
+
+``` racket
+(triple 4)     ; returns 12
+```
+
+### Task 6
+
+Define a function `average`, which takes two numbers $x$ and $y$ and returns their average.
+
+For example:
+
+``` racket
+(average 4 10) ; returns 7
+```
+
+## Part 2: conditionals and predicates
+
+A **predicate** is a function that returns true or false. Racket writes true as `#t` and false as `#f`. By custom, the name of a Racket predicate ends in a question mark.
+
+For example, this predicate is true exactly when $x > 0$:
+
+``` racket
+(define (above-zero? x)
+  (> x 0))
+```
+
+Try `(above-zero? 5)`, `(above-zero? -2)` and `(above-zero? 0)`.
+
+This matches a predicate in logic: the predicate $P(x)$: “$x > 0$” becomes the Racket function
+
+``` racket
+(define (P x)
+  (> x 0))
+```
+
+Racket combines true-or-false values with `and`, `or` and `not`, as logic combines statements with $\land$, $\lor$ and $\lnot$: for example, `(and (> x 0) (< x 5))` is true exactly when $0 < x < 5$.
+
+### Task 7
+
+Define a predicate `nonzero?`, which returns true when $x \neq 0$.
+
+For example:
+
+``` racket
+(nonzero? 5)             ; returns #t
+(nonzero? 0)             ; returns #f
+```
+
+### Task 8
+
+Racket’s `even?` tells you whether an integer is even.
+
+Define a predicate `even-and-positive?`, which returns true when $x$ is both even and positive.
+
+For example:
+
+``` racket
+(even-and-positive? 8)   ; returns #t
+(even-and-positive? -4)  ; returns #f
+```
+
+### Task 9
+
+Define a predicate `between-0-and-10?`, which returns true when $0 \le x \le 10$.
+
+For example:
+
+``` racket
+(between-0-and-10? 7)    ; returns #t
+(between-0-and-10? 12)   ; returns #f
+```
+
+## Part 3: lists as data
+
+Lists are one of the most important kinds of data in Racket. Try these expressions:
+
+``` racket
+(first '(1 2 3))
+(rest '(1 2 3))
+(cons 0 '(1 2 3))
+(list 1 2 3)
+(append '(1 2) '(3 4))
+```
+
+| Operation | What it does |
+|----|----|
+| `first` | returns the first element of a list that is not empty |
+| `rest` | returns the rest of a list that is not empty: every element but the first |
+| `cons` | adds one element to the front of a list |
+| `list` | makes a list of its arguments |
+| `append` | joins lists together |
+
+The quote in `'(1 2 3)` tells Racket that this is a list of data, not an expression to evaluate. Older Racket and Scheme code writes `car` for `first` and `cdr` for `rest`; on lists they do the same thing.
+
+### Task 10
+
+In comments, write the value of each of the five expressions in the first code block of Part 3.
+
+### Task 11
+
+Try these three expressions:
+
+``` racket
+(cons 1 '(2 3))
+(list 1 '(2 3))
+(append '(1) '(2 3))
+```
+
+In one or two sentences in comments, explain how these three expressions differ.
+
+## Part 4: functions on lists
+
+Here are two examples:
+
+``` racket
+(define (first-item L)
+  (first L))
+
+(define (second-item L)
+  (first (rest L)))
+```
+
+so `(first-item '(a b c))` returns `'a` and `(second-item '(a b c))` returns `'b`.
+
+In Tasks 12 to 15, use only `first`, `rest`, `cons` and `list`.
+
+### Task 12
+
+Define a function `rest-items`, which returns the rest of a list that is not empty.
+
+For example:
+
+``` racket
+(rest-items '(a b c))       ; returns '(b c)
+```
+
+### Task 13
+
+Racket has built-in functions called `second` and `third`; do not use them here, since the point is to build `third-item` from `first` and `rest`.
+
+Define a function `third-item`, which returns the third element of a list with at least three elements. You need not handle shorter lists.
+
+For example:
+
+``` racket
+(third-item '(a b c d))     ; returns 'c
+```
+
+### Task 14
+
+Define a function `add-to-front`, which takes an element $x$ and a list $L$ and returns the list with $x$ added at the front. Use only `first`, `rest`, `cons` and `list`.
+
+For example:
+
+``` racket
+(add-to-front 'x '(a b c))  ; returns '(x a b c)
+```
+
+### Task 15
+
+Define a function `make-pair`, which takes two values $x$ and $y$ and returns the two-element list of $x$ and $y$. Use only `first`, `rest`, `cons` and `list`.
+
+For example:
+
+``` racket
+(make-pair 'a 'b)           ; returns '(a b)
+```
+
+## Part 5: putting it together
+
+### Task 16
+
+Define a predicate `first-is-positive?` that takes a list of numbers, which you may assume is not empty, and returns true when its first element is positive.
+
+For example:
+
+``` racket
+(first-is-positive? '(3 4 5))   ; returns #t
+(first-is-positive? '(-1 4 5))  ; returns #f
+```
+
+## Part 6: reflection
+
+Answer Tasks 17 and 18 as comments at the end of your `lab1.rkt`.
+
+### Task 17
+
+Which Racket feature are you most comfortable with so far? There is no wrong answer; one or two sentences is enough.
+
+### Task 18
+
+In one or two sentences, explain how a function can be used to carry out a computation.
+
+## Before you submit
+
+Check that your `lab1.rkt`:
+
+- starts with `#lang racket`;
+- has your answers to Tasks 1, 2, 3, 10 and 11 as comments;
+- defines every function in Tasks 4 to 9 and 12 to 16;
+- passes `lab1-test.rkt`;
+- has your reflection answers to Tasks 17 and 18 as comments;
+- labels each task clearly.
+
+## Resources
+
+- [Racket documentation](https://docs.racket-lang.org)
+- [DrRacket documentation](https://docs.racket-lang.org/drracket/)
+- [How to Design Programs](https://htdp.org/)
+
+> **NOTE:**
+>
+> Adapted from Kameron Decker Harris’s Lab 1 for CSCI 201 at Western Washington University, Fall 2026.
+
+Back to top

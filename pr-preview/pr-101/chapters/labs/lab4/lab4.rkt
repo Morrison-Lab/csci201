@@ -1,0 +1,37 @@
+#lang racket
+
+;; ------------------------------------------------------------
+;; Lab 4: recursion on lists
+;; CSCI 201, Winter 2027
+;;
+;; Name:
+;;
+;; Write your definitions and your answers below,
+;; under the label for each task.
+;; Give each function a comment starting with ;; that says
+;; what it takes and what it returns.
+;; Check your work by running lab4-test.rkt.
+;; ------------------------------------------------------------
+
+;; Task 1
+
+
+;; Task 2
+
+
+;; Task 3
+
+
+;; Task 4
+
+
+;; Task 5
+
+
+;; Task 6
+
+
+;; Task 7
+
+
+;; Task 8
