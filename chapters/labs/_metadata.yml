@@ -1,0 +1,8 @@
+# Shared settings for the lab pages.
+# The lab*.qmd pages and lab*/ folders here are written by the course's grading
+# repository after its checks pass, and a later sync replaces them,
+# so edit the labs at their source, not here. This file is not synced.
+# Each lab is a web page only; its starter and test files are the downloads.
+number-sections: false
+format:
+  html: default

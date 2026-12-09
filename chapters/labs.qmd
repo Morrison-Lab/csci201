@@ -1,0 +1,18 @@
+---
+title: "Labs"
+subtitle: "The weekly Racket labs, with their starter and test files"
+format:
+  html: default
+listing:
+  contents: labs/*.qmd
+  type: table
+  fields: [title, subtitle]
+  sort: false
+  sort-ui: false
+  filter-ui: false
+---
+
+Each lab meets once a week;
+the [calendar](calendar.qmd) gives its week and due date.
+Each lab page links its starter file, which you complete and submit on Canvas,
+and its test file, which checks your work in DrRacket.
