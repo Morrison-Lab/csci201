@@ -5,8 +5,12 @@ We show that each side is a subset of the other.
 ($\subseteq$)
 Let $x \in (A \cup B) \setminus C$.
 Then $x \in A \cup B$ and $x \notin C$.
-If $x \in A$, then $x \in A \setminus C$, since $x \notin C$.
-If $x \in B$, then $x \in B \setminus C$, for the same reason.
+If $x \in A$,
+then $x \in A \setminus C$,
+since $x \notin C$.
+If $x \in B$,
+then $x \in B \setminus C$,
+for the same reason.
 In either case $x \in (A \setminus C) \cup (B \setminus C)$.
 
 ($\supseteq$)

@@ -2,7 +2,8 @@
 
 (a).
 The converse of $P \Rightarrow Q$ is $Q \Rightarrow P$.
-Option (b) is the inverse, option (c) is the contrapositive,
+Option (b) is the inverse,
+option (c) is the contrapositive,
 and option (d) is the negation.
 
 [Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) defines the converse, inverse and contrapositive.

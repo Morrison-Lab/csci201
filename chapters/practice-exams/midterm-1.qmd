@@ -45,8 +45,9 @@ Then check your answers against the solution after each exercise.
 ::: {.content-visible when-format="pdf"}
 Take it in 50 minutes,
 with only the Midterm 1 note sheet.
-The solutions are on the web page
-<https://morrison-lab.github.io/csci201/chapters/practice-exams/midterm-1.html>.
+The solutions are on the course site,
+<https://morrison-lab.github.io/csci201/>,
+under Practice Exams.
 :::
 
 Each solution says what a full-credit answer includes
