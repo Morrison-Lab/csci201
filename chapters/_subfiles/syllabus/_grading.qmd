@@ -204,6 +204,9 @@ I read it as that reader and ask:
 
 The course notes treat these points in more depth,
 under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule).
+(The idea of listing these points is adapted from the
+[CS103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus),
+Stanford University, Fall 2026.)
 
 #### Grading Questions {.unnumbered}
 
