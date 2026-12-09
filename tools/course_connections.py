@@ -160,9 +160,24 @@ def other_courses(d):
 
 def check_data(d):
     """Fail on a link or topic that names an id the data does not define."""
+    # An unquoted comma in a flow mapping ({from: a, why: x, y}) silently
+    # ends the value and adds a stray key, so check every item's keys.
+    schema = {
+        "courses": ({"id", "code", "title", "role", "requires"}, set()),
+        "topics": ({"id", "course", "label"}, {"url"}),
+        "links": ({"from", "to", "basis"}, {"why"}),
+    }
+    errors = []
+    for part, (required, optional) in schema.items():
+        for item in d[part]:
+            keys = set(item)
+            if required - keys or keys - required - optional:
+                errors.append(f"{part} entry {item}: needs keys {sorted(required)}, "
+                              f"may have {sorted(optional)}; quote any value with a comma")
+    if errors:
+        return errors
     courses = {c["id"] for c in d["courses"]}
     topics = {t["id"] for t in d["topics"]}
-    errors = []
     for kind, items in (("course", d["courses"]), ("topic", d["topics"])):
         ids = [x["id"] for x in items]
         errors += [f"duplicate {kind} id {i}" for i in sorted(set(ids)) if ids.count(i) > 1]

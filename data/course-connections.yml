@@ -284,15 +284,15 @@ links:
   # Into CSCI 201
   - {from: t145-recursion, to: recursion, basis: named}
   - {from: t145-linear, to: graph-search, basis: inferred,
-     why: breadth-first search keeps a queue and depth-first search a stack}
+     why: "breadth-first search keeps a queue and depth-first search a stack"}
   - {from: t145-linear, to: fp, basis: inferred,
-     why: Racket programs are built on lists}
+     why: "Racket programs are built on lists"}
   - {from: t141-functions, to: loop-invariants, basis: inferred,
-     why: loop invariants reason about the loops students already write}
+     why: "loop invariants reason about the loops students already write"}
   - {from: t141-functions, to: sets-functions, basis: inferred,
-     why: the math function is contrasted with the programming function}
+     why: "the math function is contrasted with the programming function"}
   - {from: tcalc-growth, to: growth, basis: inferred,
-     why: comparing growth rates uses limits and the growth of exponentials and logarithms}
+     why: "comparing growth rates uses limits and the growth of exponentials and logarithms"}
   # Inside CSCI 201 (the notes' own order)
   - {from: logic, to: proofs, basis: sequence}
   - {from: proofs, to: induction, basis: sequence}
@@ -309,58 +309,58 @@ links:
   # Into the courses that require CSCI 201
   - {from: trees, to: t305-trees, basis: named}
   - {from: recursion, to: t305-dnc, basis: inferred,
-     why: a divide-and-conquer algorithm calls itself on smaller parts}
+     why: "a divide-and-conquer algorithm calls itself on smaller parts"}
   - {from: recurrences, to: t305-dnc, basis: inferred,
-     why: a divide-and-conquer algorithm's running time is a recurrence}
+     why: "a divide-and-conquer algorithm's running time is a recurrence"}
   - {from: growth, to: t305-runtime, basis: inferred,
-     why: running times are stated in asymptotic notation}
+     why: "running times are stated in asymptotic notation"}
   - {from: induction, to: t305-correctness, basis: inferred,
-     why: correctness proofs of recursive algorithms are induction proofs}
+     why: "correctness proofs of recursive algorithms are induction proofs"}
   - {from: loop-invariants, to: t305-correctness, basis: inferred,
-     why: correctness proofs of loops use loop invariants}
+     why: "correctness proofs of loops use loop invariants"}
   - {from: sets-functions, to: t305-hash, basis: inferred,
-     why: a hash table stores a function from keys to values}
+     why: "a hash table stores a function from keys to values"}
   - {from: loop-invariants, to: t305-sorting, basis: inferred,
-     why: the standard proofs that insertion and selection sort work are loop invariants}
+     why: "the standard proofs that insertion and selection sort work are loop invariants"}
   - {from: automata, to: t401-machines, basis: inferred,
-     why: a Turing machine extends a finite automaton with an unbounded tape}
+     why: "a Turing machine extends a finite automaton with an unbounded tape"}
   - {from: sets-functions, to: t401-languages, basis: inferred,
-     why: a formal language is a set of strings}
+     why: "a formal language is a set of strings"}
   - {from: automata, to: t510, basis: named}
   # Into CSCI 405, through CSCI 305
   - {from: t305-runtime, to: t405-complexity, basis: named}
   - {from: growth, to: t405-complexity, basis: inferred,
-     why: time and space bounds are stated in asymptotic notation}
+     why: "time and space bounds are stated in asymptotic notation"}
   - {from: graphs, to: t405-networks, basis: inferred,
-     why: a network in these problems is a weighted graph}
+     why: "a network in these problems is a weighted graph"}
   - {from: graph-search, to: t405-networks, basis: inferred,
-     why: shortest-path algorithms extend breadth-first search}
+     why: "shortest-path algorithms extend breadth-first search"}
   - {from: spanning-trees, to: t405-networks, basis: named}
   - {from: recurrences, to: t405-strategies, basis: inferred,
-     why: dynamic programming evaluates a recurrence bottom-up}
+     why: "dynamic programming evaluates a recurrence bottom-up"}
   - {from: t305-correctness, to: t405-proofs, basis: named}
   - {from: proofs, to: t405-proofs, basis: inferred,
-     why: correctness proofs use the direct, contrapositive and contradiction methods}
+     why: "correctness proofs use the direct, contrapositive and contradiction methods"}
   - {from: logic, to: t405-np, basis: inferred,
-     why: satisfiability of a propositional formula is the first NP-complete problem}
+     why: "satisfiability of a propositional formula is the first NP-complete problem"}
   # Into other courses that require CSCI 305
   - {from: relations, to: t330, basis: inferred,
-     why: a table of a relational database is a relation in the math sense, a set of tuples}
+     why: "a table of a relational database is a relation in the math sense, a set of tuples"}
   - {from: relations, to: t430, basis: inferred,
-     why: a functional dependency is a property of a relation}
+     why: "a functional dependency is a property of a relation"}
   - {from: logic, to: t402, basis: named}
   - {from: graph-search, to: t402, basis: inferred,
-     why: AI search explores a state graph, often breadth-first or depth-first}
+     why: "AI search explores a state graph, often breadth-first or depth-first"}
   - {from: fp, to: t410, basis: inferred,
-     why: functional programming is one of the language families such a course compares}
+     why: "functional programming is one of the language families such a course compares"}
   - {from: automata, to: t450, basis: inferred,
-     why: a compiler's scanner is a finite automaton}
+     why: "a compiler's scanner is a finite automaton"}
   - {from: graphs, to: t424, basis: inferred,
-     why: a network of relationships is a graph}
+     why: "a network of relationships is a graph"}
   - {from: trees, to: t477, basis: inferred,
-     why: a decision tree is a rooted tree}
+     why: "a decision tree is a rooted tree"}
   - {from: logic, to: t477, basis: inferred,
-     why: inductive logic programming learns rules written in predicate logic}
+     why: "inductive logic programming learns rules written in predicate logic"}
   - {from: growth, to: t511, basis: inferred,
-     why: complexity bounds are stated in asymptotic notation}
+     why: "complexity bounds are stated in asymptotic notation"}
   - {from: graphs, to: t511, basis: named}
