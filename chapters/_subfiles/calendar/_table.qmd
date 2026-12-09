@@ -97,9 +97,6 @@
 [tr]: https://morrison-lab.github.io/dsc/chapters/trees.html
 [fr]: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
 [dfa]: https://morrison-lab.github.io/dsc/chapters/dfa.html
-[sind]: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
-[rr]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
-[gro]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
 [exam-midterm-1]: syllabus.qmd#exam-midterm-1
 [exam-midterm-2]: syllabus.qmd#exam-midterm-2
 [exam-midterm-3]: syllabus.qmd#exam-midterm-3

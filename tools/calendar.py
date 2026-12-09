@@ -258,8 +258,25 @@ def table(rows, links):
             out += row_text([first, cell_lines(cells, span)], [FIRST_WIDTH, span])
             out.append("+" + "-" * FIRST_WIDTH + "+" + "-" * span + "+")
     out.append("")
-    out += [f"[{name}]: {url}" for name, url in links.items()]
+    # Define only the names the cells use; data/calendar.yml's links also serve the exams' covers.
+    used = set(re.findall(r"\]\[([^\]]+)\]", "\n".join(out)))
+    out += [f"[{name}]: {url}" for name, url in links.items() if name in used]
     return "\n".join(out) + "\n"
+
+
+def check_links(calendar, links, exam_links):
+    """Fail on a link name the table uses but does not define, or an exam it never links.
+
+    The final's link is typed in its text rather than added from its key,
+    so renaming an exam's id must not silently leave its calendar entry unlinked.
+    """
+    used = set(re.findall(r"\]\[([^\]]+)\]", calendar))
+    undefined = sorted(used - set(links))
+    if undefined:
+        raise ValueError(f"the calendar links names no link defines: {undefined}")
+    unlinked = sorted(set(exam_links) - used)
+    if unlinked:
+        raise ValueError(f"no calendar entry links exam {unlinked}")
 
 
 def dates_yaml(dates):
@@ -286,8 +303,11 @@ def main(argv=None):
     data = yaml.safe_load(DATA.read_text())
     dates, rows, spans, taught = collect(data)
     exam_links = {e["id"]: f"syllabus.qmd#{e['id']}" for e in data.get("exams") or []}
+    links = {**(data.get("links") or {}), **exam_links}
+    calendar = table(rows, links)
+    check_links(calendar, links, exam_links)
     outputs = {
-        TABLE: table(rows, {**(data.get("links") or {}), **exam_links}),
+        TABLE: calendar,
         COVERAGE: coverage(data, dates, taught),
         DATES: dates_yaml(dates),
         VARIABLES: variables_yaml(dates, spans),
