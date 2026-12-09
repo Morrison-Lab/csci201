@@ -256,15 +256,18 @@ topics:
   - {id: t305-dnc, course: csci305, label: divide and conquer}
   - {id: t305-correctness, course: csci305, label: correctness proofs}
   - {id: t305-runtime, course: csci305, label: runtime analysis}
-  - {id: t401-machines, course: csci401, label: Turing machines}
+  - {id: t401-machines, course: csci401, label: Turing machines,
+     url: "https://morrison-lab.github.io/ccds/models-of-computation.html"}
   - {id: t401-languages, course: csci401, label: formal languages}
   - {id: t401-grammars, course: csci401, label: grammars}
   - {id: t510-fsm, course: csci510, label: finite state machines}
   - {id: t510-stack, course: csci510, label: stack machines}
-  - {id: t510-turing, course: csci510, label: Turing machines}
+  - {id: t510-turing, course: csci510, label: Turing machines,
+     url: "https://morrison-lab.github.io/ccds/models-of-computation.html"}
   - {id: t510-chomsky, course: csci510, label: the Chomsky hierarchy}
   # Courses that require CSCI 305
-  - {id: t405-time, course: csci405, label: time complexity}
+  - {id: t405-time, course: csci405, label: time complexity,
+     url: "https://morrison-lab.github.io/ccds/p-and-np.html"}
   - {id: t405-space, course: csci405, label: space complexity}
   - {id: t405-paths, course: csci405, label: shortest paths}
   - {id: t405-spanning, course: csci405, label: spanning trees}
@@ -273,7 +276,8 @@ topics:
   - {id: t405-greedy, course: csci405, label: greedy algorithms}
   - {id: t405-random, course: csci405, label: randomized algorithms}
   - {id: t405-proofs, course: csci405, label: formal proofs of correctness}
-  - {id: t405-np, course: csci405, label: NP-completeness}
+  - {id: t405-np, course: csci405, label: NP-completeness,
+     url: "https://morrison-lab.github.io/ccds/reductions.html"}
   - {id: t330, course: csci330, label: relational databases}
   - {id: t402-search, course: csci402, label: search}
   - {id: t402-logic, course: csci402, label: logic}
