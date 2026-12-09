@@ -127,6 +127,7 @@ weeks:
       - {key: worksheet-9, show: false}
     wed:
       - "[Recursive functions][rec]"
+      - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
       - Lab 5
@@ -143,6 +144,7 @@ weeks:
       - {key: worksheet-13, show: false}
     wed:
       - "[Growth rates of functions][rg]: big-O"
+      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
       - {key: worksheet-14, show: false}
     lab:
       - Lab 6
