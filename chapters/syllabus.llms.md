@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 00:14:58 (PST)
+Last modified: 2026-12-09 00:35:48 (PST)
 
 > **NOTE:**
 >
@@ -144,7 +144,7 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 
 The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor. For any software that comes pre-installed in the department labs, please use the default installed version.
 
-The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install.
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install. For optional, ungraded practice with proofs about sets, the [Set Theory Game](https://adam.math.hhu.de/g/djvelleman/stg4) runs the same way; the [set proofs chapter](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#rem-set-theory-game) says which of its worlds go with which sections of the notes.
 
 ### Computer Labs
 
