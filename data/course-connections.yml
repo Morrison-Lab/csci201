@@ -1,0 +1,366 @@
+# How the topics of CSCI 201 connect to the courses before and after it.
+# tools/course_connections.py reads this file and writes the diagrams and
+# the table that chapters/course-connections.qmd includes;
+# edit this file, then run `python3 tools/course_connections.py`.
+#
+# Sources, read 2026-12-08:
+# - Course descriptions and prerequisites: WWU's Banner catalog, Winter 2027
+#   term (202710), one detail page per course (see `banner_term`).
+#   catalog.wwu.edu answered automated requests with a bot check, so its
+#   2026-2027 text was not read; Banner's text may differ slightly.
+# - The curriculum change: the CS department's transition guide,
+#   https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students
+# - CSCI 201's own topics: its syllabus and the mcs, fp and dsc notes.
+# No syllabus of another course was read.
+
+# Each course's catalog entry is its Banner detail page, built from `code`.
+banner_term: "202710"
+
+# Courses drawn in the diagrams.
+# role (the column a course is drawn in):
+#   prerequisite --- CSCI 201 needs it, directly or through CSCI 145
+#   this --- CSCI 201
+#   requires-201 --- its catalog prerequisites name CSCI 201
+#   requires-305 --- its catalog prerequisites name CSCI 305, not CSCI 201
+# requires: the drawn courses its catalog prerequisites name
+#   (math courses after CSCI 201, such as MATH 204 and 341, are not drawn)
+courses:
+  - id: csci141
+    code: CSCI 141
+    title: Computer Programming I
+    role: prerequisite
+    requires: []
+  - id: csci145
+    code: CSCI 145
+    title: Computer Programming and Linear Data Structures
+    role: prerequisite
+    requires: [csci141]
+  - id: calculus
+    code: Calculus
+    title: one of MATH 124, 125, 134, 135 or 138, or an AP Calculus score of 3
+    role: prerequisite
+    requires: []
+  - id: csci201
+    code: CSCI 201
+    title: Discrete Math and Functional Programming for Computer Scientists
+    role: this
+    requires: [csci145, calculus]
+  - id: csci305
+    code: CSCI 305
+    title: Data Structures and Algorithms I
+    role: requires-201
+    requires: [csci201]
+  - id: csci401
+    code: CSCI 401
+    title: Automata and Formal Language Theory
+    role: requires-201
+    requires: [csci201]
+  - id: csci510
+    code: CSCI 510
+    title: Automata and Formal Language Theory (graduate)
+    role: requires-201
+    requires: [csci201]
+  - id: csci405
+    code: CSCI 405
+    title: Data Structures and Algorithms II
+    role: requires-305
+    requires: [csci305]
+  - id: csci330
+    code: CSCI 330
+    title: Database Systems
+    role: requires-305
+    requires: [csci305]
+  - id: csci402
+    code: CSCI 402
+    title: Symbolic Artificial Intelligence
+    role: requires-305
+    requires: [csci305]
+  - id: csci410
+    code: CSCI 410
+    title: Programming Languages
+    role: requires-305
+    requires: [csci305]
+  - id: csci424
+    code: CSCI 424
+    title: Social Network Analysis
+    role: requires-305
+    requires: [csci305]
+  - id: csci430
+    code: CSCI 430
+    title: Database Theory
+    role: requires-305
+    requires: [csci305, csci330]
+  - id: csci450
+    code: CSCI 450
+    title: Compiler Theory and Design
+    role: requires-305
+    requires: [csci305]
+  - id: csci477
+    code: CSCI 477
+    title: Data Mining
+    role: requires-305
+    requires: [csci305]
+  - id: csci511
+    code: CSCI 511
+    title: Analysis of Algorithms (graduate)
+    role: requires-305
+    requires: [csci305]
+
+# Courses that need CSCI 305 (so CSCI 201 too) but whose catalog
+# descriptions name no CSCI 201 topic; listed, not drawn.
+other_requires_305:
+  - CSCI 321 Game Programming
+  - CSCI 345 Object Oriented Design
+  - CSCI 347 Computer Organization II
+  - CSCI 367 Computer Networks I
+  - CSCI 380 Numerical Computations
+  - CSCI 415 Parallel Computation
+  - CSCI 426 Principles of Human-Centered Technology Design
+  - CSCI 429 Usable Security and Privacy
+  - CSCI 444 Accessible Human-Centered Computing
+  - CSCI 479 Spoken Language Processing
+  - CSCI 480 Computer Graphics
+  - CSCI 482 Computational Neuroscience
+  - CSCI 486 Privacy Engineering
+  - CSCI 529 Usable Security and Privacy (graduate)
+  - CSCI 582 Computational Neuroscience (graduate)
+  - DATA 471 Machine Learning
+
+# Topics.
+# For CSCI 201, `url` is the notes page; for other courses, each topic is
+# a phrase from that course's catalog description.
+topics:
+  # Prerequisites
+  - id: t141-functions
+    course: csci141
+    label: procedures and functions, control structures
+  - id: t145-recursion
+    course: csci145
+    label: recursion
+  - id: t145-linear
+    course: csci145
+    label: stacks, lists and queues
+  - id: tcalc-growth
+    course: calculus
+    label: rates of change; growth and decay
+  # CSCI 201
+  - id: logic
+    course: csci201
+    label: logic, predicates and quantifiers
+    url: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
+  - id: proofs
+    course: csci201
+    label: direct, contrapositive and contradiction proofs
+    url: https://morrison-lab.github.io/mcs/chapters/direct-proof.html
+  - id: sets-functions
+    course: csci201
+    label: sets and functions
+    url: https://morrison-lab.github.io/mcs/chapters/sets.html
+  - id: induction
+    course: csci201
+    label: induction and strong induction
+    url: https://morrison-lab.github.io/mcs/chapters/induction.html
+  - id: loop-invariants
+    course: csci201
+    label: loop invariants
+    url: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
+  - id: recursion
+    course: csci201
+    label: recursion
+    url: https://morrison-lab.github.io/mcs/chapters/recursion.html
+  - id: recurrences
+    course: csci201
+    label: recurrence relations
+    url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
+  - id: growth
+    course: csci201
+    label: growth rates and asymptotic notation
+    url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+  - id: fp
+    course: csci201
+    label: functional programming in Racket
+    url: https://morrison-lab.github.io/fp/chapters/functional-programming.html
+  - id: relations
+    course: csci201
+    label: relations
+    url: https://morrison-lab.github.io/dsc/chapters/relations.html
+  - id: graphs
+    course: csci201
+    label: graphs, paths and connectivity
+    url: https://morrison-lab.github.io/dsc/chapters/graphs.html
+  - id: graph-search
+    course: csci201
+    label: breadth-first and depth-first search
+    url: https://morrison-lab.github.io/dsc/chapters/graph-search.html
+  - id: automata
+    course: csci201
+    label: state machines and finite automata
+    url: https://morrison-lab.github.io/dsc/chapters/dfa.html
+  - id: trees
+    course: csci201
+    label: trees and traversals
+    url: https://morrison-lab.github.io/dsc/chapters/trees.html
+  - id: spanning-trees
+    course: csci201
+    label: spanning trees
+    url: https://morrison-lab.github.io/dsc/chapters/spanning-trees.html
+  # Courses that require CSCI 201
+  - id: t305-trees
+    course: csci305
+    label: general, search and balanced trees
+  - id: t305-hash
+    course: csci305
+    label: hash tables
+  - id: t305-sorting
+    course: csci305
+    label: sorting algorithms
+  - id: t305-dnc
+    course: csci305
+    label: divide and conquer
+  - id: t305-correctness
+    course: csci305
+    label: correctness proofs
+  - id: t305-runtime
+    course: csci305
+    label: runtime analysis
+  - id: t401-machines
+    course: csci401
+    label: Turing machines
+  - id: t401-languages
+    course: csci401
+    label: formal languages and grammars
+  - id: t510
+    course: csci510
+    label: finite state, stack and Turing machines; the Chomsky hierarchy
+  # Courses that require CSCI 305
+  - id: t405-complexity
+    course: csci405
+    label: time and space complexity
+  - id: t405-networks
+    course: csci405
+    label: shortest paths, spanning trees and flows
+  - id: t405-strategies
+    course: csci405
+    label: dynamic programming, greedy and randomized algorithms
+  - id: t405-proofs
+    course: csci405
+    label: formal proofs of correctness
+  - id: t405-np
+    course: csci405
+    label: NP-completeness
+  - id: t330
+    course: csci330
+    label: relational databases
+  - id: t402
+    course: csci402
+    label: search and logic
+  - id: t410
+    course: csci410
+    label: syntax and semantics of programming languages
+  - id: t424
+    course: csci424
+    label: relationships and flows between connected entities
+  - id: t430
+    course: csci430
+    label: functional dependencies and normalization
+  - id: t450
+    course: csci450
+    label: syntax-directed compilers
+  - id: t477
+    course: csci477
+    label: decision trees; inductive logic programming
+  - id: t511
+    course: csci511
+    label: complexity; graph algorithms; NP-completeness
+
+# Links run from the earlier topic to the later one.
+# basis:
+#   sequence --- two topics of CSCI 201, in the order its notes teach them
+#   named --- both ends name the same concept (in the notes or syllabus for
+#     CSCI 201, in the catalog description for the other course)
+#   inferred --- my reading of how one topic builds on the other;
+#     no catalog description or syllabus states it
+links:
+  # Into CSCI 201
+  - {from: t145-recursion, to: recursion, basis: named}
+  - {from: t145-linear, to: graph-search, basis: inferred,
+     why: "breadth-first search keeps a queue and depth-first search a stack"}
+  - {from: t145-linear, to: fp, basis: inferred,
+     why: "Racket programs are built on lists"}
+  - {from: t141-functions, to: loop-invariants, basis: inferred,
+     why: "loop invariants reason about the loops students already write"}
+  - {from: t141-functions, to: sets-functions, basis: inferred,
+     why: "the math function is contrasted with the programming function"}
+  - {from: tcalc-growth, to: growth, basis: inferred,
+     why: "comparing growth rates uses limits and the growth of exponentials and logarithms"}
+  # Inside CSCI 201 (the notes' own order)
+  - {from: logic, to: proofs, basis: sequence}
+  - {from: proofs, to: induction, basis: sequence}
+  - {from: induction, to: loop-invariants, basis: sequence}
+  - {from: induction, to: recursion, basis: sequence}
+  - {from: recursion, to: recurrences, basis: sequence}
+  - {from: recurrences, to: growth, basis: sequence}
+  - {from: sets-functions, to: relations, basis: sequence}
+  - {from: relations, to: graphs, basis: sequence}
+  - {from: graphs, to: graph-search, basis: sequence}
+  - {from: graphs, to: trees, basis: sequence}
+  - {from: trees, to: spanning-trees, basis: sequence}
+  - {from: recursion, to: fp, basis: sequence}
+  # Into the courses that require CSCI 201
+  - {from: trees, to: t305-trees, basis: named}
+  - {from: recursion, to: t305-dnc, basis: inferred,
+     why: "a divide-and-conquer algorithm calls itself on smaller parts"}
+  - {from: recurrences, to: t305-dnc, basis: inferred,
+     why: "a divide-and-conquer algorithm's running time is a recurrence"}
+  - {from: growth, to: t305-runtime, basis: inferred,
+     why: "running times are stated in asymptotic notation"}
+  - {from: induction, to: t305-correctness, basis: inferred,
+     why: "correctness proofs of recursive algorithms are induction proofs"}
+  - {from: loop-invariants, to: t305-correctness, basis: inferred,
+     why: "correctness proofs of loops use loop invariants"}
+  - {from: sets-functions, to: t305-hash, basis: inferred,
+     why: "a hash table stores a function from keys to values"}
+  - {from: loop-invariants, to: t305-sorting, basis: inferred,
+     why: "the standard proofs that insertion and selection sort work are loop invariants"}
+  - {from: automata, to: t401-machines, basis: inferred,
+     why: "a Turing machine extends a finite automaton with an unbounded tape"}
+  - {from: sets-functions, to: t401-languages, basis: inferred,
+     why: "a formal language is a set of strings"}
+  - {from: automata, to: t510, basis: named}
+  # Into CSCI 405, through CSCI 305
+  - {from: t305-runtime, to: t405-complexity, basis: named}
+  - {from: growth, to: t405-complexity, basis: inferred,
+     why: "time and space bounds are stated in asymptotic notation"}
+  - {from: graphs, to: t405-networks, basis: inferred,
+     why: "a network in these problems is a weighted graph"}
+  - {from: graph-search, to: t405-networks, basis: inferred,
+     why: "shortest-path algorithms extend breadth-first search"}
+  - {from: spanning-trees, to: t405-networks, basis: named}
+  - {from: recurrences, to: t405-strategies, basis: inferred,
+     why: "dynamic programming evaluates a recurrence bottom-up"}
+  - {from: t305-correctness, to: t405-proofs, basis: named}
+  - {from: proofs, to: t405-proofs, basis: inferred,
+     why: "correctness proofs use the direct, contrapositive and contradiction methods"}
+  - {from: logic, to: t405-np, basis: inferred,
+     why: "satisfiability of a propositional formula is the first NP-complete problem"}
+  # Into other courses that require CSCI 305
+  - {from: relations, to: t330, basis: inferred,
+     why: "a table of a relational database is a relation in the math sense, a set of tuples"}
+  - {from: relations, to: t430, basis: inferred,
+     why: "a functional dependency is a property of a relation"}
+  - {from: logic, to: t402, basis: named}
+  - {from: graph-search, to: t402, basis: inferred,
+     why: "AI search explores a state graph, often breadth-first or depth-first"}
+  - {from: fp, to: t410, basis: inferred,
+     why: "functional programming is one of the language families such a course compares"}
+  - {from: automata, to: t450, basis: inferred,
+     why: "a compiler's scanner is a finite automaton"}
+  - {from: graphs, to: t424, basis: inferred,
+     why: "a network of relationships is a graph"}
+  - {from: trees, to: t477, basis: inferred,
+     why: "a decision tree is a rooted tree"}
+  - {from: logic, to: t477, basis: inferred,
+     why: "inductive logic programming learns rules written in predicate logic"}
+  - {from: growth, to: t511, basis: inferred,
+     why: "complexity bounds are stated in asymptotic notation"}
+  - {from: graphs, to: t511, basis: named}
