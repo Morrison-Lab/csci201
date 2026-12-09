@@ -186,15 +186,15 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <style>
-div.callout-lem.callout {
-  border-left-color: #1565C0;
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
 }
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
 }
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-def.callout {
   border-left-color: #1B5E20;
@@ -206,35 +206,15 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-prp.callout {
-  border-left-color: #827717;
+div.callout-remark.callout {
+  border-left-color: #AD1457;
 }
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
 }
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
-}
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
-}
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-solution.callout {
-  border-left-color: #4E342E;
-}
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
-}
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-proof.callout {
   border-left-color: #37474F;
@@ -246,26 +226,6 @@ div.callout-proof .callout-toggle::before {  background-image: url('data:image/s
 div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-exr.callout {
   border-left-color: #FFA500;
 }
@@ -276,15 +236,55 @@ div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-remark.callout {
-  border-left-color: #AD1457;
+div.callout-solution.callout {
+  border-left-color: #4E342E;
 }
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
 }
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -708,7 +708,7 @@ div.callout-remark.callout-style-default .callout-icon::before, div.callout-rema
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-09 15:02:27 (PST)</p>
+      <p class="date">Last modified: 2026-12-09 15:17:19 (PST)</p>
     </div>
   </div>
   
@@ -784,6 +784,21 @@ flowchart LR
   c_others["16 more courses that require CSCI 305"]
   c_csci305 --&gt; c_others
   style c_csci201 stroke-width:3px
+  click c_csci141 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141" "Open the catalog entry" _blank
+  click c_csci145 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145" "Open the catalog entry" _blank
+  click c_csci201 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=201" "Open the catalog entry" _blank
+  click c_csci305 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click c_csci401 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401" "Open the catalog entry" _blank
+  click c_csci510 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510" "Open the catalog entry" _blank
+  click c_csci405 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click c_csci330 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=330" "Open the catalog entry" _blank
+  click c_csci402 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402" "Open the catalog entry" _blank
+  click c_csci410 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=410" "Open the catalog entry" _blank
+  click c_csci424 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=424" "Open the catalog entry" _blank
+  click c_csci430 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=430" "Open the catalog entry" _blank
+  click c_csci450 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=450" "Open the catalog entry" _blank
+  click c_csci477 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477" "Open the catalog entry" _blank
+  click c_csci511 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511" "Open the catalog entry" _blank
 </pre>
 </div>
 </div>
@@ -837,54 +852,114 @@ Figure&nbsp;2: The prerequisites’ topics that CSCI 201 builds on, and how its 
 flowchart LR
   subgraph c_csci141["CSCI 141"]
     direction TB
-    t_t141_functions["procedures and functions, control structures"]
+    t_t141_functions["procedures and functions"]
+    t_t141_control["control structures"]
   end
   subgraph c_csci145["CSCI 145"]
     direction TB
     t_t145_recursion["recursion"]
-    t_t145_linear["stacks, lists and queues"]
+    t_t145_stacks["stacks"]
+    t_t145_lists["lists"]
+    t_t145_queues["queues"]
   end
   subgraph c_calculus["Calculus"]
     direction TB
-    t_tcalc_growth["rates of change; growth and decay"]
+    t_tcalc_rates["rates of change"]
+    t_tcalc_growth["growth and decay"]
   end
   subgraph c_csci201["CSCI 201"]
     direction TB
-    t_logic["logic, predicates and quantifiers"]
-    t_proofs["direct, contrapositive and contradiction proofs"]
-    t_sets_functions["sets and functions"]
-    t_induction["induction and strong induction"]
+    t_logic["propositional logic"]
+    t_predicates["predicates and quantifiers"]
+    t_proof_direct["direct proofs"]
+    t_proof_contrapositive["contrapositive proofs"]
+    t_proof_contradiction["proofs by contradiction"]
+    t_sets["sets"]
+    t_functions["functions"]
+    t_induction["induction"]
+    t_strong_induction["strong induction"]
     t_loop_invariants["loop invariants"]
     t_recursion["recursion"]
     t_recurrences["recurrence relations"]
-    t_growth["growth rates and asymptotic notation"]
+    t_growth["growth rates"]
+    t_asymptotic["asymptotic notation"]
     t_fp["functional programming in Racket"]
     t_relations["relations"]
-    t_graphs["graphs, paths and connectivity"]
-    t_graph_search["breadth-first and depth-first search"]
-    t_automata["state machines and finite automata"]
-    t_trees["trees and traversals"]
+    t_graphs["graphs"]
+    t_paths["paths"]
+    t_connectivity["connectivity"]
+    t_bfs["breadth-first search"]
+    t_dfs["depth-first search"]
+    t_state_machines["state machines"]
+    t_automata["finite automata"]
+    t_trees["trees"]
+    t_traversals["tree traversals"]
     t_spanning_trees["spanning trees"]
   end
   t_t145_recursion --&gt; t_recursion
-  t_t145_linear -.-&gt; t_graph_search
-  t_t145_linear -.-&gt; t_fp
-  t_t141_functions -.-&gt; t_loop_invariants
-  t_t141_functions -.-&gt; t_sets_functions
+  t_t145_queues -.-&gt; t_bfs
+  t_t145_stacks -.-&gt; t_dfs
+  t_t145_lists -.-&gt; t_fp
+  t_t141_control -.-&gt; t_loop_invariants
+  t_t141_functions -.-&gt; t_functions
   t_tcalc_growth -.-&gt; t_growth
-  t_logic --&gt; t_proofs
-  t_proofs --&gt; t_induction
+  t_tcalc_rates -.-&gt; t_asymptotic
+  t_logic --&gt; t_predicates
+  t_predicates --&gt; t_proof_direct
+  t_proof_direct --&gt; t_proof_contrapositive
+  t_proof_contrapositive --&gt; t_proof_contradiction
+  t_proof_contradiction --&gt; t_induction
+  t_induction --&gt; t_strong_induction
   t_induction --&gt; t_loop_invariants
   t_induction --&gt; t_recursion
   t_recursion --&gt; t_recurrences
   t_recurrences --&gt; t_growth
-  t_sets_functions --&gt; t_relations
+  t_growth --&gt; t_asymptotic
+  t_sets --&gt; t_functions
+  t_functions --&gt; t_relations
   t_relations --&gt; t_graphs
-  t_graphs --&gt; t_graph_search
+  t_graphs --&gt; t_paths
+  t_paths --&gt; t_connectivity
+  t_connectivity --&gt; t_bfs
+  t_connectivity --&gt; t_dfs
   t_graphs --&gt; t_trees
+  t_trees --&gt; t_traversals
   t_trees --&gt; t_spanning_trees
+  t_state_machines --&gt; t_automata
   t_recursion --&gt; t_fp
   style c_csci201 stroke-width:3px
+  click t_t141_functions "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141" "Open the catalog entry" _blank
+  click t_t141_control "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141" "Open the catalog entry" _blank
+  click t_t145_recursion "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145" "Open the catalog entry" _blank
+  click t_t145_stacks "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145" "Open the catalog entry" _blank
+  click t_t145_lists "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145" "Open the catalog entry" _blank
+  click t_t145_queues "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145" "Open the catalog entry" _blank
+  click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
+  click t_predicates "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html" "Open the notes" _blank
+  click t_proof_direct "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
+  click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
+  click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
+  click t_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction" "Open the notes" _blank
+  click t_strong_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction" "Open the notes" _blank
+  click t_loop_invariants "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html" "Open the notes" _blank
+  click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
+  click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
+  click t_relations "https://morrison-lab.github.io/dsc/chapters/relations.html" "Open the notes" _blank
+  click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+  click t_paths "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+  click t_connectivity "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+  click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
+  click t_dfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
+  click t_state_machines "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
+  click t_automata "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
+  click t_trees "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
+  click t_traversals "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
+  click t_spanning_trees "https://morrison-lab.github.io/dsc/chapters/spanning-trees.html" "Open the notes" _blank
 </pre>
 </div>
 </div>
@@ -910,18 +985,24 @@ Figure&nbsp;3: The topics of CSCI 201 that CSCI 305, 401 and 510 build on.
 flowchart LR
   subgraph c_csci201["CSCI 201"]
     direction TB
-    t_sets_functions["sets and functions"]
-    t_induction["induction and strong induction"]
+    t_sets["sets"]
+    t_functions["functions"]
+    t_induction["induction"]
+    t_strong_induction["strong induction"]
     t_loop_invariants["loop invariants"]
     t_recursion["recursion"]
     t_recurrences["recurrence relations"]
-    t_growth["growth rates and asymptotic notation"]
-    t_automata["state machines and finite automata"]
-    t_trees["trees and traversals"]
+    t_growth["growth rates"]
+    t_asymptotic["asymptotic notation"]
+    t_state_machines["state machines"]
+    t_automata["finite automata"]
+    t_trees["trees"]
   end
   subgraph c_csci305["CSCI 305"]
     direction TB
-    t_t305_trees["general, search and balanced trees"]
+    t_t305_general["general trees"]
+    t_t305_search["search trees"]
+    t_t305_balanced["balanced trees"]
     t_t305_hash["hash tables"]
     t_t305_sorting["sorting algorithms"]
     t_t305_dnc["divide and conquer"]
@@ -931,23 +1012,63 @@ flowchart LR
   subgraph c_csci401["CSCI 401"]
     direction TB
     t_t401_machines["Turing machines"]
-    t_t401_languages["formal languages and grammars"]
+    t_t401_languages["formal languages"]
+    t_t401_grammars["grammars"]
   end
   subgraph c_csci510["CSCI 510"]
     direction TB
-    t_t510["finite state, stack and Turing machines; the Chomsky hierarchy"]
+    t_t510_fsm["finite state machines"]
+    t_t510_stack["stack machines"]
+    t_t510_turing["Turing machines"]
+    t_t510_chomsky["the Chomsky hierarchy"]
   end
-  t_trees --&gt; t_t305_trees
+  t_trees --&gt; t_t305_general
+  t_trees --&gt; t_t305_search
+  t_trees --&gt; t_t305_balanced
   t_recursion -.-&gt; t_t305_dnc
   t_recurrences -.-&gt; t_t305_dnc
   t_growth -.-&gt; t_t305_runtime
+  t_asymptotic -.-&gt; t_t305_runtime
   t_induction -.-&gt; t_t305_correctness
+  t_strong_induction -.-&gt; t_t305_correctness
   t_loop_invariants -.-&gt; t_t305_correctness
-  t_sets_functions -.-&gt; t_t305_hash
+  t_functions -.-&gt; t_t305_hash
   t_loop_invariants -.-&gt; t_t305_sorting
   t_automata -.-&gt; t_t401_machines
-  t_sets_functions -.-&gt; t_t401_languages
-  t_automata --&gt; t_t510
+  t_sets -.-&gt; t_t401_languages
+  t_automata -.-&gt; t_t401_grammars
+  t_state_machines --&gt; t_t510_fsm
+  t_automata --&gt; t_t510_fsm
+  t_automata -.-&gt; t_t510_stack
+  t_automata -.-&gt; t_t510_turing
+  t_automata -.-&gt; t_t510_chomsky
+  click t_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
+  click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
+  click t_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction" "Open the notes" _blank
+  click t_strong_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction" "Open the notes" _blank
+  click t_loop_invariants "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html" "Open the notes" _blank
+  click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
+  click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_state_machines "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
+  click t_automata "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
+  click t_trees "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
+  click t_t305_general "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_search "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_balanced "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_hash "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_sorting "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_dnc "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_correctness "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_runtime "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t401_machines "https://morrison-lab.github.io/ccds/models-of-computation.html" "Open the notes" _blank
+  click t_t401_languages "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401" "Open the catalog entry" _blank
+  click t_t401_grammars "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401" "Open the catalog entry" _blank
+  click t_t510_fsm "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510" "Open the catalog entry" _blank
+  click t_t510_stack "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510" "Open the catalog entry" _blank
+  click t_t510_turing "https://morrison-lab.github.io/ccds/models-of-computation.html" "Open the notes" _blank
+  click t_t510_chomsky "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510" "Open the catalog entry" _blank
 </pre>
 </div>
 </div>
@@ -973,12 +1094,15 @@ Figure&nbsp;4: The topics of CSCI 201 and CSCI 305 that CSCI 405 builds on.
 flowchart LR
   subgraph c_csci201["CSCI 201"]
     direction TB
-    t_logic["logic, predicates and quantifiers"]
-    t_proofs["direct, contrapositive and contradiction proofs"]
+    t_logic["propositional logic"]
+    t_proof_direct["direct proofs"]
+    t_proof_contrapositive["contrapositive proofs"]
+    t_proof_contradiction["proofs by contradiction"]
     t_recurrences["recurrence relations"]
-    t_growth["growth rates and asymptotic notation"]
-    t_graphs["graphs, paths and connectivity"]
-    t_graph_search["breadth-first and depth-first search"]
+    t_growth["growth rates"]
+    t_asymptotic["asymptotic notation"]
+    t_graphs["graphs"]
+    t_bfs["breadth-first search"]
     t_spanning_trees["spanning trees"]
   end
   subgraph c_csci305["CSCI 305"]
@@ -988,21 +1112,54 @@ flowchart LR
   end
   subgraph c_csci405["CSCI 405"]
     direction TB
-    t_t405_complexity["time and space complexity"]
-    t_t405_networks["shortest paths, spanning trees and flows"]
-    t_t405_strategies["dynamic programming, greedy and randomized algorithms"]
+    t_t405_time["time complexity"]
+    t_t405_space["space complexity"]
+    t_t405_paths["shortest paths"]
+    t_t405_spanning["spanning trees"]
+    t_t405_flows["flows"]
+    t_t405_dp["dynamic programming"]
+    t_t405_greedy["greedy algorithms"]
+    t_t405_random["randomized algorithms"]
     t_t405_proofs["formal proofs of correctness"]
     t_t405_np["NP-completeness"]
   end
-  t_t305_runtime --&gt; t_t405_complexity
-  t_growth -.-&gt; t_t405_complexity
-  t_graphs -.-&gt; t_t405_networks
-  t_graph_search -.-&gt; t_t405_networks
-  t_spanning_trees --&gt; t_t405_networks
-  t_recurrences -.-&gt; t_t405_strategies
+  t_t305_runtime --&gt; t_t405_time
+  t_growth -.-&gt; t_t405_time
+  t_growth -.-&gt; t_t405_space
+  t_asymptotic -.-&gt; t_t405_time
+  t_asymptotic -.-&gt; t_t405_space
+  t_graphs -.-&gt; t_t405_paths
+  t_graphs -.-&gt; t_t405_flows
+  t_bfs -.-&gt; t_t405_paths
+  t_spanning_trees --&gt; t_t405_spanning
+  t_recurrences -.-&gt; t_t405_dp
   t_t305_correctness --&gt; t_t405_proofs
-  t_proofs -.-&gt; t_t405_proofs
+  t_proof_direct -.-&gt; t_t405_proofs
+  t_proof_contrapositive -.-&gt; t_t405_proofs
+  t_proof_contradiction -.-&gt; t_t405_proofs
   t_logic -.-&gt; t_t405_np
+  click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
+  click t_proof_direct "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
+  click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+  click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
+  click t_spanning_trees "https://morrison-lab.github.io/dsc/chapters/spanning-trees.html" "Open the notes" _blank
+  click t_t305_correctness "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_runtime "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t405_time "https://morrison-lab.github.io/ccds/p-and-np.html" "Open the notes" _blank
+  click t_t405_space "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_paths "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_spanning "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_flows "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_dp "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_greedy "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_random "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_proofs "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_np "https://morrison-lab.github.io/ccds/reductions.html" "Open the notes" _blank
 </pre>
 </div>
 </div>
@@ -1028,14 +1185,17 @@ Figure&nbsp;5: The topics of CSCI 201 that other courses after CSCI 305 name.
 flowchart LR
   subgraph c_csci201["CSCI 201"]
     direction TB
-    t_logic["logic, predicates and quantifiers"]
-    t_growth["growth rates and asymptotic notation"]
+    t_logic["propositional logic"]
+    t_predicates["predicates and quantifiers"]
+    t_growth["growth rates"]
+    t_asymptotic["asymptotic notation"]
     t_fp["functional programming in Racket"]
     t_relations["relations"]
-    t_graphs["graphs, paths and connectivity"]
-    t_graph_search["breadth-first and depth-first search"]
-    t_automata["state machines and finite automata"]
-    t_trees["trees and traversals"]
+    t_graphs["graphs"]
+    t_bfs["breadth-first search"]
+    t_dfs["depth-first search"]
+    t_automata["finite automata"]
+    t_trees["trees"]
   end
   subgraph c_csci330["CSCI 330"]
     direction TB
@@ -1043,11 +1203,13 @@ flowchart LR
   end
   subgraph c_csci402["CSCI 402"]
     direction TB
-    t_t402["search and logic"]
+    t_t402_search["search"]
+    t_t402_logic["logic"]
   end
   subgraph c_csci410["CSCI 410"]
     direction TB
-    t_t410["syntax and semantics of programming languages"]
+    t_t410_syntax["syntax of programming languages"]
+    t_t410_semantics["semantics of programming languages"]
   end
   subgraph c_csci424["CSCI 424"]
     direction TB
@@ -1055,7 +1217,8 @@ flowchart LR
   end
   subgraph c_csci430["CSCI 430"]
     direction TB
-    t_t430["functional dependencies and normalization"]
+    t_t430_fd["functional dependencies"]
+    t_t430_normal["normalization"]
   end
   subgraph c_csci450["CSCI 450"]
     direction TB
@@ -1063,23 +1226,55 @@ flowchart LR
   end
   subgraph c_csci477["CSCI 477"]
     direction TB
-    t_t477["decision trees; inductive logic programming"]
+    t_t477_trees["decision trees"]
+    t_t477_ilp["inductive logic programming"]
   end
   subgraph c_csci511["CSCI 511"]
     direction TB
-    t_t511["complexity; graph algorithms; NP-completeness"]
+    t_t511_complexity["complexity"]
+    t_t511_graphs["graph algorithms"]
+    t_t511_np["NP-completeness"]
   end
   t_relations -.-&gt; t_t330
-  t_relations -.-&gt; t_t430
-  t_logic --&gt; t_t402
-  t_graph_search -.-&gt; t_t402
-  t_fp -.-&gt; t_t410
+  t_relations -.-&gt; t_t430_fd
+  t_logic --&gt; t_t402_logic
+  t_predicates --&gt; t_t402_logic
+  t_bfs -.-&gt; t_t402_search
+  t_dfs -.-&gt; t_t402_search
+  t_fp -.-&gt; t_t410_syntax
+  t_fp -.-&gt; t_t410_semantics
   t_automata -.-&gt; t_t450
   t_graphs -.-&gt; t_t424
-  t_trees -.-&gt; t_t477
-  t_logic -.-&gt; t_t477
-  t_growth -.-&gt; t_t511
-  t_graphs --&gt; t_t511
+  t_trees -.-&gt; t_t477_trees
+  t_predicates -.-&gt; t_t477_ilp
+  t_growth -.-&gt; t_t511_complexity
+  t_asymptotic -.-&gt; t_t511_complexity
+  t_graphs --&gt; t_t511_graphs
+  click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
+  click t_predicates "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
+  click t_relations "https://morrison-lab.github.io/dsc/chapters/relations.html" "Open the notes" _blank
+  click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
+  click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
+  click t_dfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
+  click t_automata "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
+  click t_trees "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
+  click t_t330 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=330" "Open the catalog entry" _blank
+  click t_t402_search "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402" "Open the catalog entry" _blank
+  click t_t402_logic "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402" "Open the catalog entry" _blank
+  click t_t410_syntax "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=410" "Open the catalog entry" _blank
+  click t_t410_semantics "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=410" "Open the catalog entry" _blank
+  click t_t424 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=424" "Open the catalog entry" _blank
+  click t_t430_fd "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=430" "Open the catalog entry" _blank
+  click t_t430_normal "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=430" "Open the catalog entry" _blank
+  click t_t450 "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=450" "Open the catalog entry" _blank
+  click t_t477_trees "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477" "Open the catalog entry" _blank
+  click t_t477_ilp "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477" "Open the catalog entry" _blank
+  click t_t511_complexity "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511" "Open the catalog entry" _blank
+  click t_t511_graphs "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511" "Open the catalog entry" _blank
+  click t_t511_np "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511" "Open the catalog entry" _blank
 </pre>
 </div>
 </div>
@@ -1109,55 +1304,91 @@ flowchart LR
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145">CSCI 145: stacks, lists and queues</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first and depth-first search</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145">CSCI 145: queues</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first search</a></td>
 <td style="text-align: left;">inferred</td>
-<td style="text-align: left;">breadth-first search keeps a queue and depth-first search a stack</td>
+<td style="text-align: left;">breadth-first search keeps a queue</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145">CSCI 145: stacks, lists and queues</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145">CSCI 145: stacks</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: depth-first search</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">depth-first search keeps a stack</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=145">CSCI 145: lists</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">CSCI 201: functional programming in Racket</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">Racket programs are built on lists</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141">CSCI 141: procedures and functions, control structures</a></td>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141">CSCI 141: control structures</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html">CSCI 201: loop invariants</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">loop invariants reason about the loops students already write</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141">CSCI 141: procedures and functions, control structures</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">CSCI 201: sets and functions</a></td>
+<tr class="even">
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=141">CSCI 141: procedures and functions</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/functions.html">CSCI 201: functions</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">the math function is contrasted with the programming function</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;">Calculus: rates of change; growth and decay</td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates and asymptotic notation</a></td>
+<tr class="odd">
+<td style="text-align: left;">Calculus: growth and decay</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
 <td style="text-align: left;">inferred</td>
-<td style="text-align: left;">comparing growth rates uses limits and the growth of exponentials and logarithms</td>
+<td style="text-align: left;">comparing growth rates uses the growth of exponentials and logarithms</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Calculus: rates of change</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">CSCI 201: asymptotic notation</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">asymptotic comparisons use limits, which calculus develops</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: logic, predicates and quantifiers</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">CSCI 201: direct, contrapositive and contradiction proofs</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: propositional logic</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">CSCI 201: predicates and quantifiers</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">CSCI 201: direct, contrapositive and contradiction proofs</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">CSCI 201: induction and strong induction</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">CSCI 201: predicates and quantifiers</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">CSCI 201: direct proofs</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">CSCI 201: induction and strong induction</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">CSCI 201: direct proofs</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">CSCI 201: contrapositive proofs</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">CSCI 201: contrapositive proofs</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">CSCI 201: proofs by contradiction</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">CSCI 201: proofs by contradiction</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction">CSCI 201: induction</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction">CSCI 201: induction</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction">CSCI 201: strong induction</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction">CSCI 201: induction</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html">CSCI 201: loop invariants</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">CSCI 201: induction and strong induction</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction">CSCI 201: induction</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">CSCI 201: recursion</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
@@ -1170,145 +1401,265 @@ flowchart LR
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations">CSCI 201: recurrence relations</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates and asymptotic notation</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">CSCI 201: sets and functions</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">CSCI 201: asymptotic notation</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">CSCI 201: sets</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/functions.html">CSCI 201: functions</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/functions.html">CSCI 201: functions</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/relations.html">CSCI 201: relations</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/relations.html">CSCI 201: relations</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs, paths and connectivity</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs, paths and connectivity</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first and depth-first search</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: paths</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs, paths and connectivity</a></td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees and traversals</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: paths</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: connectivity</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees and traversals</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: connectivity</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first search</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: connectivity</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: depth-first search</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: tree traversals</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/spanning-trees.html">CSCI 201: spanning trees</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: state machines</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;">sequence</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">CSCI 201: recursion</a></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">CSCI 201: functional programming in Racket</a></td>
 <td style="text-align: left;">sequence</td>
 <td style="text-align: left;"></td>
 </tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: general trees</a></td>
+<td style="text-align: left;">named</td>
+<td style="text-align: left;"></td>
+</tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees and traversals</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: general, search and balanced trees</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: search trees</a></td>
 <td style="text-align: left;">named</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: balanced trees</a></td>
+<td style="text-align: left;">named</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">CSCI 201: recursion</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: divide and conquer</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a divide-and-conquer algorithm calls itself on smaller parts</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations">CSCI 201: recurrence relations</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: divide and conquer</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a divide-and-conquer algorithm’s running time is a recurrence</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: runtime analysis</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">running times are stated in asymptotic notation</td>
+</tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates and asymptotic notation</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">CSCI 201: asymptotic notation</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: runtime analysis</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">running times are stated in asymptotic notation</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">CSCI 201: induction and strong induction</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction">CSCI 201: induction</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: correctness proofs</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">correctness proofs of recursive algorithms are induction proofs</td>
 </tr>
 <tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction">CSCI 201: strong induction</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: correctness proofs</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">correctness proofs of recursive algorithms are induction proofs</td>
+</tr>
+<tr class="odd">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html">CSCI 201: loop invariants</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: correctness proofs</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">correctness proofs of loops use loop invariants</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">CSCI 201: sets and functions</a></td>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/functions.html">CSCI 201: functions</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: hash tables</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a hash table stores a function from keys to values</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html">CSCI 201: loop invariants</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: sorting algorithms</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">the standard proofs that insertion and selection sort work are loop invariants</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: state machines and finite automata</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401">CSCI 401: Turing machines</a></td>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ccds/models-of-computation.html">CSCI 401: Turing machines</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a Turing machine extends a finite automaton with an unbounded tape</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">CSCI 201: sets and functions</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401">CSCI 401: formal languages and grammars</a></td>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">CSCI 201: sets</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401">CSCI 401: formal languages</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a formal language is a set of strings</td>
 </tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=401">CSCI 401: grammars</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">the languages that finite automata accept are the languages of regular grammars</td>
+</tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: state machines and finite automata</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510">CSCI 510: finite state, stack and Turing machines; the Chomsky hierarchy</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: state machines</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510">CSCI 510: finite state machines</a></td>
 <td style="text-align: left;">named</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: runtime analysis</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: time and space complexity</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510">CSCI 510: finite state machines</a></td>
 <td style="text-align: left;">named</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates and asymptotic notation</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: time and space complexity</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510">CSCI 510: stack machines</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">a stack machine extends a finite automaton with a stack</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ccds/models-of-computation.html">CSCI 510: Turing machines</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">a Turing machine extends a finite automaton with an unbounded tape</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=510">CSCI 510: the Chomsky hierarchy</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">the hierarchy sorts languages by the machine that accepts them, and the finite automaton is the weakest</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=305">CSCI 305: runtime analysis</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ccds/p-and-np.html">CSCI 405: time complexity</a></td>
+<td style="text-align: left;">named</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ccds/p-and-np.html">CSCI 405: time complexity</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">time and space bounds are stated in asymptotic notation</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs, paths and connectivity</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: shortest paths, spanning trees and flows</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: space complexity</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">time and space bounds are stated in asymptotic notation</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">CSCI 201: asymptotic notation</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ccds/p-and-np.html">CSCI 405: time complexity</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">time and space bounds are stated in asymptotic notation</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">CSCI 201: asymptotic notation</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: space complexity</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">time and space bounds are stated in asymptotic notation</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: shortest paths</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">a network in these problems is a weighted graph</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: flows</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a network in these problems is a weighted graph</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first and depth-first search</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: shortest paths, spanning trees and flows</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first search</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: shortest paths</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">shortest-path algorithms extend breadth-first search</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/spanning-trees.html">CSCI 201: spanning trees</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: shortest paths, spanning trees and flows</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: spanning trees</a></td>
 <td style="text-align: left;">named</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations">CSCI 201: recurrence relations</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: dynamic programming, greedy and randomized algorithms</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: dynamic programming</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">dynamic programming evaluates a recurrence bottom-up</td>
 </tr>
@@ -1319,14 +1670,26 @@ flowchart LR
 <td style="text-align: left;"></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">CSCI 201: direct, contrapositive and contradiction proofs</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">CSCI 201: direct proofs</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: formal proofs of correctness</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">correctness proofs use the direct, contrapositive and contradiction methods</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: logic, predicates and quantifiers</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: NP-completeness</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">CSCI 201: contrapositive proofs</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: formal proofs of correctness</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">correctness proofs use the direct, contrapositive and contradiction methods</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">CSCI 201: proofs by contradiction</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=405">CSCI 405: formal proofs of correctness</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">correctness proofs use the direct, contrapositive and contradiction methods</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: propositional logic</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ccds/reductions.html">CSCI 405: NP-completeness</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">satisfiability of a propositional formula is the first NP-complete problem</td>
 </tr>
@@ -1338,61 +1701,85 @@ flowchart LR
 </tr>
 <tr class="even">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/relations.html">CSCI 201: relations</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=430">CSCI 430: functional dependencies and normalization</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=430">CSCI 430: functional dependencies</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a functional dependency is a property of a relation</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: logic, predicates and quantifiers</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402">CSCI 402: search and logic</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: propositional logic</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402">CSCI 402: logic</a></td>
 <td style="text-align: left;">named</td>
 <td style="text-align: left;"></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first and depth-first search</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402">CSCI 402: search and logic</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">CSCI 201: predicates and quantifiers</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402">CSCI 402: logic</a></td>
+<td style="text-align: left;">named</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: breadth-first search</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402">CSCI 402: search</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">AI search explores a state graph, often breadth-first or depth-first</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html">CSCI 201: depth-first search</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=402">CSCI 402: search</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">AI search explores a state graph, often breadth-first or depth-first</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">CSCI 201: functional programming in Racket</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=410">CSCI 410: syntax and semantics of programming languages</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=410">CSCI 410: syntax of programming languages</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">functional programming is one of the language families such a course compares</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: state machines and finite automata</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">CSCI 201: functional programming in Racket</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=410">CSCI 410: semantics of programming languages</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">functional programming is one of the language families such a course compares</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">CSCI 201: finite automata</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=450">CSCI 450: syntax-directed compilers</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a compiler’s scanner is a finite automaton</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs, paths and connectivity</a></td>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
 <td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=424">CSCI 424: relationships and flows between connected entities</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a network of relationships is a graph</td>
 </tr>
-<tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees and traversals</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477">CSCI 477: decision trees; inductive logic programming</a></td>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">CSCI 201: trees</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477">CSCI 477: decision trees</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">a decision tree is a rooted tree</td>
 </tr>
-<tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">CSCI 201: logic, predicates and quantifiers</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477">CSCI 477: decision trees; inductive logic programming</a></td>
+<tr class="even">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">CSCI 201: predicates and quantifiers</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=477">CSCI 477: inductive logic programming</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">inductive logic programming learns rules written in predicate logic</td>
 </tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511">CSCI 511: complexity</a></td>
+<td style="text-align: left;">inferred</td>
+<td style="text-align: left;">complexity bounds are stated in asymptotic notation</td>
+</tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">CSCI 201: growth rates and asymptotic notation</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511">CSCI 511: complexity; graph algorithms; NP-completeness</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">CSCI 201: asymptotic notation</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511">CSCI 511: complexity</a></td>
 <td style="text-align: left;">inferred</td>
 <td style="text-align: left;">complexity bounds are stated in asymptotic notation</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs, paths and connectivity</a></td>
-<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511">CSCI 511: complexity; graph algorithms; NP-completeness</a></td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">CSCI 201: graphs</a></td>
+<td style="text-align: left;"><a href="https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&amp;subj_code_in=CSCI&amp;crse_numb_in=511">CSCI 511: graph algorithms</a></td>
 <td style="text-align: left;">named</td>
 <td style="text-align: left;"></td>
 </tr>
