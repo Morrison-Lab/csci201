@@ -12,6 +12,10 @@ logic, proofs, sets, functions, induction and recursion in [`Morrison-Lab/mcs`](
 functional programming in [`Morrison-Lab/ifp`](https://github.com/Morrison-Lab/ifp),
 and relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc)
 (split out of mcs on 2026-12-08).
+The course-connections diagrams also link to the notes of later courses:
+[`Morrison-Lab/ccds`](https://github.com/Morrison-Lab/ccds) (computability and complexity),
+[`Morrison-Lab/afl`](https://github.com/Morrison-Lab/afl) (automata and formal languages)
+and [`Morrison-Lab/dsa`](https://github.com/Morrison-Lab/dsa) (data structures and algorithms).
 Assessments are in the private `Morrison-Lab/mcsg`;
 link to the notes' chapters with absolute URLs.
 It was created from the [`qwt`](https://github.com/Morrison-Lab/qwt) website template on 2026-11-05
