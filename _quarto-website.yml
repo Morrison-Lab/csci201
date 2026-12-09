@@ -1,6 +1,10 @@
 project:
   type: website
   output-dir: _site
+  # Fetches coatless-quarto/custom-callout into _extensions/ at a pinned
+  # commit, so this public repository does not redistribute it (csci201#32).
+  pre-render:
+    - tools/install-extensions.py
   render:
     - "*.qmd"
     - "chapters/*.qmd"
@@ -18,7 +22,7 @@ project:
 website:
   title: "CSCI 201 Course Logistics"
   site-url: https://morrison-lab.github.io/csci201/
-  description: "Syllabus, calendar and Canvas sync for CSCI 201, Math for Computer Science"
+  description: "Syllabus and calendar for CSCI 201, Math for Computer Science"
   # https://quarto.org/docs/websites/website-llms.html --- use `llms-txt:`, not `llms:` (schema error)
   llms-txt: true
   page-footer:
@@ -202,7 +206,11 @@ format:
   html:
     filters:
       - Morrison-Lab/callouty-theorem
-      - coatless-quarto/custom-callout
+      # custom-callout is listed by path, not as an extension name: Quarto looks
+      # extensions up before a `pre-render` script runs, so the copy that
+      # tools/install-extensions.py fetches would not be found by name.
+      - _extensions/coatless-quarto/custom-callout/customcallout.lua
+      - _extensions/coatless-quarto/custom-callout/fa.lua
     theme:
       light: [cosmo, offwhite.scss]
       dark: darkly
