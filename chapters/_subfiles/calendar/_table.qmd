@@ -77,7 +77,7 @@
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
-[fp]: https://morrison-lab.github.io/fp/chapters/functional-programming.html
+[fp]: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
 [prop]: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
 [pq]: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
 [eqv]: https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html
