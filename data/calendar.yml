@@ -30,6 +30,9 @@ dates:
   term-start: 2027-01-05
   term-end: 2027-03-19
   finals-start: 2027-03-15
+  # Labs meet on a different day per section, so their dates sit here.
+  lab-1-13748: 2027-01-07
+  lab-1-13746: 2027-01-08
 
 links:
   syl: syllabus.qmd

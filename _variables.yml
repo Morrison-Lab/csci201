@@ -9,7 +9,13 @@ dates:
   worksheet-1:
     long: "Wednesday, January 6"
     short: "Wednesday, Jan 6"
+  lab-1-13748:
+    long: "Thursday, January 7"
+    short: "Thursday, Jan 7"
   homework-1-release:
+    long: "Friday, January 8"
+    short: "Friday, Jan 8"
+  lab-1-13746:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
   quiz-0:
