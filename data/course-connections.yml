@@ -202,7 +202,7 @@ topics:
   - id: fp
     course: csci201
     label: functional programming in Racket
-    url: https://morrison-lab.github.io/fp/chapters/functional-programming.html
+    url: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   - id: relations
     course: csci201
     label: relations
