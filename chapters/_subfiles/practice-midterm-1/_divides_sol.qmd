@@ -2,7 +2,8 @@
 
 (c).
 $-4 \mid 12$
-because $12 = (-4)(-3)$ and $-3$ is an integer.
+because $12 = (-4)(-3)$
+and $-3$ is an integer.
 No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$,
 so the other three are false.
 

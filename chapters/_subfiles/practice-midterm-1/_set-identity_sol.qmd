@@ -4,7 +4,8 @@ We show that each side is a subset of the other.
 
 ($\subseteq$)
 Let $x \in (A \cup B) \setminus C$.
-Then $x \in A \cup B$ and $x \notin C$.
+Then $x \in A \cup B$
+and $x \notin C$.
 If $x \in A$,
 then $x \in A \setminus C$,
 since $x \notin C$.
