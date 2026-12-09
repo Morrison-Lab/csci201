@@ -295,6 +295,161 @@
     ]
   },
   {
+    "objectID": "chapters/how-to-succeed.html",
+    "href": "chapters/how-to-succeed.html",
+    "title": "How to Succeed in CSCI 201",
+    "section": "",
+    "text": "CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.\nThis advice is adapted from How to Succeed in CS103, by the CS103 course staff at Stanford University, whose course covers much of the same material. Their page is worth reading too: it ends with advice from their past students, much of which applies here.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#come-to-class-and-keep-up",
+    "href": "chapters/how-to-succeed.html#come-to-class-and-keep-up",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Come to Class, and Keep Up",
+    "text": "Come to Class, and Keep Up\nClass time is where most of the learning happens, because you work problems there with your group (see Active Learning in the syllabus). The topics build on each other, so falling behind for a week makes every later week harder.\nAfter each class, spend a few minutes going back over what we covered. If something does not make sense, write down the question and bring it to the next class or to office hours, while it is still fresh.\nTake notes in your own words, on paper if you can. The notes site has the definitions and results, but not the questions your group raised or the mistakes we fixed on the board, and restating an idea yourself is a quick test of whether it has sunk in.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#try-every-problem-yourself-before-you-compare",
+    "href": "chapters/how-to-succeed.html#try-every-problem-yourself-before-you-compare",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Try Every Problem Yourself Before You Compare",
+    "text": "Try Every Problem Yourself Before You Compare\nYou are encouraged to work on worksheets and homework with classmates (see Collaboration and AI Tools). Get the most out of that by trying every problem on your own first, then comparing answers. When your answers disagree, decide together whether both are right or one is wrong; that argument is some of the best proof-reading practice you will get.\nDon’t split a set of problems between partners. Each problem practices a different skill, and you will need all of them on the exams, where most questions are adapted from worksheet problems.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#get-stuck-then-get-help",
+    "href": "chapters/how-to-succeed.html#get-stuck-then-get-help",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Get Stuck, Then Get Help",
+    "text": "Get Stuck, Then Get Help\nEveryone gets stuck in this course, on a homework problem, a step in a proof, or a definition that seems wrong. That is a normal part of learning mathematics, and how you respond to it matters.\nYou can ask for help too early. If you ask before trying anything, you miss the practice of choosing a technique and finding out where it fails, and the exams will ask you to do that alone. Listening to someone else’s solution in office hours is not the same as finding one.\nYou can also ask for help too late. Hours of staring at the same problem with no new ideas is exhausting and teaches little. Once you have made a real attempt and run out of things to try, come ask: in class, in office hours, or in a Canvas message. That is what they are for. The same goes for an AI tool: ask it for a hint only after a real attempt, never for the whole solution (see Collaboration and AI Tools).\nStarting assignments early gives you room for both. A problem that seems impossible tonight often makes sense after a night’s sleep, but only if you left yourself that night.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#treat-proof-writing-as-a-skill-you-practice",
+    "href": "chapters/how-to-succeed.html#treat-proof-writing-as-a-skill-you-practice",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Treat Proof Writing as a Skill You Practice",
+    "text": "Treat Proof Writing as a Skill You Practice\nYou did not become a programmer by reading about programming; you wrote programs that failed, and fixed them. Proof writing is learned the same way. A proof has its own building blocks, such as direct proof, proof by contradiction and induction, and set phrases, such as “let \\(x\\) be arbitrary”, each with a precise meaning. Knowing them is necessary but not enough: the skill is choosing which to use on a new problem, and that comes only from writing many proofs and getting feedback on them.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#play-with-every-definition",
+    "href": "chapters/how-to-succeed.html#play-with-every-definition",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Play with Every Definition",
+    "text": "Play with Every Definition\nWhen you meet a new definition, try it on examples before you try to prove anything with it.\nFor example, the notes say that an integer \\(a\\) divides an integer \\(b\\) if \\(b = ac\\) for some integer \\(c\\). Try it: does \\(3\\) divide \\(12\\)? Does \\(3\\) divide \\(0\\)? Does \\(0\\) divide \\(3\\)? Does \\(0\\) divide \\(0\\)? Some of the answers may surprise you, and the definition, not your intuition, decides each one.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#ask-why-it-isnt-some-other-way",
+    "href": "chapters/how-to-succeed.html#ask-why-it-isnt-some-other-way",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Ask Why It Isn’t Some Other Way",
+    "text": "Ask Why It Isn’t Some Other Way\nA good question to ask of any definition or rule is: why is it this way, and not some other way?\n\nWhy does the definition of divides require \\(c\\) to be an integer? (What would divide what if \\(c\\) could be any real number?)\nWhy does the definition of prime leave out \\(1\\)?\nWhy is the implication “if \\(p\\), then \\(q\\)” true whenever \\(p\\) is false?\n\nSometimes the answer is that the other way would break something important. Sometimes there were several equally good choices, and mathematicians picked one. Either way, you learn how the ideas fit together.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#check-your-proofs-before-you-hand-them-in",
+    "href": "chapters/how-to-succeed.html#check-your-proofs-before-you-hand-them-in",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Check Your Proofs Before You Hand Them In",
+    "text": "Check Your Proofs Before You Hand Them In\nA program has a compiler and tests to catch mistakes. A proof written on paper has only its readers. (The two Lean labs show you a computer proof checker, but it checks only proofs written in its own language.)\nSo before you submit a proof, read it again, slowly, and check that every step follows from the ones before it. Better still, ask a classmate to read it and tell you where they got lost, or set it aside and read it fresh the next day, as if someone else had written it.",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/how-to-succeed.html#study-for-exams-by-doing-not-rereading",
+    "href": "chapters/how-to-succeed.html#study-for-exams-by-doing-not-rereading",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Study for Exams by Doing, Not Rereading",
+    "text": "Study for Exams by Doing, Not Rereading\nRereading notes feels productive but builds little. Instead:\n\nRedo worksheet problems without looking at your old answers.\nPick a theorem from class, hide its proof, and prove it again.\nStudy with the exam note sheet you will have in the exam, so you know where everything on it is.\nAfter each midterm comes back, fill in the reflection honestly: which mistakes came from the material, and which from how you studied?",
+    "crumbs": [
+      "Home",
+      "How to Succeed in CSCI 201"
+    ]
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#come-to-class-and-keep-up",
+    "href": "chapters/{stem}-slides.html#come-to-class-and-keep-up",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Come to Class, and Keep Up",
+    "text": "Come to Class, and Keep Up"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#try-every-problem-yourself-before-you-compare",
+    "href": "chapters/{stem}-slides.html#try-every-problem-yourself-before-you-compare",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Try Every Problem Yourself Before You Compare",
+    "text": "Try Every Problem Yourself Before You Compare"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#get-stuck-then-get-help",
+    "href": "chapters/{stem}-slides.html#get-stuck-then-get-help",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Get Stuck, Then Get Help",
+    "text": "Get Stuck, Then Get Help"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#treat-proof-writing-as-a-skill-you-practice",
+    "href": "chapters/{stem}-slides.html#treat-proof-writing-as-a-skill-you-practice",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Treat Proof Writing as a Skill You Practice",
+    "text": "Treat Proof Writing as a Skill You Practice"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#play-with-every-definition",
+    "href": "chapters/{stem}-slides.html#play-with-every-definition",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Play with Every Definition",
+    "text": "Play with Every Definition"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#ask-why-it-isnt-some-other-way",
+    "href": "chapters/{stem}-slides.html#ask-why-it-isnt-some-other-way",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Ask Why It Isn’t Some Other Way",
+    "text": "Ask Why It Isn’t Some Other Way"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#check-your-proofs-before-you-hand-them-in",
+    "href": "chapters/{stem}-slides.html#check-your-proofs-before-you-hand-them-in",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Check Your Proofs Before You Hand Them In",
+    "text": "Check Your Proofs Before You Hand Them In"
+  },
+  {
+    "objectID": "chapters/{stem}-slides.html#study-for-exams-by-doing-not-rereading",
+    "href": "chapters/{stem}-slides.html#study-for-exams-by-doing-not-rereading",
+    "title": "How to Succeed in CSCI 201",
+    "section": "Study for Exams by Doing, Not Rereading",
+    "text": "Study for Exams by Doing, Not Rereading"
+  },
+  {
     "objectID": "chapters/calendar.html",
     "href": "chapters/calendar.html",
     "title": "Calendar",
@@ -487,7 +642,7 @@
     "href": "chapters/syllabus.html#about-the-course",
     "title": "WWU CSCI 201 Syllabus",
     "section": "About the Course",
-    "text": "About the Course\n\nCourse Information\n\nNumber\n\nCSCI 201\n\nName\n\nDiscrete Math and Functional Programming for Computer Scientists\n\nWebsite\n\nMath for Computer Science (mcs)\n\nTerm\n\nWinter 2027 (January 5 to March 19, 2027)\n\nCredits\n\n4 (three hours of lecture and two hours of lab each week)\n\nLecture\n\nMonday, Wednesday, and Friday, in one of two meeting times (see Sections)\n\nLab\n\nOne two-hour lab each week, on Thursday or Friday (see Sections)\n\nOffice hours\n\nTBD, in my office (Communication Facility 463) unless otherwise noted\n\nPrerequisites\n\nCSCI 145, and one of MATH 124, 125, 134, 135, or 138 (or a score of 3 or higher on the AP Calculus AB or BC exam), each with a grade of C- or better.\n\n\n\nSections\nEach section pairs a lecture time with a lab time. Attend the lecture and the lab of the section you registered for.\n\n\n\n\n\n\n\n\nCRN\nLecture (Monday, Wednesday, Friday)\nLab\n\n\n\n\n13746\n11:00–11:50am, Environmental Studies Center 313\nFriday 12:00–1:50pm, Communication Facility 164\n\n\n13748\n9:00–9:50am, Communication Facility 023\nThursday 12:00–1:50pm, Communication Facility 026\n\n\n\nThe times and rooms are from WWU’s class schedule for CSCI 201 in Winter 2027, read on 2026-12-05; check there for any change. The lab teaching assistants (TAs) and their office hours are TBD.\nOffice hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one.\n\n\n\nContact Information\n\nName\n\nEzra Morrison\n\nOffice\n\nCommunication Facility 463\n\nEmail\n\nezra.morrison@wwu.edu, for matters unrelated to the course only (Teams chat is better for those)\n\n\nAll course-related correspondence goes through Canvas, including confidential matters; see Communication.\n\n\nCourse Description\nThis course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include sets, functions, relations, graphs, trees, and finite automata, with an emphasis on formal definitions and logical precision. You will learn to write mathematical proofs using direct proof, contrapositive, contradiction, and induction. Functional programming is introduced as a way to express computation and recursion within a mathematically grounded framework.\n\n\nCourse Outcomes\nHomework, labs, and exams test and measure the outcomes below. On completion of CSCI 201, students will demonstrate:\n\nA thorough understanding of the mathematical definitions of concepts important to computer science, including sets, tuples, functions, and relations.\nA basic understanding of graphs, trees, and their traversals.\nA basic understanding of the mathematical definition of finite automata.\nA basic understanding of asymptotic notation.\nA basic understanding of recurrence relations and loop invariants.\nThe ability to prove basic theorems involving these concepts using direct proof, contradiction, contrapositive, and mathematical induction.\nThe ability to use functional style effectively in a functional programming language.",
+    "text": "About the Course\n\nCourse Information\n\nNumber\n\nCSCI 201\n\nName\n\nDiscrete Math and Functional Programming for Computer Scientists\n\nWebsite\n\nMath for Computer Science (mcs)\n\nTerm\n\nWinter 2027 (January 5 to March 19, 2027)\n\nCredits\n\n4 (three hours of lecture and two hours of lab each week)\n\nLecture\n\nMonday, Wednesday, and Friday, in one of two meeting times (see Sections)\n\nLab\n\nOne two-hour lab each week, on Thursday or Friday (see Sections)\n\nOffice hours\n\nTBD, in my office (Communication Facility 463) unless otherwise noted\n\nPrerequisites\n\nCSCI 145, and one of MATH 124, 125, 134, 135, or 138 (or a score of 3 or higher on the AP Calculus AB or BC exam), each with a grade of C- or better.\n\n\n\nSections\nEach section pairs a lecture time with a lab time. Attend the lecture and the lab of the section you registered for.\n\n\n\n\n\n\n\n\nCRN\nLecture (Monday, Wednesday, Friday)\nLab\n\n\n\n\n13746\n11:00–11:50am, Environmental Studies Center 313\nFriday 12:00–1:50pm, Communication Facility 164\n\n\n13748\n9:00–9:50am, Communication Facility 023\nThursday 12:00–1:50pm, Communication Facility 026\n\n\n\nThe times and rooms are from WWU’s class schedule for CSCI 201 in Winter 2027, read on 2026-12-05; check there for any change. The lab teaching assistants (TAs) and their office hours are TBD.\nOffice hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one. For when to ask for help, and how to study for a proof-based course, see How to Succeed in CSCI 201.\n\n\n\nContact Information\n\nName\n\nEzra Morrison\n\nOffice\n\nCommunication Facility 463\n\nEmail\n\nezra.morrison@wwu.edu, for matters unrelated to the course only (Teams chat is better for those)\n\n\nAll course-related correspondence goes through Canvas, including confidential matters; see Communication.\n\n\nCourse Description\nThis course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include sets, functions, relations, graphs, trees, and finite automata, with an emphasis on formal definitions and logical precision. You will learn to write mathematical proofs using direct proof, contrapositive, contradiction, and induction. Functional programming is introduced as a way to express computation and recursion within a mathematically grounded framework.\n\n\nCourse Outcomes\nHomework, labs, and exams test and measure the outcomes below. On completion of CSCI 201, students will demonstrate:\n\nA thorough understanding of the mathematical definitions of concepts important to computer science, including sets, tuples, functions, and relations.\nA basic understanding of graphs, trees, and their traversals.\nA basic understanding of the mathematical definition of finite automata.\nA basic understanding of asymptotic notation.\nA basic understanding of recurrence relations and loop invariants.\nThe ability to prove basic theorems involving these concepts using direct proof, contradiction, contrapositive, and mathematical induction.\nThe ability to use functional style effectively in a functional programming language.",
     "crumbs": [
       "Home",
       "WWU CSCI 201 Syllabus"
@@ -498,7 +653,7 @@
     "href": "chapters/syllabus.html#materials-and-resources",
     "title": "WWU CSCI 201 Syllabus",
     "section": "Materials and Resources",
-    "text": "Materials and Resources\n\nTextbooks and Readings\nThe course notes are this site, Math for Computer Science (mcs). Its definitions come from the lab’s Math for Data Science (mds) notes, which also cover background mathematics this course builds on.\nThese notes are the required text; you do not need to buy a textbook.\nThe readings in the schedule are sections of Discrete Mathematics with Applications (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.\nFor the functional programming half of the course:\n\nThe Racket Guide, free on the Racket website, is the reference for the language the labs use (#lang racket).\nHow to Design Programs (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing functions. It uses its own teaching languages rather than #lang racket, so its code may need small changes to run in the labs.\nStructure and Interpretation of Computer Programs (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in Scheme, the language Racket grew from; its first two chapters fit this course.\nFunctional Programming in R 4, by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language R, so its code will not run in the labs.\n\nOther useful references for discrete mathematics:\n\nDiscrete Mathematics and Its Applications, by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.\nBuilding Blocks for Theoretical Computer Science, by Margaret Fleck, which can be read at no cost on the author’s webpage.\nDiscrete Structures: Lecture Notes, by Vladlen Koltun (Stanford University, 2008), free notes on sets, induction, number theory, relations, functions and logic.\nDiscrete Mathematics for Data Science, by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.\nPractical Discrete Mathematics, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in Python; its code is on GitHub.\nDiscrete Mathematics: An Open Introduction (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.\nMathematics for Computer Science, by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.\nBook of Proof (3rd ed.), by Richard Hammack, a free textbook on writing proofs.\nLanguage, Proof and Logic (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building truth tables and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.\n\n\n\nSimilar Courses\nOther universities teach courses much like this one, and many post their materials at no cost. They are a good place to see a topic explained a second way.\nDiscrete mathematics and proofs:\n\nMIT’s 6.042J Mathematics for Computer Science (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets.\nStanford’s CS 103 Mathematical Foundations of Computing, with lecture slides and problem sets.\nThe University of Washington’s CSE 311 Foundations of Computing I, with lecture slides and homework from past quarters.\n\nFunctional programming:\n\nStanford’s CS 107 Programming Paradigms (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce Scheme, Racket’s parent language.\nStanford’s CS 242 Programming Languages (Fall 2019), with lecture notes on the lambda calculus and functional programming.\nStanford’s CS 99 Functional Programming and Theorem Proving in Lean 4, which carries functional programming over to writing proofs.\n\n\n\nMaterials\nI will distribute worksheets, homework, and lab materials on Canvas. The lecture notes are on the course notes site, listed in its menu bar. Each chapter is also available as slides and as a PDF handout, linked under Other Formats on the chapter’s page.\n\n\nCourse Materials\nDo not sell or distribute questions or answers to any assignment, quiz, or exam, or other course materials given out on Canvas. The lecture notes on this site are open, under the license on the home page.\n\n\nSoftware\nThe labs and the programming parts of homework use Racket, a functional programming language. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.\nThe two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use Lean, a language that checks proofs, through a game that runs in a web browser, with nothing to install.\n\n\nComputer Labs\nEach section’s weekly lab meets in a department computer lab (see Sections). Outside your lab time, you should be able to use any of the department’s open labs, most of which run the Linux operating system. Racket is free, so you can also install it on your own computer (see Software).\n\n\nLibrary Writing Resources\nThe Hacherl Research & Writing Studio supports almost anything that involves words: group projects, essays, posters, podcasts, lab reports, applications, grad theses and more. You can work with them just like an open art studio or lab space, where you get work done with feedback along the way. Drop into the Studio on the second level of Haggard Hall or use their online chat to:\n\nstay focused and get things done;\ndiscuss ideas with someone;\nshare something you’re making;\nask for tips any time you have difficulty.\n\nSee https://library.wwu.edu/rws for details.",
+    "text": "Materials and Resources\n\nTextbooks and Readings\nThe course notes are this site, Math for Computer Science (mcs). Its definitions come from the lab’s Math for Data Science (mds) notes, which also cover background mathematics this course builds on.\nThese notes are the required text; you do not need to buy a textbook.\nThe readings in the schedule are sections of Discrete Mathematics with Applications (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.\nFor the functional programming half of the course:\n\nThe Racket Guide, free on the Racket website, is the reference for the language the labs use (#lang racket).\nHow to Design Programs (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing functions. It uses its own teaching languages rather than #lang racket, so its code may need small changes to run in the labs.\nStructure and Interpretation of Computer Programs (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in Scheme, the language Racket grew from; its first two chapters fit this course.\nFunctional Programming in R 4, by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language R, so its code will not run in the labs.\n\nOther useful references for discrete mathematics:\n\nDiscrete Mathematics and Its Applications, by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.\nBuilding Blocks for Theoretical Computer Science, by Margaret Fleck, which can be read at no cost on the author’s webpage.\nDiscrete Structures: Lecture Notes, by Vladlen Koltun (Stanford University, 2008), free notes on sets, induction, number theory, relations, functions and logic.\nDiscrete Mathematics for Data Science, by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.\nPractical Discrete Mathematics, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in Python; its code is on GitHub.\nDiscrete Mathematics: An Open Introduction (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.\nMathematics for Computer Science, by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.\nBook of Proof (3rd ed.), by Richard Hammack, a free textbook on writing proofs.\nHow to Read and Do Proofs (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the statement, and how to work forward from the hypothesis and backward from the conclusion.\nIntroduction to the Theory of Computation (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers finite automata and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.\nLanguage, Proof and Logic (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building truth tables and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.\n\n\n\nSimilar Courses\nOther universities teach courses much like this one, and many post their materials at no cost. They are a good place to see a topic explained a second way.\nDiscrete mathematics and proofs:\n\nMIT’s 6.042J Mathematics for Computer Science (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets.\nStanford’s CS 103 Mathematical Foundations of Computing, with lecture slides and problem sets.\nThe University of Washington’s CSE 311 Foundations of Computing I, with lecture slides and homework from past quarters.\n\nFunctional programming:\n\nStanford’s CS 107 Programming Paradigms (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce Scheme, Racket’s parent language.\nStanford’s CS 242 Programming Languages (Fall 2019), with lecture notes on the lambda calculus and functional programming.\nStanford’s CS 99 Functional Programming and Theorem Proving in Lean 4, which carries functional programming over to writing proofs.\n\n\n\nMaterials\nI will distribute worksheets, homework, and lab materials on Canvas. The lecture notes are on the course notes site, listed in its menu bar. Each chapter is also available as slides and as a PDF handout, linked under Other Formats on the chapter’s page.\n\n\nCourse Materials\nDo not sell or distribute questions or answers to any assignment, quiz, or exam, or other course materials given out on Canvas. The lecture notes on this site are open, under the license on the home page.\n\n\nSoftware\nThe labs and the programming parts of homework use Racket, a functional programming language. Racket is free, and it comes with the DrRacket editor. For any software that comes pre-installed in the department labs, please use the default installed version.\nThe two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use Lean, a language that checks proofs, through a game that runs in a web browser, with nothing to install.\n\n\nComputer Labs\nEach section’s weekly lab meets in a department computer lab (see Sections). Outside your lab time, you should be able to use any of the department’s open labs, most of which run the Linux operating system. Racket is free, so you can also install it on your own computer (see Software).\n\n\nLibrary Writing Resources\nThe Hacherl Research & Writing Studio supports almost anything that involves words: group projects, essays, posters, podcasts, lab reports, applications, grad theses and more. You can work with them just like an open art studio or lab space, where you get work done with feedback along the way. Drop into the Studio on the second level of Haggard Hall or use their online chat to:\n\nstay focused and get things done;\ndiscuss ideas with someone;\nshare something you’re making;\nask for tips any time you have difficulty.\n\nSee https://library.wwu.edu/rws for details.",
     "crumbs": [
       "Home",
       "WWU CSCI 201 Syllabus"

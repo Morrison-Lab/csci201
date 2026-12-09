@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-08 16:01:17 (PST)
+Last modified: 2026-12-08 16:07:06 (PST)
 
 > **NOTE:**
 >
@@ -54,7 +54,7 @@ Each section pairs a lecture time with a lab time. Attend the lecture and the la
 
 The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. The lab teaching assistants (TAs) and their office hours are **TBD**.
 
-Office hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one.
+Office hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one. For when to ask for help, and how to study for a proof-based course, see [How to Succeed in CSCI 201](../chapters/how-to-succeed.llms.md).
 
 ### Contact Information
 
@@ -112,6 +112,8 @@ Other useful references for discrete mathematics:
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
+- [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the statement, and how to work forward from the hypothesis and backward from the conclusion.
+- [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers finite automata and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building truth tables and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
 
 ### Similar Courses
