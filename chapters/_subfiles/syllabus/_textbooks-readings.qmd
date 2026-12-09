@@ -65,7 +65,7 @@ Other useful references for discrete mathematics:
   how to choose a technique from the form of the statement,
   and how to work forward from the hypothesis and backward from the conclusion.
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.),
-  by Daniel J. Velleman (Cambridge University Press, 2019),
+  by Daniel Velleman (Cambridge University Press, 2019),
   which starts from logic and sets
   and shows the scratch work behind each proof about numbers, sets, relations and functions.
 - [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.),
