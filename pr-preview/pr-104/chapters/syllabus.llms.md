@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 15:46:28 (PST)
+Last modified: 2026-12-09 16:08:12 (PST)
 
 > **NOTE:**
 >
@@ -216,7 +216,7 @@ If you are sick with something that could be communicable, let me know ahead of 
 
 ### Active Learning
 
-You are all on your way to becoming professional computer scientists, and I want every one of you to succeed, whatever your race, gender, ethnicity, background, personality or learning style.
+You are all on your way to becoming professional computer scientists, and I want every one of you to succeed.
 
 Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.
 
