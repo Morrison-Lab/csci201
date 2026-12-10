@@ -100,7 +100,7 @@ which runs in a web browser;
 the other labs use Racket.
 The deliverable for each of those two labs is the game's progress file,
 downloaded from the game's menu,
-together with typed paper proofs,
+together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof),
 both submitted on Canvas.
 Each counts as one of the programming labs in the 30% above.
 To get full credit, **you must both attend lab and submit the deliverable by its deadline**,
@@ -209,9 +209,9 @@ so when I grade a proof on an exam,
 or comment on one in your homework,
 I read it as that reader and ask:
 
-- **Does it prove the statement asked?**
+- **Does it prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) asked?**
   A proof of a different statement,
-  such as the converse or one special case,
+  such as the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) or one special case,
   does not count as a proof of the one asked,
   even if every step is right.
 - **Does each step follow?**
@@ -226,8 +226,8 @@ I read it as that reader and ask:
 - **Can I follow the plan?**
   Say at the start
   what you will show and how,
-  for example "We prove the contrapositive"
-  or "We use induction on $n$".
+  for example "We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)"
+  or "We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$".
   Introduce each variable
   before you use it.
 - **Is it written in sentences?**
