@@ -1,9 +1,9 @@
 :::{#sol-prereq-algebra-square}
 
-The expression simplifies to $2n + 1$,
+The [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) simplifies to $2n + 1$,
 because $(n + 1)^2 = n^2 + 2n + 1$.
 
-Steps like this one make up most of the algebra in [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) proofs.
+Steps like this one make up most of the algebra in [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof).
 To review algebra,
 see the free textbook @abramson2021algebra.
 
