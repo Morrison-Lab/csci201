@@ -6,7 +6,7 @@ The whole course: the tables of the three midterm sheets
 
 Published
 
-Last modified: 2026-12-09 18:11:30 (PST)
+Last modified: 2026-12-09 18:26:08 (PST)
 
 This sheet comes printed with the final exam. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](final.pdf) to print it.
 
@@ -51,7 +51,7 @@ Table 3: Quantifiers.
 
 |  |  |
 |----|----|
-| [Integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), rationals, [reals](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) | $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
+| [Integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), [rationals](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-rational-numbers), [reals](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) | $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
 | [Even](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd) | $(n \text{ even}) \Leftrightarrow (\exists k \in \mathbb{Z}, n = 2 k)$ |
 | [Odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) | $(n \text{ odd}) \Leftrightarrow (\exists k \in \mathbb{Z}, n = 2 k + 1)$ |
 | Parity | $\forall n \in \mathbb{Z}, (((n \text{ even}) \lor (n \text{ odd})) \land (\neg ((n \text{ even}) \land (n \text{ odd}))))$ |
@@ -85,8 +85,8 @@ Table 5: Sets.
 |----|----|
 | Sum | $\sum_{i=1}^{n} a_i = a_1 + a_2 + \cdots + a_n$ |
 | [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($b, k, n \in \mathbb{Z}$) | $(P(b) \land (\forall k \ge b, (P(k) \Rightarrow P(k + 1)))) \Rightarrow (\forall n \ge b, P(n))$ |
-| Base case | $P(b)$ |
-| Inductive step | assume $P(k)$ (the induction hypothesis), show $P(k + 1)$ |
+| [Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) | $P(b)$ |
+| Inductive step | assume $P(k)$ (the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)), show $P(k + 1)$ |
 
 Table 6: Induction.
 
@@ -147,9 +147,9 @@ Table 10: Recurrences.
 | [Big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) ($c \in \mathbb{R}$; $N, n \in \mathbb{Z}$) | $(f(n) = O(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \le c \mathopen{}\left|g(n)\right|\mathclose{})$ |
 | [Big-Omega](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-omega) | $(f(n) = \Omega(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \ge c \mathopen{}\left|g(n)\right|\mathclose{})$ |
 | [Big-Theta](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-theta) | $(f(n) = \Theta(g(n))) \Leftrightarrow ((f(n) = O(g(n))) \land (f(n) = \Omega(g(n))))$ |
-| Witnesses | the numbers $c$ and $N$ |
+| [Witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness) | the numbers $c$ and $N$ |
 
-Table 11: Growth of functions.
+Table 11: Growth of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 ## Relations and functions
 
@@ -165,16 +165,16 @@ Table 11: Growth of functions.
 | [Injective](https://morrison-lab.github.io/dsc/chapters/relations.html#def-injective) $f : A \to B$ | $\forall a_1, a_2 \in A, ((f(a_1) = f(a_2)) \Rightarrow (a_1 = a_2))$ |
 | [Surjective](https://morrison-lab.github.io/dsc/chapters/relations.html#def-surjective) | $\forall b \in B, \exists a \in A, f(a) = b$ |
 | [Bijective](https://morrison-lab.github.io/dsc/chapters/relations.html#def-bijective) | injective and surjective |
-| [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a bijection | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
+| [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [bijection](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
 | [Floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) | $\mathopen{}\left\lfloor x\right\rfloor\mathclose{} = \max {\mathopen{}\left\{n \in \mathbb{Z}: n \le x\right\}\mathclose{}}$ |
 
-Table 12: Relations and functions.
+Table 12: Relations and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 ## Graphs
 
 |  |  |
 |----|----|
-| [Degree](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) | $\deg(v)$: edges with endpoint $v$, a loop counting twice |
+| [Degree](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) | $\deg(v)$: edges with [endpoint](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $v$, a [loop](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-loop) counting twice |
 | [Walk](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-walk) from $u$ to $v$ | $v_0, e_1, v_1, \ldots, e_n, v_n$, $v_0 = u$, $v_n = v$, $e_i$ joins $v_{i - 1}$ and $v_i$; length $n$ |
 | [Trail](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-trail), [path](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-path) | a walk with no repeated edge; with no repeated vertex |
 | [Circuit](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-circuit) | a trail of length $\ge 1$ from a vertex to itself |
@@ -184,7 +184,7 @@ Table 12: Relations and functions.
 | [Hamiltonian cycle](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-hamiltonian-cycle) | a circuit that visits every vertex once, then returns to its start |
 | [Bipartite](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-bipartite) | $V = V_1 \cup V_2$ with $V_1 \cap V_2 = \emptyset$, and every edge has one endpoint in $V_1$ and one in $V_2$ |
 
-Table 13: Graphs.
+Table 13: [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
 
 ``` text
 procedure bfs(G, s)                       procedure dfs(G, v)   // start: dfs(G, s)
@@ -202,29 +202,29 @@ procedure bfs(G, s)                       procedure dfs(G, v)   // start: dfs(G,
 
 |  |  |
 |----|----|
-| [DFA](https://morrison-lab.github.io/dsc/chapters/automata.html#def-dfa) | $M = (S, \Sigma, \delta, s_0, F)$: states, alphabet, $\delta : S \times \Sigma \to S$, initial state, accepting states |
-| [Transition table](https://morrison-lab.github.io/dsc/chapters/automata.html#def-transition-table) | $\to$ marks the initial state, $*$ each accepting state |
-| Empty string | $\lambda$ |
+| [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) | $M = (S, \Sigma, \delta, s_0, F)$: states, [alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet), $\delta : S \times \Sigma \to S$, initial state, accepting states |
+| [Transition table](https://morrison-lab.github.io/dsc/chapters/transition-tables.html#def-transition-table) | $\to$ marks the initial state, $*$ each accepting state |
+| Empty [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) | $\lambda$ |
 | [Run](https://morrison-lab.github.io/dsc/chapters/automata.html#def-run) on $w = x_1 \cdots x_n$ | $r_0, \ldots, r_n$ with $r_0 = s_0$ and $r_i = \delta(r_{i - 1}, x_i)$ |
-| [Accepts](https://morrison-lab.github.io/dsc/chapters/automata.html#def-accept) $w$ | $r_n \in F$ |
-| [Language](https://morrison-lab.github.io/dsc/chapters/automata.html#def-automaton-language) | $L(M) = {\mathopen{}\left\{w : M \text{ accepts } w\right\}\mathclose{}}$ |
+| [Accepts](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-accept) $w$ | $r_n \in F$ |
+| [Language](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-automaton-language) | $L(M) = {\mathopen{}\left\{w : M \text{ accepts } w\right\}\mathclose{}}$ |
 
-Table 14: Finite automata.
+Table 14: [Finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
 
 ## Trees
 
 |  |  |
 |----|----|
-| [Tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) | a connected graph with no cycles |
+| [Tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) | a [connected graph](https://morrison-lab.github.io/dsc/chapters/walks.html#def-connected) with no [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) |
 | [Edges of a tree](https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-edges) | a tree with $n$ vertices has $n - 1$ edges |
-| [Binary tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-binary-tree) | $\mathtt{nil}$, or $\operatorname{node}(x, L, R)$: root label $x$, subtrees $L$ and $R$ |
+| [Binary tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-binary-tree) | $\mathtt{nil}$, or $\operatorname{node}(x, L, R)$: root [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) $x$, [subtrees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) $L$ and $R$ |
 | In Racket | $\mathtt{nil}$ is `'()`, $\operatorname{node}(x, L, R)$ is `(list x L R)` |
 | [Preorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-preorder) | root, preorder of $L$, preorder of $R$ |
 | [Inorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-inorder) | inorder of $L$, root, inorder of $R$ |
 | [Postorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-postorder) | postorder of $L$, postorder of $R$, root |
-| [Level](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree-level), [height](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree-height) | the root is at level 0, a child one below its parent; height is the largest level |
+| [Level](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree-level), [height](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree-height) | the root is at level 0, a [child](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-child) one below its [parent](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-parent); height is the largest level |
 | [Leaf](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree-leaf) | a vertex with no children |
-| Leaf of a tree with no root | a vertex of degree 1 |
+| Leaf of a tree with no root | a vertex of [degree](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) 1 |
 
 Table 15: Trees.
 
