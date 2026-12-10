@@ -6,7 +6,7 @@ Loop invariants, strong induction, recursion, recurrences and growth rates, with
 
 Published
 
-Last modified: 2026-12-09 19:40:29 (PST)
+Last modified: 2026-12-09 21:29:14 (PST)
 
 This practice exam has the length and point total of Midterm 2: 15 exercises worth 48 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -41,7 +41,11 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 1*. (c). At the first test, $i = 0$ and $t = 5 = 0 \cdot 1 + 5$. If $t = i(i + 1) + 5$ at a test, the body makes $i' = i + 1$ and $t' = i(i + 1) + 5 + 2(i + 1) = (i + 1)(i + 2) + 5 = i'(i' + 1) + 5$, so the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true again at the next test. Option (a) is false at the first test, option (b) is false at the second test ($t = 7$ and $i = 1$), and option (d) is false at the third test ($t = 11$ and $i = 2$).
+> *Solution 1*. (c). At the first test, $i = 0$ and $t = 5 = 0 \cdot 1 + 5$. If $t = i(i + 1) + 5$ at a test, the body makes $i' = i + 1$ and $t' = i(i + 1) + 5 + 2(i + 1) = (i + 1)(i + 2) + 5 = i'(i' + 1) + 5$, so the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true again at the next test. The other options fail:
+>
+> - **(a)** It is false at the first test.
+> - **(b)** It is false at the second test ($t = 7$ and $i = 1$).
+> - **(d)** It is false at the third test ($t = 11$ and $i = 2$).
 >
 > [Loop Invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) defines a [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant) and shows how to check one.
 
@@ -125,7 +129,11 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 5*. (d). $\log_2 (n^5) = 5 \log_2 n$, so $c = 5$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness). The others are false. In (a), $\frac{n^3}{n^2 \log_2 n} = \frac{n}{\log_2 n}$ grows without bound. In (b), $\frac{3^n}{2^n} = (3/2)^n$ grows without bound. In (c), going from $n - 1$ to $n$ multiplies $\frac{n!}{2^n}$ by $\frac{n}{2}$, which is at least $\frac{5}{2}$ once $n \ge 5$, so $\frac{n!}{2^n}$ grows without bound.
+> *Solution 5*. (d). $\log_2 (n^5) = 5 \log_2 n$, so $c = 5$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness). The others are false:
+>
+> - **(a)** $\frac{n^3}{n^2 \log_2 n} = \frac{n}{\log_2 n}$ grows without bound.
+> - **(b)** $\frac{3^n}{2^n} = (3/2)^n$ grows without bound.
+> - **(c)** Going from $n - 1$ to $n$ multiplies $\frac{n!}{2^n}$ by $\frac{n}{2}$, which is at least $\frac{5}{2}$ once $n \ge 5$, so $\frac{n!}{2^n}$ grows without bound.
 >
 > [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and compares these growth rates.
 

@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 19:40:29 (PST)
+Last modified: 2026-12-09 21:29:14 (PST)
 
 > **NOTE:**
 >
@@ -209,6 +209,20 @@ I check Canvas during working hours, Monday to Friday, and I expect you to check
 If something in the course materials seems wrong, ask. The course materials include the notes, worksheets, assignments, and anything I say or show in class, including my slides. I will make mistakes, and so will the other authors of the materials.
 
 Do not assume that you are the confused one when the material might be wrong. Ask your question first, in class or outside it, and we can talk through your reasoning together. If you are right, we all learn something and I fix the material. If you are not, we can jointly find out where the confusion started.
+
+### Reporting Errors and Requesting Changes
+
+You are welcome, and encouraged, to report errors in the public course materials and to suggest changes to them. That includes a typo, a wrong [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), a confusing explanation, or a broken link, and also a request for something new, such as another example, an exercise, or a feature of the website. These sites hold the public course materials, each with its own GitHub [repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) tracker:
+
+- [CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/), this syllabus and the calendar: [issues](https://github.com/Morrison-Lab/csci201/issues)
+- [*Math for Computer Science*](https://morrison-lab.github.io/mcs/), the notes on logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and recursion: [issues](https://github.com/Morrison-Lab/mcs/issues)
+- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/), the notes on functional programming in Racket: [issues](https://github.com/Morrison-Lab/ifp/issues)
+- [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/), the notes on [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), automata and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree): [issues](https://github.com/Morrison-Lab/dsc/issues)
+- [*Data Structures and Algorithms*](https://morrison-lab.github.io/dsa/) and [*Automata and Formal Languages*](https://morrison-lab.github.io/afl/), the notes for later courses that build on this one: [data structures issues](https://github.com/Morrison-Lab/dsa/issues) and [automata issues](https://github.com/Morrison-Lab/afl/issues)
+
+Every page of these sites has a “Report an issue” link, under the page’s table of contents, which opens a new issue in the right repository. Opening an issue needs a free [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github). If you already know the fix, the page’s “Edit this page” link opens its source on GitHub, where you can propose the change as a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). Either way, I read every report, and a report that improves the materials helps every later student.
+
+GitHub issues are the one exception to sending course matters through Canvas ([Communication](#communication)). Anyone on the internet can read an issue, so keep each issue to the public materials themselves. Anything about your own work, your grades, or a graded assignment, quiz, or exam and its solution still goes in a Canvas message to me, and so does any correction you would rather not make in public.
 
 ### Health Precautions
 
