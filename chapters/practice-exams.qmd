@@ -15,3 +15,6 @@ and then check your answers against the solutions on its page.
 - [Practice Midterm 1](practice-exams/midterm-1.qmd)
   ([PDF without solutions](practice-exams/midterm-1-exercises.pdf)):
   logic, [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
+- [Practice Midterm 2](practice-exams/midterm-2.qmd)
+  ([PDF without solutions](practice-exams/midterm-2-exercises.pdf)):
+  [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction), recursion, [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and growth rates.
