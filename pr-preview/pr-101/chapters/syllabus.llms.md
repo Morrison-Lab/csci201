@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 15:20:30 (PST)
+Last modified: 2026-12-09 17:38:20 (PST)
 
 > **NOTE:**
 >
@@ -85,6 +85,10 @@ Homework, labs, and exams test and measure the outcomes below. On completion of 
 - The ability to prove basic theorems involving these concepts using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 - The ability to use functional style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
 
+> **NOTE:**
+>
+> The course description and outcomes are adapted from the “Overview” and “Course Outcomes” sections of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
 ## Materials and Resources
 
 ### Textbooks and Readings
@@ -140,6 +144,10 @@ I will distribute worksheets, homework, and lab materials on Canvas. The lecture
 ### Course Materials
 
 Do not sell or distribute questions or answers to any assignment, quiz, or exam, or other course materials given out on Canvas. The lecture notes on this site are open, under the license on the [home page](../index.llms.md).
+
+> **NOTE:**
+>
+> The rule against selling or distributing course materials is adapted from the “In-class Behavior, Norms, and University Policies” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
 
 ### Software
 
@@ -208,7 +216,13 @@ If you are sick with something that could be communicable, let me know ahead of 
 
 ### Active Learning
 
+You are all on your way to becoming professional computer scientists, and I want every one of you to succeed.
+
 Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.
+
+> **NOTE:**
+>
+> The two paragraphs above are adapted from the “Culture and Environment” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
 
 The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
 
@@ -239,6 +253,10 @@ On the first day of class, I will give each student an ABCD card, which you will
 #### Worksheets
 
 Most classes include a worksheet: guided practice that reinforces the day’s concepts and prepares you for the exams. Please keep your worksheets organized and bring them to later classes. You are encouraged to work on worksheet problems with classmates, but each student submits their own work and should be able to explain it. I will post selected worksheet solutions after the submission deadline, and review common mistakes at the start of the next class. Most midterm and final exam questions will be adapted from worksheet problems.
+
+> **NOTE:**
+>
+> This description of the worksheets is adapted from the “Weekly Worksheets” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
 
 ### Writing to Think
 
@@ -274,14 +292,14 @@ Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.g
 
 Course grades are letter grades, based on:
 
-| Category | Weight |
-|:---|:---|
-| Homework | 10% |
-| Programming labs | 15% |
-| Worksheets | 14% |
-| Syllabus quiz | 1% |
-| Three midterm exams (10%, 25%, 25%) | 60% |
-| Final exam (optional) | replaces the weighted midterm average, if higher |
+| Category                       | Weight                                  |
+|:-------------------------------|:----------------------------------------|
+| Homework                       | 10%                                     |
+| Programming labs               | 30%                                     |
+| Worksheets                     | 14%                                     |
+| Syllabus quiz                  | 1%                                      |
+| Three midterm exams (15% each) | 45%                                     |
+| Final exam (optional)          | replaces the midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above, by the standard scale:
 
@@ -294,6 +312,10 @@ I will assign final letter grades based on the weighted average of the categorie
 | under 60%             | F            |
 
 Thresholds for plus and minus grades are at my discretion. The overall grade Canvas displays may be inaccurate; the weights above are the ones that count.
+
+> **NOTE:**
+>
+> The letter-grade scale is adapted from the “Assessment and Grading” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
 
 #### Syllabus Quiz
 
@@ -320,13 +342,21 @@ When writing up your work:
 - Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
 - Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.
 
+> **NOTE:**
+>
+> The completion scale and the write-up guidelines are adapted from the “Assignments” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
 - Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.
+
+> **NOTE:**
+>
+> The attendance and deadline rules for labs are adapted from the “Labs” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
 
 #### Exams
 
@@ -336,12 +366,12 @@ The course has three in-class midterm exams, tentatively on Wednesday, January 2
 - Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
 - Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
 - The final exam covers the whole course.
-- Each midterm lasts 50 minutes. Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade, unless your final exam grade replaces them. Midterm 1 counts least because it comes earliest, while you are still getting used to the course and its exams.
+- Each midterm lasts 50 minutes. Each midterm is worth 15% of the course grade, unless your final exam grade replaces them.
 - The final exam lasts 120 minutes.
 
-The final exam is optional. If your grade on the final is higher than the weighted average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
+The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
 
-For example, suppose your midterm grades are 60%, 70% and 80%, a weighted average of 72.5%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 60% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
+For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 45% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
 
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
 
@@ -371,6 +401,10 @@ The course notes treat these points in more depth, under [following the golden r
 
 If you have a question about a grade, send it to me in writing, as a Canvas message (see [Communication](#communication)), within 48 hours of the graded work being returned. You will never lose points for asking.
 
+> **NOTE:**
+>
+> The 48-hour window for grading questions is adapted from the “Revisions and grade disputes” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
 ### Deadlines and Late Work
 
 Canvas lists every due date.
@@ -381,6 +415,10 @@ Canvas lists every due date.
 
 Please talk to me *in advance* if you need an accommodation or an extension; the day an assignment is due is too late. If you miss a deadline or an exam because of a medical emergency, contact me as soon as possible to discuss arrangements.
 
+> **NOTE:**
+>
+> The homework deadline, its automatic extension and the advance-notice rule are adapted from the “Assignments” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
 ### Collaboration and AI Tools
 
 **Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an algorithm or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
@@ -388,6 +426,10 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 **AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
 
 Exams are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+
+> **NOTE:**
+>
+> The collaboration rules and parts of the AI policy are adapted from the “Group Work” and “Artificial Intelligence Policy” sections of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
 
 ### Academic Honesty
 
@@ -398,6 +440,10 @@ As a future professional, your integrity is crucial. It is your responsibility t
 ### Student Conduct
 
 I am committed to maintaining an inclusive, supportive, and professional environment in all academic settings, including lectures, labs, and course-related online spaces. I expect students to live up to the [Association for Computing Machinery (ACM) Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics), the ethical code adopted by nearly every software professional. A pattern of failing to follow the ACM Code of Ethics and Professional Conduct can negatively affect course grades, up to and including a failing grade for the course. Conduct is also considered when determining admission to the major.
+
+> **NOTE:**
+>
+> This section is adapted from the “Disruptive Behavior Clause and Classroom Conduct” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
 
 ### Disabilities
 
