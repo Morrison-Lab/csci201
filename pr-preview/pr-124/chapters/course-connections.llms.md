@@ -6,7 +6,7 @@ How its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-10 00:33:39 (PST)
+Last modified: 2026-12-10 00:56:53 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 
@@ -144,6 +144,7 @@ flowchart LR
     t_proof_contrapositive["contrapositive proofs"]
     t_proof_contradiction["proofs by contradiction"]
     t_sets["sets"]
+    t_set_proofs["proofs with sets"]
     t_functions["functions"]
     t_induction["induction"]
     t_strong_induction["strong induction"]
@@ -196,6 +197,7 @@ flowchart LR
   t_trees --> t_spanning_trees
   t_state_machines --> t_automata
   t_recursion --> t_fp
+  t_sets --> t_set_proofs
   style c_csci201 stroke-width:3px
   click t_t141_functions "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=141" "Open the catalog entry" _blank
   click t_t141_control "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=141" "Open the catalog entry" _blank
@@ -209,6 +211,7 @@ flowchart LR
   click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
   click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
   click t_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
+  click t_set_proofs "https://morrison-lab.github.io/mcs/chapters/set-proofs.html" "Open the notes" _blank
   click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click t_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction" "Open the notes" _blank
   click t_strong_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction" "Open the notes" _blank
@@ -535,7 +538,7 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | sequence | the running time of a recursive algorithm satisfies a recurrence |
 | [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | sequence | solving a recurrence tells how fast its sequence grows |
 | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | sequence | asymptotic notation names classes of growth rates |
-| [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | sequence | a function assigns to each element of its domain, a set, one element of its codomain, another set |
+| [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | sequence | a function assigns to each element of one set, its domain, one element of another set, its codomain |
 | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | [CSCI 201: relations](https://morrison-lab.github.io/dsc/chapters/relations.html) | sequence | a function is a relation in which each input has exactly one output |
 | [CSCI 201: relations](https://morrison-lab.github.io/dsc/chapters/relations.html) | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | sequence | a directed graph is a relation on its set of vertices |
 | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 201: paths](https://morrison-lab.github.io/dsc/chapters/graphs.html) | sequence |  |
@@ -551,7 +554,10 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | inferred | a proof is a chain of inference rules and logical equivalences applied to propositions |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: proofs by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | inferred | a proof is a chain of inference rules and logical equivalences applied to propositions |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | inferred | union, intersection and complement are defined by or, and and not |
-| [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | inferred | set-builder notation defines a set by a predicate |
+| [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | inferred | set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional |
+| [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | sequence |  |
+| [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | inferred | a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional |
+| [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | inferred | a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional |
 | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: relations](https://morrison-lab.github.io/dsc/chapters/relations.html) | inferred | a relation is a set of ordered pairs, a subset of a Cartesian product |
 | [CSCI 201: induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction) | [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | inferred | induction proves that a guessed closed form solves a recurrence |
 | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | [CSCI 201: functional programming in Racket](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) | inferred | a Racket function, like a math function, gives each input one output |
