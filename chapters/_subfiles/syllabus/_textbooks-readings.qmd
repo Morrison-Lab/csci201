@@ -27,7 +27,8 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
   so its code may need small changes to run in the labs.
 - [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.),
   by Harold Abelson and Gerald Jay Sussman with Julie Sussman,
-  free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from.
+  free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/),
+  the language Racket grew from.
   The modules of the [functional programming notes](https://morrison-lab.github.io/ifp/) follow its chapters 1 to 3.
 - [*Teach Yourself Scheme in Fixnum Days*](https://ds26gte.github.io/tyscheme/),
   by Dorai Sitaram,
