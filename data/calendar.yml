@@ -7,7 +7,7 @@
 #   - _variables.yml, the same dates spelled out for prose,
 #     used in pages as {{< var dates.midterm-1.long >}} ("Friday, January 29").
 # Edit this file, then run `python3 tools/calendar.py`;
-# check-course-connections.yml fails when the generated files are stale.
+# check-generated-files.yml fails when the generated files are stale.
 #
 # Each week gives its Sunday (`start`) and the items of each day:
 # mon, wed and fri are the lecture days, and lab is the week's lab,

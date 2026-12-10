@@ -1,0 +1,14 @@
+::: {#exr-pm1-converse answer-space="0.5in"}
+#### The converse of a conditional (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) of
+"if a triangle is equilateral, then it is isosceles"?
+
+a. If a triangle is isosceles, then it is equilateral.
+b. If a triangle is not equilateral, then it is not isosceles.
+c. If a triangle is not isosceles, then it is not equilateral.
+d. A triangle is equilateral and is not isosceles.
+
+:::

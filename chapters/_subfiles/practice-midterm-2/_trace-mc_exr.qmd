@@ -1,0 +1,20 @@
+::: {#exr-pm2-trace-mc answer-space="0.5in"}
+#### Tracing a recursive function (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+```racket
+(define (g lst)
+  (cond [(empty? lst) 0]
+        [(even? (first lst)) (+ (first lst) (g (rest lst)))]
+        [else (- (g (rest lst)) 1)]))
+```
+
+What does `(g '(4 3 6 5 1))` return?
+
+a. 7
+b. 10
+c. 3
+d. 4
+
+:::

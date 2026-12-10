@@ -1,0 +1,7 @@
+::: {#exr-pm2-witnesses answer-space="2in"}
+#### Witnesses for a big-O bound (4 points)
+
+Find [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness) $c$ and $N$ for $4 n^3 - 5 n + 9 = \bigO{n^3}$,
+and show that they are witnesses.
+
+:::

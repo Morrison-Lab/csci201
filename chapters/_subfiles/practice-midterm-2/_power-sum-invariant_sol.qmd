@@ -1,0 +1,49 @@
+::: {#sol-pm2-power-sum-invariant}
+
+Let $I$ be the invariant.
+
+**Initialization.**
+At the first test, $i = 0$, $s = 0$ and $p = 1$,
+so $s = 0 = p - 1$, $p = 1 = 2^0$, and $i = 0 \le n$.
+
+**Maintenance.**
+Suppose $I$ and the [guard](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-guard) $i < n$ are true at a test.
+At the next test, $s' = s + p$, $p' = 2p$ and $i' = i + 1$, so
+
+$$
+\ba
+s'
+&= s + p
+\\&= (p - 1) + p
+&& \text{(} I \text{)}
+\\&= 2p - 1
+\\&= p' - 1,
+\ea
+$$
+
+and $p' = 2p = 2 \cdot 2^i = 2^{i + 1} = 2^{i'}$ by $I$.
+Since $i$ and $n$ are [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) and $i < n$,
+$i' = i + 1 \le n$.
+
+**Termination.**
+Each pass raises $i$ by 1,
+and by $I$,
+$i \le n$ at every test,
+so $n - i$ is a nonnegative integer
+that falls by 1 on each pass,
+and the loop stops.
+It stops at a test
+where $i < n$ is false,
+so $i \ge n$,
+and with $i \le n$, $i = n$.
+Then $p = 2^n$ and $s = 2^n - 1$,
+which `powSum` returns.
+
+Full credit needs all three steps:
+initialization checked on the first values,
+maintenance that uses $I$ and the guard to reach each part of $I$ for the new values,
+and termination with both why the loop stops and why $i = n$ when it does.
+
+[Loop Invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) proves loops correct this way, with a [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant) and a [loop variant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-variant).
+
+:::
