@@ -217,14 +217,13 @@ def merged_sections(names, data, skip=None):
             sections -= skip.setdefault(source, set())
             skip[source] |= sections
         if sections:
-            numbers = compress(sections)
             unit = book["unit"] + ("s" if len(sections) > 1 else "")
-            parts.append((source, f"{book['name']} {unit} {numbers}", numbers))
+            parts.append((source, f"{unit} {compress(sections)}"))
     return parts
 
 
 def compress(sections):
-    """Write sections such as {"2.1", "2.2", "2.3", "3.1"} as "2.1--2.3, 3.1".
+    """Write sections such as {"2.1", "2.2", "2.3", "3.1", "4.2"} as "2.1--2.3, 3.1 and 4.2".
 
     A run of consecutive sections of one chapter, or of consecutive chapters, becomes a range.
     """
@@ -238,12 +237,16 @@ def compress(sections):
             runs.append([n])
     text = [".".join(map(str, r[0])) if len(r) == 1
             else ".".join(map(str, r[0])) + "--" + ".".join(map(str, r[-1])) for r in runs]
-    return ", ".join(text)
+    return text[0] if len(text) == 1 else ", ".join(text[:-1]) + " and " + text[-1]
 
 
 def check_readings(data):
     """Fail on a reading for a link no one defines, or a source no one names."""
     links = data.get("links") or {}
+    for source, book in (data.get("reading-sources") or {}).items():
+        missing = {"name", "book", "unit"} - set(book)
+        if missing:
+            raise ValueError(f"reading-sources.{source}: needs {sorted(missing)}")
     sources = set(data.get("reading-sources") or {})
     for name, entry in (data.get("readings") or {}).items():
         if name not in links:
@@ -268,13 +271,15 @@ def week_readings(data, weekly):
     and a section two chapters share only in the first of those weeks.
     """
     readings = data.get("readings") or {}
+    sources = data.get("reading-sources") or {}
     seen = set()
     shown = {}  # book -> sections an earlier week already lists
     out = {}
     for week, names in weekly.items():
         new = [n for n in dict.fromkeys(names) if n in readings and n not in seen]
         seen.update(new)
-        out[week] = "; ".join(text for _, text, _ in merged_sections(new, data, shown))
+        out[week] = "; ".join(f"{sources[s]['name']} {parts}"
+                              for s, parts in merged_sections(new, data, shown))
     return out
 
 
@@ -286,6 +291,7 @@ def homework_readings(data, dates, taught):
     """
     links = data.get("links") or {}
     readings = data.get("readings") or {}
+    sources = data.get("reading-sources") or {}
     out = {"generated": HEADER, "homework": {}}
     for hw in data.get("homework") or []:
         where = f"homework: {hw['name']}"
@@ -300,7 +306,8 @@ def homework_readings(data, dates, taught):
             if name not in before:
                 raise ValueError(f"{where}: covers {name!r}, which no class before {due} links")
             notes.append({"title": readings[name]["title"], "url": links[name]})
-        books = {source: text for source, text, _ in merged_sections(hw["covers"], data)}
+        books = {s: f"{sources[s]['name']}, {sources[s]['book']}: {parts}"
+                 for s, parts in merged_sections(hw["covers"], data)}
         out["homework"][hw["id"]] = {"name": hw["name"], "notes": notes, "books": books}
     return json.dumps(out, indent=2, ensure_ascii=False) + "\n"
 

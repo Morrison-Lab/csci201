@@ -67,10 +67,11 @@ links:
 # Epp gives sections of the 5th edition, from its table of contents;
 # Fleck gives chapters of version 1.4, from its contents page;
 # Rosen gives sections of the 8th edition, from its table of contents.
+# The homework names each book by its title and edition too.
 reading-sources:
-  epp: {name: Epp, unit: section}
-  fleck: {name: Fleck, unit: chapter}
-  rosen: {name: Rosen, unit: section}
+  epp: {name: Epp, book: "*Discrete Mathematics with Applications*, 5th edition", unit: section}
+  fleck: {name: Fleck, book: "*Building Blocks for Theoretical Computer Science*, version 1.4", unit: chapter}
+  rosen: {name: Rosen, book: "*Discrete Mathematics and Its Applications*, 8th edition", unit: section}
 
 # The reading for each notes chapter, keyed by its link name above:
 # its title, and the matching sections or chapters of each optional book.
