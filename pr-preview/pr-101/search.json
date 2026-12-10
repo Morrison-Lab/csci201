@@ -994,7 +994,7 @@
     "href": "chapters/labs/lab1.html#the-big-idea",
     "title": "Lab 1",
     "section": "The big idea",
-    "text": "The big idea\nA mathematical function can be written as a Racket function. This course uses functional programming to express computation, functions, predicates and recursion in a way that matches the mathematics."
+    "text": "The big idea\nA mathematical function can be written as a Racket function. This course uses functional programming to express four ideas in a way that matches the mathematics:\n\ncomputation;\nfunctions;\npredicates;\nrecursion."
   },
   {
     "objectID": "chapters/labs/lab1.html#first-worksheet-0",
@@ -1022,7 +1022,7 @@
     "href": "chapters/labs/lab1.html#learning-goals",
     "title": "Lab 1",
     "section": "Learning goals",
-    "text": "Learning goals\nAfter this lab you should be able to:\n\nuse DrRacket to write, run and save a Racket program;\nevaluate simple Racket expressions written in prefix notation;\ndefine simple Racket functions;\nwrite predicates, functions that return true or false;\nuse the list operations first, rest, cons, list and append;\nexplain how a Racket function relates to a mathematical function."
+    "text": "Learning goals\nAfter this lab you should be able to:\n\nuse DrRacket to write, run and save a Racket program;\nevaluate simple Racket expressions written in prefix notation;\ndefine simple Racket functions;\nwrite predicates as Racket functions;\nuse the list operations first, rest, cons, list and append;\nexplain how a Racket function relates to a mathematical function."
   },
   {
     "objectID": "chapters/labs/lab1.html#the-drracket-window",
@@ -1050,7 +1050,7 @@
     "href": "chapters/labs/lab1.html#part-2-conditionals-and-predicates",
     "title": "Lab 1",
     "section": "Part 2: conditionals and predicates",
-    "text": "Part 2: conditionals and predicates\nA predicate is a function that returns true or false. Racket writes true as #t and false as #f. By custom, the name of a Racket predicate ends in a question mark.\nFor example, this predicate is true exactly when \\(x &gt; 0\\):\n(define (above-zero? x)\n  (&gt; x 0))\nTry (above-zero? 5), (above-zero? -2) and (above-zero? 0).\nThis matches a predicate in logic: the predicate \\(P(x)\\): “\\(x &gt; 0\\)” becomes the Racket function\n(define (P x)\n  (&gt; x 0))\nRacket combines true-or-false values with and, or and not, as logic combines statements with \\(\\land\\), \\(\\lor\\) and \\(\\lnot\\): for example, (and (&gt; x 0) (&lt; x 5)) is true exactly when \\(0 &lt; x &lt; 5\\).\n\nTask 7\nDefine a predicate nonzero?, which returns true when \\(x \\neq 0\\).\nFor example:\n(nonzero? 5)             ; returns #t\n(nonzero? 0)             ; returns #f\n\n\nTask 8\nRacket’s even? tells you whether an integer is even.\nDefine a predicate even-and-positive?, which returns true when \\(x\\) is both even and positive.\nFor example:\n(even-and-positive? 8)   ; returns #t\n(even-and-positive? -4)  ; returns #f\n\n\nTask 9\nDefine a predicate between-0-and-10?, which returns true when \\(0 \\le x \\le 10\\).\nFor example:\n(between-0-and-10? 7)    ; returns #t\n(between-0-and-10? 12)   ; returns #f"
+    "text": "Part 2: conditionals and predicates\nRacket writes true as #t and false as #f. A Racket function that returns #t or #f can express a predicate. By custom, the name of such a function ends in a question mark.\nFor example, the predicate \\(P(x)\\): “\\(x &gt; 0\\)” becomes this Racket function:\n(define (above-zero? x)\n  (&gt; x 0))\nTry (above-zero? 5), (above-zero? -2) and (above-zero? 0).\nRacket combines true-or-false values with and, or and not, as logic combines statements with \\(\\land\\), \\(\\lor\\) and \\(\\lnot\\): for example, (and (&gt; x 0) (&lt; x 5)) is true exactly when \\(0 &lt; x &lt; 5\\). Racket writes \\(=\\) as =, and it also has &lt;= and &gt;=, for \\(\\le\\) and \\(\\ge\\).\n\nTask 7\nDefine a predicate nonzero?, which returns true when \\(x \\neq 0\\).\nFor example:\n(nonzero? 5)             ; returns #t\n(nonzero? 0)             ; returns #f\n\n\nTask 8\nRacket’s even? tells you whether an integer is even.\nDefine a predicate even-and-positive?, which takes an integer \\(x\\) and returns true when \\(x\\) is both even and positive.\nFor example:\n(even-and-positive? 8)   ; returns #t\n(even-and-positive? -4)  ; returns #f\n\n\nTask 9\nDefine a predicate between-0-and-10?, which returns true when \\(0 \\le x \\le 10\\).\nFor example:\n(between-0-and-10? 7)    ; returns #t\n(between-0-and-10? 12)   ; returns #f"
   },
   {
     "objectID": "chapters/labs/lab1.html#part-3-lists-as-data",

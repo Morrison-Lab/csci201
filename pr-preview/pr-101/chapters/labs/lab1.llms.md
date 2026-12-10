@@ -6,13 +6,18 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-09 23:49:03 (PST)
+Last modified: 2026-12-10 00:09:54 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
 ## The big idea
 
-A mathematical function can be written as a Racket function. This course uses functional programming to express computation, functions, predicates and recursion in a way that matches the mathematics.
+A mathematical function can be written as a Racket function. This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to express four ideas in a way that matches the mathematics:
+
+- computation;
+- functions;
+- [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate);
+- recursion.
 
 ## First, Worksheet 0
 
@@ -39,7 +44,7 @@ After this lab you should be able to:
 - use DrRacket to write, run and save a Racket program;
 - evaluate simple Racket expressions written in prefix notation;
 - define simple Racket functions;
-- write predicates, functions that return true or false;
+- write [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) as Racket functions;
 - use the list operations `first`, `rest`, `cons`, `list` and `append`;
 - explain how a Racket function relates to a mathematical function.
 
@@ -158,9 +163,9 @@ For example:
 
 ## Part 2: conditionals and predicates
 
-A **predicate** is a function that returns true or false. Racket writes true as `#t` and false as `#f`. By custom, the name of a Racket predicate ends in a question mark.
+Racket writes true as `#t` and false as `#f`. A Racket [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that returns `#t` or `#f` can express a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate). By custom, the name of such a function ends in a question mark.
 
-For example, this predicate is true exactly when $x > 0$:
+For example, the predicate $P(x)$: “$x > 0$” becomes this Racket function:
 
 ``` racket
 (define (above-zero? x)
@@ -169,14 +174,7 @@ For example, this predicate is true exactly when $x > 0$:
 
 Try `(above-zero? 5)`, `(above-zero? -2)` and `(above-zero? 0)`.
 
-This matches a predicate in logic: the predicate $P(x)$: “$x > 0$” becomes the Racket function
-
-``` racket
-(define (P x)
-  (> x 0))
-```
-
-Racket combines true-or-false values with `and`, `or` and `not`, as logic combines statements with $\land$, $\lor$ and $\lnot$: for example, `(and (> x 0) (< x 5))` is true exactly when $0 < x < 5$.
+Racket combines true-or-false values with `and`, `or` and `not`, as logic combines statements with $\land$, $\lor$ and $\lnot$: for example, `(and (> x 0) (< x 5))` is true exactly when $0 < x < 5$. Racket writes $=$ as `=`, and it also has `<=` and `>=`, for $\le$ and $\ge$.
 
 ### Task 7
 
@@ -193,7 +191,7 @@ For example:
 
 Racket’s `even?` tells you whether an integer is even.
 
-Define a predicate `even-and-positive?`, which returns true when $x$ is both even and positive.
+Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an integer $x$ and returns true when $x$ is both even and positive.
 
 For example:
 
