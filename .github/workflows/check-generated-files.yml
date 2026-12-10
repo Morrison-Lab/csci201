@@ -1,0 +1,23 @@
+# Fails when a committed file that a script writes from a data file is stale:
+# the diagrams and tables that chapters/course-connections.qmd includes are
+# written from data/course-connections.yml by tools/course_connections.py.
+# The script also exits non-zero when that file names an unknown course or
+# topic or leaves an inferred link without a reason, which fails this check too.
+# Fix: edit the YAML, then run `python3 tools/course_connections.py`.
+# Replaces the one-off check-course-connections.yml (one home per fact:
+# https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/structured-data-in-structured-formats.md).
+name: Check generated files
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    uses: Morrison-Lab/gha/.github/workflows/check-generated-files.yml@v3
+    with:
+      setup: python3 -m pip install pyyaml
+      command: python3 tools/course_connections.py
