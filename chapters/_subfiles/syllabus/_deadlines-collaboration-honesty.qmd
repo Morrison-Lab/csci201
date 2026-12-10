@@ -39,7 +39,7 @@ you may copy into your lab file any code that the lab page gives you or tells yo
 
 **AI tools.**
 AI tools such as large language model chatbots
-are **allowed on homework, worksheets and labs, but not on exams, Quiz 0 or the syllabus quiz**.
+are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or Quiz 0**.
 Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
