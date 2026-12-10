@@ -13,7 +13,8 @@ chapters/_subfiles/course-connections/:
 - _other-courses.qmd: courses that need CSCI 305 but name no 201 topic
 
 It also rewrites the "Lecture Notes" navbar menu and sidebar section in
-_quarto-website.yml, between their BEGIN and END marker comments,
+_quarto-website.yml, after their `# BEGIN lecture-notes-*` marker comments
+(each block runs to the end of its list),
 so they link every notes site that CSCI 201's topics link to.
 
 Run from the repository root:
