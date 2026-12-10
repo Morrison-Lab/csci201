@@ -10,12 +10,14 @@ dates:
   survey-due: 2027-01-08
   syllabus-quiz: 2027-01-08
   worksheet-2: 2027-01-08
+  add-deadline: 2027-01-11
   lab-1-due: 2027-01-11
   worksheet-3: 2027-01-11
   worksheet-4: 2027-01-13
   homework-1-due: 2027-01-15
   homework-2-release: 2027-01-15
   worksheet-5: 2027-01-15
+  drop-deadline: 2027-01-17
   mlk-day: 2027-01-18
   lab-2-due: 2027-01-20
   worksheet-6: 2027-01-20
@@ -42,6 +44,7 @@ dates:
   midterm-2: 2027-02-17
   homework-5-release: 2027-02-19
   worksheet-16: 2027-02-19
+  withdraw-deadline: 2027-02-21
   lab-7-due: 2027-02-22
   worksheet-17: 2027-02-22
   worksheet-18: 2027-02-24
