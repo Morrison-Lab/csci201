@@ -34,6 +34,20 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
   It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
   so its code will not run in the labs.
 
+Textbooks that teach discrete mathematics through a functional language other than Racket,
+so their code will not run in the labs either:
+
+- [*Discrete Mathematics and Functional Programming*](https://cs.wheaton.edu/~tvandrun/dmfp/),
+  by Thomas VanDrunen (Franklin, Beedle and Associates, 2012),
+  which teaches the two subjects together, in Standard ML.
+- *Discrete Mathematics Using a Computer*,
+  by John O'Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006),
+  which implements each topic in [Haskell](https://www.haskell.org/);
+  its [companion page](https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/) has the software.
+- *The Haskell Road to Logic, Maths and Programming*,
+  by Kees Doets and Jan van Eijck (College Publications, 2004),
+  free as a PDF from [the CWI repository](https://ir.cwi.nl/pub/17769/).
+
 Other useful references for discrete mathematics:
 
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/),
@@ -68,6 +82,8 @@ Other useful references for discrete mathematics:
   by Daniel Velleman (Cambridge University Press, 2019),
   which starts from logic and sets
   and shows the scratch work behind each proof about numbers, sets, relations and functions.
+  Its free companion, [*How To Prove It with Lean*](https://djvelleman.github.io/HTPIwL/),
+  checks the same proofs in the proof assistant [Lean](https://lean-lang.org/).
 - [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.),
   by Michael Sipser (Cengage, 2012),
   a standard upper-division textbook.
