@@ -21,7 +21,6 @@ Discrete mathematics and [proofs](https://morrison-lab.github.io/mcs/chapters/di
   and [congruences](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence).
   Amites Sarkar's [Winter 2025 syllabus](https://faculty.sarkara.wwu.edu/302%28Winter2025%29syll.pdf)
   has students invent proofs of [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on problem sheets and present them in class.
-
 - MIT's [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
   (Spring 2015, on MIT OpenCourseWare),
   with recorded lectures, readings and problem sets.
