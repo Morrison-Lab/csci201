@@ -49,7 +49,7 @@ If you are not, we can jointly find out where the confusion started.
 You are welcome, and encouraged,
 to report errors in the public course materials
 and to suggest changes to them.
-That includes a typo, a wrong statement, a confusing explanation, or a broken link,
+That includes a typo, a wrong [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), a confusing explanation, or a broken link,
 and also a request for something new,
 such as another example, an exercise, or a feature of the website.
 These sites hold the public course materials,
@@ -61,13 +61,13 @@ and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/abo
   this syllabus and the calendar:
   [issues](https://github.com/Morrison-Lab/csci201/issues)
 - [*Math for Computer Science*](https://morrison-lab.github.io/mcs/),
-  the notes on logic, proofs, sets, functions, induction and recursion:
+  the notes on logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and recursion:
   [issues](https://github.com/Morrison-Lab/mcs/issues)
 - [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/),
   the notes on functional programming in Racket:
   [issues](https://github.com/Morrison-Lab/ifp/issues)
 - [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/),
-  the notes on relations, graphs, automata and trees:
+  the notes on [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), automata and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree):
   [issues](https://github.com/Morrison-Lab/dsc/issues)
 - [*Data Structures and Algorithms*](https://morrison-lab.github.io/dsa/)
   and [*Automata and Formal Languages*](https://morrison-lab.github.io/afl/),
@@ -75,12 +75,12 @@ and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/abo
   [data structures issues](https://github.com/Morrison-Lab/dsa/issues)
   and [automata issues](https://github.com/Morrison-Lab/afl/issues)
 
-Every page of these sites has a **Report an issue** link,
+Every page of these sites has a "Report an issue" link,
 under the page's table of contents,
 which opens a new issue in the right repository.
 Opening an issue needs a free [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
 If you already know the fix,
-the page's **Edit this page** link opens its source on GitHub,
+the page's "Edit this page" link opens its source on GitHub,
 where you can propose the change as a
 [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 Either way, I read every report,
