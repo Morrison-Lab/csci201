@@ -123,10 +123,9 @@ website:
           - chapters/note-sheets/midterm-2.qmd
           - chapters/note-sheets/midterm-3.qmd
           - chapters/note-sheets/final.qmd
-      - section: "Practice Exams"
-        href: chapters/practice-exams.qmd
-        contents:
-          - chapters/practice-exams/midterm-1.qmd
+      # One practice exam so far, so the sidebar links its list page directly;
+      # it becomes a section when Practice Midterm 2 adds a second page.
+      - chapters/practice-exams.qmd
       - text: "Lecture Notes"
         href: https://morrison-lab.github.io/mcs/
 

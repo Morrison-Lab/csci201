@@ -4,7 +4,7 @@
 The inductive step assumes the claim for one [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k$
 and shows it for $k + 1$.
 Option (a) assumes what the proof [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) out to show,
-option (c) runs the step backwards, <!-- check-term-links: allow: the verb, not the run of an automaton -->
+option (c) runs the step backwards,
 and option (d) is the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
 
 [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) sets out the parts of a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
