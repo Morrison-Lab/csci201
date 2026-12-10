@@ -32,7 +32,7 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
 - [*Teach Yourself Scheme in Fixnum Days*](https://ds26gte.github.io/tyscheme/),
   by Dorai Sitaram,
   free online, is a short, practical introduction to Scheme;
-  its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course.
+  its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course. <!-- check-term-links: allow: Scheme's if and cond forms, not a logical conditional -->
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1),
   by Thomas Mailund (Apress), is an optional reading.
   It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
