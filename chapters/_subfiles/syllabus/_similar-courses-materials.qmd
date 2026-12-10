@@ -63,8 +63,10 @@ Each course's page linked here gives its catalog description.
 - The University of Washington's [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/),
   with lecture slides and homework from past quarters.
 - Stanford's [Math 61DM *Modern Mathematics: Discrete Methods*](https://stanford.edu/~jacobfox/61DM) (Fall 2018),
-  an honors first-year course that teaches [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra) beside discrete mathematics
-  and then uses each to prove results in the other.
+  a rigorous first-year introduction to [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra) and discrete mathematics.
+  Many of its lectures follow Jiří Matoušek's
+  [*Thirty-three Miniatures*](https://kam.mff.cuni.cz/~matousek/stml-53-matousek-1.pdf),
+  which applies linear algebra to problems about counting, codes and [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
   Jacob Fox's [syllabus](https://stanford.edu/~jacobfox/61DMfiles/Math61DMSyllabusFall2018.pdf) schedules each lecture,
   and the [course files](https://stanford.edu/~jacobfox/61DMfiles/) hold its homework, some solutions, practice exams
   and handouts on counting, inclusion-exclusion and generating functions.
