@@ -79,7 +79,7 @@ Other useful references for discrete mathematics:
   and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages
   in more depth than this course;
   the rest of the book is beyond CSCI 201.
-- [*Introduction to Theory of Computation*](http://cglab.ca/~michiel/TheoryOfComputation/),
+- [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/),
   by Anil Maheshwari and Michiel Smid (Carleton University, 2024),
   a free textbook whose Chapter 2 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages;
   the rest of the book is beyond CSCI 201.
