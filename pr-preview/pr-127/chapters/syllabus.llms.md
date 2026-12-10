@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 01:15:44 (PST)
+Last modified: 2026-12-10 01:41:18 (PST)
 
 > **NOTE:**
 >
@@ -107,6 +107,12 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
 - [*Teach Yourself Scheme in Fixnum Days*](https://ds26gte.github.io/tyscheme/), by Dorai Sitaram, free online, is a short, practical introduction to Scheme; its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/), so its code will not run in the labs.
 
+Textbooks that teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language other than Racket, so their code will not run in the labs either:
+
+- [*Discrete Mathematics and Functional Programming*](https://cs.wheaton.edu/~tvandrun/dmfp/), by Thomas VanDrunen (Franklin, Beedle and Associates, 2012), which teaches the two subjects together, in Standard ML.
+- *Discrete Mathematics Using a Computer*, by John O’Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006), which implements each topic in [Haskell](https://www.haskell.org/); its [companion page](https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/) has the software.
+- [*The Haskell Road to Logic, Maths and Programming*](https://www.collegepublications.co.uk/computing/?00004), by Kees Doets and Jan van Eijck (2nd edition, College Publications, 2012).
+
 Other useful references for discrete mathematics:
 
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/), by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.
@@ -118,7 +124,7 @@ Other useful references for discrete mathematics:
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
-- [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions.
+- [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions. Its free companion, [*How To Prove It with Lean*](https://djvelleman.github.io/HTPIwL/), checks the same proofs in the proof assistant [Lean](https://lean-lang.org/).
 - [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
 - [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/), by Anil Maheshwari and Michiel Smid (Carleton University, 2024), a free textbook whose Chapter 2 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages; the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building [truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
