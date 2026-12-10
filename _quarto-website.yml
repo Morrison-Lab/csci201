@@ -242,6 +242,11 @@ format:
     embed-resources: false
     fig-cap-location: top
     html-math-method: mathjax
+    # A link to a definition, theorem, section or other numbered element on
+    # another page, or on another lab site, shows that element in a pop-up on
+    # hover or keyboard focus, as Quarto's own cross-references do
+    # (xref-previews.lua, bundled with callouty-theorem 1.9.0).
+    xref-previews: true
     number-sections: true
     number-depth: 3
     df-print: paged
