@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 15:47:50 (PST)
+Last modified: 2026-12-09 16:09:20 (PST)
 
 > **NOTE:**
 >
@@ -274,14 +274,14 @@ Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.g
 
 Course grades are letter grades, based on:
 
-| Category | Weight |
-|:---|:---|
-| Homework | 10% |
-| Programming labs | 15% |
-| Worksheets | 14% |
-| Syllabus quiz | 1% |
-| Three midterm exams (10%, 25%, 25%) | 60% |
-| Final exam (optional) | replaces the weighted midterm average, if higher |
+| Category                       | Weight                                  |
+|:-------------------------------|:----------------------------------------|
+| Homework                       | 10%                                     |
+| Programming labs               | 30%                                     |
+| Worksheets                     | 14%                                     |
+| Syllabus quiz                  | 1%                                      |
+| Three midterm exams (15% each) | 45%                                     |
+| Final exam (optional)          | replaces the midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above, by the standard scale:
 
@@ -322,7 +322,7 @@ When writing up your work:
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 15% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
@@ -336,12 +336,12 @@ The course has three in-class midterm exams, tentatively on Wednesday, January 2
 - Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
 - Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
 - The final exam covers the whole course.
-- Each midterm lasts 50 minutes. Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade, unless your final exam grade replaces them. Midterm 1 counts least because it comes earliest, while you are still getting used to the course and its exams.
+- Each midterm lasts 50 minutes. Each midterm is worth 15% of the course grade, unless your final exam grade replaces them.
 - The final exam lasts 120 minutes.
 
-The final exam is optional. If your grade on the final is higher than the weighted average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
+The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
 
-For example, suppose your midterm grades are 60%, 70% and 80%, a weighted average of 72.5%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 60% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
+For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 45% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
 
 This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
 
