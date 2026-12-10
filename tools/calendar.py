@@ -201,14 +201,20 @@ def coverage(data, dates, taught):
     return "\n".join(lines) + "\n"
 
 
-def merged_sections(names, data):
-    """Join each optional book's sections for the chapters `names`, in order, without repeats."""
+def merged_sections(names, data, skip=None):
+    """Join each optional book's sections for the chapters `names`, in order, without repeats.
+
+    `skip` maps a book to sections already listed, which are left out and then added to it.
+    """
     readings = data.get("readings") or {}
     parts = []
     for source, book in (data.get("reading-sources") or {}).items():
         sections = set()
         for name in names:
             sections.update(str(s) for s in readings[name].get(source) or [])
+        if skip is not None:
+            sections -= skip.setdefault(source, set())
+            skip[source] |= sections
         if sections:
             numbers = compress(sections)
             unit = book["unit"] + ("s" if len(sections) > 1 else "")
@@ -257,15 +263,17 @@ def check_readings(data):
 def week_readings(data, weekly):
     """Return each week's optional book sections, for the syllabus's schedule.
 
-    A chapter's sections are listed in the first week whose classes link it.
+    A chapter's sections are listed in the first week whose classes link it,
+    and a section two chapters share only in the first of those weeks.
     """
     readings = data.get("readings") or {}
     seen = set()
+    shown = {}  # book -> sections an earlier week already lists
     out = {}
     for week, names in weekly.items():
         new = [n for n in dict.fromkeys(names) if n in readings and n not in seen]
         seen.update(new)
-        out[week] = "; ".join(text for _, text, _ in merged_sections(new, data))
+        out[week] = "; ".join(text for _, text, _ in merged_sections(new, data, shown))
     return out
 
 

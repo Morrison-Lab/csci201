@@ -15,7 +15,7 @@ their readings and exercises give more practice,
 but nothing graded depends on them.
 
 - [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.),
-  by Susanna Epp (Cengage, 2019);
+  by Susanna Epp (Cengage);
   the readings give its sections.
 - [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/version-1.4/building-blocks.html) (version 1.4),
   by Margaret Fleck,

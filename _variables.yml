@@ -214,7 +214,7 @@ weeks:  # each week's class days, as {{< var weeks.w4.days >}}
     days: "Mar 15--19"
 readings:  # each week's optional book sections, as {{< var readings.w4 >}}
   w1: "Epp sections 1.1, 2.1--2.2, 3.1--3.3; Fleck chapter 2; Rosen sections 1.1--1.2, 1.4--1.5"
-  w2: "Epp sections 2.1, 2.3, 3.2, 3.4, 4.1--4.2, 4.4--4.5, 4.7--4.8; Fleck chapters 2--3, 18; Rosen sections 1.3, 1.6--1.8"
+  w2: "Epp sections 2.3, 3.4, 4.1--4.2, 4.4--4.5, 4.7--4.8; Fleck chapters 3, 18; Rosen sections 1.3, 1.6--1.8"
   w3: "Epp sections 1.2, 6.1--6.3; Fleck chapter 5; Rosen sections 2.1--2.2"
   w4: "Epp sections 5.1--5.4; Fleck chapter 12; Rosen sections 5.1--5.2"
   w5: "Epp sections 5.5--5.9; Fleck chapter 13; Rosen sections 5.3--5.5, 8.1--8.2"
