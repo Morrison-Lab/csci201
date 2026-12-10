@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 02:57:58 (PST)
+Last modified: 2026-12-10 03:07:42 (PST)
 
 > **NOTE:**
 >
@@ -367,7 +367,7 @@ Homework assignments combine written work and programming. Homework and workshee
 
 The lowest worksheet score is dropped.
 
-Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet, and its main purpose is to show you (and me) what to review.
+Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools.
 
 When writing up your work:
 
@@ -456,9 +456,9 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 ### Collaboration and AI Tools
 
-**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
+**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum. The one exception is code a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
-**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams or Quiz 0**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
 - an AI code assistant, such as [GitHub Copilot](https://docs.github.com/en/copilot)’s code completion;
