@@ -6,7 +6,7 @@ How to type math, proofs and code for CSCI 201, with Quarto or the tool you alre
 
 Published
 
-Last modified: 2026-12-09 23:43:23 (PST)
+Last modified: 2026-12-10 00:22:43 (PST)
 
 The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
 
