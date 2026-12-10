@@ -21,6 +21,11 @@ project:
     # directly: macros-table.qmd uses DT::datatable() (an HTML widget) that
     # errors when the project also renders to PDF.
     - "!latex-macros/"
+  # Each notes site's topic-neighborhoods.lua filter fetches this file to put
+  # a "how this page connects" diagram on its pages;
+  # tools/course_connections.py writes it.
+  resources:
+    - topic-neighborhoods.json
 
 website:
   title: "CSCI 201 Course Logistics"
