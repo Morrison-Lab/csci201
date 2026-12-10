@@ -1,0 +1,502 @@
+# WWU CSCI 201 Syllabus
+
+Code
+
+Winter 2027
+
+Published
+
+Last modified: 2026-12-10 00:33:39 (PST)
+
+> **NOTE:**
+>
+> This is the Winter 2027 syllabus. Items marked **TBD** (to be determined) have not been set yet. The syllabus is subject to change; I will announce in class any change made after the first day of class.
+
+## About the Course
+
+### Course Information
+
+Number  
+[CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201)
+
+Name  
+Discrete Math and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists
+
+Website  
+[*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/)
+
+Term  
+Winter 2027 (January 5 to March 19, 2027)
+
+Credits  
+4 (three hours of lecture and two hours of lab each week)
+
+Lecture  
+Monday, Wednesday, and Friday, in one of two meeting times (see [Sections](#sections))
+
+Lab  
+One two-hour lab each week, on Thursday or Friday (see [Sections](#sections))
+
+Office hours  
+**TBD**, in my office (Communication Facility 463) unless otherwise noted
+
+Prerequisites  
+[CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145), and one of [MATH 124](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20124), [125](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20125), [134](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20134), [135](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20135), or [138](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=MATH%20138) (or a score of 3 or higher on the AP Calculus AB or BC exam), each with a grade of C- or better.
+
+#### Sections
+
+Each section pairs a lecture time with a lab time. Attend the lecture and the lab of the section you registered for.
+
+| CRN | Lecture (Monday, Wednesday, Friday) | Lab | Lab TA |
+|:---|:---|:---|:---|
+| 13746 | 11:00–11:50am, Environmental Studies Center 313 | Friday 12:00–1:50pm, Communication Facility 164 | Bryce Richmond |
+| 13748 | 9:00–9:50am, Communication Facility 023 | Thursday 12:00–1:50pm, Communication Facility 026 | Maria Iliescu |
+
+The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. Bryce Richmond and Maria Iliescu are the lab teaching assistants (TAs), and each leads the lab of the section in the table. Both also help me grade. Message a TA through Canvas, like all course messages. The TAs’ office hours are **TBD**.
+
+Office hours, mine and the TAs’, add to lecture and lab; they do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one. For when to ask for help, and how to study for a proof-based course, see [How to Succeed in CSCI 201](../chapters/how-to-succeed.llms.md).
+
+### Contact Information
+
+Name  
+[Ezra Morrison](https://d-morrison.github.io/)
+
+Office  
+Communication Facility 463
+
+Email  
+<ezra.morrison@wwu.edu>, for matters unrelated to the course only (Teams chat is better for those)
+
+All course-related correspondence goes through Canvas, including confidential matters; see [Communication](#communication).
+
+### Course Description
+
+This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework. [How the Topics Connect](../chapters/topic-map.llms.md) diagrams how these topics build on each other.
+
+### Course Outcomes
+
+Homework, labs, and exams test and measure the outcomes below. On completion of CSCI 201, students will demonstrate:
+
+- A thorough understanding of the mathematical definitions of concepts important to computer science, including [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation).
+- A basic understanding of [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and their traversals.
+- A basic understanding of the mathematical definition of [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
+- A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation).
+- A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
+- The ability to prove basic [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) involving these concepts using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+- The ability to use [functional](https://morrison-lab.github.io/mcs/chapters/functions.html#def-functional) style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
+
+> **NOTE:**
+>
+> The course description and outcomes are adapted from the “Overview” and “Course Outcomes” sections of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
+## Materials and Resources
+
+### Textbooks and Readings
+
+The course notes are this site, [*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/). Its definitions come from the lab’s [*Math for Data Science* (mds)](https://morrison-lab.github.io/mds/) notes, which also cover background mathematics this course builds on.
+
+These notes are the required text; you do not need to buy a textbook.
+
+The readings in the [schedule](#schedule) are sections of [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.
+
+For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) half of the course:
+
+- [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the [Racket](https://racket-lang.org/) website, is the reference for the language the labs use (`#lang racket`).
+- [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function). It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
+- [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from; its first two chapters fit this course.
+- [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/), so its code will not run in the labs.
+
+Other useful references for discrete mathematics:
+
+- [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/), by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.
+- [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html), by Margaret Fleck, which can be read at no cost on [the author’s webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
+- [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), number theory, [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), functions and logic.
+- [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735), by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.
+- *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/); its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
+- [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
+- [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
+- [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
+- [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
+- [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions.
+- [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
+- [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building [truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
+
+### Similar Courses
+
+Other universities teach courses much like this one, and many post their materials at no cost. They are a good place to see a topic explained a second way.
+
+Discrete mathematics and [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof):
+
+- MIT’s [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets.
+- Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets.
+- The University of Washington’s [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/), with lecture slides and homework from past quarters.
+
+[Functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming):
+
+- Stanford’s [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107) (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce [Scheme](https://www.scheme.org/), [Racket](https://racket-lang.org/)’s parent language.
+- Stanford’s [CS 242 *Programming Languages*](https://stanford-cs242.github.io/f19/) (Fall 2019), with lecture notes on the lambda calculus and functional programming.
+- Stanford’s [CS 99 *Functional Programming and Theorem Proving in Lean 4*](https://web.stanford.edu/class/cs99/), which carries functional programming over to writing proofs.
+
+### Materials
+
+I will distribute worksheets, homework, and lab materials on Canvas. The lecture notes are on the [course notes site](https://morrison-lab.github.io/mcs/), listed in its menu bar. Each chapter is also available as slides and as a PDF handout, linked under **Other Formats** on the chapter’s page.
+
+### Course Materials
+
+Do not sell or distribute questions or answers to any assignment, quiz, or exam, or other course materials given out on Canvas. The lecture notes on this site are open, under the license on the [home page](../index.llms.md).
+
+> **NOTE:**
+>
+> The rule against selling or distributing course materials is adapted from the “In-class Behavior, Norms, and University Policies” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
+### Software
+
+The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language. Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor. For any software that comes pre-installed in the department labs, please use the default installed version.
+
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install. For optional, ungraded practice with proofs about [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), the [Set Theory Game](https://adam.math.hhu.de/g/djvelleman/stg4) runs the same way; the [set proofs chapter](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#rem-set-theory-game) says which of its worlds go with which sections of the notes.
+
+### Computer Labs
+
+Each section’s weekly lab meets in a department computer lab (see [Sections](#sections)). Outside your lab time, you should be able to use any of the department’s open labs, most of which run the Linux operating system. Racket is free, so you can also install it on your own computer (see [Software](#software)).
+
+### Library Writing Resources
+
+The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws) supports almost anything that involves words: group projects, essays, posters, podcasts, lab reports, applications, grad theses and more. You can work with them just like an open art studio or lab space, where you get work done with feedback along the way. Drop into the Studio on the second level of Haggard Hall or use their online chat to:
+
+- stay focused and get things done;
+- discuss ideas with someone;
+- share something you’re making;
+- ask for tips any time you have difficulty.
+
+See <https://library.wwu.edu/rws> for details.
+
+## How the Class Runs
+
+### Schedule
+
+The topics and dates of future lectures may change. The [course calendar](../chapters/calendar.llms.md) gives the day-by-day agenda, including every deadline; the table below gives the topics and readings week by week. Readings are sections of Epp’s [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), which is recommended, not required. Classes begin on Tuesday, January 5, so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr. Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.
+
+| Week | Dates | Topics | Assigned work | Reading |
+|:---|:---|:---|:---|:---|
+| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
+| 2 | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
+| 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
+| 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html); [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | **Midterm 1**, Wednesday, Jan 27; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
+| 5 | Feb 1–5 | [Induction, continued](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | 5.4–5.6 |
+| 6 | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | 11.2–11.3 |
+| 7 | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 ([Lean](https://lean-lang.org/)) | 1.4, 8.1–8.3, 10.1 |
+| 8 | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | 10.1, 10.3, class notes |
+| 9 | Mar 1–5 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 9; Homework 6 | 12.2 |
+| 10 | Mar 8–12 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 10; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
+| Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
+
+The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
+
+### Communication
+
+**Outbound.** I will send official class announcements through Canvas Announcements. Please set Canvas to notify you of them right away, so you do not miss important information: in the course’s Canvas notification settings, set the **Announcement** row’s **Email** column to **Notify immediately**.
+
+**Inbound.** All course-related correspondence goes through Canvas. Post nearly all questions and comments for me or the TAs on the class discussion forum, Canvas Discussions (link **TBD**). Anything that should not be posted there, such as a grading question or objection, goes in a Canvas message to me.
+
+Confidential matters, such as information about your health, also go in a Canvas message to me, not to my email.
+
+Neither I nor the TAs will answer course-related messages sent any other way, such as by email or Teams chat. If you send one by mistake, that is fine: resend it through Canvas, and we will answer it there. Keeping every course question in Canvas means none gets lost and each one reaches the right person.
+
+I check Canvas during working hours, Monday to Friday, and I expect you to check it on weekdays too, so that you see announcements and replies in time.
+
+### Questions and Corrections
+
+If something in the course materials seems wrong, ask. The course materials include the notes, worksheets, assignments, and anything I say or show in class, including my slides. I will make mistakes, and so will the other authors of the materials.
+
+Do not assume that you are the confused one when the material might be wrong. Ask your question first, in class or outside it, and we can talk through your reasoning together. If you are right, we all learn something and I fix the material. If you are not, we can jointly find out where the confusion started.
+
+### Reporting Errors and Requesting Changes
+
+You are welcome, and encouraged, to report errors in the public course materials and to suggest changes to them. That includes a typo, a wrong [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), a confusing explanation, or a broken link, and also a request for something new, such as another example, an exercise, or a feature of the website. These sites hold the public course materials, each with its own GitHub [repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories) and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) tracker:
+
+- [CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/), this syllabus and the calendar: [issues](https://github.com/Morrison-Lab/csci201/issues)
+- [*Math for Computer Science*](https://morrison-lab.github.io/mcs/), the notes on logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and recursion: [issues](https://github.com/Morrison-Lab/mcs/issues)
+- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/), the notes on functional programming in Racket: [issues](https://github.com/Morrison-Lab/ifp/issues)
+- [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/), the notes on [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), automata and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree): [issues](https://github.com/Morrison-Lab/dsc/issues)
+- [*Data Structures and Algorithms*](https://morrison-lab.github.io/dsa/) and [*Automata and Formal Languages*](https://morrison-lab.github.io/afl/), the notes for later courses that build on this one: [data structures issues](https://github.com/Morrison-Lab/dsa/issues) and [automata issues](https://github.com/Morrison-Lab/afl/issues)
+
+Every page of these sites has a “Report an issue” link, under the page’s table of contents, which opens a new issue in the right repository. Opening an issue needs a free [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github). If you already know the fix, the page’s “Edit this page” link opens its source on GitHub, where you can propose the change as a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests). Either way, I read every report, and a report that improves the materials helps every later student.
+
+GitHub issues are the one exception to sending course matters through Canvas ([Communication](#communication)). Anyone on the internet can read an issue, so keep each issue to the public materials themselves. Anything about your own work, your grades, or a graded assignment, quiz, or exam and its solution still goes in a Canvas message to me, and so does any correction you would rather not make in public.
+
+### Health Precautions
+
+If you are sick with something that could be communicable, let me know ahead of time and I will try to arrange a way for you to keep up, so you can stay home and not expose others needlessly. Please contact me if you have questions, concerns, or suggestions.
+
+### Active Learning
+
+You are all on your way to becoming professional computer scientists, and I want every one of you to succeed.
+
+Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.
+
+> **NOTE:**
+>
+> The two paragraphs above are adapted from the “Culture and Environment” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
+The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
+
+#### Accountability Partners
+
+You and I are accountability partners in this course: each of us makes commitments the other can check.
+
+This is not a model where you are a candidate and I am a judge. In that model, you try to persuade me that you deserve a grade, and I look for reasons to take points off. In this course, we have the same goal: your learning. Homework, worksheets and exams measure what you have learned so far, so that both of us know what to work on next. That is why the [final exam](#exams) can replace your midterm grades, and why you never lose points for asking about a grade. I still grade honestly, because a grade that overstates what you can do does not help you.
+
+I commit to:
+
+- giving you time to think before you are put on the spot;
+- posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
+- summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
+
+You commit to:
+
+- coming to every class, with your ABCD card and your earlier worksheets;
+- working through the activities with your group, and writing your own answers;
+- filling in the reflection when a midterm comes back;
+- telling me when something is not working, in person, in a Canvas message or on the anonymous form.
+
+#### ABCD Cards
+
+On the first day of class, I will give each student an ABCD card, which you will use to vote on answers to questions in class. They work like electronic clickers, but they are free and need no batteries. They let both you and me quickly see how well you understand the material, so that I can adjust what I emphasize in class and you can adjust what you study outside it. Please bring this card to class each day. If you lose your card, print a new, landscape-mode color copy of the [ABCD card](../images/abcd-card.pdf).
+
+#### Worksheets
+
+Most classes include a worksheet: guided practice that reinforces the day’s concepts and prepares you for the exams. Please keep your worksheets organized and bring them to later classes. You are encouraged to work on worksheet problems with classmates, but each student submits their own work and should be able to explain it. I will post selected worksheet solutions after the submission deadline, and review common mistakes at the start of the next class. Most midterm and final exam questions will be adapted from worksheet problems.
+
+> **NOTE:**
+>
+> This description of the worksheets is adapted from the “Weekly Worksheets” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
+### Writing to Think
+
+When you are stuck in this course, try putting your question into words in writing. Write it in full sentences, with the definitions, proof steps or code you used and what you have already tried.
+
+Writing the question down helps in two ways. A written question can be posted on Canvas Discussions (see [Communication](#communication)) so I and others can help. Writing your thoughts down also helps clarify your question, and that sometimes answers it. In [an interview on the *5 Minute Mentor* podcast](https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/), [Leslie Lamport](https://en.wikipedia.org/wiki/Leslie_Lamport) says:
+
+> As someone said, “Writing is nature’s way of showing you how fuzzy your thinking is.” If you think you understand something, and don’t write down your ideas, you only think you’re thinking.
+>
+> — Leslie Lamport ([Lamport 2019](#ref-lamport2019think))
+
+The same holds for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), which are the writing this course asks of you most.
+
+### Start-of-Quarter Survey
+
+Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/forms/d/e/1FAIpQLSeR4g368PE_HCeyF2IVcyVmSFBxhTfrTP69BX8ZCSfB6_R80A/viewform) before class on Friday, January 8. Every question is optional. A few more optional questions need your name, so they are not on the form; answer them in a Canvas message to me instead.
+
+### Mid-Quarter Survey
+
+In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
+
+> **NOTE:**
+>
+> The mid-quarter survey, and summarizing it in class with what will change, is adapted from the Assessment for Learning indicators of the [BETTER in STEM](https://sites.google.com/view/betterstem/home) instructional framework (Building Educational Theory Through Enacting Reforms in STEM, [NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
+
+### Anonymous Feedback
+
+Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.google.com/forms/d/e/1FAIpQLSdGo-31iMGMyFMAMxgwGkPVa2mK4vK8lGEBN6fxCGwuZcfV-w/viewform) stays open all quarter, so you can use it at any time. Tell me what is working, what is not, and how I could improve the course. I read every response.
+
+## Grades and Assessment
+
+### Grading
+
+Course grades are letter grades, based on:
+
+| Category                       | Weight                                  |
+|:-------------------------------|:----------------------------------------|
+| Homework                       | 10%                                     |
+| Programming labs               | 30%                                     |
+| Worksheets                     | 14%                                     |
+| Syllabus quiz                  | 1%                                      |
+| Three midterm exams (15% each) | 45%                                     |
+| Final exam (optional)          | replaces the midterm average, if higher |
+
+I will assign final letter grades based on the weighted average of the categories above, by the standard scale:
+
+| Cumulative score      | Letter grade |
+|:----------------------|:-------------|
+| 90% or higher         | A range      |
+| 80% to just under 90% | B range      |
+| 70% to just under 80% | C range      |
+| 60% to just under 70% | D range      |
+| under 60%             | F            |
+
+Thresholds for plus and minus grades are at my discretion. The overall grade Canvas displays may be inaccurate; the weights above are the ones that count.
+
+> **NOTE:**
+>
+> The letter-grade scale is adapted from the “Assessment and Grading” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
+#### Syllabus Quiz
+
+The syllabus quiz is a short take-home quiz on Canvas about this syllabus, due Friday, January 8, at 10pm. You may take it as many times as you like before the deadline, and your highest score counts.
+
+#### Homework and Worksheets
+
+Homework assignments combine written work and programming. Homework and worksheets are graded on completion, meaning whether you made a solid effort to solve each problem:
+
+- Complete: 100%
+- Substantial effort: 80%
+- Minimal effort: 40%
+- Missing: 0%
+
+The lowest worksheet score is dropped.
+
+Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet, and its main purpose is to show you (and me) what to review.
+
+When writing up your work:
+
+- Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. A full LaTeX document or the equation editor in Word or Google Docs also works. [Typesetting Your Homework](../chapters/typesetting.llms.md) shows how to set each of these up, with a cheat sheet of the math notation this course uses.
+- If a disability makes typing hard, arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)). If your tools break before a deadline, submit a clear scan of handwritten work, and say so in the submission comment. Exams are written by hand, in class.
+- Hand-drawn diagrams are welcome when they help illustrate a concept, as long as they are legible.
+- Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
+- Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.
+
+> **NOTE:**
+>
+> The completion scale and the write-up guidelines are adapted from the “Assignments” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
+#### Labs
+
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+
+- If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
+- Attending a lab section other than your own requires permission from both me and the TA(s).
+- Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.
+
+> **NOTE:**
+>
+> The attendance and deadline rules for labs are adapted from the “Labs” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
+#### Exams
+
+The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
+
+- Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+- Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
+- Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
+- The final exam covers the whole course.
+- Each midterm lasts 50 minutes. Each midterm is worth 15% of the course grade, unless your final exam grade replaces them.
+- The final exam lasts 120 minutes.
+
+The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
+
+For example, suppose your midterm grades are 60%, 70% and 80%, an average of 70%. If you score 85% on the final, all three midterms count as 85%, so your exam grade, worth 45% of the course grade, is 85%. If you score 65% on the final, or skip it, your midterm grades stand.
+
+This rule borrows the main idea of standards-based grading ([Buckmiller et al. 2017](#ref-buckmiller2017questioning); [Elsinger and Lewis 2020](#ref-elsinger2020standards)): your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.
+
+When Midterms 1 and 2 come back, you will fill in a short, ungraded reflection in class, on how you prepared, what kind of mistake cost each point, and what you will do differently before the next exam. I read every one to decide what to review. Before the final, an optional review sheet asks you to sort worksheet problems into ones that feel easy and ones that feel hard, and to write new problems like the hard ones.
+
+> **NOTE:**
+>
+> The midterm reflections and the review sheet are adapted from the Assessment for Learning indicators of the [BETTER in STEM](https://sites.google.com/view/betterstem/home) instructional framework (Building Educational Theory Through Enacting Reforms in STEM, [NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
+
+You do not bring your own notes to an exam. Instead, I hand out a printed note sheet with each exam, which gives the definitions, laws and notation that the exam uses. The same sheets are on this site ahead of time, on the [exam note sheets](../chapters/note-sheets.llms.md) page, so you can study with the sheet you will have in the exam.
+
+If you know in advance that you will be unable to take an exam at the scheduled time, let me know at least one week before the exam, and we may be able to reschedule it.
+
+#### What I Look for in a Proof
+
+A proof is written for a reader, so when I grade a proof on an exam, or comment on one in your homework, I read it as that reader and ask:
+
+- **Does it prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) asked?** A proof of a different statement, such as the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) or one special case, does not count as a proof of the one asked, even if every step is right.
+- **Does each step follow?** Every line should follow from earlier lines, the hypotheses, a definition or a result from class, and it should be clear which one ([annotate each step](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-annotate-each-step)).
+- **Are any steps missing?** Words like “clearly” and “obviously” often stand in for a step; write the step instead ([don’t skip steps](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-dont-skip-steps)).
+- **Can I follow the plan?** Say at the start what you will show and how, for example “We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)” or “We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$”. Introduce each variable before you use it.
+- **Is it written in sentences?** Symbols are welcome inside sentences, but a proof made only of symbols and arrows, or of private shorthand, leaves the reader to guess how the lines connect. Extra material that the proof does not need makes it harder to follow, too.
+
+The course notes treat these points in more depth, under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule). (The idea of listing these points is adapted from the [CS103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University, Fall 2026.)
+
+#### Grading Questions
+
+If you have a question about a grade, send it to me in writing, as a Canvas message (see [Communication](#communication)), within 48 hours of the graded work being returned. You will never lose points for asking.
+
+> **NOTE:**
+>
+> The 48-hour window for grading questions is adapted from the “Revisions and grade disputes” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
+### Deadlines and Late Work
+
+Canvas lists every due date.
+
+- Homework is due Friday at 10pm, with no-penalty extensions until Sunday at 10pm. The extension is automatic; you do not need to ask for it. I will not be available for help on weekends.
+- The last homework, Homework 6, is due before finals week and has no extension.
+- Lab deliverables are due as described under [Labs](#labs).
+
+Please talk to me *in advance* if you need an accommodation or an extension; the day an assignment is due is too late. If you miss a deadline or an exam because of a medical emergency, contact me as soon as possible to discuss arrangements.
+
+> **NOTE:**
+>
+> The homework deadline, its automatic extension and the advance-notice rule are adapted from the “Assignments” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
+### Collaboration and AI Tools
+
+**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
+
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
+
+Exams are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+
+> **NOTE:**
+>
+> The collaboration rules and parts of the AI policy are adapted from the “Group Work” and “Artificial Intelligence Policy” sections of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+
+### Academic Honesty
+
+As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the [Western Washington University](https://www.wwu.edu/) Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Credit every source you use in your work, such as open-source code or a website. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
+
+## University Policies and Services
+
+### Student Conduct
+
+I am committed to maintaining an inclusive, supportive, and professional environment in all academic settings, including lectures, labs, and course-related online spaces. I expect students to live up to the [Association for Computing Machinery (ACM) Code of Ethics and Professional Conduct](https://www.acm.org/code-of-ethics), the ethical code adopted by nearly every software professional. A pattern of failing to follow the ACM Code of Ethics and Professional Conduct can negatively affect course grades, up to and including a failing grade for the course. Conduct is also considered when determining admission to the major.
+
+> **NOTE:**
+>
+> This section is adapted from the “Disruptive Behavior Clause and Classroom Conduct” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
+
+### Disabilities
+
+Reasonable accommodation for persons with documented disabilities should be established within the first two weeks of class and arranged through the Disability Access Center: telephone 360-650-3083; email <drsfrontdesk@wwu.edu>; and on the web at [Disability Access Center](https://disability.wwu.edu/).
+
+### Student Services
+
+Western encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.
+
+- In the case of a medical concern or question, please contact the Health Center: 360-650-3400, or visit [Student Health](https://studenthealth.wwu.edu/).
+
+- In the case of an emotional or psychological concern or question, please contact the Counseling and Wellness Center: 360-650-3164, or visit [Counseling and Wellness Center](https://cwc.wwu.edu/).
+
+- For support with executive function skills, any WWU student can use [Brain Studio](https://chss.wwu.edu/slhs/brain-studio), a free service of the [Department of Speech, Language, and Hearing Sciences](https://chss.wwu.edu/slhs). It requires no diagnosis or documentation, and it offers:
+
+  - weekly small groups;
+  - short one-on-one drop-in sessions with a peer leader;
+  - a monthly peer group.
+
+- In the case of a health and safety concern, please contact the University Police: 360-650-3555, or visit [University Police](https://police.wwu.edu/).
+
+- In the case of a family or personal crisis or emergency, please contact the [Dean of Students](https://www.wwu.edu/dean-students).
+
+- To seek confidential support related to sexual violence, please contact CASAS (360-650-3700), the Student Health Center, and/or the Counseling and Wellness Center. To report sexual violence, please contact University Police, [Bellingham Police](https://cob.org/gov/dept/police), and/or the Title IX Coordinator in Western’s [Civil Rights and Title IX Compliance](https://crtc.wwu.edu/) office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.
+
+### Career Advising
+
+I am glad to meet with you to discuss your short-, medium-, and long-term career goals. [Academic Advising & Career Readiness](https://aacr.wwu.edu/) is also available for help with academic planning or your career, such as finding jobs and internships or getting feedback on your resume.
+
+### Other Policies
+
+Please read [Syllabi@WWU](https://syllabi.wwu.edu/) for additional, important policies, including accommodations, equal opportunity, the medical excuse policy, ethical use of WWU computing resources, and the student conduct code.
+
+Back to top
+
+## References
+
+Buckmiller, Tom, Randal Peters, and Jerrid Kruse. 2017. “Questioning Points and Percentages: Standards-Based Grading (SBG) in Higher Education.” *College Teaching* 65 (4): 151–57. <https://doi.org/10.1080/87567555.2017.1302919>.
+
+Elsinger, Jason, and Drew Lewis. 2020. “Applying a Standards-Based Grading Framework Across Lower Level Mathematics Courses.” *PRIMUS* 30 (8–10): 885–907. <https://doi.org/10.1080/10511970.2019.1674430>.
+
+Lamport, Leslie. 2019. *Think and Write, with Leslie Lamport*. Interview by Edaena Salinas, 5 Minute Mentor podcast (Mentors.fm). <https://mentors.fm/2019/08/13/think-and-write-with-leslie-lamport/>.
