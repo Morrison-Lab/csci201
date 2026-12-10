@@ -29,6 +29,10 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
   by Harold Abelson and Gerald Jay Sussman with Julie Sussman,
   free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from;
   its first two chapters fit this course.
+- [*Teach Yourself Scheme in Fixnum Days*](https://ds26gte.github.io/tyscheme/),
+  by Dorai Sitaram,
+  free online, is a short, practical introduction to Scheme;
+  its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course. <!-- check-term-links: allow: Scheme's if and cond forms, not a logical conditional -->
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1),
   by Thomas Mailund (Apress), is an optional reading.
   It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
@@ -74,6 +78,10 @@ Other useful references for discrete mathematics:
   Its Chapter 0 reviews proofs,
   and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages
   in more depth than this course;
+  the rest of the book is beyond CSCI 201.
+- [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/),
+  by Anil Maheshwari and Michiel Smid (Carleton University, 2024),
+  a free textbook whose Chapter 2 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages;
   the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.),
   by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications),
