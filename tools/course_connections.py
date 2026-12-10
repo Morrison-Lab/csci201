@@ -11,6 +11,9 @@ chapters/_subfiles/course-connections/:
 - _topics-into-others.mmd: topics feeding the other courses drawn
 - _links-table.qmd: every topic link, with its basis
 - _other-courses.qmd: courses that need CSCI 305 but name no 201 topic
+- _modules.mmd: CSCI 201's modules and how they build on each other
+- _topics-within.mmd: CSCI 201's topics, by module, and every link among them
+- _topics-within.qmd: the reason for each link inside CSCI 201
 
 It also rewrites the "Lecture Notes" navbar menu and sidebar section in
 _quarto-website.yml, after their `# BEGIN lecture-notes-*` marker comments
@@ -142,10 +145,15 @@ def mermaid_topics(d, courses_in):
         for t in topics:
             lines.append(f'    {nid("t", t["id"])}{label(t["label"])}')
         lines.append("  end")
+    this = this_course(d)
+    within = {t["id"] for t in within_topics(d)}
     for link in expand_links(d):
-        if link["from"] in shown and link["to"] in shown:
-            lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
-    this = next(c["id"] for c in d["courses"] if c["role"] == "this")
+        if link["from"] not in shown or link["to"] not in shown:
+            continue
+        # The inferred links inside CSCI 201 have their own page.
+        if link["basis"] == "inferred" and {link["from"], link["to"]} <= within:
+            continue
+        lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
     lines.append(f'  style {nid("c", this)} stroke-width:3px')
     lines += click_lines(d, [t for t in d["topics"] if t["id"] in shown])
     return "\n".join(lines) + "\n"
@@ -171,6 +179,89 @@ def mermaid_into(d, targets):
     for link in links:
         lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
     lines += click_lines(d, [t for t in d["topics"] if t["id"] in shown])
+    return "\n".join(lines) + "\n"
+
+
+def this_course(d):
+    """The id of CSCI 201, the course with role `this`."""
+    return next(c["id"] for c in d["courses"] if c["role"] == "this")
+
+
+def within_topics(d):
+    """CSCI 201's topics, in the data's order."""
+    return [t for t in d["topics"] if t["course"] == this_course(d)]
+
+
+def within_links(d):
+    """The links that join two topics of CSCI 201."""
+    within = {t["id"] for t in within_topics(d)}
+    return [l for l in expand_links(d) if l["from"] in within and l["to"] in within]
+
+
+def module_url(d, module):
+    """A module links to the page of its first topic."""
+    first = next(t for t in within_topics(d) if t["module"] == module["id"])
+    return topic_url(d, first)
+
+
+def mermaid_modules(d):
+    """One box per module of CSCI 201, with an arrow wherever a topic of one
+    module links to a topic of another."""
+    module_of = {t["id"]: t["module"] for t in within_topics(d)}
+    pairs = {(module_of[l["from"]], module_of[l["to"]]) for l in within_links(d)}
+    lines = [f"%% {HEADER}", "flowchart TB"]
+    for m in d["modules"]:
+        lines.append(f'  {nid("m", m["id"])}{label(m["label"])}')
+    # In module order, so the drawing does not change with the order of the links.
+    order = [m["id"] for m in d["modules"]]
+    for a in order:
+        for b in order:
+            if a != b and (a, b) in pairs:
+                lines.append(f'  {nid("m", a)} --> {nid("m", b)}')
+    for m in d["modules"]:
+        lines.append(click(nid("m", m["id"]), module_url(d, m), "Open the notes"))
+    return "\n".join(lines) + "\n"
+
+
+def mermaid_within(d):
+    """CSCI 201's topics, grouped by module, with every link among them."""
+    # Top to bottom, so the page's width holds the drawing.
+    lines = [f"%% {HEADER}", "flowchart TB"]
+    for m in d["modules"]:
+        lines.append(f'  subgraph {nid("m", m["id"])}{label(m["label"])}')
+        for t in within_topics(d):
+            if t["module"] == m["id"]:
+                lines.append(f'    {nid("t", t["id"])}{label(t["label"])}')
+        lines.append("  end")
+    for link in within_links(d):
+        lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
+    lines += click_lines(d, within_topics(d))
+    return "\n".join(lines) + "\n"
+
+
+def within_list(d):
+    """One bullet per link entry inside CSCI 201 that has a `why`, grouped by
+    the module of its earlier topic; an entry that names several topics at
+    one end stays one bullet, so its reason is stated once."""
+    by_topic = {t["id"]: t for t in d["topics"]}
+    this = this_course(d)
+
+    def names(ends):
+        linked = [f'[{by_topic[t]["label"]}]({topic_url(d, by_topic[t])})' for t in as_list(ends)]
+        return linked[0] if len(linked) == 1 else ", ".join(linked[:-1]) + " and " + linked[-1]
+
+    entries = [l for l in d["links"] if l.get("why")
+               and all(by_topic[t]["course"] == this
+                       for t in as_list(l["from"]) + as_list(l["to"]))]
+    lines = [f"<!-- {HEADER} -->"]
+    for m in d["modules"]:
+        mine = [l for l in entries if by_topic[as_list(l["from"])[0]]["module"] == m["id"]]
+        if not mine:
+            continue
+        lines += ["", f'### From {m["label"]}', ""]
+        for l in mine:
+            why = l["why"][0].upper() + l["why"][1:]
+            lines.append(f'- {names(l["from"])} to {names(l["to"])}: {why}.')
     return "\n".join(lines) + "\n"
 
 
@@ -267,7 +358,8 @@ def check_data(d):
     # ends the value and adds a stray key, so check every item's keys.
     schema = {
         "courses": ({"id", "code", "title", "role", "requires"}, set()),
-        "topics": ({"id", "course", "label"}, {"url"}),
+        "modules": ({"id", "label"}, set()),
+        "topics": ({"id", "course", "label"}, {"url", "module"}),
         "links": ({"from", "to", "basis"}, {"why"}),
     }
     errors = []
@@ -293,6 +385,15 @@ def check_data(d):
         errors.append("exactly one course must have role `this`")
     errors += [f'topic {t["id"]}: unknown course {t["course"]}'
                for t in d["topics"] if t["course"] not in courses]
+    modules = {m["id"] for m in d["modules"]}
+    this = this_course(d)
+    for t in d["topics"]:
+        if t["course"] == this and t.get("module") not in modules:
+            errors.append(f'topic {t["id"]}: a CSCI 201 topic needs a module from `modules`')
+        if t["course"] != this and "module" in t:
+            errors.append(f'topic {t["id"]}: only CSCI 201 topics have a module')
+    used = {t.get("module") for t in d["topics"]}
+    errors += [f"module {m}: no topic names it; remove it" for m in sorted(modules - used)]
     for link in d["links"]:
         for end in ("from", "to"):
             errors += [f"link {link}: unknown topic {t}"
@@ -331,6 +432,9 @@ def main():
         "_topics-into-others.mmd": mermaid_into(d, others),
         "_links-table.qmd": links_table(d),
         "_other-courses.qmd": other_courses(d),
+        "_modules.mmd": mermaid_modules(d),
+        "_topics-within.mmd": mermaid_within(d),
+        "_topics-within.qmd": within_list(d),
     }
     stale = []
     if not args.check:
