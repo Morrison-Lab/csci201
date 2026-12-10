@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 17:44:11 (PST)
+Last modified: 2026-12-09 18:13:09 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,7 @@ Number
 [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201)
 
 Name  
-Discrete Math and Functional Programming for Computer Scientists
+Discrete Math and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists
 
 Website  
 [*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/)
@@ -71,7 +71,7 @@ All course-related correspondence goes through Canvas, including confidential ma
 
 ### Course Description
 
-This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical proofs using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework.
+This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework.
 
 ### Course Outcomes
 
@@ -82,8 +82,8 @@ Homework, labs, and exams test and measure the outcomes below. On completion of 
 - A basic understanding of the mathematical definition of [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
 - A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation).
 - A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
-- The ability to prove basic theorems involving these concepts using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
-- The ability to use functional style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
+- The ability to prove basic [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) involving these concepts using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+- The ability to use [functional](https://morrison-lab.github.io/mcs/chapters/functions.html#def-functional) style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
 
 > **NOTE:**
 >
@@ -99,10 +99,10 @@ These notes are the required text; you do not need to buy a textbook.
 
 The readings in the [schedule](#schedule) are sections of [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.
 
-For the functional programming half of the course:
+For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the [Racket](https://racket-lang.org/) website, is the reference for the language the labs use (`#lang racket`).
-- [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing functions. It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
+- [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function). It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
 - [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from; its first two chapters fit this course.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/), so its code will not run in the labs.
 
@@ -110,28 +110,28 @@ Other useful references for discrete mathematics:
 
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/), by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.
 - [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html), by Margaret Fleck, which can be read at no cost on [the author’s webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
-- [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on sets, induction, number theory, relations, functions and logic.
+- [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), number theory, [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), functions and logic.
 - [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735), by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.
-- *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, graphs and trees in [Python](https://www.python.org/); its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
-- [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
+- *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/); its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
+- [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
-- [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the statement, and how to work forward from the hypothesis and backward from the conclusion.
+- [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions.
-- [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers finite automata and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
-- [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building truth tables and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
+- [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
+- [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building [truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
 
 ### Similar Courses
 
 Other universities teach courses much like this one, and many post their materials at no cost. They are a good place to see a topic explained a second way.
 
-Discrete mathematics and proofs:
+Discrete mathematics and [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof):
 
 - MIT’s [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets.
 - Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets.
 - The University of Washington’s [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/), with lecture slides and homework from past quarters.
 
-Functional programming:
+[Functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming):
 
 - Stanford’s [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107) (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce [Scheme](https://www.scheme.org/), [Racket](https://racket-lang.org/)’s parent language.
 - Stanford’s [CS 242 *Programming Languages*](https://stanford-cs242.github.io/f19/) (Fall 2019), with lecture notes on the lambda calculus and functional programming.
@@ -151,9 +151,9 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 
 ### Software
 
-The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a functional programming language. Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor. For any software that comes pre-installed in the department labs, please use the default installed version.
+The labs and the programming parts of homework use [Racket](https://racket-lang.org/), a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language. Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor. For any software that comes pre-installed in the department labs, please use the default installed version.
 
-The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks proofs, through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install. For optional, ungraded practice with proofs about sets, the [Set Theory Game](https://adam.math.hhu.de/g/djvelleman/stg4) runs the same way; the [set proofs chapter](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#rem-set-theory-game) says which of its worlds go with which sections of the notes.
+The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7, use [Lean](https://lean-lang.org/), a language that checks [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install. For optional, ungraded practice with proofs about [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), the [Set Theory Game](https://adam.math.hhu.de/g/djvelleman/stg4) runs the same way; the [set proofs chapter](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#rem-set-theory-game) says which of its worlds go with which sections of the notes.
 
 ### Computer Labs
 
@@ -179,7 +179,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
 | 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
-| 2 | Jan 11–15 | Proofs: [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
+| 2 | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
 | 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html); [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | **Midterm 1**, Wednesday, Jan 27; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
 | 5 | Feb 1–5 | [Induction, continued](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | 5.4–5.6 |
@@ -268,7 +268,7 @@ Writing the question down helps in two ways. A written question can be posted on
 >
 > — Leslie Lamport ([Lamport 2019](#ref-lamport2019think))
 
-The same holds for proofs, which are the writing this course asks of you most.
+The same holds for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), which are the writing this course asks of you most.
 
 ### Start-of-Quarter Survey
 
@@ -348,7 +348,7 @@ When writing up your work:
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper proofs, both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
@@ -389,10 +389,10 @@ If you know in advance that you will be unable to take an exam at the scheduled 
 
 A proof is written for a reader, so when I grade a proof on an exam, or comment on one in your homework, I read it as that reader and ask:
 
-- **Does it prove the statement asked?** A proof of a different statement, such as the converse or one special case, does not count as a proof of the one asked, even if every step is right.
+- **Does it prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) asked?** A proof of a different statement, such as the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) or one special case, does not count as a proof of the one asked, even if every step is right.
 - **Does each step follow?** Every line should follow from earlier lines, the hypotheses, a definition or a result from class, and it should be clear which one ([annotate each step](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-annotate-each-step)).
 - **Are any steps missing?** Words like “clearly” and “obviously” often stand in for a step; write the step instead ([don’t skip steps](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-dont-skip-steps)).
-- **Can I follow the plan?** Say at the start what you will show and how, for example “We prove the contrapositive” or “We use induction on $n$”. Introduce each variable before you use it.
+- **Can I follow the plan?** Say at the start what you will show and how, for example “We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)” or “We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$”. Introduce each variable before you use it.
 - **Is it written in sentences?** Symbols are welcome inside sentences, but a proof made only of symbols and arrows, or of private shorthand, leaves the reader to guess how the lines connect. Extra material that the proof does not need makes it harder to follow, too.
 
 The course notes treat these points in more depth, under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule). (The idea of listing these points is adapted from the [CS103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University, Fall 2026.)
@@ -421,7 +421,7 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 ### Collaboration and AI Tools
 
-**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an algorithm or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
+**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
 
 **AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
 
