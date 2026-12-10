@@ -11,7 +11,9 @@ roughly from the smallest change to the largest.
 
 #### Ask for Help Early {.unnumbered}
 
-Talk to me as soon as you notice you are falling behind,
+Talk to me
+as soon as you notice
+you are falling behind,
 not after the next exam.
 You will never lose points for asking for help,
 and the conversation is easier in week 3 than in week 9.
@@ -53,13 +55,15 @@ Find one to three classmates to study with,
 for example from your worksheet group.
 Meet at a regular time each week,
 try the problems on your own first,
-then compare answers and argue about the ones you disagree on
+then compare answers,
+and argue about the ones
+you disagree on
 (see [Collaboration and AI Tools](#collaboration-and-ai-tools)
 for what you may and may not share).
 
-A study partner can also be an **accountability partner**:
-someone you tell what you plan to finish this week,
-and who asks you at the end of the week whether you did.
+A study partner can also hold you to your plans:
+tell them what you plan to finish this week,
+and have them ask you at the end of the week whether you did.
 Committing to another student,
 not only to yourself,
 makes it easier to start the homework on Monday rather than on Friday night.
