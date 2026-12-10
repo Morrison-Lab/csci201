@@ -254,14 +254,19 @@ def within_list(d):
                and all(by_topic[t]["course"] == this
                        for t in as_list(l["from"]) + as_list(l["to"]))]
     lines = [f"<!-- {HEADER} -->"]
-    for m in d["modules"]:
-        mine = [l for l in entries if by_topic[as_list(l["from"])[0]]["module"] == m["id"]]
-        if not mine:
-            continue
-        lines += ["", f'### From {m["label"]}', ""]
-        for l in mine:
-            why = l["why"][0].upper() + l["why"][1:]
-            lines.append(f'- {names(l["from"])} to {names(l["to"])}: {why}.')
+    # Grouped by thread, then module, so no heading has too many siblings.
+    for th in d["threads"]:
+        lines += ["", f'### {th["label"]}']
+        for m in d["modules"]:
+            if m["thread"] != th["id"]:
+                continue
+            mine = [l for l in entries if by_topic[as_list(l["from"])[0]]["module"] == m["id"]]
+            if not mine:
+                continue
+            lines += ["", f'#### From {m["label"]}', ""]
+            for l in mine:
+                why = l["why"][0].upper() + l["why"][1:]
+                lines.append(f'- {names(l["from"])} to {names(l["to"])}: {why}.')
     return "\n".join(lines) + "\n"
 
 
@@ -358,7 +363,8 @@ def check_data(d):
     # ends the value and adds a stray key, so check every item's keys.
     schema = {
         "courses": ({"id", "code", "title", "role", "requires"}, set()),
-        "modules": ({"id", "label"}, set()),
+        "threads": ({"id", "label"}, set()),
+        "modules": ({"id", "label", "thread"}, set()),
         "topics": ({"id", "course", "label"}, {"url", "module"}),
         "links": ({"from", "to", "basis"}, {"why"}),
     }
@@ -385,6 +391,11 @@ def check_data(d):
         errors.append("exactly one course must have role `this`")
     errors += [f'topic {t["id"]}: unknown course {t["course"]}'
                for t in d["topics"] if t["course"] not in courses]
+    threads = {th["id"] for th in d["threads"]}
+    errors += [f'module {m["id"]}: unknown thread {m["thread"]}'
+               for m in d["modules"] if m["thread"] not in threads]
+    errors += [f"thread {th}: no module names it; remove it"
+               for th in sorted(threads - {m["thread"] for m in d["modules"]})]
     modules = {m["id"] for m in d["modules"]}
     this = this_course(d)
     for t in d["topics"]:

@@ -142,18 +142,24 @@ notes_sites:
 # Each CSCI 201 topic names its module, and the "How the Topics Connect"
 # page draws one box per module.
 # A module links to the page of its first topic.
+# Each module belongs to one of the course's threads, which group the
+# page's list of reasons.
+threads:
+  - {id: logic-proof, label: Logic and Proof}
+  - {id: structures, label: Discrete Structures}
+  - {id: recursion, label: Recursion}
 modules:
-  - {id: logic, label: Logic}
-  - {id: proofs, label: Proofs}
-  - {id: sets, label: Sets}
-  - {id: functions, label: Functions}
-  - {id: induction, label: Induction and Recursion}
-  - {id: growth, label: Recurrences and Growth}
-  - {id: fp, label: Functional Programming}
-  - {id: relations, label: Relations}
-  - {id: graphs, label: Graphs}
-  - {id: trees, label: Trees}
-  - {id: automata, label: State Machines and Automata}
+  - {id: logic, label: Logic, thread: logic-proof}
+  - {id: proofs, label: Proofs, thread: logic-proof}
+  - {id: sets, label: Sets, thread: structures}
+  - {id: functions, label: Functions, thread: structures}
+  - {id: induction, label: Induction and Recursion, thread: recursion}
+  - {id: growth, label: Recurrences and Growth, thread: recursion}
+  - {id: fp, label: Functional Programming, thread: recursion}
+  - {id: relations, label: Relations, thread: structures}
+  - {id: graphs, label: Graphs, thread: structures}
+  - {id: trees, label: Trees, thread: structures}
+  - {id: automata, label: State Machines and Automata, thread: structures}
 
 # Topics, one concept per node.
 # `url` is the page a node links to.
