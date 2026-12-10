@@ -49,7 +49,7 @@ Click a module to open its notes.
 
 There is one diagram per thread.
 Each box is a topic, colored by the notes site that teaches it, as in the module diagram.
-The module diagram above and the list below show the links between threads.
+The module diagram above and the list below show the links between threads. <!-- check-term-links: allow: "list" here means this page's bulleted list, not a Racket list -->
 A solid arrow follows the order the notes teach the topics in;
 a dashed arrow joins topics that the notes teach apart,
 where the later one uses the earlier one.
