@@ -205,12 +205,14 @@ def merged_sections(names, data):
     """Join each optional book's sections for the chapters `names`, in order, without repeats."""
     readings = data.get("readings") or {}
     parts = []
-    for source, label in (data.get("reading-sources") or {}).items():
+    for source, book in (data.get("reading-sources") or {}).items():
         sections = set()
         for name in names:
             sections.update(str(s) for s in readings[name].get(source) or [])
         if sections:
-            parts.append((source, label, compress(sections)))
+            numbers = compress(sections)
+            unit = book["unit"] + ("s" if len(sections) > 1 else "")
+            parts.append((source, f"{book['name']} {unit} {numbers}", numbers))
     return parts
 
 
@@ -263,8 +265,7 @@ def week_readings(data, weekly):
     for week, names in weekly.items():
         new = [n for n in dict.fromkeys(names) if n in readings and n not in seen]
         seen.update(new)
-        out[week] = "; ".join(f"{label} {sections}"
-                              for _, label, sections in merged_sections(new, data))
+        out[week] = "; ".join(text for _, text, _ in merged_sections(new, data))
     return out
 
 
@@ -276,12 +277,9 @@ def homework_readings(data, dates, taught):
     links = data.get("links") or {}
     readings = data.get("readings") or {}
     lines = [f"# {HEADER}",
-             "# Each homework's reading: the notes chapters it covers (required)",
-             "# and the matching sections of the optional books in reading-sources.",
-             "reading-sources:"]
-    lines += [f"  {key}: {yaml_str(label)}"
-              for key, label in (data.get("reading-sources") or {}).items()]
-    lines.append("homework:")
+             "# Each homework's reading: the notes chapters it covers (required),",
+             "# and in `books` the matching parts of the optional books, written out.",
+             "homework:"]
     for hw in data.get("homework") or []:
         where = f"homework: {hw['name']}"
         if hw["due"] not in dates:
@@ -296,8 +294,9 @@ def homework_readings(data, dates, taught):
                 raise ValueError(f"{where}: covers {name!r}, which no class before {due} links")
             lines += [f"      - title: {yaml_str(readings[name]['title'])}",
                       f"        url: {links[name]}"]
-        for source, _, sections in merged_sections(hw["covers"], data):
-            lines.append(f"    {source}: {yaml_str(sections)}")
+        lines.append("    books:")
+        for source, text, _ in merged_sections(hw["covers"], data):
+            lines.append(f"      {source}: {yaml_str(text)}")
     return "\n".join(lines) + "\n"
 
 

@@ -63,13 +63,13 @@ links:
   rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
   gro: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
 
-# The optional books, in the order the readings list them: key -> label.
+# The optional books, in the order the readings list them, and what their numbers count.
 # Epp gives sections of the 5th edition; Fleck gives chapters of version 1.4;
 # Rosen gives chapters of the 8th edition (its section numbers were not checked).
 reading-sources:
-  epp: Epp
-  fleck: Fleck ch.
-  rosen: Rosen ch.
+  epp: {name: Epp, unit: section}
+  fleck: {name: Fleck, unit: chapter}
+  rosen: {name: Rosen, unit: chapter}
 
 # The reading for each notes chapter, keyed by its link name above:
 # its title, and the matching sections or chapters of each optional book.
