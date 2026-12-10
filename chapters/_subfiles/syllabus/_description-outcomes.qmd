@@ -22,3 +22,11 @@ On completion of CSCI 201, students will demonstrate:
 - The ability to prove basic theorems involving these concepts
   using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 - The ability to use functional style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The course description and outcomes are adapted from the "Overview" and "Course Outcomes" sections of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::

@@ -26,6 +26,14 @@ Thresholds for plus and minus grades are at my discretion.
 The overall grade Canvas displays may be inaccurate;
 the weights above are the ones that count.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The letter-grade scale is adapted from the "Assessment and Grading" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::
+
 #### Syllabus Quiz {.unnumbered}
 
 The syllabus quiz is a short take-home quiz on Canvas about this syllabus,
@@ -76,6 +84,13 @@ When writing up your work:
   Clarity and organization count,
   and an answer I cannot read cannot earn credit.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The completion scale and the write-up guidelines are adapted from the "Assignments" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
+
 #### Labs {.unnumbered}
 
 Weekly labs give hands-on programming practice,
@@ -100,6 +115,13 @@ which will typically be 10pm on the Monday after the lab
 - Attending a lab section other than your own requires permission from both me and the TA(s).
 - Late lab submissions are not accepted,
   so a lab deliverable submitted after its deadline scores 0.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The attendance and deadline rules for labs are adapted from the "Labs" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
 
 #### Exams {.unnumbered #exams}
 
@@ -228,3 +250,10 @@ If you have a question about a grade,
 send it to me in writing, as a Canvas message (see [Communication](#communication)),
 within 48 hours of the graded work being returned.
 You will never lose points for asking.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The 48-hour window for grading questions is adapted from the "Revisions and grade disputes" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
