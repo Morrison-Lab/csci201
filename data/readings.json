@@ -79,12 +79,8 @@
           "url": "https://morrison-lab.github.io/mcs/chapters/recursion.html"
         },
         {
-          "title": "Recurrence relations",
-          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations"
-        },
-        {
-          "title": "Growth rates of functions",
-          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates"
+          "title": "Recurrence relations and growth rates",
+          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html"
         }
       ],
       "books": {
@@ -101,14 +97,42 @@
           "url": "https://morrison-lab.github.io/dsc/chapters/relations.html"
         },
         {
+          "title": "Properties of relations",
+          "url": "https://morrison-lab.github.io/dsc/chapters/relation-properties.html"
+        },
+        {
+          "title": "Equivalence relations and partitions",
+          "url": "https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html"
+        },
+        {
+          "title": "Functions as relations",
+          "url": "https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html"
+        },
+        {
+          "title": "Inverse functions and composition",
+          "url": "https://morrison-lab.github.io/dsc/chapters/inverse-functions.html"
+        },
+        {
           "title": "Graphs",
           "url": "https://morrison-lab.github.io/dsc/chapters/graphs.html"
+        },
+        {
+          "title": "Special graphs and representations",
+          "url": "https://morrison-lab.github.io/dsc/chapters/special-graphs.html"
+        },
+        {
+          "title": "Walks and connected graphs",
+          "url": "https://morrison-lab.github.io/dsc/chapters/walks.html"
+        },
+        {
+          "title": "Graph search",
+          "url": "https://morrison-lab.github.io/dsc/chapters/graph-search.html"
         }
       ],
       "books": {
-        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 1.3--1.4, 8.1--8.3 and 10.1--10.3",
-        "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapters 6 and 9",
-        "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 9.1, 9.3, 9.5 and 10.1--10.4"
+        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 1.3--1.4, 7.1--7.3, 8.1--8.3 and 10.1--10.3",
+        "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapters 6--9",
+        "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 2.3, 9.1, 9.3, 9.5 and 10.1--10.4"
       }
     },
     "homework-6": {
@@ -121,6 +145,10 @@
         {
           "title": "Finite automata",
           "url": "https://morrison-lab.github.io/dsc/chapters/dfa.html"
+        },
+        {
+          "title": "State-transition tables",
+          "url": "https://morrison-lab.github.io/dsc/chapters/transition-tables.html"
         }
       ],
       "books": {

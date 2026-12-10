@@ -62,6 +62,16 @@ links:
   sind: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
   rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
   gro: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+  # dsc splits each topic into several pages (2026-12-08).
+  relprop: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
+  eqrel: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html
+  invf: https://morrison-lab.github.io/dsc/chapters/inverse-functions.html
+  sgr: https://morrison-lab.github.io/dsc/chapters/special-graphs.html
+  walks: https://morrison-lab.github.io/dsc/chapters/walks.html
+  gsearch: https://morrison-lab.github.io/dsc/chapters/graph-search.html
+  tt: https://morrison-lab.github.io/dsc/chapters/transition-tables.html
+  rtree: https://morrison-lab.github.io/dsc/chapters/rooted-trees.html
+  ttrav: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
 
 # The optional books, in the order the readings list them, and what their numbers count.
 # Epp gives sections of the 5th edition, from its table of contents;
@@ -100,6 +110,19 @@ readings:
   aut: {title: State machines, fleck: [19], rosen: ["13.2"]}
   dfa: {title: Finite automata, epp: ["12.2"], fleck: [19], rosen: ["13.3"]}
   tr: {title: Trees, epp: ["10.4", "10.5", "10.6"], fleck: [14], rosen: ["11.1", "11.2", "11.3"]}
+  # The whole recurrences page, for a homework that needs all of it; no class links it alone.
+  rg: {title: Recurrence relations and growth rates, epp: ["5.6", "5.7", "5.8", "11.1", "11.2", "11.3", "11.4"],
+       fleck: [13, 15], rosen: ["3.2", "3.3", "8.1", "8.2"]}
+  # The other pages of a dsc topic; the topic's first page above carries its book sections.
+  relprop: {title: Properties of relations}
+  eqrel: {title: Equivalence relations and partitions}
+  invf: {title: Inverse functions and composition}
+  sgr: {title: Special graphs and representations}
+  walks: {title: Walks and connected graphs}
+  gsearch: {title: Graph search}
+  tt: {title: State-transition tables}
+  rtree: {title: Rooted trees}
+  ttrav: {title: Tree traversals}
 
 # The notes chapters each homework covers, by link name.
 # Each must be linked by a class on or before the homework's `due` date;
@@ -108,9 +131,10 @@ homework:
   - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv]}
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [dp, cc, ncs]}
   - {name: Homework 3, id: homework-3, due: homework-3-due, covers: [sets, setproof, ind, li]}
-  - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro]}
-  - {name: Homework 5, id: homework-5, due: homework-5-due, covers: [rel, gr]}
-  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa]}
+  - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rg]}
+  - {name: Homework 5, id: homework-5, due: homework-5-due,
+     covers: [rel, relprop, eqrel, fr, invf, gr, sgr, walks, gsearch]}
+  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt]}
 
 # What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
 exams:
@@ -239,29 +263,29 @@ weeks:
     lab:
       - "Lab 7: multiplication in the Natural Number Game"
     fri:
-      - "[Relations][rel]"
+      - "[Relations][rel] and [their properties][relprop]"
       - {text: "**Homework 5 released**", key: homework-5-release}
       - {key: worksheet-16, show: false}
 
   - start: 2027-02-21
     mon:
-      - "[Equivalence relations][rel]; [functions][fr]"
+      - "[Equivalence relations][eqrel]; [functions][fr] and [their composition][invf]"
       - {text: "**Lab 7 due**", key: lab-7-due}
       - {key: worksheet-17, show: false}
     wed:
-      - "[Graphs][gr]: paths, cycles, connectivity"
+      - "[Graphs][gr] and [their representations][sgr]; [walks and connectivity][walks]"
       - {key: worksheet-18, show: false}
     lab:
       - "Lab 8: relations as lists of pairs"
     fri:
-      - "[Graphs][gr]: breadth-first and depth-first traversal"
+      - "[Graph search][gsearch]: breadth-first and depth-first"
       - {text: "**Homework 5 due**", key: homework-5-due}
       - {text: "**Homework 6 released**", key: homework-6-release}
       - {key: worksheet-19, show: false}
 
   - start: 2027-02-28
     mon:
-      - "[Graph traversal][gr], continued"
+      - "[Graph search][gsearch], continued"
       - {text: "**Lab 8 due**", key: lab-8-due}
       - {key: worksheet-20, show: false}
     wed:
@@ -270,17 +294,17 @@ weeks:
     lab:
       - "Lab 9: walks in graphs"
     fri:
-      - "[Finite automata][dfa]"
+      - "[Finite automata][dfa] and [state-transition tables][tt]"
       - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - {key: worksheet-22, show: false}
 
   - start: 2027-03-07
     mon:
-      - "[Trees][tr]"
+      - "[Trees][tr] and [rooted trees][rtree]"
       - {text: "**Lab 9 due**", key: lab-9-due}
       - {key: worksheet-23, show: false}
     wed:
-      - "[Tree traversal][tr]"
+      - "[Tree traversal][ttrav]"
       - "**Review** (second half)"
       - {key: worksheet-24, show: false}
     lab:

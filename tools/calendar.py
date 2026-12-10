@@ -298,12 +298,13 @@ def homework_readings(data, dates, taught):
         if hw["due"] not in dates:
             raise ValueError(f"{where}: no dated item has key {hw['due']!r}")
         due = dates[hw["due"]]
-        before = {n for day, n in taught if day <= due}
+        # A page counts as taught once a class links it or any section of it.
+        before = {links[n].split("#")[0] for day, n in taught if day <= due}
         notes = []
         for name in hw["covers"]:
             if name not in readings:
                 raise ValueError(f"{where}: no reading for {name!r}")
-            if name not in before:
+            if links[name].split("#")[0] not in before:
                 raise ValueError(f"{where}: covers {name!r}, which no class before {due} links")
             notes.append({"title": readings[name]["title"], "url": links[name]})
         books = {s: f"{sources[s]['name']}, {sources[s]['book']}: {parts}"

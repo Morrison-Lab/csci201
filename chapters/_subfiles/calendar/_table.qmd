@@ -46,26 +46,30 @@
 |                          | **Lab 5 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 7**               | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel]             |
-|                          | Day**                        | 2**][exam-midterm-2]         | Natural Number Game          |                              |
-| Feb 14 -- Feb 20         |                              |                              |                              | **Homework 5 released**      |
-|                          |                              | **Lab 6 due**                |                              |                              |
+| **Week 7**               | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel] and [their  |
+|                          | Day**                        | 2**][exam-midterm-2]         | Natural Number Game          | properties][relprop]         |
+| Feb 14 -- Feb 20         |                              |                              |                              |                              |
+|                          |                              | **Lab 6 due**                |                              | **Homework 5 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 8**               | [Equivalence                 | [Graphs][gr]: paths, cycles, | Lab 8: relations as lists of | [Graphs][gr]: breadth-first  |
-|                          | relations][rel];             | connectivity                 | pairs                        | and depth-first traversal    |
-| Feb 21 -- Feb 27         | [functions][fr]              |                              |                              |                              |
+| **Week 8**               | [Equivalence                 | [Graphs][gr] and [their      | Lab 8: relations as lists of | [Graph search][gsearch]:     |
+|                          | relations][eqrel];           | representations][sgr];       | pairs                        | breadth-first and            |
+| Feb 21 -- Feb 27         | [functions][fr] and [their   | [walks and                   |                              | depth-first                  |
+|                          | composition][invf]           | connectivity][walks]         |                              |                              |
 |                          |                              |                              |                              | **Homework 5 due**           |
 |                          | **Lab 7 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 6 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | Lab 9: walks in graphs       | [Finite automata][dfa]       |
-|                          | continued                    |                              |                              |                              |
-| Feb 28 -- Mar 6          |                              |                              |                              | **Homework 6 due** (no       |
-|                          | **Lab 8 due**                |                              |                              | extension)                   |
+| **Week 9**               | [Graph search][gsearch],     | [State machines][aut]        | Lab 9: walks in graphs       | [Finite automata][dfa] and   |
+|                          | continued                    |                              |                              | [state-transition            |
+| Feb 28 -- Mar 6          |                              |                              |                              | tables][tt]                  |
+|                          | **Lab 8 due**                |                              |                              |                              |
+|                          |                              |                              |                              | **Homework 6 due** (no       |
+|                          |                              |                              |                              | extension)                   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [Trees][tr]                  | [Tree traversal][tr]         | Lab 10: binary search trees  | [**Midterm                   |
-|                          |                              |                              |                              | 3**][exam-midterm-3]         |
-| Mar 7 -- Mar 13          | **Lab 9 due**                | **Review** (second half)     |                              |                              |
+| **Week 10**              | [Trees][tr] and [rooted      | [Tree traversal][ttrav]      | Lab 10: binary search trees  | [**Midterm                   |
+|                          | trees][rtree]                |                              |                              | 3**][exam-midterm-3]         |
+| Mar 7 -- Mar 13          |                              | **Review** (second half)     |                              |                              |
+|                          | **Lab 9 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
@@ -98,6 +102,15 @@
 [dfa]: https://morrison-lab.github.io/dsc/chapters/dfa.html
 [rr]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
 [gro]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+[relprop]: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
+[eqrel]: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html
+[invf]: https://morrison-lab.github.io/dsc/chapters/inverse-functions.html
+[sgr]: https://morrison-lab.github.io/dsc/chapters/special-graphs.html
+[walks]: https://morrison-lab.github.io/dsc/chapters/walks.html
+[gsearch]: https://morrison-lab.github.io/dsc/chapters/graph-search.html
+[tt]: https://morrison-lab.github.io/dsc/chapters/transition-tables.html
+[rtree]: https://morrison-lab.github.io/dsc/chapters/rooted-trees.html
+[ttrav]: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
 [exam-midterm-1]: syllabus.qmd#exam-midterm-1
 [exam-midterm-2]: syllabus.qmd#exam-midterm-2
 [exam-midterm-3]: syllabus.qmd#exam-midterm-3
