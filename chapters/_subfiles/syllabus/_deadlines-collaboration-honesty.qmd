@@ -34,6 +34,8 @@ You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/c
 but write your own math and code,
 and submit your own answers.
 Do not copy from classmates, the internet, a chatbot, or a forum.
+The one exception is code a lab gives you:
+you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
 **AI tools.**
 AI tools such as large language model chatbots
