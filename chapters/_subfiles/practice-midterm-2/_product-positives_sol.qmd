@@ -10,7 +10,8 @@
 
 An answer written with nested `if`s is equally good.
 
-Full credit needs the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which returns `1` for the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
+Full credit needs the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction),
+which returns `1` for the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
 a recursive case that multiplies by the first element only when it is positive, <!-- check-term-links: allow: an element of a list, not of a set -->
 and a recursive call on `(rest lst)` in both recursive cases.
 Small syntax slips are fine on paper.
