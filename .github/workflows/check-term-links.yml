@@ -1,0 +1,48 @@
+# Thin caller of Morrison-Lab/gha's reusable term-link check, modelled on
+# Morrison-Lab/mlg's and Morrison-Lab/mcsg's callers of the same name.
+# It flags a defined term whose first use in a div, or in a section outside
+# divs, is not linked to its definition in the course notes.
+#
+# Why it exists: Ezra, 2026-12-10, "our hws and other materials should
+# hyperlink keywords thoroughly, like we did in mlg and lds".
+#
+# This site defines no terms itself: the notes define them in mcs, dsc, ifp and
+# dsa, and the check learns them from those sites (`terms-from`) and from the
+# text of every link here to a `#def-` anchor.
+# gha's link-terms.py writes the links for a page that has none
+# (Morrison-Lab/gha check-term-links reference page).
+#
+# A word the notes define but these pages use as ordinary English goes in
+# `.github/term-links-allow.txt`.
+# A line that should stay unlinked for another reason takes
+# `<!-- check-term-links: allow: <why this line is exempt> -->`.
+#
+# Blocking and diff-scoped: it fails a PR only for lines the PR adds.
+# No `push` trigger: with no PR base to diff against, the reusable workflow
+# skips, so a push run would report success having checked nothing.
+name: Check term links
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-term-links.yml@v3
+    with:
+      # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
+      # The lab pages and the course-connections tables are machine-written
+      # (by the grading repository's sync and by tools/course_connections.py),
+      # so they are fixed at their source, not here.
+      # The calendar is a grid table, whose fixed column widths a link would break;
+      # its cells already link each topic to its chapter.
+      paths-ignore: '_extensions/**,latex-macros/**,chapters/labs/lab*,chapters/_subfiles/course-connections/**,chapters/calendar.qmd'
+      # A manual run has no PR to diff against, and would otherwise skip
+      # having examined nothing; make it report the whole tree instead.
+      whole-tree: ${{ github.event_name == 'workflow_dispatch' }}
+      terms-from: 'Morrison-Lab/mcs Morrison-Lab/dsc Morrison-Lab/ifp Morrison-Lab/dsa'
+      allow-file: '.github/term-links-allow.txt'

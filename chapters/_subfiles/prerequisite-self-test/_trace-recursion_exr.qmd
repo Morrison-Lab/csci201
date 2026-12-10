@@ -1,7 +1,7 @@
 :::{#exr-prereq-trace-recursion}
 #### Tracing a recursive function
 
-Consider this Python function:
+Consider this Python [function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function):
 
 ```python
 def p(b, n):

@@ -1,0 +1,23 @@
+::: {#exr-pm2-power-sum-invariant answer-space="4in"}
+#### Proving a loop correct (8 points)
+
+```text
+procedure powSum(n)   // n >= 0 is an integer
+    i := 0
+    s := 0
+    p := 1
+    while i < n
+        s := s + p
+        p := 2p
+        i := i + 1
+    return s
+```
+
+Prove that `powSum(n)` returns $2^n - 1$,
+using the [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant)
+$$
+s = p - 1 \quad\text{and}\quad p = 2^i \quad\text{and}\quad i \le n.
+$$
+Label your initialization, maintenance and termination steps.
+
+:::

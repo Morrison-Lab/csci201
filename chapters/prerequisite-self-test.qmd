@@ -261,14 +261,14 @@ not a grade.
 
 | Group | Exercise numbers | Where to review |
 |:------|:----------|:----------------|
-| Boolean expressions, integer division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and operators |
+| Boolean [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression), [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator) |
 | Loops and counting | 4 | [Recurrences and growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) |
 | Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) |
-| Stacks and queues | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
-| Exponents and logarithms | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) |
-| Function composition | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
-| Summation notation | 16 and 17 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) |
-| Algebra and inequalities | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |
+| [Stacks](https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack) and [queues](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
+| [Exponents](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent) and [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) |
+| [Function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
+| [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) | 16 and 17 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) |
+| Algebra and [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |
 
 If you are unsure whether you are ready for the course,
 the exercises you missed matter more than the total:

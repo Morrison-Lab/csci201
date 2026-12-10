@@ -1,0 +1,18 @@
+::: {#sol-pm2-trace-mc}
+
+(a).
+Working from the end of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
+`(g '())` is 0,
+`(g '(1))` is $0 - 1 = -1$,
+`(g '(5 1))` is $-1 - 1 = -2$,
+`(g '(6 5 1))` is $6 + (-2) = 4$,
+`(g '(3 6 5 1))` is $4 - 1 = 3$,
+and `(g '(4 3 6 5 1))` is $4 + 3 = 7$.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) adds the even elements and subtracts 1 for each [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) one. <!-- check-term-links: allow: elements of a list, not of a set -->
+Option (b) adds only the even numbers,
+and (c) and (d) are the values of two of the inner calls.
+
+[Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) traces [recursive algorithms](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm) on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
+and [The structure of a recursive function](https://morrison-lab.github.io/ifp/chapters/recursive-functions.html) does the same in Racket.
+
+:::
