@@ -4,11 +4,11 @@ Code
 
 Published
 
-Last modified: 2026-12-10 00:01:53 (PST)
+Last modified: 2026-12-10 00:18:36 (PST)
 
 # Welcome
 
-This website holds the course logistics for [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201), “Discrete Math and Functional Programming for Computer Scientists”, as taught in Winter Quarter 2027 at [Western Washington University](https://www.wwu.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
+This website holds the course logistics for [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201), “Discrete Math and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists”, as taught in Winter Quarter 2027 at [Western Washington University](https://www.wwu.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
 - The [syllabus](chapters/syllabus.llms.md) gives the course policies, grading and the week-by-week schedule.
 - The [prerequisite self-test](chapters/prerequisite-self-test.llms.md) checks the background the course assumes, before it starts.
