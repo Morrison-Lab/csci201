@@ -34,7 +34,7 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
   It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
   so its code will not run in the labs.
 
-Textbooks that teach discrete mathematics through a functional language other than Racket,
+Textbooks that teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language other than Racket,
 so their code will not run in the labs either:
 
 - [*Discrete Mathematics and Functional Programming*](https://cs.wheaton.edu/~tvandrun/dmfp/),
