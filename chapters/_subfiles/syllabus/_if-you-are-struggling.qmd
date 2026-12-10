@@ -73,7 +73,8 @@ Committing to another student,
 not only to yourself,
 makes it easier to start the homework on Monday
 rather than on Friday night.
-This is the same idea as the commitments you and I make to each other
+This is the same idea as the commitments
+you and I make to each other
 (see [Accountability Partners](#accountability-partners)),
 between classmates.
 
@@ -86,7 +87,8 @@ who can help you plan your courses and your path through the major.
 Trouble in a course often starts outside it:
 stress, illness, family, money, housing or work.
 Those are worth getting help with for their own sake,
-and the course gets easier once they are under control.
+and the course gets easier
+once they are under control.
 
 - **Counseling.**
   The [Counseling and Wellness Center](https://cwc.wwu.edu/)
@@ -96,13 +98,15 @@ and the course gets easier once they are under control.
   If a disability affects your work in this course,
   the [Disability Access Center](https://disability.wwu.edu/) can arrange accommodations
   (see [Disabilities](#disabilities)).
-  Contact the Center as early in the quarter as you can,
+  Contact the Center as early in the quarter
+  as you can,
   since setting up an accommodation takes time.
 - **Crises and emergencies.**
   The [Office of Student Life](https://osl.wwu.edu/),
   which works as Western's dean of students office,
   helps students in a crisis or a difficult situation
-  find the resources they need on and off campus.
+  find the resources
+  they need on and off campus.
 - **Food, housing and money.**
   The [Basic Needs Hub](https://basicneeds.wwu.edu/)
   covers food, housing and emergency funds.
@@ -119,7 +123,8 @@ I cannot help with what I do not know about.
 
 #### Use the Course's Second Chances {.unnumbered}
 
-The course is built so that a bad week does not sink your grade:
+The course is built
+so that a bad week does not sink your grade:
 
 - Homework has an automatic, no-penalty extension to Sunday
   (see [Deadlines and Late Work](#deadlines-and-late-work)).
@@ -137,7 +142,8 @@ Sometimes the right choice is to take the course another way, or another time.
 That is a normal, sensible decision, not a failure,
 and an [academic advisor](https://aacr.wwu.edu/aa/home)
 or your [CS department advisor](https://cs.wwu.edu/advisors)
-can tell you how each option below affects your degree plan,
+can tell you
+how each option below affects your degree plan,
 your financial aid and your time to graduation.
 Talk to them, and to me, before you decide.
 
@@ -154,7 +160,8 @@ Talk to them, and to me, before you decide.
   from one class until the Friday of week 8,
   or from all of their classes until the last Friday of classes.
 - **Repeat the course.**
-  If you finish with a grade you are unhappy with,
+  If you finish with a grade
+  you are unhappy with,
   you may take the course again;
   WWU uses the later grade in your grade point average
   ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)).
@@ -184,4 +191,5 @@ Talk to them, and to me, before you decide.
   then returning to CSCI 201,
   gives you a whole quarter of proof practice
   before you see this course's pace.
-  Ask an advisor whether either counts toward your degree.
+  Ask an advisor
+  whether either counts toward your degree.
