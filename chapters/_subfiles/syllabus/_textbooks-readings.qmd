@@ -48,9 +48,8 @@ so their code will not run in the labs either:
   by John O'Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006),
   which implements each topic in [Haskell](https://www.haskell.org/);
   its [companion page](https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/) has the software.
-- *The Haskell Road to Logic, Maths and Programming*,
-  by Kees Doets and Jan van Eijck (College Publications, 2004),
-  free as a PDF from [the CWI repository](https://ir.cwi.nl/pub/17769/).
+- [*The Haskell Road to Logic, Maths and Programming*](https://www.collegepublications.co.uk/computing/?00004),
+  by Kees Doets and Jan van Eijck (College Publications, 2004).
 
 Other useful references for discrete mathematics:
 
