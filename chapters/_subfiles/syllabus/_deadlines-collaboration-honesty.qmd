@@ -37,7 +37,7 @@ Do not copy from classmates, the internet, a chatbot, or a forum.
 
 **AI tools.**
 AI tools such as large language model chatbots
-are **allowed on homework, worksheets and labs, but not on exams**.
+are **allowed on homework, worksheets and labs, but not on exams or Quiz 0**.
 Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
