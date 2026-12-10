@@ -15,8 +15,12 @@ on:
   pull_request:
   workflow_dispatch:
 
+permissions: {}
+
 jobs:
   check:
+    permissions:
+      contents: read
     uses: Morrison-Lab/gha/.github/workflows/check-generated-files.yml@v3
     with:
       setup: python3 -m pip install pyyaml
