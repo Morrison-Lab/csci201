@@ -30,7 +30,7 @@ You may work together on homework and worksheets
 unless an assignment or problem says it is individual.
 A group of about three works best,
 since it is hard for everyone to contribute in a large group.
-You may discuss the steps of an algorithm or proof on a whiteboard,
+You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard,
 but write your own math and code,
 and submit your own answers.
 Do not copy from classmates, the internet, a chatbot, or a forum.
