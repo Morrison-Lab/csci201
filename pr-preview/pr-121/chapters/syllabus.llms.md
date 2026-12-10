@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 23:35:45 (PST)
+Last modified: 2026-12-09 23:43:23 (PST)
 
 > **NOTE:**
 >
@@ -129,6 +129,8 @@ Discrete mathematics and [proofs](https://morrison-lab.github.io/mcs/chapters/di
 
 - Western Washington University’s [MATH 309 *Introduction to Proof in Discrete Mathematics*](https://morrison-lab.github.io/swc/course/MATH-309.html) covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), counting and [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) theory. Branko Ćurgus’s [Winter 2019 course site](https://faculty.curgus.wwu.edu/Courses/309_201910/309.html) posts its daily topics, exercise lists and final exam topics.
 - Western Washington University’s [MATH 302 *Introduction to Proofs Via Number Theory*](https://morrison-lab.github.io/swc/course/MATH-302.html) teaches proof writing through the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), [primes](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime) and [congruences](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence). Amites Sarkar’s [Winter 2025 syllabus](https://faculty.sarkara.wwu.edu/302%28Winter2025%29syll.pdf) has students invent proofs of [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on problem sheets and present them in class.
+- Western Washington University’s [CSCI 301 *Formal Languages and Functional Programming*](https://morrison-lab.github.io/swc/course/CSCI-301.html), last offered in Fall 2026, taught [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), proof techniques and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) with a [functional](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language. CSCI 201, CSCI 305 and CSCI 401 took over its topics ([Where CSCI 201 Fits](../chapters/course-connections.llms.md)). Scott Wehrwein’s [Spring 2025 course site](https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci301_25s/) posts lecture notes, [Racket](https://racket-lang.org/) code and labs.
+- Western Washington University’s [CISS 301 *Discrete Structures for Cybersecurity*](https://morrison-lab.github.io/swc/course/CISS-301.html) covers much the same discrete mathematics and automata, with [modular arithmetic](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) in place of [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming).
 - MIT’s [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets.
 - Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets.
 - The University of Washington’s [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/), with lecture slides and homework from past quarters.
