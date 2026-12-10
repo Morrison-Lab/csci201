@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 22:36:36 (PST)
+Last modified: 2026-12-10 00:41:50 (PST)
 
 > **NOTE:**
 >
@@ -104,6 +104,7 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the [Racket](https://racket-lang.org/) website, is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function). It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
 - [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from; its first two chapters fit this course.
+- [*Teach Yourself Scheme in Fixnum Days*](https://ds26gte.github.io/tyscheme/), by Dorai Sitaram, free online, is a short, practical introduction to Scheme; its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/), so its code will not run in the labs.
 
 Other useful references for discrete mathematics:
@@ -119,6 +120,7 @@ Other useful references for discrete mathematics:
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions.
 - [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
+- [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/), by Anil Maheshwari and Michiel Smid (Carleton University, 2024), a free textbook whose Chapter 2 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages; the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building [truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
 
 ### Similar Courses
