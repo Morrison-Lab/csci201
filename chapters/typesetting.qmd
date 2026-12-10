@@ -120,7 +120,7 @@ A few things to notice:
   with the language name after the first.
 
 Quarto's own [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html)
-page covers [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), tables, bold and italics, and images.
+page covers lists, tables, bold and italics, and images.
 
 ## Other tools
 

@@ -9,7 +9,7 @@ subtitle: "The whole course: the tables of the three midterm sheets"
 This sheet comes printed with the final exam.
 You may not bring your own notes,
 so study with this sheet.
-It [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) out some results;
+It leaves out some results;
 the full definitions are in the [notes](https://morrison-lab.github.io/mcs/).
 [Download the PDF](final.pdf) to print it.
 :::

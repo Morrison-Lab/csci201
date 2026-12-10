@@ -234,7 +234,7 @@ I read it as that reader and ask:
   Symbols are welcome inside sentences,
   but a proof made only of symbols and arrows,
   or of private shorthand,
-  [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) the reader to guess how the lines connect.
+  leaves the reader to guess how the lines connect.
   Extra material that the proof does not need
   makes it harder to follow, too.
 

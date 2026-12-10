@@ -4,11 +4,11 @@
 
 | | |
 | --- | --- |
-| [DFA](https://morrison-lab.github.io/dsc/chapters/automata.html#def-dfa) | $M = (S, \Sigma, \delta, s_0, F)$: states, [alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet), $\delta : S \times \Sigma \to S$, initial state, accepting states |
-| [Transition table](https://morrison-lab.github.io/dsc/chapters/automata.html#def-transition-table) | $\to$ marks the initial state, $*$ each accepting state |
+| [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) | $M = (S, \Sigma, \delta, s_0, F)$: states, [alphabet](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-alphabet), $\delta : S \times \Sigma \to S$, initial state, accepting states |
+| [Transition table](https://morrison-lab.github.io/dsc/chapters/transition-tables.html#def-transition-table) | $\to$ marks the initial state, $*$ each accepting state |
 | Empty [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) | $\lambda$ |
 | [Run](https://morrison-lab.github.io/dsc/chapters/automata.html#def-run) on $w = x_1 \cdots x_n$ | $r_0, \ldots, r_n$ with $r_0 = s_0$ and $r_i = \delta(r_{i - 1}, x_i)$ |
-| [Accepts](https://morrison-lab.github.io/dsc/chapters/automata.html#def-accept) $w$ | $r_n \in F$ |
-| [Language](https://morrison-lab.github.io/dsc/chapters/automata.html#def-automaton-language) | $L(M) = \set{w : M \text{ accepts } w}$ |
+| [Accepts](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-accept) $w$ | $r_n \in F$ |
+| [Language](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-automaton-language) | $L(M) = \set{w : M \text{ accepts } w}$ |
 
 : [Finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa). {#tbl-ns-automata tbl-colwidths="[42,58]"}

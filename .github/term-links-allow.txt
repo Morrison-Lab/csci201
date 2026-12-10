@@ -1,13 +1,10 @@
 # Words that the notes define but that these logistics pages use as ordinary English.
 # check-term-links does not require a link on them, and link-terms does not add one.
-# A line that uses one of them in the notes' sense can still link it by hand.
+# An entry matches the term as the notes define it, so list the singular ("run"), not an inflected form ("runs").
+# A word with both senses here ("list", "set", "leaf") stays off this list:
+# leave its ordinary uses unlinked, with an allow pragma on a line a PR adds.
 # To run a program, or a quarter that runs from January to March; not the run of an automaton.
 run
-runs
-# The verb: "Canvas lists every due date".
-lists
-# The verb: "it leaves out some results"; not the leaves of a tree.
-leaves
 # A course level or a floor of a building; not a level in a rooted tree.
 level
 # A person's family; not an indexed family of sets.
@@ -16,22 +13,21 @@ family
 incident
 # A programming or natural language; not a formal language.
 language
-languages
 # University procedures; not functions in a program.
-procedures
+procedure
 # A grade range; not the range of a function.
 range
 # The verb: "maps each group of exercises to the material"; not a function.
-maps
+map
 # A picture; not the image of a function.
 image
-images
+# A label in a figure or form; not a labelled tree node.
+label
 # The argument a proof makes; not a function's argument.
 argument
 # The catalog accepts a course; not a DFA accepting a string.
-accepts
+accept
 # "Will result in", or an outcome. As in mcsg, the notes' sense is rare here.
 result
-results
 # A loop in a program; not a loop edge in a graph.
 loop

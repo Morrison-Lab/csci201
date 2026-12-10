@@ -69,7 +69,7 @@ It is your responsibility to read and be familiar with the university's academic
 found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073)
 of the [Western Washington University](https://www.wwu.edu/) Course Catalog;
 [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/)
-explains the [procedures](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) and the appeal process.
+explains the procedures and the appeal process.
 Credit every source you use in your work,
 such as open-source code or a website.
 Cheating on an exam will result in failing the course (grade of F),

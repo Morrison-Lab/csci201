@@ -53,7 +53,7 @@ When your answers disagree,
 decide together whether both are right or one is wrong;
 that argument is some of the best proof-reading practice you will get.
 
-Don't split a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of problems between partners.
+Don't split a set of problems between partners.
 Each problem practices a different skill,
 and you will need all of them on the exams,
 where most questions are adapted from worksheet problems.
