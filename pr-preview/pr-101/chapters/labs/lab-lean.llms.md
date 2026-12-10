@@ -6,13 +6,13 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-10 01:43:49 (PST)
+Last modified: 2026-12-10 13:47:41 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
 ## The big idea
 
-A proof assistant is a program that checks every step of a proof. In this lab you prove facts about addition in [Lean](https://lean-lang.org/), a proof assistant, by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4). Then you write the same proofs on paper, as proofs by induction in the style of the course notes.
+A proof assistant is a program that checks every step of a proof. In this lab you prove facts about addition in [Lean](https://lean-lang.org/), a proof assistant, by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4). Then you write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper, as proofs by induction in the style of the course notes.
 
 ## What you submit
 
@@ -36,9 +36,9 @@ The game saves your progress only in the browser you play in. It keeps nothing o
 
 ### Notation
 
-The game writes `ℕ` for the set ${\mathopen{}\left\{0, 1, 2, \ldots\right\}\mathclose{}}$. The course notes denote that set by ${\mathbb{Z}_{\geq 0}}$, since some books leave 0 out of the natural numbers. The game’s `ℕ` includes 0, so it is exactly ${\mathbb{Z}_{\geq 0}}$.
+The game writes `ℕ` for the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) ${\mathopen{}\left\{0, 1, 2, \ldots\right\}\mathclose{}}$. The course notes [denote](https://morrison-lab.github.io/mcs/chapters/functions.html#def-denotes) that set by ${\mathbb{Z}_{\geq 0}}$, since some books leave 0 out of the [natural numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers). The game’s `ℕ` includes 0, so it is exactly ${\mathbb{Z}_{\geq 0}}$.
 
-The game builds ${\mathbb{Z}_{\geq 0}}$ from `0` and a function `succ`, the **successor**, where `succ n` stands for $n + 1$: every element of ${\mathbb{Z}_{\geq 0}}$ is either 0 or $\operatorname{succ}(n)$ for some $n$ in ${\mathbb{Z}_{\geq 0}}$. This is the recursive description of ${\mathbb{Z}_{\geq 0}}$ in the course notes’ chapter on recursion.
+The game builds ${\mathbb{Z}_{\geq 0}}$ from `0` and a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `succ`, the **successor**, where `succ n` stands for $n + 1$: every element of ${\mathbb{Z}_{\geq 0}}$ is either 0 or ${\operatorname{succ}\mathopen{}\left(n\right)\mathclose{}}$ for some $n$ in ${\mathbb{Z}_{\geq 0}}$. This is the recursive description of ${\mathbb{Z}_{\geq 0}}$ in the course notes’ chapter on recursion.
 
 ### Task 1
 
@@ -50,23 +50,23 @@ Finish all 5 levels of Addition World.
 
 ## Writing the proofs on paper
 
-The game defines addition by two rules, for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$:
+The game defines addition by two rules, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$:
 
 $$a + 0 = a
 \qquad \text{(A1)}$$
 
-$$a + \operatorname{succ}(b) = \operatorname{succ}(a + b)
+$$a + {\operatorname{succ}\mathopen{}\left(b\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}
 \qquad \text{(A2)}$$
 
 The game calls (A1) `add_zero` and (A2) `add_succ`.
 
-In Tasks 3 to 5, prove the statement by induction, on paper, typed. Use only (A1), (A2), the induction hypothesis and the tasks before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any expression in place of $a$ or $b$, such as $\operatorname{succ}(a)$ or 0. Write the proof in the shape the course notes give for a proof by induction:
+In Tasks 3 to 5, prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by induction, on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
 
 - the statement $P$ you prove, and the variable you induct on;
-- a base case, which proves $P(0)$;
-- an inductive step, which supposes $P(k)$ and proves $P(\operatorname{succ}(k))$.
+- a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which proves $P(0)$;
+- an inductive step, which supposes $P(k)$ and proves $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$.
 
-Since $\operatorname{succ}(k) = k + 1$, this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
+Since ${\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}} = k + 1$, this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
 
 ### Task 3
 
@@ -74,15 +74,15 @@ Prove that $0 + n = n$ for every $n$ in ${\mathbb{Z}_{\geq 0}}$.
 
 ### Task 4
 
-Prove that $\operatorname{succ}(a) + b = \operatorname{succ}(a + b)$ for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
+Prove that ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}} + b = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
 
 ### Task 5
 
-Prove that $a + b = b + a$ for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
+Prove that $a + b = b + a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
 
 ### Task 6
 
-Compare your Lean proof of `add_comm` (Addition World, level 3) with your paper proof in Task 5. For each tactic in the Lean proof, and for each theorem named inside a `rw [...]`, name the line or part of the paper proof that does the same job.
+Compare your Lean proof of `add_comm` (Addition World, level 3) with your paper proof in Task 5. For each tactic in the Lean proof, and for each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`, name the line or part of the paper proof that does the same job.
 
 ## Before you submit
 

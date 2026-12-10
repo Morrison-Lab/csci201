@@ -6,29 +6,29 @@ Power sets
 
 Published
 
-Last modified: 2026-12-10 01:43:49 (PST)
+Last modified: 2026-12-10 13:47:41 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
 ## The big idea
 
-The power set of a set has a recursive description, and a recursive description of a set turns directly into a recursive function. In this lab you write a function that lists every subset of a list, then sort the result into a sensible order.
+The [power set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set) of a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) has a recursive description, and a recursive description of a set turns directly into a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). In this lab you write a function that [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) every [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of a list, then sort the result into a sensible order.
 
 ## What you submit
 
-Submit one file, `lab3.rkt`, on Canvas by the deadline. Start from [`lab3.rkt`](lab3/lab3.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each function you write a comment that starts with `;;` and says what it takes and what it returns.
+Submit one file, `lab3.rkt`, on Canvas by the deadline. Start from [`lab3.rkt`](lab3/lab3.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
 ## Checking your work
 
-Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## Rules for this lab
 
-Work through lists with recursion, using `first`, `rest`, `cons` and `empty?`. Do not use `map`, and do not use loops such as `for`: write out the recursion yourself. You may use `append`, though you need it in only one place, and `length` and `sort`, which the section on sorting introduces.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `rest`, `cons` and `empty?`. Do not use `map`, and do not use loops such as `for`: write out the recursion yourself. You may use `append`, though you need it in only one place, and `length` and `sort`, which the section on sorting introduces.
 
 ## Splitting the subsets
 
-The [**power set**](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(A\right)\mathclose{}}$ of a set $A$ is the set of all subsets of $A$. To list the subsets of $A = {\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}$, pick one element, say $1$, and split the subsets into those without $1$ and those with it: $$\begin{aligned}
+The [**power set**](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(A\right)\mathclose{}}$ of a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $A$ is the set of all [subsets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of $A$. To [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) the subsets of $A = {\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}$, pick one element, say $1$, and split the subsets into those without $1$ and those with it: $$\begin{aligned}
 A_0 &= {\mathopen{}\left\{\emptyset, {\mathopen{}\left\{2\right\}\mathclose{}}, {\mathopen{}\left\{3\right\}\mathclose{}}, {\mathopen{}\left\{2, 3\right\}\mathclose{}}\right\}\mathclose{}}, \\
 A_1 &= {\mathopen{}\left\{{\mathopen{}\left\{1\right\}\mathclose{}}, {\mathopen{}\left\{1, 2\right\}\mathclose{}}, {\mathopen{}\left\{1, 3\right\}\mathclose{}}, {\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}\right\}\mathclose{}}.
 \end{aligned}$$ Then ${\mathcal{P}\mathopen{}\left(A\right)\mathclose{}} = A_0 \cup A_1$.
@@ -45,21 +45,21 @@ In comments, work this out by hand for $A = {\mathopen{}\left\{a, b, c\right\}\m
 
 ### Task 2
 
-In comments, explain why $A_1$ has exactly as many sets as $A_0$.
+In comments, explain why $A_1$ has exactly as many [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $A_0$.
 
 ### Task 3
 
-In comments, use your answer to Task 2 to say how many subsets a set with $n$ elements has.
+In comments, use your answer to Task 2 to say how many [subsets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) with $n$ elements has.
 
 ### Task 4
 
-In comments, say how many lists `(sublists '(1 2 3 4 5 6 7 8 9 10))` should return.
+In comments, say how many [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `(sublists '(1 2 3 4 5 6 7 8 9 10))` should return.
 
 ## Distributing an element
 
 ### Task 5
 
-Define `distribute`, which takes a value `x` and a list of lists, and returns the list of lists with `x` added to the front of each:
+Define `distribute`, which takes a value `x` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of lists, and returns the list of lists with `x` added to the front of each:
 
 ``` racket
 (distribute 7 '((1 2 3) (4 5) (1 1 1)))  ; returns '((7 1 2 3) (7 4 5) (7 1 1 1))
@@ -72,7 +72,7 @@ The tests accept the lists in any order.
 
 ### Task 6
 
-Define `sublists`, which takes a list and returns the list of all its sublists, one for each subset:
+Define `sublists`, which takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and returns the list of all its sublists, one for each [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset):
 
 ``` racket
 (sublists '())       ; returns '(())
@@ -82,7 +82,7 @@ Define `sublists`, which takes a list and returns the list of all its sublists, 
 
 Follow the recursive description. If the list is empty, the answer is simple. Otherwise, find the sublists of its `rest`; these play the part of $A_0$. Then add its `first` to each of them with `distribute`, which gives $A_1$, and `append` the two.
 
-Compute $A_0$ once and use it twice: calling `sublists` on the `rest` twice gives the same answer but does the work twice, and the work doubles again at every level. To name a value inside a function, use `let`:
+Compute $A_0$ once and use it twice: calling `sublists` on the `rest` twice gives the same answer but does the work twice, and the work doubles again at every level. To name a value inside a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), use `let`:
 
 ``` racket
 (let ([name expression])
@@ -93,7 +93,7 @@ evaluates `expression` once and lets `body` use `name` for its value. The tests 
 
 ## Sorting the result
 
-The order `sublists` gives is not the order a person would write. The function `subsets` should give the same lists, shortest first, and in order within each length:
+The order `sublists` gives is not the order a person would write. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `subsets` should give the same [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), shortest first, and in order within each length:
 
 ``` racket
 (subsets '(1 2 3 4))
@@ -101,7 +101,7 @@ The order `sublists` gives is not the order a person would write. The function `
 ;           (1 2 3) (1 2 4) (1 3 4) (2 3 4) (1 2 3 4))
 ```
 
-Racket’s `sort` takes a list and a two-argument function that says whether its first argument comes first:
+Racket’s `sort` takes a list and a two-argument function that says whether its first [argument](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) comes first:
 
 ``` racket
 (sort '(3 5 2 9 1) <)  ; returns '(1 2 3 5 9)
@@ -110,7 +110,7 @@ Racket’s `sort` takes a list and a two-argument function that says whether its
 
 ### Task 7
 
-Define `element-ordered?`, which takes two lists of numbers of the same length, and returns `#t` if they are equal or the first element where they differ is smaller in the first list, and `#f` otherwise:
+Define `element-ordered?`, which takes two [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers of the same length, and returns `#t` if they are equal or the first element where they differ is smaller in the first list, and `#f` otherwise:
 
 ``` racket
 (element-ordered? '(4 7 9) '(4 7 9))      ; returns #t
@@ -120,7 +120,7 @@ Define `element-ordered?`, which takes two lists of numbers of the same length, 
 
 ### Task 8
 
-Racket’s `length` gives the number of elements of a list.
+Racket’s `length` gives the number of elements of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list).
 
 Define `length-ordered?`, which takes two lists of numbers, and returns `#t` if the first is shorter, `#f` if it is longer, and the result of `element-ordered?` if they are the same length:
 
@@ -130,7 +130,7 @@ Define `length-ordered?`, which takes two lists of numbers, and returns `#t` if 
 
 ### Task 9
 
-You may use Racket’s `sort`, which only reorders the lists: it removes nothing.
+You may use Racket’s `sort`, which only reorders the [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): it removes nothing.
 
 Define `subsets`, which sorts the result of `sublists` with `length-ordered?`.
 
@@ -147,7 +147,7 @@ Check that your `lab3.rkt`:
 ## Resources
 
 - [Racket documentation](https://docs.racket-lang.org)
-- [The power set, in the course notes](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set)
+- [The power set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set), in the course notes
 
 > **NOTE:**
 >

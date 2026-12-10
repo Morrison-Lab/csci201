@@ -182,6 +182,76 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-remark.callout {
+  border-left-color: #AD1457;
+}
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
+}
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exr.callout {
+  border-left-color: #FFA500;
+}
+div.callout-exr.callout-style-default .callout-header {
+  background-color: rgba(255, 165, 0, 0.13);
+}
+div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
+}
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
+}
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-def.callout {
+  border-left-color: #1B5E20;
+}
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
+}
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-proof.callout {
+  border-left-color: #37474F;
+}
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
+}
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-cnj.callout {
   border-left-color: #558B2F;
 }
@@ -202,16 +272,6 @@ div.callout-solution .callout-toggle::before {  background-image: url('data:imag
 div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-def.callout {
-  border-left-color: #1B5E20;
-}
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
-}
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-cor.callout {
   border-left-color: #00838F;
 }
@@ -221,66 +281,6 @@ div.callout-cor.callout-style-default .callout-header {
 div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exr.callout {
-  border-left-color: #FFA500;
-}
-div.callout-exr.callout-style-default .callout-header {
-  background-color: rgba(255, 165, 0, 0.13);
-}
-div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-proof.callout {
-  border-left-color: #37474F;
-}
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
-}
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-prp.callout {
-  border-left-color: #827717;
-}
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
-}
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -849,7 +849,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-10 01:43:49 (PST)</p>
+      <p class="date">Last modified: 2026-12-10 13:47:41 (PST)</p>
     </div>
   </div>
   
@@ -864,38 +864,38 @@ window.Quarto = {
 <p>CSCI 201, Winter 2027. Week 8 lab.</p>
 <section id="the-big-idea" class="level2">
 <h2 class="anchored" data-anchor-id="the-big-idea">The big idea</h2>
-<p>A finite relation is a list of pairs, so the recursion you used on lists in Lab 4 works on relations too. In this lab you write the inverse and the composition of relations, then use them to test a relation for transitivity, as a theorem in the notes says you can.</p>
+<p>A <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set">finite</a> <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> is a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of pairs, so the recursion you used on lists in Lab 4 works on relations too. In this lab you write the <a href="https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation">inverse</a> and the <a href="https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition">composition of relations</a>, then use them to test a relation for transitivity, as a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem">theorem</a> in the notes says you can.</p>
 </section>
 <section id="what-you-submit" class="level2">
 <h2 class="anchored" data-anchor-id="what-you-submit">What you submit</h2>
-<p>Submit one file, <code>lab6.rkt</code>, on Canvas by the deadline. Start from <a href="lab6/lab6.rkt"><code>lab6.rkt</code></a>, put your name on its <code>Name:</code> line, and write your answers that are not code as comments under its label for each task, such as <code>;; Task 1</code>. Give each function you write a comment that starts with <code>;;</code> and says what it takes and what it returns.</p>
+<p>Submit one file, <code>lab6.rkt</code>, on Canvas by the deadline. Start from <a href="lab6/lab6.rkt"><code>lab6.rkt</code></a>, put your name on its <code>Name:</code> line, and write your answers that are not code as comments under its label for each task, such as <code>;; Task 1</code>. Give each <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> you write a comment that starts with <code>;;</code> and says what it takes and what it returns.</p>
 </section>
 <section id="checking-your-work" class="level2">
 <h2 class="anchored" data-anchor-id="checking-your-work">Checking your work</h2>
-<p>Download <a href="lab6/lab6-test.rkt"><code>lab6-test.rkt</code></a>, put it in the same folder as your <code>lab6.rkt</code>, open it in DrRacket and click <strong>Run</strong>. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.</p>
+<p>Download <a href="lab6/lab6-test.rkt"><code>lab6-test.rkt</code></a>, put it in the same folder as your <code>lab6.rkt</code>, open it in DrRacket and click <strong>Run</strong>. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.</p>
 </section>
 <section id="rules-for-this-lab" class="level2">
 <h2 class="anchored" data-anchor-id="rules-for-this-lab">Rules for this lab</h2>
-<p>Work through lists with recursion, using <code>first</code>, <code>second</code>, <code>rest</code>, <code>cons</code>, <code>list</code> and <code>empty?</code>. You may use <code>append</code>, <code>equal?</code> and <code>member</code>, and as always <code>define</code>, <code>cond</code>, <code>if</code>, <code>and</code>, <code>or</code>, <code>not</code> and comparisons. Do not use <code>map</code>, <code>filter</code>, <code>foldl</code>, <code>foldr</code>, <code>remove-duplicates</code> or loops such as <code>for</code> and <code>for/and</code>: write out the recursion yourself. You may define helper functions of your own.</p>
+<p>Work through <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">lists</a> with recursion, using <code>first</code>, <code>second</code>, <code>rest</code>, <code>cons</code>, <code>list</code> and <code>empty?</code>. You may use <code>append</code>, <code>equal?</code> and <code>member</code>, and as always <code>define</code>, <code>cond</code>, <code>if</code>, <code>and</code>, <code>or</code>, <code>not</code> and comparisons. Do not use <code>map</code>, <code>filter</code>, <code>foldl</code>, <code>foldr</code>, <code>remove-duplicates</code> or <a href="https://en.wikipedia.org/wiki/Control_flow#Loops">loops</a> such as <code>for</code> and <code>for/and</code>: write out the recursion yourself. You may define helper <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">functions</a> of your own.</p>
 </section>
 <section id="storing-a-relation" class="level2">
 <h2 class="anchored" data-anchor-id="storing-a-relation">Storing a relation</h2>
-<p>As in <a href="https://morrison-lab.github.io/dsc/chapters/relations.html#exr-racket-member">the notes</a>, a finite relation is stored as a list of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on <span class="math inline">\({\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}\)</span> is</p>
+<p>As in <a href="https://morrison-lab.github.io/dsc/chapters/relation-properties.html#exr-racket-member">the notes</a>, a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set">finite</a> <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> is stored as a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on <span class="math inline">\({\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}\)</span> is</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span><span class="ex">define</span><span class="fu"> lt </span>'<span class="op">((</span><span class="dv">1</span> <span class="dv">2</span><span class="op">)</span> <span class="op">(</span><span class="dv">1</span> <span class="dv">3</span><span class="op">)</span> <span class="op">(</span><span class="dv">1</span> <span class="dv">4</span><span class="op">)</span> <span class="op">(</span><span class="dv">2</span> <span class="dv">3</span><span class="op">)</span> <span class="op">(</span><span class="dv">2</span> <span class="dv">4</span><span class="op">)</span> <span class="op">(</span><span class="dv">3</span> <span class="dv">4</span><span class="op">)))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p><code>(first p)</code> and <code>(second p)</code> are the two entries of a pair <code>p</code>. <code>(member x L)</code> returns <code>#f</code> when <code>x</code> is not an element of the list <code>L</code>, and something other than <code>#f</code> when it is.</p>
 <section id="task-1" class="level3">
 <h3 class="anchored" data-anchor-id="task-1">Task 1</h3>
-<p>Define <code>targets</code>, which takes a relation <code>R</code> and a value <code>a</code>, and returns the list of every <code>b</code> with <code>(a b)</code> in <code>R</code>, in the order the pairs appear in <code>R</code>:</p>
+<p>Define <code>targets</code>, which takes a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> <code>R</code> and a value <code>a</code>, and returns the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of every <code>b</code> with <code>(a b)</code> in <code>R</code>, in the order the pairs appear in <code>R</code>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>targets '<span class="op">((</span>a x<span class="op">)</span> <span class="op">(</span>b x<span class="op">)</span> <span class="op">(</span>a y<span class="op">))</span> 'a<span class="op">)</span>  <span class="co">; returns '(x y)</span></span>
 <span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>targets '<span class="op">((</span>a x<span class="op">)</span> <span class="op">(</span>b x<span class="op">)</span> <span class="op">(</span>a y<span class="op">))</span> 'c<span class="op">)</span>  <span class="co">; returns '()</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="inverses" class="level2">
 <h2 class="anchored" data-anchor-id="inverses">Inverses</h2>
-<p>The <a href="https://morrison-lab.github.io/dsc/chapters/relations.html#def-inverse-relation">inverse</a> <span class="math inline">\(R^{-1}\)</span> of a relation <span class="math inline">\(R\)</span> reverses each pair of <span class="math inline">\(R\)</span>.</p>
+<p>The <a href="https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation">inverse</a> <span class="math inline">\({R^{-1}}\)</span> of a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> <span class="math inline">\(R\)</span> reverses each pair of <span class="math inline">\(R\)</span>.</p>
 <section id="task-2" class="level3">
 <h3 class="anchored" data-anchor-id="task-2">Task 2</h3>
-<p>Define <code>inverse</code>, which takes a relation and returns its inverse, with the pairs in the same order:</p>
+<p>Define <code>inverse</code>, which takes a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> and returns its <a href="https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation">inverse</a>, with the pairs in the same order:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>inverse '<span class="op">((</span>a x<span class="op">)</span> <span class="op">(</span>b y<span class="op">)))</span>  <span class="co">; returns '((x a) (y b))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="task-3" class="level3">
@@ -905,56 +905,56 @@ window.Quarto = {
 </section>
 <section id="composition" class="level2">
 <h2 class="anchored" data-anchor-id="composition">Composition</h2>
-<p>The <a href="https://morrison-lab.github.io/dsc/chapters/relations.html#def-relation-composition">composition</a> <span class="math inline">\(Q \circ R\)</span> of two relations relates <span class="math inline">\(a\)</span> to <span class="math inline">\(e\)</span> when <span class="math inline">\(a \mathrel{R} b\)</span> and <span class="math inline">\(b \mathrel{Q} e\)</span> for some <span class="math inline">\(b\)</span>. The relation used first, <span class="math inline">\(R\)</span>, is written on the right. Two different pairs of <span class="math inline">\(R\)</span> can give the same pair of <span class="math inline">\(Q \circ R\)</span>, so a pair of <span class="math inline">\(Q \circ R\)</span> is added only when it is not there already.</p>
+<p>The <a href="https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition">composition</a> <span class="math inline">\(Q \circ R\)</span> of two <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relations</a> relates <span class="math inline">\(a\)</span> to <span class="math inline">\(e\)</span> when <span class="math inline">\(a \mathrel{R} b\)</span> and <span class="math inline">\(b \mathrel{Q} e\)</span> for some <span class="math inline">\(b\)</span>. The relation used first, <span class="math inline">\(R\)</span>, is written on the right. Two different pairs of <span class="math inline">\(R\)</span> can give the same pair of <span class="math inline">\(Q \circ R\)</span>, so a pair of <span class="math inline">\(Q \circ R\)</span> is added only when it is not there already.</p>
 <p>You write <code>compose</code> in three steps.</p>
 <section id="task-4" class="level3">
 <h3 class="anchored" data-anchor-id="task-4">Task 4</h3>
-<p>Define <code>add-all</code>, which takes two lists <code>L</code> and <code>M</code>, and returns <code>M</code> with each element of <code>L</code> that is not already in <code>M</code> added, in any order:</p>
+<p>Define <code>add-all</code>, which takes two <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">lists</a> <code>L</code> and <code>M</code>, and returns <code>M</code> with each element of <code>L</code> that is not already in <code>M</code> added, in any order:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>add-all '<span class="op">(</span><span class="dv">1</span> <span class="dv">2</span><span class="op">)</span> '<span class="op">(</span><span class="dv">2</span> <span class="dv">3</span><span class="op">))</span>  <span class="co">; returns '(1 2 3), in some order</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="task-5" class="level3">
 <h3 class="anchored" data-anchor-id="task-5">Task 5</h3>
-<p>Define <code>pair-with</code>, which takes a value <code>a</code> and a list <code>L</code>, and returns the list of the pairs <code>(a e)</code>, one for each element <code>e</code> of <code>L</code>, in order:</p>
+<p>Define <code>pair-with</code>, which takes a value <code>a</code> and a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> <code>L</code>, and returns the list of the pairs <code>(a e)</code>, one for each element <code>e</code> of <code>L</code>, in order:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>pair-with 'a '<span class="op">(</span>x y<span class="op">))</span>  <span class="co">; returns '((a x) (a y))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="task-6" class="level3">
 <h3 class="anchored" data-anchor-id="task-6">Task 6</h3>
-<p>Define <code>compose</code>, which takes two relations <code>Q</code> and <code>R</code>, and returns <span class="math inline">\(Q \circ R\)</span>, with each pair once, in any order:</p>
+<p>Define <code>compose</code>, which takes two <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relations</a> <code>Q</code> and <code>R</code>, and returns <span class="math inline">\(Q \circ R\)</span>, with each pair once, in any order:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>compose '<span class="op">((</span>x p<span class="op">)</span> <span class="op">(</span>y p<span class="op">))</span> '<span class="op">((</span>a x<span class="op">)</span> <span class="op">(</span>a y<span class="op">)))</span>  <span class="co">; returns '((a p))</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 </section>
 <section id="testing-for-transitivity" class="level2">
 <h2 class="anchored" data-anchor-id="testing-for-transitivity">Testing for transitivity</h2>
-<p>A relation <span class="math inline">\(R\)</span> is a subset of a relation <span class="math inline">\(Q\)</span> when every pair of <span class="math inline">\(R\)</span> is a pair of <span class="math inline">\(Q\)</span>. The notes prove that <a href="https://morrison-lab.github.io/dsc/chapters/relations.html#thm-transitive-composition">a relation <span class="math inline">\(R\)</span> on a set is transitive if and only if <span class="math inline">\(R \circ R\)</span> is a subset of <span class="math inline">\(R\)</span></a>.</p>
+<p>A <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> <span class="math inline">\(R\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">subset</a> of a relation <span class="math inline">\(Q\)</span> when every pair of <span class="math inline">\(R\)</span> is a pair of <span class="math inline">\(Q\)</span>. The notes prove that <a href="https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition">a relation <span class="math inline">\(R\)</span> on a set is transitive if and only if <span class="math inline">\(R \circ R\)</span> is a subset of <span class="math inline">\(R\)</span></a>.</p>
 <section id="task-7" class="level3">
 <h3 class="anchored" data-anchor-id="task-7">Task 7</h3>
-<p>Define <code>subrelation?</code>, which takes two relations <code>R</code> and <code>Q</code>, and returns <code>#t</code> if every pair of <code>R</code> is a pair of <code>Q</code>, and <code>#f</code> otherwise:</p>
+<p>Define <code>subrelation?</code>, which takes two <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relations</a> <code>R</code> and <code>Q</code>, and returns <code>#t</code> if every pair of <code>R</code> is a pair of <code>Q</code>, and <code>#f</code> otherwise:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb7"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb7-1"><a href="#cb7-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>subrelation? '<span class="op">((</span>a x<span class="op">))</span> '<span class="op">((</span>b y<span class="op">)</span> <span class="op">(</span>a x<span class="op">)))</span>  <span class="co">; returns #t</span></span>
 <span id="cb7-2"><a href="#cb7-2" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>subrelation? '<span class="op">((</span>a x<span class="op">)</span> <span class="op">(</span>a y<span class="op">))</span> '<span class="op">((</span>a x<span class="op">)))</span>  <span class="co">; returns #f</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="task-8" class="level3">
 <h3 class="anchored" data-anchor-id="task-8">Task 8</h3>
-<p>A relation <span class="math inline">\(R\)</span> on a set is <a href="https://morrison-lab.github.io/dsc/chapters/relations.html#def-antisymmetric">antisymmetric</a> if <span class="math inline">\(a \mathrel{R} b\)</span> and <span class="math inline">\(b \mathrel{R} a\)</span> together imply <span class="math inline">\(a = b\)</span>. To test it, go through the pairs <span class="math inline">\((a, b)\)</span> of <code>R</code>, and ask, for each one, whether <span class="math inline">\(a = b\)</span> or <span class="math inline">\((b, a)\)</span> is not in <code>R</code>.</p>
+<p>A <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> <span class="math inline">\(R\)</span> on a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">set</a> is <a href="https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric">antisymmetric</a> if <span class="math inline">\(a \mathrel{R} b\)</span> and <span class="math inline">\(b \mathrel{R} a\)</span> together imply <span class="math inline">\(a = b\)</span>. To test it, go through the pairs <span class="math inline">\((a, b)\)</span> of <code>R</code>, and ask, for each one, whether <span class="math inline">\(a = b\)</span> or <span class="math inline">\((b, a)\)</span> is not in <code>R</code>.</p>
 <p>Define <code>antisymmetric?</code>, which takes a relation <code>R</code> and returns <code>#t</code> if it is antisymmetric, and <code>#f</code> otherwise:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb8"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb8-1"><a href="#cb8-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>antisymmetric? '<span class="op">((</span>a a<span class="op">)</span> <span class="op">(</span>a b<span class="op">)))</span>  <span class="co">; returns #t</span></span>
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>antisymmetric? '<span class="op">((</span>a b<span class="op">)</span> <span class="op">(</span>b a<span class="op">)))</span>  <span class="co">; returns #f</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="task-9" class="level3">
 <h3 class="anchored" data-anchor-id="task-9">Task 9</h3>
-<p>Let <code>lt</code> be the relation “less than” on <span class="math inline">\({\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}\)</span>, as in <a href="#storing-a-relation">Storing a relation</a>, and let <code>s5</code> be the relation on <span class="math inline">\({\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}\)</span> that relates <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> when <span class="math inline">\(a + b = 5\)</span>.</p>
-<p>Write <code>s5</code> as a list of pairs, in any order, and put the definitions of <code>lt</code> and <code>s5</code> in your <code>lab6.rkt</code>.</p>
+<p>Let <code>lt</code> be the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relation</a> “less than” on <span class="math inline">\({\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}\)</span>, as in <a href="#storing-a-relation">Storing a relation</a>, and let <code>s5</code> be the relation on <span class="math inline">\({\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}\)</span> that relates <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span> when <span class="math inline">\(a + b = 5\)</span>.</p>
+<p>Write <code>s5</code> as a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of pairs, in any order, and put the definitions of <code>lt</code> and <code>s5</code> in your <code>lab6.rkt</code>.</p>
 </section>
 <section id="task-10" class="level3">
 <h3 class="anchored" data-anchor-id="task-10">Task 10</h3>
-<p>In a comment, find <span class="math inline">\(\text{lt} \circ \text{lt}\)</span> by hand.</p>
+<p>In a comment, find <span class="math inline">\(\text{lt} \circ\text{lt}\)</span> by hand.</p>
 </section>
 <section id="task-11" class="level3">
 <h3 class="anchored" data-anchor-id="task-11">Task 11</h3>
-<p>In a comment, say in words when <span class="math inline">\(\text{lt} \circ \text{lt}\)</span> relates <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span>.</p>
+<p>In a comment, say in words when <span class="math inline">\(\text{lt} \circ\text{lt}\)</span> relates <span class="math inline">\(a\)</span> to <span class="math inline">\(b\)</span>.</p>
 </section>
 <section id="task-12" class="level3">
 <h3 class="anchored" data-anchor-id="task-12">Task 12</h3>
-<p>In a comment, find <span class="math inline">\(\text{s5} \circ \text{s5}\)</span> by hand.</p>
+<p>In a comment, find <span class="math inline">\(\text{s5} \circ\text{s5}\)</span> by hand.</p>
 </section>
 <section id="task-13" class="level3">
 <h3 class="anchored" data-anchor-id="task-13">Task 13</h3>
@@ -962,11 +962,11 @@ window.Quarto = {
 </section>
 <section id="task-14" class="level3">
 <h3 class="anchored" data-anchor-id="task-14">Task 14</h3>
-<p>In a comment, use <code>subrelation?</code> and the theorem that <span class="math inline">\(R\)</span> is transitive if and only if <span class="math inline">\(R \circ R\)</span> is a subset of <span class="math inline">\(R\)</span> to decide whether each of <code>lt</code> and <code>s5</code> is transitive.</p>
+<p>In a comment, use <code>subrelation?</code> and the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem">theorem</a> that <span class="math inline">\(R\)</span> is <a href="https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive">transitive</a> <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff">if and only if</a> <span class="math inline">\(R \circ R\)</span> is a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">subset</a> of <span class="math inline">\(R\)</span> to decide whether each of <code>lt</code> and <code>s5</code> is transitive.</p>
 </section>
 <section id="task-15" class="level3">
 <h3 class="anchored" data-anchor-id="task-15">Task 15</h3>
-<p>In a comment, use <code>antisymmetric?</code> to decide whether each of <code>lt</code> and <code>s5</code> is antisymmetric, and for each one that is not, name two pairs that show it.</p>
+<p>In a comment, use <code>antisymmetric?</code> to decide whether each of <code>lt</code> and <code>s5</code> is <a href="https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric">antisymmetric</a>, and for each one that is not, name two pairs that show it.</p>
 </section>
 </section>
 <section id="before-you-submit" class="level2">
@@ -976,7 +976,7 @@ window.Quarto = {
 <li>starts with <code>#lang racket</code>;</li>
 <li>defines <code>targets</code>, <code>inverse</code>, <code>add-all</code>, <code>pair-with</code>, <code>compose</code>, <code>subrelation?</code> and <code>antisymmetric?</code>, each with a comment saying what it does;</li>
 <li>defines <code>lt</code> and <code>s5</code>;</li>
-<li>uses none of the functions the rules forbid;</li>
+<li>uses none of the <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">functions</a> the rules forbid;</li>
 <li>passes <code>lab6-test.rkt</code>;</li>
 <li>has your answers to Tasks 3 and 10 to 15 as comments.</li>
 </ul>
@@ -985,7 +985,7 @@ window.Quarto = {
 <h2 class="anchored" data-anchor-id="resources">Resources</h2>
 <ul>
 <li><a href="https://docs.racket-lang.org">Racket documentation</a></li>
-<li><a href="https://morrison-lab.github.io/dsc/chapters/relations.html#sec-racket-relations">Relations in Racket, in the course notes</a></li>
+<li><a href="https://morrison-lab.github.io/dsc/chapters/relation-properties.html#sec-racket-relations">Relations in Racket, in the course notes</a></li>
 </ul>
 
 
@@ -2092,208 +2092,218 @@ document.addEventListener("DOMContentLoaded", function () {
 <span id="cb9-4"><a href="#cb9-4" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb9-5"><a href="#cb9-5" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb9-6"><a href="#cb9-6" aria-hidden="true" tabindex="-1"></a>\providecommand{\cb}<span class="co">[</span><span class="ot">1</span><span class="co">]</span>{\mathopen{}\left<span class="sc">\{</span>#1\right<span class="sc">\}</span>\mathclose{}}</span>
-<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>\providecommand{\set}<span class="co">[</span><span class="ot">1</span><span class="co">]</span>{{\cb{#1}}}</span>
-<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>CSCI 201, Winter 2027.</span>
-<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a>Week 8 lab.</span>
-<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a><span class="fu">## The big idea</span></span>
+<span id="cb9-7"><a href="#cb9-7" aria-hidden="true" tabindex="-1"></a>\providecommand{\invn}<span class="co">[</span><span class="ot">1</span><span class="co">]</span>{{#1^{-1}}}</span>
+<span id="cb9-8"><a href="#cb9-8" aria-hidden="true" tabindex="-1"></a>\providecommand{\set}<span class="co">[</span><span class="ot">1</span><span class="co">]</span>{{\cb{#1}}}</span>
+<span id="cb9-9"><a href="#cb9-9" aria-hidden="true" tabindex="-1"></a>\def\compose{\circ}</span>
+<span id="cb9-10"><a href="#cb9-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-11"><a href="#cb9-11" aria-hidden="true" tabindex="-1"></a>CSCI 201, Winter 2027.</span>
+<span id="cb9-12"><a href="#cb9-12" aria-hidden="true" tabindex="-1"></a>Week 8 lab.</span>
 <span id="cb9-13"><a href="#cb9-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a>A finite relation is a list of pairs,</span>
-<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a>so the recursion you used on lists in Lab 4 works on relations too.</span>
-<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>In this lab you write the inverse and the composition of relations,</span>
-<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>then use them to test a relation for transitivity,</span>
-<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>as a theorem in the notes says you can.</span>
-<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a><span class="fu">## What you submit</span></span>
+<span id="cb9-14"><a href="#cb9-14" aria-hidden="true" tabindex="-1"></a><span class="fu">## The big idea</span></span>
+<span id="cb9-15"><a href="#cb9-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-16"><a href="#cb9-16" aria-hidden="true" tabindex="-1"></a>A <span class="co">[</span><span class="ot">finite</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)</span> <span class="co">[</span><span class="ot">relation</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span> is a <span class="co">[</span><span class="ot">list</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)</span> of pairs,</span>
+<span id="cb9-17"><a href="#cb9-17" aria-hidden="true" tabindex="-1"></a>so the recursion you used on lists in Lab 4 works on relations too.</span>
+<span id="cb9-18"><a href="#cb9-18" aria-hidden="true" tabindex="-1"></a>In this lab you write the <span class="co">[</span><span class="ot">inverse</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation)</span> and the <span class="co">[</span><span class="ot">composition of relations</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition)</span>,</span>
+<span id="cb9-19"><a href="#cb9-19" aria-hidden="true" tabindex="-1"></a>then use them to test a relation for transitivity,</span>
+<span id="cb9-20"><a href="#cb9-20" aria-hidden="true" tabindex="-1"></a>as a <span class="co">[</span><span class="ot">theorem</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem)</span> in the notes says you can.</span>
 <span id="cb9-21"><a href="#cb9-21" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a>Submit one file, <span class="in">`lab6.rkt`</span>, on Canvas by the deadline.</span>
-<span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a>Start from <span class="co">[</span><span class="ot">`lab6.rkt`</span><span class="co">](lab6/lab6.rkt)</span>, put your name on its <span class="in">`Name:`</span> line,</span>
-<span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a>and write your answers that are not code as comments under its label for each task, such as <span class="in">`;; Task 1`</span>.</span>
-<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a>Give each function you write a comment that starts with <span class="in">`;;`</span> and says what it takes and what it returns.</span>
-<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a><span class="fu">## Checking your work</span></span>
+<span id="cb9-22"><a href="#cb9-22" aria-hidden="true" tabindex="-1"></a><span class="fu">## What you submit</span></span>
+<span id="cb9-23"><a href="#cb9-23" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-24"><a href="#cb9-24" aria-hidden="true" tabindex="-1"></a>Submit one file, <span class="in">`lab6.rkt`</span>, on Canvas by the deadline.</span>
+<span id="cb9-25"><a href="#cb9-25" aria-hidden="true" tabindex="-1"></a>Start from <span class="co">[</span><span class="ot">`lab6.rkt`</span><span class="co">](lab6/lab6.rkt)</span>, put your name on its <span class="in">`Name:`</span> line,</span>
+<span id="cb9-26"><a href="#cb9-26" aria-hidden="true" tabindex="-1"></a>and write your answers that are not code as comments under its label for each task, such as <span class="in">`;; Task 1`</span>.</span>
+<span id="cb9-27"><a href="#cb9-27" aria-hidden="true" tabindex="-1"></a>Give each <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> you write a comment that starts with <span class="in">`;;`</span> and says what it takes and what it returns.</span>
 <span id="cb9-28"><a href="#cb9-28" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-29"><a href="#cb9-29" aria-hidden="true" tabindex="-1"></a>Download <span class="co">[</span><span class="ot">`lab6-test.rkt`</span><span class="co">](lab6/lab6-test.rkt)</span>, put it in the same folder as your <span class="in">`lab6.rkt`</span>, open it in DrRacket and click **Run**.</span>
-<span id="cb9-30"><a href="#cb9-30" aria-hidden="true" tabindex="-1"></a>If every test passes, it prints nothing;</span>
-<span id="cb9-31"><a href="#cb9-31" aria-hidden="true" tabindex="-1"></a>otherwise it names each test that failed,</span>
-<span id="cb9-32"><a href="#cb9-32" aria-hidden="true" tabindex="-1"></a>including one for each function you have not defined yet.</span>
-<span id="cb9-33"><a href="#cb9-33" aria-hidden="true" tabindex="-1"></a>Passing the tests does not by itself mean your answers are right:</span>
-<span id="cb9-34"><a href="#cb9-34" aria-hidden="true" tabindex="-1"></a>the TA also reads your file.</span>
-<span id="cb9-35"><a href="#cb9-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-36"><a href="#cb9-36" aria-hidden="true" tabindex="-1"></a><span class="fu">## Rules for this lab</span></span>
+<span id="cb9-29"><a href="#cb9-29" aria-hidden="true" tabindex="-1"></a><span class="fu">## Checking your work</span></span>
+<span id="cb9-30"><a href="#cb9-30" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-31"><a href="#cb9-31" aria-hidden="true" tabindex="-1"></a>Download <span class="co">[</span><span class="ot">`lab6-test.rkt`</span><span class="co">](lab6/lab6-test.rkt)</span>, put it in the same folder as your <span class="in">`lab6.rkt`</span>, open it in DrRacket and click **Run**.</span>
+<span id="cb9-32"><a href="#cb9-32" aria-hidden="true" tabindex="-1"></a>If every test passes, it prints nothing;</span>
+<span id="cb9-33"><a href="#cb9-33" aria-hidden="true" tabindex="-1"></a>otherwise it names each test that failed,</span>
+<span id="cb9-34"><a href="#cb9-34" aria-hidden="true" tabindex="-1"></a>including one for each <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> you have not defined yet.</span>
+<span id="cb9-35"><a href="#cb9-35" aria-hidden="true" tabindex="-1"></a>Passing the tests does not by itself mean your answers are right:</span>
+<span id="cb9-36"><a href="#cb9-36" aria-hidden="true" tabindex="-1"></a>the TA also reads your file.</span>
 <span id="cb9-37"><a href="#cb9-37" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-38"><a href="#cb9-38" aria-hidden="true" tabindex="-1"></a>Work through lists with recursion, using <span class="in">`first`</span>, <span class="in">`second`</span>, <span class="in">`rest`</span>, <span class="in">`cons`</span>, <span class="in">`list`</span> and <span class="in">`empty?`</span>.</span>
-<span id="cb9-39"><a href="#cb9-39" aria-hidden="true" tabindex="-1"></a>You may use <span class="in">`append`</span>, <span class="in">`equal?`</span> and <span class="in">`member`</span>,</span>
-<span id="cb9-40"><a href="#cb9-40" aria-hidden="true" tabindex="-1"></a>and as always <span class="in">`define`</span>, <span class="in">`cond`</span>, <span class="in">`if`</span>, <span class="in">`and`</span>, <span class="in">`or`</span>, <span class="in">`not`</span> and comparisons.</span>
-<span id="cb9-41"><a href="#cb9-41" aria-hidden="true" tabindex="-1"></a>Do not use <span class="in">`map`</span>, <span class="in">`filter`</span>, <span class="in">`foldl`</span>, <span class="in">`foldr`</span>, <span class="in">`remove-duplicates`</span> or loops such as <span class="in">`for`</span> and <span class="in">`for/and`</span>:</span>
-<span id="cb9-42"><a href="#cb9-42" aria-hidden="true" tabindex="-1"></a>write out the recursion yourself.</span>
-<span id="cb9-43"><a href="#cb9-43" aria-hidden="true" tabindex="-1"></a>You may define helper functions of your own.</span>
-<span id="cb9-44"><a href="#cb9-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-45"><a href="#cb9-45" aria-hidden="true" tabindex="-1"></a><span class="fu">## Storing a relation</span></span>
+<span id="cb9-38"><a href="#cb9-38" aria-hidden="true" tabindex="-1"></a><span class="fu">## Rules for this lab</span></span>
+<span id="cb9-39"><a href="#cb9-39" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-40"><a href="#cb9-40" aria-hidden="true" tabindex="-1"></a>Work through <span class="co">[</span><span class="ot">lists</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)</span> with recursion, using <span class="in">`first`</span>, <span class="in">`second`</span>, <span class="in">`rest`</span>, <span class="in">`cons`</span>, <span class="in">`list`</span> and <span class="in">`empty?`</span>.</span>
+<span id="cb9-41"><a href="#cb9-41" aria-hidden="true" tabindex="-1"></a>You may use <span class="in">`append`</span>, <span class="in">`equal?`</span> and <span class="in">`member`</span>,</span>
+<span id="cb9-42"><a href="#cb9-42" aria-hidden="true" tabindex="-1"></a>and as always <span class="in">`define`</span>, <span class="in">`cond`</span>, <span class="in">`if`</span>, <span class="in">`and`</span>, <span class="in">`or`</span>, <span class="in">`not`</span> and comparisons.</span>
+<span id="cb9-43"><a href="#cb9-43" aria-hidden="true" tabindex="-1"></a>Do not use <span class="in">`map`</span>, <span class="in">`filter`</span>, <span class="in">`foldl`</span>, <span class="in">`foldr`</span>, <span class="in">`remove-duplicates`</span> or <span class="co">[</span><span class="ot">loops</span><span class="co">](https://en.wikipedia.org/wiki/Control_flow#Loops)</span> such as <span class="in">`for`</span> and <span class="in">`for/and`</span>:</span>
+<span id="cb9-44"><a href="#cb9-44" aria-hidden="true" tabindex="-1"></a>write out the recursion yourself.</span>
+<span id="cb9-45"><a href="#cb9-45" aria-hidden="true" tabindex="-1"></a>You may define helper <span class="co">[</span><span class="ot">functions</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> of your own.</span>
 <span id="cb9-46"><a href="#cb9-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-47"><a href="#cb9-47" aria-hidden="true" tabindex="-1"></a>As in <span class="co">[</span><span class="ot">the notes</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relations.html#exr-racket-member)</span>,</span>
-<span id="cb9-48"><a href="#cb9-48" aria-hidden="true" tabindex="-1"></a>a finite relation is stored as a list of two-element lists, one for each pair,</span>
-<span id="cb9-49"><a href="#cb9-49" aria-hidden="true" tabindex="-1"></a>with no pair listed twice.</span>
-<span id="cb9-50"><a href="#cb9-50" aria-hidden="true" tabindex="-1"></a>For example, the relation "less than" on $\set{1, 2, 3, 4}$ is</span>
-<span id="cb9-51"><a href="#cb9-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-52"><a href="#cb9-52" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb9-53"><a href="#cb9-53" aria-hidden="true" tabindex="-1"></a>(define lt <span class="st">'((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))</span></span>
-<span id="cb9-54"><a href="#cb9-54" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
-<span id="cb9-55"><a href="#cb9-55" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-56"><a href="#cb9-56" aria-hidden="true" tabindex="-1"></a><span class="st">`(first p)` and `(second p)` are the two entries of a pair `p`.</span></span>
-<span id="cb9-57"><a href="#cb9-57" aria-hidden="true" tabindex="-1"></a><span class="st">`(member x L)` returns `#f` when `x` is not an element of the list `L`,</span></span>
-<span id="cb9-58"><a href="#cb9-58" aria-hidden="true" tabindex="-1"></a><span class="st">and something other than `#f` when it is.</span></span>
-<span id="cb9-59"><a href="#cb9-59" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-60"><a href="#cb9-60" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 1</span></span>
+<span id="cb9-47"><a href="#cb9-47" aria-hidden="true" tabindex="-1"></a><span class="fu">## Storing a relation</span></span>
+<span id="cb9-48"><a href="#cb9-48" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-49"><a href="#cb9-49" aria-hidden="true" tabindex="-1"></a>As in <span class="co">[</span><span class="ot">the notes</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#exr-racket-member)</span>,</span>
+<span id="cb9-50"><a href="#cb9-50" aria-hidden="true" tabindex="-1"></a>a <span class="co">[</span><span class="ot">finite</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)</span> <span class="co">[</span><span class="ot">relation</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span> is stored as a <span class="co">[</span><span class="ot">list</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)</span> of two-element lists, one for each pair,</span>
+<span id="cb9-51"><a href="#cb9-51" aria-hidden="true" tabindex="-1"></a>with no pair listed twice.</span>
+<span id="cb9-52"><a href="#cb9-52" aria-hidden="true" tabindex="-1"></a>For example, the relation "less than" on $\set{1, 2, 3, 4}$ is</span>
+<span id="cb9-53"><a href="#cb9-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-54"><a href="#cb9-54" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb9-55"><a href="#cb9-55" aria-hidden="true" tabindex="-1"></a>(define lt <span class="st">'((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))</span></span>
+<span id="cb9-56"><a href="#cb9-56" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb9-57"><a href="#cb9-57" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-58"><a href="#cb9-58" aria-hidden="true" tabindex="-1"></a><span class="st">`(first p)` and `(second p)` are the two entries of a pair `p`.</span></span>
+<span id="cb9-59"><a href="#cb9-59" aria-hidden="true" tabindex="-1"></a><span class="st">`(member x L)` returns `#f` when `x` is not an element of the list `L`,</span></span>
+<span id="cb9-60"><a href="#cb9-60" aria-hidden="true" tabindex="-1"></a><span class="st">and something other than `#f` when it is.</span></span>
 <span id="cb9-61"><a href="#cb9-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-62"><a href="#cb9-62" aria-hidden="true" tabindex="-1"></a><span class="st">Define `targets`, which takes a relation `R` and a value `a`,</span></span>
-<span id="cb9-63"><a href="#cb9-63" aria-hidden="true" tabindex="-1"></a><span class="st">and returns the list of every `b` with `(a b)` in `R`,</span></span>
-<span id="cb9-64"><a href="#cb9-64" aria-hidden="true" tabindex="-1"></a><span class="st">in the order the pairs appear in `R`:</span></span>
-<span id="cb9-65"><a href="#cb9-65" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-66"><a href="#cb9-66" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
-<span id="cb9-67"><a href="#cb9-67" aria-hidden="true" tabindex="-1"></a><span class="st">(targets '</span>((a x) (b x) (a y)) <span class="st">'a)  ; returns '</span>(x y)</span>
-<span id="cb9-68"><a href="#cb9-68" aria-hidden="true" tabindex="-1"></a>(targets <span class="st">'((a x) (b x) (a y)) '</span>c)  ; returns <span class="st">'()</span></span>
-<span id="cb9-69"><a href="#cb9-69" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
-<span id="cb9-70"><a href="#cb9-70" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-71"><a href="#cb9-71" aria-hidden="true" tabindex="-1"></a><span class="st">## Inverses</span></span>
-<span id="cb9-72"><a href="#cb9-72" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-73"><a href="#cb9-73" aria-hidden="true" tabindex="-1"></a><span class="st">The [inverse](https://morrison-lab.github.io/dsc/chapters/relations.html#def-inverse-relation) $R^{-1}$ of a relation $R$</span></span>
-<span id="cb9-74"><a href="#cb9-74" aria-hidden="true" tabindex="-1"></a><span class="st">reverses each pair of $R$.</span></span>
+<span id="cb9-62"><a href="#cb9-62" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 1</span></span>
+<span id="cb9-63"><a href="#cb9-63" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-64"><a href="#cb9-64" aria-hidden="true" tabindex="-1"></a><span class="st">Define `targets`,</span></span>
+<span id="cb9-65"><a href="#cb9-65" aria-hidden="true" tabindex="-1"></a><span class="st">which takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and a value `a`,</span></span>
+<span id="cb9-66"><a href="#cb9-66" aria-hidden="true" tabindex="-1"></a><span class="st">and returns the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of every `b` with `(a b)` in `R`,</span></span>
+<span id="cb9-67"><a href="#cb9-67" aria-hidden="true" tabindex="-1"></a><span class="st">in the order the pairs appear in `R`:</span></span>
+<span id="cb9-68"><a href="#cb9-68" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-69"><a href="#cb9-69" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
+<span id="cb9-70"><a href="#cb9-70" aria-hidden="true" tabindex="-1"></a><span class="st">(targets '</span>((a x) (b x) (a y)) <span class="st">'a)  ; returns '</span>(x y)</span>
+<span id="cb9-71"><a href="#cb9-71" aria-hidden="true" tabindex="-1"></a>(targets <span class="st">'((a x) (b x) (a y)) '</span>c)  ; returns <span class="st">'()</span></span>
+<span id="cb9-72"><a href="#cb9-72" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb9-73"><a href="#cb9-73" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-74"><a href="#cb9-74" aria-hidden="true" tabindex="-1"></a><span class="st">## Inverses</span></span>
 <span id="cb9-75"><a href="#cb9-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-76"><a href="#cb9-76" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 2</span></span>
-<span id="cb9-77"><a href="#cb9-77" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-78"><a href="#cb9-78" aria-hidden="true" tabindex="-1"></a><span class="st">Define `inverse`, which takes a relation and returns its inverse,</span></span>
-<span id="cb9-79"><a href="#cb9-79" aria-hidden="true" tabindex="-1"></a><span class="st">with the pairs in the same order:</span></span>
+<span id="cb9-76"><a href="#cb9-76" aria-hidden="true" tabindex="-1"></a><span class="st">The [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) $\invn{R}$ of a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$</span></span>
+<span id="cb9-77"><a href="#cb9-77" aria-hidden="true" tabindex="-1"></a><span class="st">reverses each pair of $R$.</span></span>
+<span id="cb9-78"><a href="#cb9-78" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-79"><a href="#cb9-79" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 2</span></span>
 <span id="cb9-80"><a href="#cb9-80" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-81"><a href="#cb9-81" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
-<span id="cb9-82"><a href="#cb9-82" aria-hidden="true" tabindex="-1"></a><span class="st">(inverse '</span>((a x) (b y)))  ; returns <span class="st">'((x a) (y b))</span></span>
-<span id="cb9-83"><a href="#cb9-83" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb9-81"><a href="#cb9-81" aria-hidden="true" tabindex="-1"></a><span class="st">Define `inverse`,</span></span>
+<span id="cb9-82"><a href="#cb9-82" aria-hidden="true" tabindex="-1"></a><span class="st">which takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) and returns its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation),</span></span>
+<span id="cb9-83"><a href="#cb9-83" aria-hidden="true" tabindex="-1"></a><span class="st">with the pairs in the same order:</span></span>
 <span id="cb9-84"><a href="#cb9-84" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-85"><a href="#cb9-85" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 3</span></span>
-<span id="cb9-86"><a href="#cb9-86" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-87"><a href="#cb9-87" aria-hidden="true" tabindex="-1"></a><span class="st">In a comment, say what `(inverse (inverse R))` returns, and why.</span></span>
+<span id="cb9-85"><a href="#cb9-85" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
+<span id="cb9-86"><a href="#cb9-86" aria-hidden="true" tabindex="-1"></a><span class="st">(inverse '</span>((a x) (b y)))  ; returns <span class="st">'((x a) (y b))</span></span>
+<span id="cb9-87"><a href="#cb9-87" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
 <span id="cb9-88"><a href="#cb9-88" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-89"><a href="#cb9-89" aria-hidden="true" tabindex="-1"></a><span class="st">## Composition</span></span>
+<span id="cb9-89"><a href="#cb9-89" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 3</span></span>
 <span id="cb9-90"><a href="#cb9-90" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-91"><a href="#cb9-91" aria-hidden="true" tabindex="-1"></a><span class="st">The [composition](https://morrison-lab.github.io/dsc/chapters/relations.html#def-relation-composition) $Q \circ R$ of two relations</span></span>
-<span id="cb9-92"><a href="#cb9-92" aria-hidden="true" tabindex="-1"></a><span class="st">relates $a$ to $e$ when $a \mathrel{R} b$ and $b \mathrel{Q} e$ for some $b$.</span></span>
-<span id="cb9-93"><a href="#cb9-93" aria-hidden="true" tabindex="-1"></a><span class="st">The relation used first, $R$, is written on the right.</span></span>
-<span id="cb9-94"><a href="#cb9-94" aria-hidden="true" tabindex="-1"></a><span class="st">Two different pairs of $R$ can give the same pair of $Q \circ R$,</span></span>
-<span id="cb9-95"><a href="#cb9-95" aria-hidden="true" tabindex="-1"></a><span class="st">so a pair of $Q \circ R$ is added only when it is not there already.</span></span>
-<span id="cb9-96"><a href="#cb9-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-97"><a href="#cb9-97" aria-hidden="true" tabindex="-1"></a><span class="st">You write `compose` in three steps.</span></span>
-<span id="cb9-98"><a href="#cb9-98" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-99"><a href="#cb9-99" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 4</span></span>
+<span id="cb9-91"><a href="#cb9-91" aria-hidden="true" tabindex="-1"></a><span class="st">In a comment, say what `(inverse (inverse R))` returns, and why.</span></span>
+<span id="cb9-92"><a href="#cb9-92" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-93"><a href="#cb9-93" aria-hidden="true" tabindex="-1"></a><span class="st">## Composition</span></span>
+<span id="cb9-94"><a href="#cb9-94" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-95"><a href="#cb9-95" aria-hidden="true" tabindex="-1"></a><span class="st">The [composition](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition) $Q \compose R$ of two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span></span>
+<span id="cb9-96"><a href="#cb9-96" aria-hidden="true" tabindex="-1"></a><span class="st">relates $a$ to $e$ when $a \mathrel{R} b$ and $b \mathrel{Q} e$ for some $b$.</span></span>
+<span id="cb9-97"><a href="#cb9-97" aria-hidden="true" tabindex="-1"></a><span class="st">The relation used first, $R$, is written on the right.</span></span>
+<span id="cb9-98"><a href="#cb9-98" aria-hidden="true" tabindex="-1"></a><span class="st">Two different pairs of $R$ can give the same pair of $Q \compose R$,</span></span>
+<span id="cb9-99"><a href="#cb9-99" aria-hidden="true" tabindex="-1"></a><span class="st">so a pair of $Q \compose R$ is added only when it is not there already.</span></span>
 <span id="cb9-100"><a href="#cb9-100" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-101"><a href="#cb9-101" aria-hidden="true" tabindex="-1"></a><span class="st">Define `add-all`, which takes two lists `L` and `M`,</span></span>
-<span id="cb9-102"><a href="#cb9-102" aria-hidden="true" tabindex="-1"></a><span class="st">and returns `M` with each element of `L` that is not already in `M` added, in any order:</span></span>
-<span id="cb9-103"><a href="#cb9-103" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-104"><a href="#cb9-104" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
-<span id="cb9-105"><a href="#cb9-105" aria-hidden="true" tabindex="-1"></a><span class="st">(add-all '</span>(<span class="dv">1</span> <span class="dv">2</span>) <span class="st">'(2 3))  ; returns '</span>(<span class="dv">1</span> <span class="dv">2</span> <span class="dv">3</span>), <span class="cf">in</span> some order</span>
-<span id="cb9-106"><a href="#cb9-106" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb9-107"><a href="#cb9-107" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-108"><a href="#cb9-108" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 5</span></span>
-<span id="cb9-109"><a href="#cb9-109" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-110"><a href="#cb9-110" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`pair-with`</span>, which takes a value <span class="in">`a`</span> and a list <span class="in">`L`</span>,</span>
-<span id="cb9-111"><a href="#cb9-111" aria-hidden="true" tabindex="-1"></a>and returns the list of the pairs <span class="in">`(a e)`</span>, one for each element <span class="in">`e`</span> of <span class="in">`L`</span>, in order:</span>
+<span id="cb9-101"><a href="#cb9-101" aria-hidden="true" tabindex="-1"></a><span class="st">You write `compose` in three steps.</span></span>
+<span id="cb9-102"><a href="#cb9-102" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-103"><a href="#cb9-103" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 4</span></span>
+<span id="cb9-104"><a href="#cb9-104" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-105"><a href="#cb9-105" aria-hidden="true" tabindex="-1"></a><span class="st">Define `add-all`,</span></span>
+<span id="cb9-106"><a href="#cb9-106" aria-hidden="true" tabindex="-1"></a><span class="st">which takes two [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L` and `M`,</span></span>
+<span id="cb9-107"><a href="#cb9-107" aria-hidden="true" tabindex="-1"></a><span class="st">and returns `M` with each element of `L` that is not already in `M` added, in any order:</span></span>
+<span id="cb9-108"><a href="#cb9-108" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-109"><a href="#cb9-109" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
+<span id="cb9-110"><a href="#cb9-110" aria-hidden="true" tabindex="-1"></a><span class="st">(add-all '</span>(<span class="dv">1</span> <span class="dv">2</span>) <span class="st">'(2 3))  ; returns '</span>(<span class="dv">1</span> <span class="dv">2</span> <span class="dv">3</span>), <span class="cf">in</span> some order</span>
+<span id="cb9-111"><a href="#cb9-111" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 <span id="cb9-112"><a href="#cb9-112" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-113"><a href="#cb9-113" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb9-114"><a href="#cb9-114" aria-hidden="true" tabindex="-1"></a>(pair<span class="sc">-</span>with <span class="st">'a '</span>(x y))  ; returns <span class="st">'((a x) (a y))</span></span>
-<span id="cb9-115"><a href="#cb9-115" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
-<span id="cb9-116"><a href="#cb9-116" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-117"><a href="#cb9-117" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 6</span></span>
+<span id="cb9-113"><a href="#cb9-113" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 5</span></span>
+<span id="cb9-114"><a href="#cb9-114" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-115"><a href="#cb9-115" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`pair-with`</span>,</span>
+<span id="cb9-116"><a href="#cb9-116" aria-hidden="true" tabindex="-1"></a>which takes a value <span class="in">`a`</span> and a <span class="co">[</span><span class="ot">list</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)</span> <span class="in">`L`</span>,</span>
+<span id="cb9-117"><a href="#cb9-117" aria-hidden="true" tabindex="-1"></a>and returns the list of the pairs <span class="in">`(a e)`</span>, one for each element <span class="in">`e`</span> of <span class="in">`L`</span>, in order:</span>
 <span id="cb9-118"><a href="#cb9-118" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-119"><a href="#cb9-119" aria-hidden="true" tabindex="-1"></a><span class="st">Define `compose`, which takes two relations `Q` and `R`,</span></span>
-<span id="cb9-120"><a href="#cb9-120" aria-hidden="true" tabindex="-1"></a><span class="st">and returns $Q \circ R$, with each pair once, in any order:</span></span>
-<span id="cb9-121"><a href="#cb9-121" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-122"><a href="#cb9-122" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
-<span id="cb9-123"><a href="#cb9-123" aria-hidden="true" tabindex="-1"></a><span class="st">(compose '</span>((x p) (y p)) <span class="st">'((a x) (a y)))  ; returns '</span>((a p))</span>
-<span id="cb9-124"><a href="#cb9-124" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb9-125"><a href="#cb9-125" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-126"><a href="#cb9-126" aria-hidden="true" tabindex="-1"></a><span class="fu">## Testing for transitivity</span></span>
-<span id="cb9-127"><a href="#cb9-127" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-128"><a href="#cb9-128" aria-hidden="true" tabindex="-1"></a>A relation $R$ is a subset of a relation $Q$ when every pair of $R$ is a pair of $Q$.</span>
-<span id="cb9-129"><a href="#cb9-129" aria-hidden="true" tabindex="-1"></a>The notes prove that</span>
-<span id="cb9-130"><a href="#cb9-130" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">a relation $R$ on a set is transitive if and only if $R \circ R$ is a subset of $R$</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relations.html#thm-transitive-composition)</span>.</span>
-<span id="cb9-131"><a href="#cb9-131" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-132"><a href="#cb9-132" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 7</span></span>
-<span id="cb9-133"><a href="#cb9-133" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-134"><a href="#cb9-134" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`subrelation?`</span>, which takes two relations <span class="in">`R`</span> and <span class="in">`Q`</span>,</span>
-<span id="cb9-135"><a href="#cb9-135" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span> if every pair of <span class="in">`R`</span> is a pair of <span class="in">`Q`</span>, and <span class="in">`#f`</span> otherwise:</span>
-<span id="cb9-136"><a href="#cb9-136" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-137"><a href="#cb9-137" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb9-138"><a href="#cb9-138" aria-hidden="true" tabindex="-1"></a>(subrelation? <span class="st">'((a x)) '</span>((b y) (a x)))  ; returns <span class="co">#t</span></span>
-<span id="cb9-139"><a href="#cb9-139" aria-hidden="true" tabindex="-1"></a>(subrelation? <span class="st">'((a x) (a y)) '</span>((a x)))  ; returns <span class="co">#f</span></span>
-<span id="cb9-140"><a href="#cb9-140" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb9-119"><a href="#cb9-119" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb9-120"><a href="#cb9-120" aria-hidden="true" tabindex="-1"></a>(pair<span class="sc">-</span>with <span class="st">'a '</span>(x y))  ; returns <span class="st">'((a x) (a y))</span></span>
+<span id="cb9-121"><a href="#cb9-121" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb9-122"><a href="#cb9-122" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-123"><a href="#cb9-123" aria-hidden="true" tabindex="-1"></a><span class="st">### Task 6</span></span>
+<span id="cb9-124"><a href="#cb9-124" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-125"><a href="#cb9-125" aria-hidden="true" tabindex="-1"></a><span class="st">Define `compose`,</span></span>
+<span id="cb9-126"><a href="#cb9-126" aria-hidden="true" tabindex="-1"></a><span class="st">which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `Q` and `R`,</span></span>
+<span id="cb9-127"><a href="#cb9-127" aria-hidden="true" tabindex="-1"></a><span class="st">and returns $Q \compose R$, with each pair once, in any order:</span></span>
+<span id="cb9-128"><a href="#cb9-128" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-129"><a href="#cb9-129" aria-hidden="true" tabindex="-1"></a><span class="st">```racket</span></span>
+<span id="cb9-130"><a href="#cb9-130" aria-hidden="true" tabindex="-1"></a><span class="st">(compose '</span>((x p) (y p)) <span class="st">'((a x) (a y)))  ; returns '</span>((a p))</span>
+<span id="cb9-131"><a href="#cb9-131" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb9-132"><a href="#cb9-132" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-133"><a href="#cb9-133" aria-hidden="true" tabindex="-1"></a><span class="fu">## Testing for transitivity</span></span>
+<span id="cb9-134"><a href="#cb9-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-135"><a href="#cb9-135" aria-hidden="true" tabindex="-1"></a>A <span class="co">[</span><span class="ot">relation</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span> $R$ is a <span class="co">[</span><span class="ot">subset</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)</span> of a relation $Q$</span>
+<span id="cb9-136"><a href="#cb9-136" aria-hidden="true" tabindex="-1"></a>when every pair of $R$ is a pair of $Q$.</span>
+<span id="cb9-137"><a href="#cb9-137" aria-hidden="true" tabindex="-1"></a>The notes prove that</span>
+<span id="cb9-138"><a href="#cb9-138" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">a relation $R$ on a set is transitive if and only if $R \compose R$ is a subset of $R$</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition)</span>.</span>
+<span id="cb9-139"><a href="#cb9-139" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-140"><a href="#cb9-140" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 7</span></span>
 <span id="cb9-141"><a href="#cb9-141" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-142"><a href="#cb9-142" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 8</span></span>
-<span id="cb9-143"><a href="#cb9-143" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-144"><a href="#cb9-144" aria-hidden="true" tabindex="-1"></a>A relation $R$ on a set is</span>
-<span id="cb9-145"><a href="#cb9-145" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">antisymmetric</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relations.html#def-antisymmetric)</span></span>
-<span id="cb9-146"><a href="#cb9-146" aria-hidden="true" tabindex="-1"></a>if $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.</span>
-<span id="cb9-147"><a href="#cb9-147" aria-hidden="true" tabindex="-1"></a>To test it, go through the pairs $(a, b)$ of <span class="in">`R`</span>, and ask, for each one,</span>
-<span id="cb9-148"><a href="#cb9-148" aria-hidden="true" tabindex="-1"></a>whether $a = b$ or $(b, a)$ is not in <span class="in">`R`</span>.</span>
-<span id="cb9-149"><a href="#cb9-149" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-150"><a href="#cb9-150" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`antisymmetric?`</span>, which takes a relation <span class="in">`R`</span></span>
-<span id="cb9-151"><a href="#cb9-151" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span> if it is antisymmetric, and <span class="in">`#f`</span> otherwise:</span>
+<span id="cb9-142"><a href="#cb9-142" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`subrelation?`</span>,</span>
+<span id="cb9-143"><a href="#cb9-143" aria-hidden="true" tabindex="-1"></a>which takes two <span class="co">[</span><span class="ot">relations</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span> <span class="in">`R`</span> and <span class="in">`Q`</span>,</span>
+<span id="cb9-144"><a href="#cb9-144" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span> if every pair of <span class="in">`R`</span> is a pair of <span class="in">`Q`</span>, and <span class="in">`#f`</span> otherwise:</span>
+<span id="cb9-145"><a href="#cb9-145" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-146"><a href="#cb9-146" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb9-147"><a href="#cb9-147" aria-hidden="true" tabindex="-1"></a>(subrelation? <span class="st">'((a x)) '</span>((b y) (a x)))  ; returns <span class="co">#t</span></span>
+<span id="cb9-148"><a href="#cb9-148" aria-hidden="true" tabindex="-1"></a>(subrelation? <span class="st">'((a x) (a y)) '</span>((a x)))  ; returns <span class="co">#f</span></span>
+<span id="cb9-149"><a href="#cb9-149" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb9-150"><a href="#cb9-150" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-151"><a href="#cb9-151" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 8</span></span>
 <span id="cb9-152"><a href="#cb9-152" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-153"><a href="#cb9-153" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb9-154"><a href="#cb9-154" aria-hidden="true" tabindex="-1"></a>(antisymmetric? <span class="st">'((a a) (a b)))  ; returns #t</span></span>
-<span id="cb9-155"><a href="#cb9-155" aria-hidden="true" tabindex="-1"></a><span class="st">(antisymmetric? '</span>((a b) (b a)))  ; returns <span class="co">#f</span></span>
-<span id="cb9-156"><a href="#cb9-156" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb9-157"><a href="#cb9-157" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-158"><a href="#cb9-158" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 9</span></span>
-<span id="cb9-159"><a href="#cb9-159" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-160"><a href="#cb9-160" aria-hidden="true" tabindex="-1"></a>Let <span class="in">`lt`</span> be the relation "less than" on $\set{1, 2, 3, 4}$, as in <span class="co">[</span><span class="ot">Storing a relation</span><span class="co">](#storing-a-relation)</span>,</span>
-<span id="cb9-161"><a href="#cb9-161" aria-hidden="true" tabindex="-1"></a>and let <span class="in">`s5`</span> be the relation on $\set{1, 2, 3, 4}$ that relates $a$ to $b$ when $a + b = 5$.</span>
+<span id="cb9-153"><a href="#cb9-153" aria-hidden="true" tabindex="-1"></a>A <span class="co">[</span><span class="ot">relation</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span> $R$ on a <span class="co">[</span><span class="ot">set</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)</span> is</span>
+<span id="cb9-154"><a href="#cb9-154" aria-hidden="true" tabindex="-1"></a><span class="co">[</span><span class="ot">antisymmetric</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric)</span></span>
+<span id="cb9-155"><a href="#cb9-155" aria-hidden="true" tabindex="-1"></a>if $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$.</span>
+<span id="cb9-156"><a href="#cb9-156" aria-hidden="true" tabindex="-1"></a>To test it, go through the pairs $(a, b)$ of <span class="in">`R`</span>, and ask, for each one,</span>
+<span id="cb9-157"><a href="#cb9-157" aria-hidden="true" tabindex="-1"></a>whether $a = b$ or $(b, a)$ is not in <span class="in">`R`</span>.</span>
+<span id="cb9-158"><a href="#cb9-158" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-159"><a href="#cb9-159" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`antisymmetric?`</span>,</span>
+<span id="cb9-160"><a href="#cb9-160" aria-hidden="true" tabindex="-1"></a>which takes a relation <span class="in">`R`</span></span>
+<span id="cb9-161"><a href="#cb9-161" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span> if it is antisymmetric, and <span class="in">`#f`</span> otherwise:</span>
 <span id="cb9-162"><a href="#cb9-162" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-163"><a href="#cb9-163" aria-hidden="true" tabindex="-1"></a>Write <span class="in">`s5`</span> as a list of pairs, in any order, and put the definitions of <span class="in">`lt`</span> and <span class="in">`s5`</span> in your <span class="in">`lab6.rkt`</span>.</span>
-<span id="cb9-164"><a href="#cb9-164" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-165"><a href="#cb9-165" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 10</span></span>
-<span id="cb9-166"><a href="#cb9-166" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-167"><a href="#cb9-167" aria-hidden="true" tabindex="-1"></a>In a comment, find $\text{lt} \circ \text{lt}$ by hand.</span>
-<span id="cb9-168"><a href="#cb9-168" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-169"><a href="#cb9-169" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 11</span></span>
-<span id="cb9-170"><a href="#cb9-170" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-171"><a href="#cb9-171" aria-hidden="true" tabindex="-1"></a>In a comment, say in words when $\text{lt} \circ \text{lt}$ relates $a$ to $b$.</span>
+<span id="cb9-163"><a href="#cb9-163" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb9-164"><a href="#cb9-164" aria-hidden="true" tabindex="-1"></a>(antisymmetric? <span class="st">'((a a) (a b)))  ; returns #t</span></span>
+<span id="cb9-165"><a href="#cb9-165" aria-hidden="true" tabindex="-1"></a><span class="st">(antisymmetric? '</span>((a b) (b a)))  ; returns <span class="co">#f</span></span>
+<span id="cb9-166"><a href="#cb9-166" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb9-167"><a href="#cb9-167" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-168"><a href="#cb9-168" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 9</span></span>
+<span id="cb9-169"><a href="#cb9-169" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-170"><a href="#cb9-170" aria-hidden="true" tabindex="-1"></a>Let <span class="in">`lt`</span> be the <span class="co">[</span><span class="ot">relation</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation)</span> "less than" on $\set{1, 2, 3, 4}$, as in <span class="co">[</span><span class="ot">Storing a relation</span><span class="co">](#storing-a-relation)</span>,</span>
+<span id="cb9-171"><a href="#cb9-171" aria-hidden="true" tabindex="-1"></a>and let <span class="in">`s5`</span> be the relation on $\set{1, 2, 3, 4}$ that relates $a$ to $b$ when $a + b = 5$.</span>
 <span id="cb9-172"><a href="#cb9-172" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-173"><a href="#cb9-173" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 12</span></span>
+<span id="cb9-173"><a href="#cb9-173" aria-hidden="true" tabindex="-1"></a>Write <span class="in">`s5`</span> as a <span class="co">[</span><span class="ot">list</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)</span> of pairs, in any order, and put the definitions of <span class="in">`lt`</span> and <span class="in">`s5`</span> in your <span class="in">`lab6.rkt`</span>.</span>
 <span id="cb9-174"><a href="#cb9-174" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-175"><a href="#cb9-175" aria-hidden="true" tabindex="-1"></a>In a comment, find $\text{s5} \circ \text{s5}$ by hand.</span>
+<span id="cb9-175"><a href="#cb9-175" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 10</span></span>
 <span id="cb9-176"><a href="#cb9-176" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-177"><a href="#cb9-177" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 13</span></span>
+<span id="cb9-177"><a href="#cb9-177" aria-hidden="true" tabindex="-1"></a>In a comment, find $\text{lt} \compose \text{lt}$ by hand.</span>
 <span id="cb9-178"><a href="#cb9-178" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-179"><a href="#cb9-179" aria-hidden="true" tabindex="-1"></a>In a comment, state what <span class="in">`compose`</span> returns for <span class="in">`lt`</span> and <span class="in">`lt`</span>, and for <span class="in">`s5`</span> and <span class="in">`s5`</span>,</span>
-<span id="cb9-180"><a href="#cb9-180" aria-hidden="true" tabindex="-1"></a>and whether each matches your hand answer.</span>
-<span id="cb9-181"><a href="#cb9-181" aria-hidden="true" tabindex="-1"></a>There is no need to paste the output.</span>
-<span id="cb9-182"><a href="#cb9-182" aria-hidden="true" tabindex="-1"></a>Its pairs may come out in a different order.</span>
-<span id="cb9-183"><a href="#cb9-183" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-184"><a href="#cb9-184" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 14</span></span>
-<span id="cb9-185"><a href="#cb9-185" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-186"><a href="#cb9-186" aria-hidden="true" tabindex="-1"></a>In a comment, use <span class="in">`subrelation?`</span> and the theorem that $R$ is transitive if and only if $R \circ R$ is a subset of $R$</span>
-<span id="cb9-187"><a href="#cb9-187" aria-hidden="true" tabindex="-1"></a>to decide whether each of <span class="in">`lt`</span> and <span class="in">`s5`</span> is transitive.</span>
+<span id="cb9-179"><a href="#cb9-179" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 11</span></span>
+<span id="cb9-180"><a href="#cb9-180" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-181"><a href="#cb9-181" aria-hidden="true" tabindex="-1"></a>In a comment, say in words when $\text{lt} \compose \text{lt}$ relates $a$ to $b$.</span>
+<span id="cb9-182"><a href="#cb9-182" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-183"><a href="#cb9-183" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 12</span></span>
+<span id="cb9-184"><a href="#cb9-184" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-185"><a href="#cb9-185" aria-hidden="true" tabindex="-1"></a>In a comment, find $\text{s5} \compose \text{s5}$ by hand.</span>
+<span id="cb9-186"><a href="#cb9-186" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-187"><a href="#cb9-187" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 13</span></span>
 <span id="cb9-188"><a href="#cb9-188" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-189"><a href="#cb9-189" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 15</span></span>
-<span id="cb9-190"><a href="#cb9-190" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-191"><a href="#cb9-191" aria-hidden="true" tabindex="-1"></a>In a comment, use <span class="in">`antisymmetric?`</span> to decide whether each of <span class="in">`lt`</span> and <span class="in">`s5`</span> is antisymmetric,</span>
-<span id="cb9-192"><a href="#cb9-192" aria-hidden="true" tabindex="-1"></a>and for each one that is not, name two pairs that show it.</span>
+<span id="cb9-189"><a href="#cb9-189" aria-hidden="true" tabindex="-1"></a>In a comment, state what <span class="in">`compose`</span> returns for <span class="in">`lt`</span> and <span class="in">`lt`</span>, and for <span class="in">`s5`</span> and <span class="in">`s5`</span>,</span>
+<span id="cb9-190"><a href="#cb9-190" aria-hidden="true" tabindex="-1"></a>and whether each matches your hand answer.</span>
+<span id="cb9-191"><a href="#cb9-191" aria-hidden="true" tabindex="-1"></a>There is no need to paste the output.</span>
+<span id="cb9-192"><a href="#cb9-192" aria-hidden="true" tabindex="-1"></a>Its pairs may come out in a different order.</span>
 <span id="cb9-193"><a href="#cb9-193" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-194"><a href="#cb9-194" aria-hidden="true" tabindex="-1"></a><span class="fu">## Before you submit</span></span>
+<span id="cb9-194"><a href="#cb9-194" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 14</span></span>
 <span id="cb9-195"><a href="#cb9-195" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-196"><a href="#cb9-196" aria-hidden="true" tabindex="-1"></a>Check that your <span class="in">`lab6.rkt`</span>:</span>
-<span id="cb9-197"><a href="#cb9-197" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-198"><a href="#cb9-198" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>starts with <span class="in">`#lang racket`</span>;</span>
-<span id="cb9-199"><a href="#cb9-199" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>defines <span class="in">`targets`</span>, <span class="in">`inverse`</span>, <span class="in">`add-all`</span>, <span class="in">`pair-with`</span>, <span class="in">`compose`</span>, <span class="in">`subrelation?`</span> and <span class="in">`antisymmetric?`</span>, each with a comment saying what it does;</span>
-<span id="cb9-200"><a href="#cb9-200" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>defines <span class="in">`lt`</span> and <span class="in">`s5`</span>;</span>
-<span id="cb9-201"><a href="#cb9-201" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>uses none of the functions the rules forbid;</span>
-<span id="cb9-202"><a href="#cb9-202" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>passes <span class="in">`lab6-test.rkt`</span>;</span>
-<span id="cb9-203"><a href="#cb9-203" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>has your answers to Tasks 3 and 10 to 15 as comments.</span>
-<span id="cb9-204"><a href="#cb9-204" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-205"><a href="#cb9-205" aria-hidden="true" tabindex="-1"></a><span class="fu">## Resources</span></span>
-<span id="cb9-206"><a href="#cb9-206" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb9-207"><a href="#cb9-207" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Racket documentation</span><span class="co">](https://docs.racket-lang.org)</span></span>
-<span id="cb9-208"><a href="#cb9-208" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Relations in Racket, in the course notes</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relations.html#sec-racket-relations)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb9-196"><a href="#cb9-196" aria-hidden="true" tabindex="-1"></a>In a comment, use <span class="in">`subrelation?`</span> and the <span class="co">[</span><span class="ot">theorem</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem)</span> that $R$ is <span class="co">[</span><span class="ot">transitive</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive)</span> <span class="co">[</span><span class="ot">if and only if</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff)</span> $R \compose R$ is a <span class="co">[</span><span class="ot">subset</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset)</span> of $R$</span>
+<span id="cb9-197"><a href="#cb9-197" aria-hidden="true" tabindex="-1"></a>to decide whether each of <span class="in">`lt`</span> and <span class="in">`s5`</span> is transitive.</span>
+<span id="cb9-198"><a href="#cb9-198" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-199"><a href="#cb9-199" aria-hidden="true" tabindex="-1"></a><span class="fu">### Task 15</span></span>
+<span id="cb9-200"><a href="#cb9-200" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-201"><a href="#cb9-201" aria-hidden="true" tabindex="-1"></a>In a comment, use <span class="in">`antisymmetric?`</span> to decide whether each of <span class="in">`lt`</span> and <span class="in">`s5`</span> is <span class="co">[</span><span class="ot">antisymmetric</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric)</span>,</span>
+<span id="cb9-202"><a href="#cb9-202" aria-hidden="true" tabindex="-1"></a>and for each one that is not, name two pairs that show it.</span>
+<span id="cb9-203"><a href="#cb9-203" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-204"><a href="#cb9-204" aria-hidden="true" tabindex="-1"></a><span class="fu">## Before you submit</span></span>
+<span id="cb9-205"><a href="#cb9-205" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-206"><a href="#cb9-206" aria-hidden="true" tabindex="-1"></a>Check that your <span class="in">`lab6.rkt`</span>:</span>
+<span id="cb9-207"><a href="#cb9-207" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-208"><a href="#cb9-208" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>starts with <span class="in">`#lang racket`</span>;</span>
+<span id="cb9-209"><a href="#cb9-209" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>defines <span class="in">`targets`</span>, <span class="in">`inverse`</span>, <span class="in">`add-all`</span>, <span class="in">`pair-with`</span>, <span class="in">`compose`</span>, <span class="in">`subrelation?`</span> and <span class="in">`antisymmetric?`</span>, each with a comment saying what it does;</span>
+<span id="cb9-210"><a href="#cb9-210" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>defines <span class="in">`lt`</span> and <span class="in">`s5`</span>;</span>
+<span id="cb9-211"><a href="#cb9-211" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>uses none of the <span class="co">[</span><span class="ot">functions</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> the rules forbid;</span>
+<span id="cb9-212"><a href="#cb9-212" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>passes <span class="in">`lab6-test.rkt`</span>;</span>
+<span id="cb9-213"><a href="#cb9-213" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>has your answers to Tasks 3 and 10 to 15 as comments.</span>
+<span id="cb9-214"><a href="#cb9-214" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-215"><a href="#cb9-215" aria-hidden="true" tabindex="-1"></a><span class="fu">## Resources</span></span>
+<span id="cb9-216"><a href="#cb9-216" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb9-217"><a href="#cb9-217" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Racket documentation</span><span class="co">](https://docs.racket-lang.org)</span></span>
+<span id="cb9-218"><a href="#cb9-218" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span><span class="co">[</span><span class="ot">Relations in Racket, in the course notes</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#sec-racket-relations)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">

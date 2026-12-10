@@ -6,25 +6,25 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-10 01:43:49 (PST)
+Last modified: 2026-12-10 13:47:41 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
 ## The big idea
 
-A loop that adds up terms until they are small enough can be written as a recursive function, whose arguments carry everything the loop would have kept in variables.
+A [loop](https://en.wikipedia.org/wiki/Control_flow#Loops) that adds up terms until they are small enough can be written as a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), whose [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) carry everything the loop would have kept in variables.
 
 ## What you submit
 
-Submit one file, `lab2.rkt`, on Canvas by the deadline. Start from [`lab2.rkt`](lab2/lab2.rkt), and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each function you write a comment that starts with `;;` and says what the function takes and what it returns.
+Submit one file, `lab2.rkt`, on Canvas by the deadline. Start from [`lab2.rkt`](lab2/lab2.rkt), and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what the function takes and what it returns.
 
 ## Checking your work
 
-Download [`lab2-test.rkt`](lab2/lab2-test.rkt), put it in the same folder as your `lab2.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab2-test.rkt`](lab2/lab2-test.rkt), put it in the same folder as your `lab2.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## The series
 
-The number $\pi$ is the sum of this series: $$\pi = 4 - \frac{4}{3} + \frac{4}{5} - \frac{4}{7} + \frac{4}{9} - \cdots$$ Each term has numerator $4$ or $-4$, alternating in sign, and the denominators are the odd numbers $1, 3, 5, 7, \dots$. Adding up more terms gets closer to $\pi$, but slowly.
+The number $\pi$ is the sum of this series: $$\pi = 4 - \frac{4}{3} + \frac{4}{5} - \frac{4}{7} + \frac{4}{9} - \cdots$$ Each term has numerator $4$ or $-4$, alternating in sign, and the denominators are the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) numbers $1, 3, 5, 7, \dots$. Adding up more terms gets closer to $\pi$, but slowly.
 
 To add up the terms, keep track of three numbers: the numerator of the next term, its denominator, and the sum of the terms before it. At the start, the next term is $4/1$ and nothing has been added yet:
 
@@ -48,19 +48,19 @@ DrRacket indents your code for you if you select it and press Tab. Do this befor
 
 ### Task 3
 
-The recursive function
+The recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
 
 ``` racket
 (pi-sum numerator denominator sum tolerance)
 ```
 
-takes one row of the table as its first three arguments. If the next term, `numerator` divided by `denominator`, is smaller in absolute value than `tolerance`, `pi-sum` returns `sum`. Otherwise it calls itself with the next row of the table and the same `tolerance`. Racket’s `abs` gives the absolute value of a number. Write the step to the next denominator as adding `2`, not `2.0`. Use `cond` to choose between the two cases, and write no loops and no assignments (`set!`): the recursion does the repeating.
+takes one row of the table as its first three [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument). If the next term, `numerator` divided by `denominator`, is smaller in [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) than `tolerance`, `pi-sum` returns `sum`. Otherwise it calls itself with the next row of the table and the same `tolerance`. Racket’s `abs` gives the absolute value of a number. Write the step to the next denominator as adding `2`, not `2.0`. Use `cond` to choose between the two cases, and write no loops and no assignments (`set!`): the recursion does the repeating.
 
 Define `pi-sum`.
 
 ### Task 4
 
-The function
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
 
 ``` racket
 (make-pi tolerance)
@@ -79,7 +79,7 @@ Define `make-pi`. It should return, for example:
 
 ### Task 5
 
-You can find out how many terms `make-pi` adds up by reasoning about when $4/d$ becomes smaller than the tolerance, or by writing a second function, such as `pi-count`, that recurses the same way with one more argument that counts the terms. Keep `pi-sum` as it is, with the four arguments above, since the tests call it.
+You can find out how many terms `make-pi` adds up by reasoning about when $4/d$ becomes smaller than the tolerance, or by writing a second [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as `pi-count`, that recurses the same way with one more [argument](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) that counts the terms. Keep `pi-sum` as it is, with the four arguments above, since the tests call it.
 
 In comments, say how many terms `(make-pi 0.1)` and `(make-pi 0.001)` each add up before they stop, not counting the first term that is too small.
 

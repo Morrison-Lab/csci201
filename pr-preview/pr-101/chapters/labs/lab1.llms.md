@@ -6,13 +6,13 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-10 01:43:49 (PST)
+Last modified: 2026-12-10 13:47:41 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
 ## The big idea
 
-A mathematical function can be written as a Racket function. This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to express four ideas in a way that matches the mathematics:
+A mathematical [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can be written as a Racket function. This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to express four ideas in a way that matches the mathematics:
 
 - computation;
 - functions;
@@ -35,17 +35,17 @@ Write your written answers and reflections as comments in that file, under its l
 
 ## Checking your work
 
-Download [`lab1-test.rkt`](lab1/lab1-test.rkt), put it in the same folder as your `lab1.rkt`, open it in DrRacket and click **Run**. It runs your functions on the examples below and more. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab1-test.rkt`](lab1/lab1-test.rkt), put it in the same folder as your `lab1.rkt`, open it in DrRacket and click **Run**. It runs your [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on the examples below and more. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## Learning goals
 
 After this lab you should be able to:
 
 - use DrRacket to write, run and save a Racket program;
-- evaluate simple Racket expressions written in prefix notation;
-- define simple Racket functions;
+- evaluate simple [Racket expressions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression) written in [prefix notation](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression);
+- define simple Racket [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function);
 - write [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) as Racket functions;
-- use the list operations `first`, `rest`, `cons`, `list` and `append`;
+- use the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) [operations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation) `first`, `rest`, `cons`, `list` and `append`;
 - explain how a Racket function relates to a mathematical function.
 
 ## The DrRacket window
@@ -53,7 +53,7 @@ After this lab you should be able to:
 DrRacket has two main areas:
 
 - the **definitions window**, where you write and save your program;
-- the **interactions window**, where you evaluate expressions and try out your functions.
+- the **interactions window**, where you evaluate [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) and try out your [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 For example, if the definitions window holds
 
@@ -77,7 +77,7 @@ If you change the definitions window, click **Run** again before you test: until
 
 ## Part 0: getting started
 
-Open DrRacket, type `#lang racket` in the definitions window, and click **Run**. Then try each of these expressions in the interactions window:
+Open DrRacket, type `#lang racket` in the definitions window, and click **Run**. Then try each of these [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) in the interactions window:
 
 ``` racket
 (+ 3 5)
@@ -87,15 +87,15 @@ Open DrRacket, type `#lang racket` in the definitions window, and click **Run**.
 (/ 12 4)
 ```
 
-Racket writes the operation first, before its operands: this is called **prefix notation**. So $3 + 5$ is written `(+ 3 5)`.
+Racket writes the [operation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation) first, before its operands: this is called **[prefix notation](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression)**. So $3 + 5$ is written `(+ 3 5)`.
 
 ### Task 1
 
-In comments in your `lab1.rkt`, write the value of each expression above, for example `;; (+ 3 5) is 8`.
+In comments in your `lab1.rkt`, write the value of each [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) above, for example `;; (+ 3 5) is 8`.
 
 ### Task 2
 
-Try this expression, which is not correct:
+Try this [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression), which is not correct:
 
 ``` racket
 (10 + 20)
@@ -105,7 +105,7 @@ In one or two sentences in comments, explain why it gives an error.
 
 ### Task 3
 
-Try this expression, which is not correct either:
+Try this [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression), which is not correct either:
 
 ``` racket
 (+ (10) 20)
@@ -115,7 +115,7 @@ In one or two sentences in comments, explain why it gives an error.
 
 ## Part 1: expressions and functions
 
-In mathematics we might write the function $f(x) = x + 1$. In Racket we write
+In mathematics we might write the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f(x) = x + 1$. In Racket we write
 
 ``` racket
 (define (add-one x)
@@ -124,7 +124,7 @@ In mathematics we might write the function $f(x) = x + 1$. In Racket we write
 
 After clicking **Run**, try `(add-one 5)` and `(add-one -1)`.
 
-Here is another example, which takes one input $x$ and returns $2x$:
+Here is another example, which takes one [input](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) $x$ and returns $2x$:
 
 ``` racket
 (define (double x)
@@ -133,7 +133,7 @@ Here is another example, which takes one input $x$ and returns $2x$:
 
 ### Task 4
 
-Define a function `square`, which returns $x^2$.
+Define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `square`, which returns $x^2$.
 
 For example:
 
@@ -143,7 +143,7 @@ For example:
 
 ### Task 5
 
-Define a function `triple`, which returns $3x$.
+Define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `triple`, which returns $3x$.
 
 For example:
 
@@ -153,7 +153,7 @@ For example:
 
 ### Task 6
 
-Define a function `average`, which takes two numbers $x$ and $y$ and returns their average.
+Define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `average`, which takes two numbers $x$ and $y$ and returns their average.
 
 For example:
 
@@ -174,11 +174,11 @@ For example, the predicate $P(x)$: “$x > 0$” becomes this Racket function:
 
 Try `(above-zero? 5)`, `(above-zero? -2)` and `(above-zero? 0)`.
 
-Racket combines true-or-false values with `and`, `or` and `not`, as logic combines statements with $\land$, $\lor$ and $\lnot$: for example, `(and (> x 0) (< x 5))` is true exactly when $0 < x < 5$. Racket writes $=$ as `=`, and it also has `<=` and `>=`, for $\le$ and $\ge$.
+Racket combines true-or-false values with `and`, `or` and `not`, as logic combines [statements](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) with $\land$, $\lor$ and $\lnot$: for example, `(and (> x 0) (< x 5))` is true exactly when $0 < x < 5$. Racket writes $=$ as `=`, and it also has `<=` and `>=`, for $\le$ and $\ge$.
 
 ### Task 7
 
-Define a predicate `nonzero?`, which returns true when $x \neq 0$.
+Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `nonzero?`, which returns true when $x \neq 0$.
 
 For example:
 
@@ -189,9 +189,9 @@ For example:
 
 ### Task 8
 
-Racket’s `even?` tells you whether an integer is even.
+Racket’s `even?` tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) is even.
 
-Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an integer $x$ and returns true when $x$ is both even and positive.
+Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$ and returns true when $x$ is both even and positive.
 
 For example:
 
@@ -202,7 +202,7 @@ For example:
 
 ### Task 9
 
-Define a predicate `between-0-and-10?`, which returns true when $0 \le x \le 10$.
+Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `between-0-and-10?`, which returns true when $0 \le x \le 10$.
 
 For example:
 
@@ -213,7 +213,7 @@ For example:
 
 ## Part 3: lists as data
 
-Lists are one of the most important kinds of data in Racket. Try these expressions:
+[Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) are one of the most important kinds of data in Racket. Try these [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression):
 
 ``` racket
 (first '(1 2 3))
@@ -223,23 +223,23 @@ Lists are one of the most important kinds of data in Racket. Try these expressio
 (append '(1 2) '(3 4))
 ```
 
-| Operation | What it does |
+| [Operation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation) | What it does |
 |----|----|
 | `first` | returns the first element of a list that is not empty |
 | `rest` | returns the rest of a list that is not empty: every element but the first |
 | `cons` | adds one element to the front of a list |
-| `list` | makes a list of its arguments |
+| `list` | makes a list of its [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) |
 | `append` | joins lists together |
 
 The quote in `'(1 2 3)` tells Racket that this is a list of data, not an expression to evaluate. Older Racket and Scheme code writes `car` for `first` and `cdr` for `rest`; on lists they do the same thing.
 
 ### Task 10
 
-In comments, write the value of each of the five expressions in the first code block of Part 3.
+In comments, write the value of each of the five [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) in the first code block of Part 3.
 
 ### Task 11
 
-Try these three expressions:
+Try these three [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression):
 
 ``` racket
 (cons 1 '(2 3))
@@ -267,7 +267,7 @@ In Tasks 12 to 15, use only `first`, `rest`, `cons` and `list`.
 
 ### Task 12
 
-Define a function `rest-items`, which returns the rest of a list that is not empty.
+Define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `rest-items`, which returns the rest of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) that is not empty.
 
 For example:
 
@@ -277,9 +277,9 @@ For example:
 
 ### Task 13
 
-Racket has built-in functions called `second` and `third`; do not use them here, since the point is to build `third-item` from `first` and `rest`.
+Racket has built-in [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) called `second` and `third`; do not use them here, since the point is to build `third-item` from `first` and `rest`.
 
-Define a function `third-item`, which returns the third element of a list with at least three elements. You need not handle shorter lists.
+Define a function `third-item`, which returns the third element of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with at least three elements. You need not handle shorter lists.
 
 For example:
 
@@ -289,7 +289,7 @@ For example:
 
 ### Task 14
 
-Define a function `add-to-front`, which takes an element $x$ and a list $L$ and returns the list with $x$ added at the front. Use only `first`, `rest`, `cons` and `list`.
+Define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `add-to-front`, which takes an element $x$ and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) $L$ and returns the list with $x$ added at the front. Use only `first`, `rest`, `cons` and `list`.
 
 For example:
 
@@ -299,7 +299,7 @@ For example:
 
 ### Task 15
 
-Define a function `make-pair`, which takes two values $x$ and $y$ and returns the two-element list of $x$ and $y$. Use only `first`, `rest`, `cons` and `list`.
+Define a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `make-pair`, which takes two values $x$ and $y$ and returns the two-element [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of $x$ and $y$. Use only `first`, `rest`, `cons` and `list`.
 
 For example:
 
@@ -311,7 +311,7 @@ For example:
 
 ### Task 16
 
-Define a predicate `first-is-positive?` that takes a list of numbers, which you may assume is not empty, and returns true when its first element is positive.
+Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `first-is-positive?` that takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers, which you may assume is not empty, and returns true when its first element is positive.
 
 For example:
 
@@ -330,7 +330,7 @@ Which Racket feature are you most comfortable with so far? There is no wrong ans
 
 ### Task 18
 
-In one or two sentences, explain how a function can be used to carry out a computation.
+In one or two sentences, explain how a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can be used to carry out a computation.
 
 ## Before you submit
 
@@ -338,10 +338,10 @@ Check that your `lab1.rkt`:
 
 - starts with `#lang racket`;
 - has your answers to Tasks 1, 2, 3, 10 and 11 as comments;
-- defines every function in Tasks 4 to 9 and 12 to 16;
+- defines every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) in Tasks 4 to 9 and 12 to 16;
 - passes `lab1-test.rkt`;
 - has your reflection answers to Tasks 17 and 18 as comments;
-- labels each task clearly.
+- [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) each task clearly.
 
 ## Resources
 
