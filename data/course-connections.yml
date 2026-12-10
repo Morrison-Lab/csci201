@@ -126,6 +126,18 @@ other_requires_305:
   - CSCI 582 Computational Neuroscience (graduate)
   - DATA 471 Machine Learning
 
+# The lab notes sites that CSCI 201's topics link to, keyed by the first
+# path segment of their URL (https://morrison-lab.github.io/<key>/),
+# with each site's title as its anchor-index.json gives it (read 2026-12-10).
+# The script lists, under "Lecture Notes" in the navbar and sidebar, every
+# site that a CSCI 201 topic's `url` names, in the order the topics first
+# name them, and fails when a topic names a site missing here or a site
+# here is named by no topic.
+notes_sites:
+  mcs: Math for Computer Science
+  ifp: Introduction to Functional Programming
+  dsc: Discrete Structures for Computing
+
 # Topics, one concept per node.
 # `url` is the page a node links to.
 # For CSCI 201, it is the notes page (or section) that teaches the topic.

@@ -1,6 +1,8 @@
 # Fails when a committed file that a script writes from a data file is stale:
 # the diagrams and tables that chapters/course-connections.qmd includes are
-# written from data/course-connections.yml by tools/course_connections.py.
+# written from data/course-connections.yml by tools/course_connections.py,
+# and so are the "Lecture Notes" navbar menu and sidebar section in
+# _quarto-website.yml.
 # The script also exits non-zero when that file names an unknown course or
 # topic or leaves an inferred link without a reason, which fails this check too.
 # Fix: edit the YAML, then run `python3 tools/course_connections.py`.

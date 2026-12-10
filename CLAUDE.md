@@ -53,7 +53,9 @@ Authoritative style guides:
 - `styles.css` --- website styling; `styles-reveal.scss`, `qwt-reveal-toggle.html` (the same four-theme dropdown for slides), and the `revealjs-*.lua` filters drive the reveal.js slide output
 - `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Where 201 Fits" page (`chapters/course-connections.qmd`);
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
-  so edit the YAML and rerun it (`check-generated-files.yml`, gha's `check-generated-files`, fails on stale output)
+  so edit the YAML and rerun it (`check-generated-files.yml`, gha's `check-generated-files`, fails on stale output).
+  The script also writes the "Lecture Notes" navbar menu and sidebar section in `_quarto-website.yml`, after their `BEGIN lecture-notes-*` comments (each block runs to the next line indented less than its comment, so it stays last in its list),
+  with one link per notes site that CSCI 201's topics link to (`notes_sites` in the YAML titles them)
 - `chapters/practice-exams.qmd`, `chapters/practice-exams/`, `chapters/_subfiles/practice-midterm-*/` --- the ungraded practice midterms and their solutions
   ([csci201#91](https://github.com/Morrison-Lab/csci201/issues/91)).
   They are public, so their sources live here and not in the grading repository;
