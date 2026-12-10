@@ -1,14 +1,14 @@
 ### Software {.unnumbered #software}
 
 The labs and the programming parts of homework use [Racket](https://racket-lang.org/),
-a functional programming language.
+a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language.
 Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor.
 For any software that comes pre-installed in the department labs,
 please use the default installed version.
 
 The two labs that do not use Racket, Lab 4 in week 4 and Lab 7 in week 7,
-use [Lean](https://lean-lang.org/), a language that checks proofs,
+use [Lean](https://lean-lang.org/), a language that checks [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof),
 through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install.
-For optional, ungraded practice with proofs about sets,
+For optional, ungraded practice with proofs about [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set),
 the [Set Theory Game](https://adam.math.hhu.de/g/djvelleman/stg4) runs the same way;
 the [set proofs chapter](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#rem-set-theory-game) says which of its worlds go with which sections of the notes.

@@ -9,14 +9,14 @@ def total(xs):
 
 A correct answer has two parts:
 
-- a base case: the sum of the empty list is 0;
-- a recursive case that adds the first element to `total` of the rest of the list.
+- a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction): the sum of the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is 0;
+- a recursive case that adds the first element to `total` of the rest of the list. <!-- check-term-links: allow: a list element, not set membership -->
 
 To score yourself,
 count the exercise as correct if both parts are there
 and the recursive call is on a shorter list.
 If the base case is missing,
-or the function calls itself on the whole list,
+or the [function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) calls itself on the whole list,
 the function never stops,
 so count the exercise as missed.
 If only a detail is wrong,

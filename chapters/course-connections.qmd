@@ -4,6 +4,7 @@ subtitle: "How its topics build on earlier courses and feed later ones"
 number-sections: false
 format:
   html:
+    include-after-body: ../diagram-natural-size.html
     # The site theme's Mermaid colors put blue text on gray boxes;
     # the neutral theme stays readable in every theme of the picker.
     mermaid:
@@ -42,6 +43,10 @@ Courses at the 500 level are graduate courses.
 CSCI 405 also needs MATH 341 or 441,
 and several later courses need MATH 204 or 341 as well;
 the diagram leaves those math courses out.
+[MATH 309, Introduction to Proof in Discrete Mathematics](https://morrison-lab.github.io/swc/course/MATH-309.html)
+covers much of the discrete mathematics of CSCI 201,
+but neither course lists the other as a prerequisite,
+so the diagram leaves it out too.
 These courses also need CSCI 305,
 but their catalog descriptions suggest no topic link to CSCI 201,
 so the diagrams below leave them out:

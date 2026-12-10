@@ -126,6 +126,18 @@ other_requires_305:
   - CSCI 582 Computational Neuroscience (graduate)
   - DATA 471 Machine Learning
 
+# The lab notes sites that CSCI 201's topics link to, keyed by the first
+# path segment of their URL (https://morrison-lab.github.io/<key>/),
+# with each site's title as its anchor-index.json gives it (read 2026-12-10).
+# The script lists, under "Lecture Notes" in the navbar and sidebar, every
+# site that a CSCI 201 topic's `url` names, in the order the topics first
+# name them, and fails when a topic names a site missing here or a site
+# here is named by no topic.
+notes_sites:
+  mcs: Math for Computer Science
+  ifp: Introduction to Functional Programming
+  dsc: Discrete Structures for Computing
+
 # Topics, one concept per node.
 # `url` is the page a node links to.
 # For CSCI 201, it is the notes page (or section) that teaches the topic.
@@ -248,33 +260,52 @@ topics:
     label: spanning trees
     url: https://morrison-lab.github.io/dsc/chapters/spanning-trees.html
   # Courses that require CSCI 201
-  - {id: t305-general, course: csci305, label: general trees}
-  - {id: t305-search, course: csci305, label: search trees}
-  - {id: t305-balanced, course: csci305, label: balanced trees}
-  - {id: t305-hash, course: csci305, label: hash tables}
-  - {id: t305-sorting, course: csci305, label: sorting algorithms}
-  - {id: t305-dnc, course: csci305, label: divide and conquer}
-  - {id: t305-correctness, course: csci305, label: correctness proofs}
-  - {id: t305-runtime, course: csci305, label: runtime analysis}
+  - {id: t305-general, course: csci305, label: general trees,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-search, course: csci305, label: search trees,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-balanced, course: csci305, label: balanced trees,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-hash, course: csci305, label: hash tables,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-sorting, course: csci305, label: sorting algorithms,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-dnc, course: csci305, label: divide and conquer,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-correctness, course: csci305, label: correctness proofs,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t305-runtime, course: csci305, label: runtime analysis,
+     url: "https://morrison-lab.github.io/dsa/"}
   - {id: t401-machines, course: csci401, label: Turing machines,
      url: "https://morrison-lab.github.io/ccds/models-of-computation.html"}
-  - {id: t401-languages, course: csci401, label: formal languages}
-  - {id: t401-grammars, course: csci401, label: grammars}
-  - {id: t510-fsm, course: csci510, label: finite state machines}
-  - {id: t510-stack, course: csci510, label: stack machines}
+  - {id: t401-languages, course: csci401, label: formal languages,
+     url: "https://morrison-lab.github.io/afl/chapters/regular-languages.html"}
+  - {id: t401-grammars, course: csci401, label: grammars,
+     url: "https://morrison-lab.github.io/afl/chapters/context-free-grammars.html"}
+  - {id: t510-fsm, course: csci510, label: finite state machines,
+     url: "https://morrison-lab.github.io/afl/chapters/regular-languages.html"}
+  - {id: t510-stack, course: csci510, label: stack machines,
+     url: "https://morrison-lab.github.io/afl/chapters/pushdown-automata.html"}
   - {id: t510-turing, course: csci510, label: Turing machines,
      url: "https://morrison-lab.github.io/ccds/models-of-computation.html"}
-  - {id: t510-chomsky, course: csci510, label: the Chomsky hierarchy}
+  - {id: t510-chomsky, course: csci510, label: the Chomsky hierarchy,
+     url: "https://morrison-lab.github.io/afl/chapters/chomsky-hierarchy.html"}
   # Courses that require CSCI 305
   - {id: t405-time, course: csci405, label: time complexity,
      url: "https://morrison-lab.github.io/ccds/p-and-np.html"}
   - {id: t405-space, course: csci405, label: space complexity}
-  - {id: t405-paths, course: csci405, label: shortest paths}
-  - {id: t405-spanning, course: csci405, label: spanning trees}
-  - {id: t405-flows, course: csci405, label: flows}
-  - {id: t405-dp, course: csci405, label: dynamic programming}
-  - {id: t405-greedy, course: csci405, label: greedy algorithms}
-  - {id: t405-random, course: csci405, label: randomized algorithms}
+  - {id: t405-paths, course: csci405, label: shortest paths,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t405-spanning, course: csci405, label: spanning trees,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t405-flows, course: csci405, label: flows,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t405-dp, course: csci405, label: dynamic programming,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t405-greedy, course: csci405, label: greedy algorithms,
+     url: "https://morrison-lab.github.io/dsa/"}
+  - {id: t405-random, course: csci405, label: randomized algorithms,
+     url: "https://morrison-lab.github.io/dsa/"}
   - {id: t405-proofs, course: csci405, label: formal proofs of correctness}
   - {id: t405-np, course: csci405, label: NP-completeness,
      url: "https://morrison-lab.github.io/ccds/reductions.html"}

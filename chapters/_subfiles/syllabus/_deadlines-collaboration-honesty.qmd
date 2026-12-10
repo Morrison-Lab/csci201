@@ -15,6 +15,14 @@ the day an assignment is due is too late.
 If you miss a deadline or an exam because of a medical emergency,
 contact me as soon as possible to discuss arrangements.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The homework deadline, its automatic extension and the advance-notice rule are adapted from the "Assignments" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::
+
 ### Collaboration and AI Tools {.unnumbered}
 
 **Collaboration.**
@@ -22,7 +30,7 @@ You may work together on homework and worksheets
 unless an assignment or problem says it is individual.
 A group of about three works best,
 since it is hard for everyone to contribute in a large group.
-You may discuss the steps of an algorithm or proof on a whiteboard,
+You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard,
 but write your own math and code,
 and submit your own answers.
 Do not copy from classmates, the internet, a chatbot, or a forum.
@@ -30,7 +38,19 @@ Do not copy from classmates, the internet, a chatbot, or a forum.
 **AI tools.**
 AI tools such as large language model chatbots
 are **allowed on homework, worksheets and labs, but not on exams**.
-Use them like a tutor, not as a source of answers:
+Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
+
+- a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
+- an AI code assistant, such as [GitHub Copilot](https://docs.github.com/en/copilot)'s code completion;
+- an AI tutor;
+- an AI answer in a search engine;
+- an app that writes out worked solutions to math problems.
+
+Spell checkers, grammar checkers that do not rewrite your sentences,
+and [DrRacket](https://docs.racket-lang.org/drracket/)'s ordinary completion of names you have defined
+are not AI tools here.
+
+Use AI tools like a tutor, not as a source of answers:
 ask for hints and general guidance,
 such as what an error message means or how a concept works,
 rather than for a complete solution.
@@ -46,6 +66,13 @@ I have used AI tools to help prepare some of the course materials.
 Exams are solo:
 work alone, without help from anyone else and without AI tools;
 the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The collaboration rules and parts of the AI policy are adapted from the "Group Work" and "Artificial Intelligence Policy" sections of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
 
 ### Academic Honesty {.unnumbered}
 

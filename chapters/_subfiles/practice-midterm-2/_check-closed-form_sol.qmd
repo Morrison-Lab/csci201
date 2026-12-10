@@ -1,0 +1,13 @@
+::: {#sol-pm2-check-closed-form}
+
+From the recurrence, $S(1) = 1 + 3 = 4$, $S(2) = 4 + 5 = 9$, $S(3) = 9 + 7 = 16$ and $S(4) = 16 + 9 = 25$.
+From the [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression), $S(4) = 5^2 = 25$.
+They agree.
+
+Full credit needs both values and the comparison.
+One value that agrees is a check, not a proof:
+proving the formula for every $n$ needs [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
+
+[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) checks a guessed [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) against the recurrence.
+
+:::

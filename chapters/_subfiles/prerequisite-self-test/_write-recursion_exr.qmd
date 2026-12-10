@@ -1,11 +1,11 @@
 :::{#exr-prereq-write-recursion answer-space="3in"}
 #### Writing a recursive function
 
-You may use `xs == []` to test for the empty list,
-`xs[0]` for the first element of a list `xs`
+You may use `xs == []` to test for the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
+`xs[0]` for the first element of a list `xs` <!-- check-term-links: allow: a list element, not set membership -->
 and `xs[1:]` for the list without its first element.
 
-Write a recursive Python function `total(xs)`
+Write a recursive Python [function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) `total(xs)`
 that returns the sum of the numbers in the list `xs`,
 without a loop or the built-in `sum`.
 

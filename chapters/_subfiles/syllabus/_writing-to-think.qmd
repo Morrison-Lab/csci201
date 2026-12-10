@@ -15,4 +15,4 @@ In [an interview on the *5 Minute Mentor* podcast](https://mentors.fm/2019/08/13
 >
 > --- Leslie Lamport [@lamport2019think]
 
-The same holds for proofs, which are the writing this course asks of you most.
+The same holds for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), which are the writing this course asks of you most.
