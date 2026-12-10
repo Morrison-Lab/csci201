@@ -2,62 +2,74 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://morrison-lab.github.io/csci201/index.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <lastmod>2026-12-10T08:17:16.950Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci201/chapters/syllabus.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci201/chapters/syllabus-slides.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
   <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/midterm-3.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <loc>https://morrison-lab.github.io/csci201/chapters/practice-exams/midterm-2.html</loc>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
   <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/midterm-1.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets.html</loc>
-    <lastmod>2026-12-09T23:15:33.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/how-to-succeed.html</loc>
-    <lastmod>2026-12-09T23:15:33.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/{stem}-slides.html</loc>
-    <lastmod>2026-12-09T23:15:33.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/calendar.html</loc>
-    <lastmod>2026-12-09T23:15:33.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/course-connections.html</loc>
-    <lastmod>2026-12-09T23:15:33.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/labs.html</loc>
-    <lastmod>2026-12-09T23:15:33.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/final.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <loc>https://morrison-lab.github.io/csci201/chapters/practice-exams.html</loc>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/midterm-2.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/final.html</loc>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/labs.html</loc>
+    <lastmod>2026-12-10T08:17:16.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/course-connections.html</loc>
+    <lastmod>2026-12-10T08:17:16.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/calendar.html</loc>
+    <lastmod>2026-12-10T08:17:16.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/{stem}-slides.html</loc>
+    <lastmod>2026-12-10T08:17:16.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/how-to-succeed.html</loc>
+    <lastmod>2026-12-10T08:17:16.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets.html</loc>
+    <lastmod>2026-12-10T08:17:16.948Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/midterm-1.html</loc>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/note-sheets/midterm-3.html</loc>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
+  </url>
+  <url>
+    <loc>https://morrison-lab.github.io/csci201/chapters/practice-exams/midterm-1.html</loc>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci201/chapters/prerequisite-self-test.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
   <url>
     <loc>https://morrison-lab.github.io/csci201/chapters/typesetting.html</loc>
-    <lastmod>2026-12-09T23:15:33.497Z</lastmod>
+    <lastmod>2026-12-10T08:17:16.949Z</lastmod>
   </url>
 </urlset>
