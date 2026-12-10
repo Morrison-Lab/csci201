@@ -71,7 +71,6 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
-<link href="../../chapters/practice-exams.html" rel="prev">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -92,6 +91,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
 <script src="../../site_libs/quarto-contrib/callouty-theorem-1.4.2/callouty-theorem.js"></script>
 <link href="../../site_libs/quarto-contrib/callouty-theorem-1.4.2/callouty-theorem.css" rel="stylesheet">
+<script src="../../site_libs/quarto-contrib/xref-previews-1.0.0/xref-previews.js"></script>
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -180,26 +180,27 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 })();
 </script>
 <meta name="rainbow-parens" data-math="true" data-code="*">
+<script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
+div.callout-lem.callout {
+  border-left-color: #1565C0;
 }
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
 }
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-exr.callout {
-  border-left-color: #FFA500;
+div.callout-remark.callout {
+  border-left-color: #AD1457;
 }
-div.callout-exr.callout-style-default .callout-header {
-  background-color: rgba(255, 165, 0, 0.13);
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
 }
-div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-cnj.callout {
   border-left-color: #558B2F;
@@ -221,35 +222,15 @@ div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-solution.callout {
-  border-left-color: #4E342E;
+div.callout-proof.callout {
+  border-left-color: #37474F;
 }
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
 }
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-def.callout {
   border-left-color: #1B5E20;
@@ -261,25 +242,45 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-cor.callout {
+  border-left-color: #00838F;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-lem.callout {
-  border-left-color: #1565C0;
+div.callout-solution.callout {
+  border-left-color: #4E342E;
 }
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
 }
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exr.callout {
+  border-left-color: #FFA500;
+}
+div.callout-exr.callout-style-default .callout-header {
+  background-color: rgba(255, 165, 0, 0.13);
+}
+div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
+}
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
+}
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -530,6 +531,10 @@ window.Quarto = {
     <a class="nav-link" href="../../chapters/calendar.html"> 
 <span class="menu-text">Calendar</span></a>
   </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../chapters/labs.html"> 
+<span class="menu-text">Labs</span></a>
+  </li>  
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-exam-note-sheets" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Exam Note Sheets</span>
@@ -601,7 +606,7 @@ window.Quarto = {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/practice-exams.html">Practice Exams</a></li><li class="breadcrumb-item"><a href="../../chapters/practice-exams/midterm-1.html">Practice Midterm 1</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item">Practice Midterm 1</li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -655,6 +660,12 @@ window.Quarto = {
  <span class="menu-text">Calendar</span></a>
   </div>
 </li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../../chapters/labs.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Labs</span></a>
+  </div>
+</li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a href="../../chapters/note-sheets.html" class="sidebar-item-text sidebar-link">
@@ -690,23 +701,12 @@ window.Quarto = {
 </li>
       </ul>
   </li>
-        <li class="sidebar-item sidebar-item-section">
-      <div class="sidebar-item-container"> 
-            <a href="../../chapters/practice-exams.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Practice Exams</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: Practice Exams">
-              <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
-            </button> 
-      </div>
-      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
-          <li class="sidebar-item">
+        <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../../chapters/practice-exams/midterm-1.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Practice Midterm 1</span></a>
+  <a href="../../chapters/practice-exams.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Practice Exams</span></a>
   </div>
 </li>
-      </ul>
-  </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="https://morrison-lab.github.io/mcs/" class="sidebar-item-text sidebar-link">
@@ -732,7 +732,7 @@ window.Quarto = {
 <main class="content" id="quarto-document-content" tabindex="-1"><!-- qwt-page-banners -->
 <div class="preview-changes-banner" style="background-color: #fff3cd; border: 1px solid #ffc107; border-radius: 4px; padding: 12px; margin: 16px 0;">
     <p style="margin: 0;">
-        <strong>📋 Changes in this PR:</strong> <a href="../calendar.html">Calendar</a>, <a href="../course-connections.html">Where CSCI 201 Fits</a>, <a href="../how-to-succeed.html">How to Succeed in CSCI 201</a>, <a href="../note-sheets/final.html">Final exam note sheet</a>, <a href="../note-sheets/midterm-1.html">Midterm 1 note sheet</a>, <a href="../note-sheets/midterm-2.html">Midterm 2 note sheet</a>, <a href="../note-sheets/midterm-3.html">Midterm 3 note sheet</a>, <a href="../note-sheets.html">Exam Note Sheets</a>, <a href="midterm-1.html">Practice Midterm 1</a>, <a href="../practice-exams.html">Practice Exams</a>, <a href="../prerequisite-self-test.html">Prerequisite Self-Test</a>, <a href="../syllabus.html">WWU CSCI 201 Syllabus</a>, <a href="../typesetting.html">Typesetting Your Homework</a>, <a href="../../index.html">CSCI 201 Course Logistics</a>
+        <strong>📋 Changes in this PR:</strong> <a href="../calendar.html">Calendar</a>, <a href="../course-connections.html">Where CSCI 201 Fits</a>, <a href="../how-to-succeed.html">How to Succeed in CSCI 201</a>, <a href="../labs.html">Labs</a>, <a href="../note-sheets/final.html">Final exam note sheet</a>, <a href="../note-sheets/midterm-1.html">Midterm 1 note sheet</a>, <a href="../note-sheets/midterm-2.html">Midterm 2 note sheet</a>, <a href="../note-sheets/midterm-3.html">Midterm 3 note sheet</a>, <a href="../note-sheets.html">Exam Note Sheets</a>, <a href="midterm-1.html">Practice Midterm 1</a>, <a href="../practice-exams.html">Practice Exams</a>, <a href="../prerequisite-self-test.html">Prerequisite Self-Test</a>, <a href="../syllabus.html">WWU CSCI 201 Syllabus</a>, <a href="../typesetting.html">Typesetting Your Homework</a>, <a href="../../index.html">CSCI 201 Course Logistics</a>
         <br>
         <strong>💡 Tip:</strong> If change highlighting is glitchy, add the <code>no-preview-highlights</code> label to this PR to disable it.
     </p>
@@ -748,7 +748,7 @@ window.Quarto = {
 
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../../chapters/practice-exams.html">Practice Exams</a></li><li class="breadcrumb-item"><a href="../../chapters/practice-exams/midterm-1.html">Practice Midterm 1</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
 <div class="quarto-title-block"><div><h1 class="title">Practice Midterm 1</h1><button type="button" class="btn code-tools-button" id="quarto-code-tools-source"><i class="bi"></i> Code</button></div></div>
 <p class="subtitle lead">Logic, integers, sets and induction, with solutions</p>
@@ -762,7 +762,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-09 14:23:52 (PST)</p>
+      <p class="date">Last modified: 2026-12-09 18:45:54 (PST)</p>
     </div>
   </div>
   
@@ -780,16 +780,16 @@ window.Quarto = {
 <section id="multiple-choice" class="level1">
 <h1>Multiple choice</h1>
 <p>Exercises 1 to 5 are worth 2 points each. Circle one answer for each.</p>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="0.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-negate-nested" class="theorem exercise" data-answer-space="0.5in">
+<div id="exr-pm1-negate-nested" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (Negating a nested quantifier (2 points))</strong></span> &nbsp;</p>
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
-<p>Which statement is the negation of “for every integer <span class="math inline">\(n\)</span>, there is an integer <span class="math inline">\(m\)</span> such that <span class="math inline">\(m + n = 0\)</span>”?</p>
+<p>Which <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> is the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not">negation</a> of “for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n\)</span>, there is an integer <span class="math inline">\(m\)</span> such that <span class="math inline">\(m + n = 0\)</span>”?</p>
 <ol type="a">
 <li>For every integer <span class="math inline">\(n\)</span>, there is an integer <span class="math inline">\(m\)</span> such that <span class="math inline">\(m + n \neq 0\)</span>.</li>
 <li>There is an integer <span class="math inline">\(n\)</span> and an integer <span class="math inline">\(m\)</span> such that <span class="math inline">\(m + n \neq 0\)</span>.</li>
@@ -813,22 +813,22 @@ window.Quarto = {
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-negate-nested" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span>(c). Negating a statement flips each quantifier and negates the predicate, so <span class="math inline">\(\forall n \in \mathbb{Z}, \exists m \in \mathbb{Z}, m + n = 0\)</span> becomes <span class="math inline">\(\exists n \in \mathbb{Z}, \forall m \in \mathbb{Z}, m + n \neq 0\)</span>. Option (a) flips no quantifier, and options (b) and (d) flip only one.</p>
+<p><span class="proof-title"><em>Solution 1</em>. </span>(c). Negating a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> flips each <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifier</a> and negates the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate">predicate</a>, so <span class="math inline">\(\forall n \in \mathbb{Z}, \exists m \in \mathbb{Z}, m + n = 0\)</span> becomes <span class="math inline">\(\exists n \in \mathbb{Z}, \forall m \in \mathbb{Z}, m + n \neq 0\)</span>. Option (a) flips no quantifier, and options (b) and (d) flip only one.</p>
 <p><a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html">Equivalence and Negation</a> works through negating quantified statements.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="0.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-converse" class="theorem exercise" data-answer-space="0.5in">
+<div id="exr-pm1-converse" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 2 (The converse of a conditional (2 points))</strong></span> &nbsp;</p>
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
-<p>Which statement is the converse of “if a triangle is equilateral, then it is isosceles”?</p>
+<p>Which <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> is the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse">converse</a> of “if a triangle is equilateral, then it is isosceles”?</p>
 <ol type="a">
 <li>If a triangle is isosceles, then it is equilateral.</li>
 <li>If a triangle is not equilateral, then it is not isosceles.</li>
@@ -852,22 +852,22 @@ window.Quarto = {
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-converse" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>(a). The converse of <span class="math inline">\(P \Rightarrow Q\)</span> is <span class="math inline">\(Q \Rightarrow P\)</span>. Option (b) is the inverse, option (c) is the contrapositive, and option (d) is the negation.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> defines the converse, inverse and contrapositive.</p>
+<p><span class="proof-title"><em>Solution 2</em>. </span>(a). The <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse">converse</a> of <span class="math inline">\(P \Rightarrow Q\)</span> is <span class="math inline">\(Q \Rightarrow P\)</span>. Option (b) is the <a href="https://en.wikipedia.org/wiki/Inverse_(logic)">inverse</a>, option (c) is the <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">contrapositive</a>, and option (d) is the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not">negation</a>.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> defines the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse">converse</a>, and <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">Contrapositive and Contradiction</a> the <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">contrapositive</a>.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="0.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-subset-membership" class="theorem exercise" data-answer-space="0.5in">
+<div id="exr-pm1-subset-membership" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 3 (Membership and subsets (2 points))</strong></span> &nbsp;</p>
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
-<p>Let <span class="math inline">\(A = {\mathopen{}\left\{3, {\mathopen{}\left\{4, 5\right\}\mathclose{}}, \emptyset\right\}\mathclose{}}\)</span>. Which statement is true?</p>
+<p>Let <span class="math inline">\(A = {\mathopen{}\left\{3, {\mathopen{}\left\{4, 5\right\}\mathclose{}}, \emptyset\right\}\mathclose{}}\)</span>. Which <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> is true?</p>
 <ol type="a">
 <li><span class="math inline">\(4 \in A\)</span></li>
 <li><span class="math inline">\({\mathopen{}\left\{3\right\}\mathclose{}} \in A\)</span></li>
@@ -891,22 +891,22 @@ window.Quarto = {
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-subset-membership" class="proof solution">
-<p><span class="proof-title"><em>Solution 3</em>. </span>(d). The elements of <span class="math inline">\(A\)</span> are <span class="math inline">\(3\)</span>, <span class="math inline">\({\mathopen{}\left\{4, 5\right\}\mathclose{}}\)</span> and <span class="math inline">\(\emptyset\)</span>. Both <span class="math inline">\(\emptyset\)</span> and <span class="math inline">\(3\)</span> are elements of <span class="math inline">\(A\)</span>, so <span class="math inline">\({\mathopen{}\left\{\emptyset, 3\right\}\mathclose{}} \subseteq A\)</span>. Option (a) is false because <span class="math inline">\(4\)</span> is an element of the element <span class="math inline">\({\mathopen{}\left\{4, 5\right\}\mathclose{}}\)</span>, not of <span class="math inline">\(A\)</span>. Option (b) is false because <span class="math inline">\({\mathopen{}\left\{3\right\}\mathclose{}}\)</span> is not one of the three elements. Option (c) is false because <span class="math inline">\(4 \notin A\)</span>.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">Sets</a> separates membership from subsets.</p>
+<p><span class="proof-title"><em>Solution 3</em>. </span>(d). The <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">elements</a> of <span class="math inline">\(A\)</span> are <span class="math inline">\(3\)</span>, <span class="math inline">\({\mathopen{}\left\{4, 5\right\}\mathclose{}}\)</span> and <span class="math inline">\(\emptyset\)</span>. Both <span class="math inline">\(\emptyset\)</span> and <span class="math inline">\(3\)</span> are elements of <span class="math inline">\(A\)</span>, so <span class="math inline">\({\mathopen{}\left\{\emptyset, 3\right\}\mathclose{}} \subseteq A\)</span>. Option (a) is false because <span class="math inline">\(4\)</span> is an element of the element <span class="math inline">\({\mathopen{}\left\{4, 5\right\}\mathclose{}}\)</span>, not of <span class="math inline">\(A\)</span>. Option (b) is false because <span class="math inline">\({\mathopen{}\left\{3\right\}\mathclose{}}\)</span> is not one of the three elements. Option (c) is false because <span class="math inline">\(4 \notin A\)</span>.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/sets.html">Sets</a> separates membership from <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">subsets</a>.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="0.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-divides" class="theorem exercise" data-answer-space="0.5in">
+<div id="exr-pm1-divides" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 4 (Divisibility (2 points))</strong></span> &nbsp;</p>
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
-<p>Which statement is true?</p>
+<p>Which <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> is true?</p>
 <ol type="a">
 <li><span class="math inline">\(3 \mid 10\)</span></li>
 <li><span class="math inline">\(0 \mid 6\)</span></li>
@@ -930,22 +930,22 @@ window.Quarto = {
 <div id="callout-4" class="callout-4-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-divides" class="proof solution">
-<p><span class="proof-title"><em>Solution 4</em>. </span>(c). <span class="math inline">\(-4 \mid 12\)</span> because <span class="math inline">\(12 = (-4)(-3)\)</span> and <span class="math inline">\(-3\)</span> is an integer. No integer <span class="math inline">\(k\)</span> gives <span class="math inline">\(10 = 3k\)</span>, <span class="math inline">\(6 = 0k\)</span> or <span class="math inline">\(4 = 12k\)</span>, so the other three are false.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">Direct Proof</a> defines divisibility.</p>
+<p><span class="proof-title"><em>Solution 4</em>. </span>(c). <span class="math inline">\(-4 \mid 12\)</span> because <span class="math inline">\(12 = (-4)(-3)\)</span> and <span class="math inline">\(-3\)</span> is an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a>. No integer <span class="math inline">\(k\)</span> gives <span class="math inline">\(10 = 3k\)</span>, <span class="math inline">\(6 = 0k\)</span> or <span class="math inline">\(4 = 12k\)</span>, so the other three are false.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">Direct Proof</a> defines <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides">divisibility</a>.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="0.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-inductive-step" class="theorem exercise" data-answer-space="0.5in">
+<div id="exr-pm1-inductive-step" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 5 (Setting up an inductive step (2 points))</strong></span> &nbsp;</p>
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
-<p>A proof by induction shows that <span class="math inline">\(2^n &gt; n + 1\)</span> for every integer <span class="math inline">\(n \ge 2\)</span>. Which is the inductive step?</p>
+<p>A <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">proof by induction</a> shows that <span class="math inline">\(2^n &gt; n + 1\)</span> for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n \ge 2\)</span>. Which is the inductive step?</p>
 <ol type="a">
 <li>Assume that <span class="math inline">\(2^n &gt; n + 1\)</span> for every integer <span class="math inline">\(n \ge 2\)</span>, and show that <span class="math inline">\(2^{k + 1} &gt; k + 2\)</span>.</li>
 <li>Assume that <span class="math inline">\(2^k &gt; k + 1\)</span> for some integer <span class="math inline">\(k \ge 2\)</span>, and show that <span class="math inline">\(2^{k + 1} &gt; k + 2\)</span>.</li>
@@ -969,8 +969,8 @@ window.Quarto = {
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-inductive-step" class="proof solution">
-<p><span class="proof-title"><em>Solution 5</em>. </span>(b). The inductive step assumes the claim for one integer <span class="math inline">\(k\)</span> and shows it for <span class="math inline">\(k + 1\)</span>. Option (a) assumes what the proof sets out to show, option (c) runs the step backwards, and option (d) is the base case.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> sets out the parts of a proof by induction.</p>
+<p><span class="proof-title"><em>Solution 5</em>. </span>(b). The inductive step assumes the claim for one <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(k\)</span> and shows it for <span class="math inline">\(k + 1\)</span>. Option (a) assumes what the proof sets out to show, <!-- check-term-links: allow: the verb "sets out", not a set --> option (c) runs the step backwards, and option (d) is the <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">base case</a>.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> sets out the parts of a <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">proof by induction</a>. <!-- check-term-links: allow: the verb "sets out", not a set --></p>
 </div>
 </div>
 </div>
@@ -979,14 +979,14 @@ window.Quarto = {
 <section id="written-exercises" class="level1">
 <h1>Written exercises</h1>
 <p>Show your work and give reasons for each answer.</p>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="2.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-truth-table" class="theorem exercise" data-answer-space="2.5in">
-<p><span class="theorem-title"><strong>Exercise 6 (A truth table (4 points))</strong></span> Make a truth table for <span class="math inline">\(P \Rightarrow (Q \land R)\)</span> and <span class="math inline">\((P \Rightarrow Q) \land R\)</span>, with a column for each of <span class="math inline">\(Q \land R\)</span> and <span class="math inline">\(P \Rightarrow Q\)</span>.</p>
+<div id="exr-pm1-truth-table" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 6 (A truth table (4 points))</strong></span> Make a <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table">truth table</a> for <span class="math inline">\(P \Rightarrow (Q \land R)\)</span> and <span class="math inline">\((P \Rightarrow Q) \land R\)</span>, with a column for each of <span class="math inline">\(Q \land R\)</span> and <span class="math inline">\(P \Rightarrow Q\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1101,20 +1101,20 @@ window.Quarto = {
 </tr>
 </tbody>
 </table>
-<p>Full credit needs all eight rows right. A conditional with a false hypothesis is true, which decides the last four rows of both <span class="math inline">\(P \Rightarrow\)</span> columns.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> gives the truth table of each connective.</p>
+<p>Full credit needs all eight rows right. A <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies">conditional</a> with a false hypothesis is true, which decides the last four rows of both <span class="math inline">\(P \Rightarrow\)</span> columns.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> gives the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table">truth table</a> of each connective.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="1in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-equivalent" class="theorem exercise" data-answer-space="1in">
-<p><span class="theorem-title"><strong>Exercise 7 (Equivalent or not (2 points))</strong></span> Use your table from <a href="#exr-pm1-truth-table" class="quarto-xref">Exercise&nbsp;6</a> to decide whether <span class="math inline">\(P \Rightarrow (Q \land R)\)</span> and <span class="math inline">\((P \Rightarrow Q) \land R\)</span> are logically equivalent. Give a reason.</p>
+<div id="exr-pm1-equivalent" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 7 (Equivalent or not (2 points))</strong></span> Use your table from <a href="#exr-pm1-truth-table" class="quarto-xref">Exercise&nbsp;6</a> to decide whether <span class="math inline">\(P \Rightarrow (Q \land R)\)</span> and <span class="math inline">\((P \Rightarrow Q) \land R\)</span> are <a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#def-logically-equivalent">logically equivalent</a>. Give a reason.</p>
 </div>
 </div>
 </div>
@@ -1132,20 +1132,20 @@ window.Quarto = {
 <div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-equivalent" class="proof solution">
-<p><span class="proof-title"><em>Solution 7</em>. </span>They are not logically equivalent. In the row where <span class="math inline">\(P\)</span>, <span class="math inline">\(Q\)</span> and <span class="math inline">\(R\)</span> are all false, <span class="math inline">\(P \Rightarrow (Q \land R)\)</span> is true and <span class="math inline">\((P \Rightarrow Q) \land R\)</span> is false. One row where the two columns differ is enough.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html">Equivalence and Negation</a> defines logical equivalence.</p>
+<p><span class="proof-title"><em>Solution 7</em>. </span>They are not <a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#def-logically-equivalent">logically equivalent</a>. In the row where <span class="math inline">\(P\)</span>, <span class="math inline">\(Q\)</span> and <span class="math inline">\(R\)</span> are all false, <span class="math inline">\(P \Rightarrow (Q \land R)\)</span> is true and <span class="math inline">\((P \Rightarrow Q) \land R\)</span> is false. One row where the two columns differ is enough.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html">Equivalence and Negation</a> defines <a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#def-logically-equivalent">logical equivalence</a>.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="1in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-quantifier-symbols" class="theorem exercise" data-answer-space="1in">
-<p><span class="theorem-title"><strong>Exercise 8 (Writing a statement in symbols (2 points))</strong></span> Write this statement in symbols, with quantifiers: “there is a real number whose square is greater than every real number.”</p>
+<div id="exr-pm1-quantifier-symbols" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 8 (Writing a statement in symbols (2 points))</strong></span> Write this <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> in symbols, with <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifiers</a>: “there is a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers">real number</a> whose square is greater than every real number.”</p>
 </div>
 </div>
 </div>
@@ -1169,14 +1169,14 @@ window.Quarto = {
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="1in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-quantifier-negation" class="theorem exercise" data-answer-space="1in">
-<p><span class="theorem-title"><strong>Exercise 9 (Negating the statement in symbols (2 points))</strong></span> Give the negation of the statement in <a href="#exr-pm1-quantifier-symbols" class="quarto-xref">Exercise&nbsp;8</a> in symbols, with no <span class="math inline">\(\neg\)</span> in front of a quantifier.</p>
+<div id="exr-pm1-quantifier-negation" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 9 (Negating the statement in symbols (2 points))</strong></span> Give the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not">negation</a> of the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> in <a href="#exr-pm1-quantifier-symbols" class="quarto-xref">Exercise&nbsp;8</a> in symbols, with no <span class="math inline">\(\neg\)</span> in front of a <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifier</a>.</p>
 </div>
 </div>
 </div>
@@ -1194,20 +1194,20 @@ window.Quarto = {
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-quantifier-negation" class="proof solution">
-<p><span class="proof-title"><em>Solution 9</em>. </span><span class="math inline">\(\forall x \in \mathbb{R}, \exists y \in \mathbb{R}, x^2 \le y\)</span>. Each quantifier flips, and <span class="math inline">\(\neg (x^2 &gt; y)\)</span> is <span class="math inline">\(x^2 \le y\)</span>.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html">Equivalence and Negation</a> works through negating quantified statements.</p>
+<p><span class="proof-title"><em>Solution 9</em>. </span><span class="math inline">\(\forall x \in \mathbb{R}, \exists y \in \mathbb{R}, x^2 \le y\)</span>. Each <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifier</a> flips, and <span class="math inline">\(\neg (x^2 &gt; y)\)</span> is <span class="math inline">\(x^2 \le y\)</span>.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html">Equivalence and Negation</a> works through negating quantified <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statements</a>.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="1.5in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-quantifier-truth" class="theorem exercise" data-answer-space="1.5in">
-<p><span class="theorem-title"><strong>Exercise 10 (True or false (2 points))</strong></span> Is the statement in <a href="#exr-pm1-quantifier-symbols" class="quarto-xref">Exercise&nbsp;8</a> true or false? Give a reason.</p>
+<div id="exr-pm1-quantifier-truth" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 10 (True or false (2 points))</strong></span> Is the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> in <a href="#exr-pm1-quantifier-symbols" class="quarto-xref">Exercise&nbsp;8</a> true or false? Give a reason.</p>
 </div>
 </div>
 </div>
@@ -1225,20 +1225,20 @@ window.Quarto = {
 <div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-quantifier-truth" class="proof solution">
-<p><span class="proof-title"><em>Solution 10</em>. </span>It is false, because its negation is true. Given any real number <span class="math inline">\(x\)</span>, take <span class="math inline">\(y = x^2\)</span>. Then <span class="math inline">\(y\)</span> is a real number and <span class="math inline">\(x^2 \le y\)</span>.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">Predicates and Quantifiers</a> shows how to show a “for every” statement true.</p>
+<p><span class="proof-title"><em>Solution 10</em>. </span>It is false, because its <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not">negation</a> is true. Given any <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers">real number</a> <span class="math inline">\(x\)</span>, take <span class="math inline">\(y = x^2\)</span>. Then <span class="math inline">\(y\)</span> is a real number and <span class="math inline">\(x^2 \le y\)</span>.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">Predicates and Quantifiers</a> shows how to show a “for every” <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> true.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="1in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-contrapositive-statement" class="theorem exercise" data-answer-space="1in">
-<p><span class="theorem-title"><strong>Exercise 11 (The contrapositive (2 points))</strong></span> Give the contrapositive of this statement: “for every integer <span class="math inline">\(n\)</span>, if <span class="math inline">\(n^3 + 5\)</span> is odd, then <span class="math inline">\(n\)</span> is even.”</p>
+<div id="exr-pm1-contrapositive-statement" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 11 (The contrapositive (2 points))</strong></span> Give the <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">contrapositive</a> of this <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a>: “for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n\)</span>, if <span class="math inline">\(n^3 + 5\)</span> is <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd">odd</a>, then <span class="math inline">\(n\)</span> is even.”</p>
 </div>
 </div>
 </div>
@@ -1256,20 +1256,20 @@ window.Quarto = {
 <div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-contrapositive-statement" class="proof solution">
-<p><span class="proof-title"><em>Solution 11</em>. </span>For every integer <span class="math inline">\(n\)</span>, if <span class="math inline">\(n\)</span> is odd, then <span class="math inline">\(n^3 + 5\)</span> is even. The contrapositive of <span class="math inline">\(P \Rightarrow Q\)</span> is <span class="math inline">\(\neg Q \Rightarrow \neg P\)</span>, and an integer that is not even is odd. The quantifier “for every integer <span class="math inline">\(n\)</span>” stays as it is.</p>
+<p><span class="proof-title"><em>Solution 11</em>. </span>For every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n\)</span>, if <span class="math inline">\(n\)</span> is <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd">odd</a>, then <span class="math inline">\(n^3 + 5\)</span> is even. The <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">contrapositive</a> of <span class="math inline">\(P \Rightarrow Q\)</span> is <span class="math inline">\(\neg Q \Rightarrow \neg P\)</span>, and an integer that is not even is odd. The <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifier</a> “for every integer <span class="math inline">\(n\)</span>” stays as it is.</p>
 <p><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> defines the contrapositive.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="3in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-contrapositive-proof" class="theorem exercise" data-answer-space="3in">
-<p><span class="theorem-title"><strong>Exercise 12 (A proof by contrapositive (6 points))</strong></span> Prove that for every integer <span class="math inline">\(n\)</span>, if <span class="math inline">\(n^3 + 5\)</span> is odd, then <span class="math inline">\(n\)</span> is even, by proving its contrapositive from <a href="#exr-pm1-contrapositive-statement" class="quarto-xref">Exercise&nbsp;11</a>.</p>
+<div id="exr-pm1-contrapositive-proof" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 12 (A proof by contrapositive (6 points))</strong></span> Prove that for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n\)</span>, if <span class="math inline">\(n^3 + 5\)</span> is <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd">odd</a>, then <span class="math inline">\(n\)</span> is even, by proving its <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">contrapositive</a> from <a href="#exr-pm1-contrapositive-statement" class="quarto-xref">Exercise&nbsp;11</a>.</p>
 </div>
 </div>
 </div>
@@ -1287,8 +1287,8 @@ window.Quarto = {
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-contrapositive-proof" class="proof solution">
-<p><span class="proof-title"><em>Solution 12</em>. </span>We prove the contrapositive: for every integer <span class="math inline">\(n\)</span>, if <span class="math inline">\(n\)</span> is odd, then <span class="math inline">\(n^3 + 5\)</span> is even.</p>
-<p>Let <span class="math inline">\(n\)</span> be an odd integer. Then <span class="math inline">\(n = 2k + 1\)</span> for some integer <span class="math inline">\(k\)</span>. So</p>
+<p><span class="proof-title"><em>Solution 12</em>. </span>We prove the <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive">contrapositive</a>: for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n\)</span>, if <span class="math inline">\(n\)</span> is <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd">odd</a>, then <span class="math inline">\(n^3 + 5\)</span> is even.</p>
+<p>Let <span class="math inline">\(n\)</span> be an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd">odd integer</a>. Then <span class="math inline">\(n = 2k + 1\)</span> for some integer <span class="math inline">\(k\)</span>. So</p>
 <p><span class="math display">\[
 \begin{aligned}
 n^3 + 5
@@ -1298,21 +1298,21 @@ n^3 + 5
 \\&amp;= 2(4k^3 + 6k^2 + 3k + 3).
 \end{aligned}
 \]</span></p>
-<p>Here <span class="math inline">\(4k^3 + 6k^2 + 3k + 3\)</span> is an integer, because sums and products of integers are integers. So <span class="math inline">\(n^3 + 5\)</span> is even. The contrapositive is true, so the original statement is true.</p>
+<p>Here <span class="math inline">\(4k^3 + 6k^2 + 3k + 3\)</span> is an integer, because sums and products of integers are integers. So <span class="math inline">\(n^3 + 5\)</span> is even. The contrapositive is true, so the original <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> is true.</p>
 <p>Full credit needs the odd form of <span class="math inline">\(n\)</span>, the expansion, the factor of 2 with an integer cofactor, and the closing sentence that ties the contrapositive to the original statement.</p>
 <p><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">Contrapositive and Contradiction</a> works examples like this one.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="3in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-contradiction-proof" class="theorem exercise" data-answer-space="3in">
-<p><span class="theorem-title"><strong>Exercise 13 (A proof by contradiction (6 points))</strong></span> Prove by contradiction that there are no integers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> such that <span class="math inline">\(6x + 9y = 1\)</span>.</p>
+<div id="exr-pm1-contradiction-proof" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 13 (A proof by contradiction (6 points))</strong></span> Prove by <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction">contradiction</a> that there are no <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integers</a> <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> such that <span class="math inline">\(6x + 9y = 1\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1330,21 +1330,21 @@ n^3 + 5
 <div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-contradiction-proof" class="proof solution">
-<p><span class="proof-title"><em>Solution 13</em>. </span>Suppose, for a contradiction, that there are integers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> with <span class="math inline">\(6x + 9y = 1\)</span>. Then <span class="math inline">\(3(2x + 3y) = 1\)</span>, so <span class="math inline">\(2x + 3y = \frac{1}{3}\)</span>. But <span class="math inline">\(2x + 3y\)</span> is an integer, because sums and products of integers are integers, while <span class="math inline">\(\frac{1}{3}\)</span> lies strictly between the consecutive integers <span class="math inline">\(0\)</span> and <span class="math inline">\(1\)</span>, so it is not an integer. This is a contradiction, so no such integers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> exist.</p>
+<p><span class="proof-title"><em>Solution 13</em>. </span>Suppose, for a <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction">contradiction</a>, that there are <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integers</a> <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> with <span class="math inline">\(6x + 9y = 1\)</span>. Then <span class="math inline">\(3(2x + 3y) = 1\)</span>, so <span class="math inline">\(2x + 3y = \frac{1}{3}\)</span>. But <span class="math inline">\(2x + 3y\)</span> is an integer, because sums and products of integers are integers, while <span class="math inline">\(\frac{1}{3}\)</span> lies strictly between the consecutive integers <span class="math inline">\(0\)</span> and <span class="math inline">\(1\)</span>, so it is not an integer. This is a contradiction, so no such integers <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span> exist.</p>
 <p>Full credit needs a supposition that states the existence of such <span class="math inline">\(x\)</span> and <span class="math inline">\(y\)</span>, the factor of 3, a reason that <span class="math inline">\(2x + 3y\)</span> is an integer, and the contradiction.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">Contrapositive and Contradiction</a> sets out proof by contradiction.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">Contrapositive and Contradiction</a> sets out <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction">proof by contradiction</a>. <!-- check-term-links: allow: the verb "sets out", not a set --></p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="4in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-set-identity" class="theorem exercise" data-answer-space="4in">
-<p><span class="theorem-title"><strong>Exercise 14 (A set identity (8 points))</strong></span> Prove that for all sets <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> and <span class="math inline">\(C\)</span>, <span class="math inline">\((A \cup B) \setminus C = (A \setminus C) \cup (B \setminus C)\)</span>.</p>
+<div id="exr-pm1-set-identity" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 14 (A set identity (8 points))</strong></span> Prove that <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier">for all</a> <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">sets</a> <span class="math inline">\(A\)</span>, <span class="math inline">\(B\)</span> and <span class="math inline">\(C\)</span>, <span class="math inline">\((A \cup B) \setminus C = (A \setminus C) \cup (B \setminus C)\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1362,24 +1362,24 @@ n^3 + 5
 <div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-set-identity" class="proof solution">
-<p><span class="proof-title"><em>Solution 14</em>. </span>We show that each side is a subset of the other.</p>
+<p><span class="proof-title"><em>Solution 14</em>. </span>We show that each side is a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset">subset</a> of the other.</p>
 <p>(<span class="math inline">\(\subseteq\)</span>) Let <span class="math inline">\(x \in (A \cup B) \setminus C\)</span>. Then <span class="math inline">\(x \in A \cup B\)</span> and <span class="math inline">\(x \notin C\)</span>. If <span class="math inline">\(x \in A\)</span>, then <span class="math inline">\(x \in A \setminus C\)</span>, since <span class="math inline">\(x \notin C\)</span>. If <span class="math inline">\(x \in B\)</span>, then <span class="math inline">\(x \in B \setminus C\)</span>, for the same reason. In either case <span class="math inline">\(x \in (A \setminus C) \cup (B \setminus C)\)</span>.</p>
 <p>(<span class="math inline">\(\supseteq\)</span>) Let <span class="math inline">\(x \in (A \setminus C) \cup (B \setminus C)\)</span>. If <span class="math inline">\(x \in A \setminus C\)</span>, then <span class="math inline">\(x \in A\)</span> and <span class="math inline">\(x \notin C\)</span>. If <span class="math inline">\(x \in B \setminus C\)</span>, then <span class="math inline">\(x \in B\)</span> and <span class="math inline">\(x \notin C\)</span>. In either case <span class="math inline">\(x \in A \cup B\)</span> and <span class="math inline">\(x \notin C\)</span>, so <span class="math inline">\(x \in (A \cup B) \setminus C\)</span>.</p>
-<p>Each side is a subset of the other, so the two sets are equal.</p>
+<p>Each side is a subset of the other, so the two <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">sets</a> are equal.</p>
 <p>Full credit needs both inclusions, each with the two cases.</p>
-<p><a href="https://morrison-lab.github.io/mcs/chapters/set-proofs.html">Set Proofs</a> works proofs of set identities by element chasing.</p>
+<p><a href="https://morrison-lab.github.io/mcs/chapters/set-proofs.html">Set Proofs</a> works proofs of set identities by <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">element</a> chasing.</p>
 </div>
 </div>
 </div>
 </div>
-<div class="callout callout-style-simple callout-exr no-icon">
+<div class="callout callout-style-simple callout-exr no-icon" data-answer-space="4in">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
 <i class="callout-icon no-icon"></i>
 </div>
 <div class="callout-body-container">
-<div id="exr-pm1-induction-sum" class="theorem exercise" data-answer-space="4in">
-<p><span class="theorem-title"><strong>Exercise 15 (A proof by induction (8 points))</strong></span> Prove by induction that for every integer <span class="math inline">\(n \ge 1\)</span>, <span class="math display">\[
+<div id="exr-pm1-induction-sum" class="theorem exercise">
+<p><span class="theorem-title"><strong>Exercise 15 (A proof by induction (8 points))</strong></span> Prove by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">induction</a> that for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n \ge 1\)</span>, <span class="math display">\[
 \sum_{i=1}^{n} (4i - 3) = n(2n - 1).
 \]</span></p>
 </div>
@@ -1399,8 +1399,8 @@ n^3 + 5
 <div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-pm1-induction-sum" class="proof solution">
-<p><span class="proof-title"><em>Solution 15</em>. </span>Base case (<span class="math inline">\(n = 1\)</span>): the left side is <span class="math inline">\(4 \cdot 1 - 3 = 1\)</span>, and the right side is <span class="math inline">\(1 \cdot (2 \cdot 1 - 1) = 1\)</span>.</p>
-<p>Inductive step: suppose that <span class="math inline">\(\sum_{i=1}^{k} (4i - 3) = k(2k - 1)\)</span> for some integer <span class="math inline">\(k \ge 1\)</span>. Then</p>
+<p><span class="proof-title"><em>Solution 15</em>. </span><a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">Base case</a> (<span class="math inline">\(n = 1\)</span>): the left side is <span class="math inline">\(4 \cdot 1 - 3 = 1\)</span>, and the right side is <span class="math inline">\(1 \cdot (2 \cdot 1 - 1) = 1\)</span>.</p>
+<p>Inductive step: suppose that <span class="math inline">\(\sum_{i=1}^{k} (4i - 3) = k(2k - 1)\)</span> for some <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(k \ge 1\)</span>. Then</p>
 <p><span class="math display">\[
 \begin{aligned}
 \sum_{i=1}^{k + 1} (4i - 3)
@@ -1412,7 +1412,7 @@ n^3 + 5
 \\&amp;= (k + 1)\mathopen{}\left(2(k + 1) - 1\right)\mathclose{}.
 \end{aligned}
 \]</span></p>
-<p>The second line uses the inductive hypothesis. So the claim holds for <span class="math inline">\(k + 1\)</span>, and by induction it holds for every integer <span class="math inline">\(n \ge 1\)</span>.</p>
+<p>The second line uses the inductive hypothesis. So the claim holds for <span class="math inline">\(k + 1\)</span>, and by <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">induction</a> it holds for every integer <span class="math inline">\(n \ge 1\)</span>.</p>
 <p>Full credit needs the base case, an inductive hypothesis for one integer <span class="math inline">\(k\)</span>, the place where the hypothesis is used, and algebra that reaches <span class="math inline">\((k + 1)\mathopen{}\left(2(k + 1) - 1\right)\mathclose{}\)</span>.</p>
 <p><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> works more sums like this one.</p>
 </div>
@@ -2517,16 +2517,7 @@ document.addEventListener("DOMContentLoaded", function () {
   </script>
   <script type="application/javascript">
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
-  </script>
-<nav class="page-navigation" aria-label="Page">
-  <div class="nav-page nav-page-previous">
-      <a href="../../chapters/practice-exams.html" class="pagination-link" aria-label="Practice Exams">
-        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Practice Exams</span>
-      </a>          
-  </div>
-  <div class="nav-page nav-page-next">
-  </div>
-</nav><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
+  </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Practice Midterm 1"</span></span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="an">subtitle:</span><span class="co"> "Logic, integers, sets and induction, with solutions"</span></span>
