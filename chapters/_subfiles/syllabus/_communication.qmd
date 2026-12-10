@@ -78,7 +78,7 @@ and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/abo
 Every page of these sites has a **Report an issue** link,
 under the page's table of contents,
 which opens a new issue in the right repository.
-Opening an issue needs a free [GitHub account](https://github.com/signup).
+Opening an issue needs a free [GitHub account](https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github).
 If you already know the fix,
 the page's **Edit this page** link opens its source on GitHub,
 where you can propose the change as a
