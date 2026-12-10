@@ -1,0 +1,12 @@
+::: {#sol-pm2-halves-recurrence}
+
+$C(1) = 1$, and $C(n) = 2 C(n / 2) + 1$ for every [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of 2 with $n \ge 2$.
+A call with $n \ge 2$ makes two recursive calls, each on $n / 2$, which is again a power of 2,
+and the $1$ counts the call itself.
+(For example, $C(2) = 3$ and $C(4) = 7$.)
+
+Full credit needs the initial term $C(1) = 1$ and the recursive rule, 1 point each.
+
+[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) writes [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for call counts.
+
+:::

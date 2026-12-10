@@ -1,0 +1,11 @@
+::: {#sol-pm2-recurrence-mc}
+
+(b).
+A call with $n \ge 3$ makes exactly one recursive call, on $\floor{n / 3}$,
+and the $1$ counts the call itself.
+Option (c) would need three recursive calls,
+and (a) and (d) shrink the [input](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) by subtracting rather than dividing.
+
+[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines a [recurrence relation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and counts the calls of recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
+
+:::

@@ -1,0 +1,15 @@
+::: {#sol-pm2-big-o-mc}
+
+(d).
+$\log_2 (n^5) = 5 \log_2 n$,
+so $c = 5$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness).
+The others are false.
+In (a), $\frac{n^3}{n^2 \log_2 n} = \frac{n}{\log_2 n}$ grows without bound.
+In (b), $\frac{3^n}{2^n} = (3/2)^n$ grows without bound.
+In (c), going from $n - 1$ to $n$ multiplies $\frac{n!}{2^n}$ by $\frac{n}{2}$,
+which is at least $\frac{5}{2}$ once $n \ge 5$,
+so $\frac{n!}{2^n}$ grows without bound.
+
+[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and compares these growth rates.
+
+:::

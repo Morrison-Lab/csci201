@@ -1,0 +1,10 @@
+::: {#exr-pm2-product-positives answer-space="2.5in"}
+#### A recursive function in Racket (4 points)
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `(product-of-positives lst)` returns the product of the positive numbers in the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers `lst`,
+and `1` if there are none.
+For example, `(product-of-positives '(2 -3 5 0 4))` returns `40`,
+and `(product-of-positives '(-1 0))` and `(product-of-positives '())` both return `1`.
+Define `product-of-positives` recursively in Racket.
+
+:::
