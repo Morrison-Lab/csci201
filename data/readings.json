@@ -130,7 +130,7 @@
         }
       ],
       "books": {
-        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 1.3--1.4, 7.1--7.3, 8.1--8.3 and 10.1--10.3",
+        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 1.3--1.4, 4.9, 7.1--7.3, 8.1--8.3 and 10.1--10.3",
         "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapters 6--9",
         "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 2.3, 9.1, 9.3, 9.5 and 10.1--10.4"
       }

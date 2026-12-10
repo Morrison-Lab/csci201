@@ -106,7 +106,8 @@ readings:
         rosen: ["3.2", "3.3"]}
   rel: {title: Relations, epp: ["1.3", "8.1", "8.2", "8.3"], fleck: [6], rosen: ["9.1", "9.3", "9.5"]}
   fr: {title: Functions as relations, epp: ["7.1", "7.2", "7.3"], fleck: [7, 8], rosen: ["2.3"]}
-  gr: {title: Graphs, epp: ["1.4", "10.1", "10.2", "10.3"], fleck: [9], rosen: ["10.1", "10.2", "10.3", "10.4"]}
+  gr: {title: Graphs, epp: ["1.4", "4.9", "10.1", "10.2", "10.3"], fleck: [9],
+       rosen: ["10.1", "10.2", "10.3", "10.4"]}
   aut: {title: State machines, fleck: [19], rosen: ["13.2"]}
   dfa: {title: Finite automata, epp: ["12.2"], fleck: [19], rosen: ["13.3"]}
   tr: {title: Trees, epp: ["10.4", "10.5", "10.6"], fleck: [14], rosen: ["11.1", "11.2", "11.3"]}
