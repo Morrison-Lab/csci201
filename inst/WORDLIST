@@ -12,7 +12,10 @@ CSLI
 Consolas
 Contrapositive
 DOCX
+Decker
 Detexify
+DrRacket
+DrRacket's
 Etchemendy
 Felleisen
 Findler
@@ -20,6 +23,7 @@ Flatt
 Hammack
 Iliescu
 Jupyter
+Kameron
 Koltun
 Krishnamurthi
 LaTeX
@@ -47,15 +51,18 @@ UCD
 amsmath
 amssymb
 amsthm
+antisymmetric
 automata
 csci
 dropdown
 glitchy
+inorder
 lintr
 navbar
 pseudocode
 qwt
 rationals
 reals
+recurses
 rulesets
 tinytex

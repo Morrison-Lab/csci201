@@ -1,0 +1,33 @@
+# Words that the notes define but that these logistics pages use as ordinary English.
+# check-term-links does not require a link on them, and link-terms does not add one.
+# An entry matches the term as the notes define it, so list the singular ("run"), not an inflected form ("runs").
+# A word with both senses here ("list", "set", "leaf") stays off this list:
+# leave its ordinary uses unlinked, with an allow pragma on a line a PR adds.
+# To run a program, or a quarter that runs from January to March; not the run of an automaton.
+run
+# A course level or a floor of a building; not a level in a rooted tree.
+level
+# A person's family; not an indexed family of sets.
+family
+# An academic-honesty incident; not an edge incident to a vertex.
+incident
+# A programming or natural language; not a formal language.
+language
+# University procedures; not functions in a program.
+procedure
+# A grade range; not the range of a function.
+range
+# The verb: "maps each group of exercises to the material"; not a function.
+map
+# A picture; not the image of a function.
+image
+# A label in a figure or form; not a labelled tree node.
+label
+# The argument a proof makes; not a function's argument.
+argument
+# The catalog accepts a course; not a DFA accepting a string.
+accept
+# "Will result in", or an outcome. As in mcsg, the notes' sense is rare here.
+result
+# A loop in a program; not a loop edge in a graph.
+loop

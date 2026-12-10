@@ -8,10 +8,11 @@ project:
   render:
     - "*.qmd"
     - "chapters/*.qmd"
-    # "chapters/*.qmd" does not recurse, so the exam note sheets
-    # and the practice exams need their own globs.
+    # "chapters/*.qmd" does not recurse, so the exam note sheets,
+    # the practice exams and the labs need their own globs.
     - "chapters/note-sheets/*.qmd"
     - "chapters/practice-exams/*.qmd"
+    - "chapters/labs/*.qmd"
     - "!README.md"
     - "!appendix-document-metadata.qmd"
     - "!references.qmd"
@@ -61,6 +62,8 @@ website:
         href: chapters/course-connections.qmd
       - text: "Calendar"
         href: chapters/calendar.qmd
+      - text: "Labs"
+        href: chapters/labs.qmd
       - text: "Exam Note Sheets"
         menu:
           - text: "All note sheets"
@@ -109,6 +112,10 @@ website:
       - chapters/prerequisite-self-test.qmd
       - chapters/course-connections.qmd
       - chapters/calendar.qmd
+      # The sidebar lists the Labs page and not each lab: a glob over
+      # chapters/labs/*.qmd stops the render while that folder holds no page,
+      # and the lab pages arrive only by the automated sync.
+      - chapters/labs.qmd
       - section: "Exam Note Sheets"
         href: chapters/note-sheets.qmd
         contents:
@@ -247,6 +254,11 @@ format:
     embed-resources: false
     fig-cap-location: top
     html-math-method: mathjax
+    # A link to a definition, theorem, section or other numbered element on
+    # another page, or on another lab site, shows that element in a pop-up on
+    # hover or keyboard focus, as Quarto's own cross-references do
+    # (xref-previews.lua, bundled with callouty-theorem 1.9.0).
+    xref-previews: true
     number-sections: true
     number-depth: 3
     df-print: paged

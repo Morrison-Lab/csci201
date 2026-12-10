@@ -5,11 +5,11 @@ Course grades are letter grades, based on:
 | Category                            | Weight                                           |
 |:------------------------------------|:-------------------------------------------------|
 | Homework                            | 10%                                              |
-| Programming labs                    | 15%                                              |
+| Programming labs                    | 30%                                              |
 | Worksheets                          | 14%                                              |
 | Syllabus quiz                       | 1%                                               |
-| Three midterm exams (10%, 25%, 25%) | 60%                                              |
-| Final exam (optional)               | replaces the weighted midterm average, if higher |
+| Three midterm exams (15% each)      | 45%                                              |
+| Final exam (optional)               | replaces the midterm average, if higher          |
 
 I will assign final letter grades based on the weighted average of the categories above,
 by the standard scale:
@@ -25,6 +25,14 @@ by the standard scale:
 Thresholds for plus and minus grades are at my discretion.
 The overall grade Canvas displays may be inaccurate;
 the weights above are the ones that count.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The letter-grade scale is adapted from the "Assessment and Grading" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::
 
 #### Syllabus Quiz {.unnumbered}
 
@@ -76,6 +84,13 @@ When writing up your work:
   Clarity and organization count,
   and an answer I cannot read cannot earn credit.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The completion scale and the write-up guidelines are adapted from the "Assignments" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
+
 #### Labs {.unnumbered}
 
 Weekly labs give hands-on programming practice,
@@ -85,9 +100,9 @@ which runs in a web browser;
 the other labs use Racket.
 The deliverable for each of those two labs is the game's progress file,
 downloaded from the game's menu,
-together with typed paper proofs,
+together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof),
 both submitted on Canvas.
-Each counts as one of the programming labs in the 15% above.
+Each counts as one of the programming labs in the 30% above.
 To get full credit, **you must both attend lab and submit the deliverable by its deadline**,
 which will typically be 10pm on the Monday after the lab
 (or the next class day, when that Monday is a holiday).
@@ -100,6 +115,13 @@ which will typically be 10pm on the Monday after the lab
 - Attending a lab section other than your own requires permission from both me and the TA(s).
 - Late lab submissions are not accepted,
   so a lab deliverable submitted after its deadline scores 0.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The attendance and deadline rules for labs are adapted from the "Labs" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
 
 #### Exams {.unnumbered #exams}
 
@@ -119,15 +141,12 @@ both 10:30am--12:30pm.
 - Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
 - The final exam covers the whole course.
 - Each midterm lasts 50 minutes.
-  Midterms 1, 2 and 3 are worth 10%, 25% and 25% of the course grade,
+  Each midterm is worth 15% of the course grade,
   unless your final exam grade replaces them.
-  Midterm 1 counts least
-  because it comes earliest,
-  while you are still getting used to the course and its exams.
 - The final exam lasts 120 minutes.
 
 The final exam is optional.
-If your grade on the final is higher than the weighted average of your three midterm grades,
+If your grade on the final is higher than the average of your three midterm grades,
 I will use your final grade to replace all three of your midterm grades.
 The final can only improve your grade.
 If you are satisfied with your grade before the final,
@@ -135,10 +154,10 @@ you are welcome to skip it;
 doing so will not affect your course grade.
 
 For example, suppose your midterm grades are 60%, 70% and 80%,
-a weighted average of 72.5%.
+an average of 70%.
 If you score 85% on the final,
 all three midterms count as 85%,
-so your exam grade, worth 60% of the course grade, is 85%.
+so your exam grade, worth 45% of the course grade, is 85%.
 If you score 65% on the final, or skip it,
 your midterm grades stand.
 
@@ -190,9 +209,9 @@ so when I grade a proof on an exam,
 or comment on one in your homework,
 I read it as that reader and ask:
 
-- **Does it prove the statement asked?**
+- **Does it prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) asked?**
   A proof of a different statement,
-  such as the converse or one special case,
+  such as the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) or one special case,
   does not count as a proof of the one asked,
   even if every step is right.
 - **Does each step follow?**
@@ -207,8 +226,8 @@ I read it as that reader and ask:
 - **Can I follow the plan?**
   Say at the start
   what you will show and how,
-  for example "We prove the contrapositive"
-  or "We use induction on $n$".
+  for example "We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)"
+  or "We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$".
   Introduce each variable
   before you use it.
 - **Is it written in sentences?**
@@ -231,3 +250,10 @@ If you have a question about a grade,
 send it to me in writing, as a Canvas message (see [Communication](#communication)),
 within 48 hours of the graded work being returned.
 You will never lose points for asking.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The 48-hour window for grading questions is adapted from the "Revisions and grade disputes" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
