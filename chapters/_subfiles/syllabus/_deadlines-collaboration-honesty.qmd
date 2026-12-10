@@ -30,7 +30,7 @@ You may work together on homework and worksheets
 unless an assignment or problem says it is individual.
 A group of about three works best,
 since it is hard for everyone to contribute in a large group.
-You may discuss the steps of an algorithm or proof on a whiteboard,
+You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard,
 but write your own math and code,
 and submit your own answers.
 Do not copy from classmates, the internet, a chatbot, or a forum.
@@ -69,7 +69,7 @@ It is your responsibility to read and be familiar with the university's academic
 found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073)
 of the [Western Washington University](https://www.wwu.edu/) Course Catalog;
 [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/)
-explains the procedures and the appeal process.
+explains the [procedures](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) and the appeal process.
 Credit every source you use in your work,
 such as open-source code or a website.
 Cheating on an exam will result in failing the course (grade of F),

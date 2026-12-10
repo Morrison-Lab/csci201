@@ -4,17 +4,17 @@ Other universities teach courses much like this one,
 and many post their materials at no cost.
 They are a good place to see a topic explained a second way.
 
-Discrete mathematics and proofs:
+Discrete mathematics and [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof):
 
 - MIT's [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
   (Spring 2015, on MIT OpenCourseWare),
-  with recorded lectures, readings and problem sets.
+  with recorded lectures, readings and problem [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set).
 - Stanford's [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/),
   with lecture slides and problem sets.
 - The University of Washington's [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/),
   with lecture slides and homework from past quarters.
 
-Functional programming:
+[Functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming):
 
 - Stanford's [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107)
   (Spring 2008, on Stanford Engineering Everywhere),

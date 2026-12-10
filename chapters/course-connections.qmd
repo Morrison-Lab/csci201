@@ -25,7 +25,7 @@ The prerequisites and topics of the other courses come from
 WWU's Banner course catalog for Winter 2027,
 read on 2026-12-08
 (for example, [the entry for CSCI 201](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=201));
-in the list of other courses and in the table at the end of the page,
+in the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of other courses and in the table at the end of the page,
 each other CSCI course links to its entry.
 The topics of CSCI 201 come from its [syllabus](syllabus.qmd) and lecture notes.
 
@@ -42,7 +42,7 @@ Courses at the 500 level are graduate courses.
 
 CSCI 405 also needs MATH 341 or 441,
 and several later courses need MATH 204 or 341 as well;
-the diagram leaves those math courses out.
+the diagram [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) those math courses out.
 These courses also need CSCI 305,
 but their catalog descriptions suggest no topic link to CSCI 201,
 so the diagrams below leave them out:
