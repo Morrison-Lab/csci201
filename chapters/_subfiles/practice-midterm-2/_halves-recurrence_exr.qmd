@@ -9,6 +9,7 @@
 ```
 
 Let $C(n)$ be the number of calls of `halves` that the call `(halves n)` makes, counting itself.
-Give a [recurrence relation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for $C(n)$ when $n$ is a [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of 2, with its initial term.
+Give a [recurrence relation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for $C(n)$
+when $n$ is a [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of 2, with its initial term.
 
 :::

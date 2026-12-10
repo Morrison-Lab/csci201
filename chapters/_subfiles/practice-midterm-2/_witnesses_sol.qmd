@@ -14,7 +14,9 @@ $$
 
 So $c = 18$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness).
 Other witnesses are fine with a correct argument,
-such as $c = 4$ and $N = 2$, since $-5 n + 9 < 0$ when $n \ge 2$.
+such as $c = 4$ and $N = 2$,
+since $-5 n + 9 < 0$
+when $n \ge 2$.
 
 Full credit needs a pair $c$ and $N$ and a chain of [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) that holds for every $n \ge N$.
 

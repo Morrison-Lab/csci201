@@ -25,11 +25,17 @@ and $p' = 2p = 2 \cdot 2^i = 2^{i + 1} = 2^{i'}$ by $I$.
 Since $i$ and $n$ are [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) and $i < n$, $i' = i + 1 \le n$.
 
 **Termination.**
-Each pass raises $i$ by 1, and by $I$, $i \le n$ at every test,
-so $n - i$ is a nonnegative integer that falls by 1 on each pass, and the loop stops.
-It stops at a test where $i < n$ is false, so $i \ge n$,
+Each pass raises $i$ by 1,
+and by $I$, $i \le n$ at every test,
+so $n - i$ is a nonnegative integer
+that falls by 1 on each pass,
+and the loop stops.
+It stops at a test
+where $i < n$ is false,
+so $i \ge n$,
 and with $i \le n$, $i = n$.
-Then $p = 2^n$ and $s = 2^n - 1$, which `powSum` returns.
+Then $p = 2^n$ and $s = 2^n - 1$,
+which `powSum` returns.
 
 Full credit needs all three steps:
 initialization checked on the first values,

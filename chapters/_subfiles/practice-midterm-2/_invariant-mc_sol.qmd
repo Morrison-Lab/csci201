@@ -5,9 +5,11 @@ At the first test, $i = 0$ and $t = 5 = 0 \cdot 1 + 5$.
 If $t = i(i + 1) + 5$ at a test, the body makes $i' = i + 1$ and
 $t' = i(i + 1) + 5 + 2(i + 1) = (i + 1)(i + 2) + 5 = i'(i' + 1) + 5$,
 so the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true again at the next test.
-Option (a) is false at the first test,
-option (b) is false at the second test ($t = 7$ and $i = 1$),
-and option (d) is false at the third test ($t = 11$ and $i = 2$).
+The other options fail:
+
+- **(a)** It is false at the first test.
+- **(b)** It is false at the second test ($t = 7$ and $i = 1$).
+- **(d)** It is false at the third test ($t = 11$ and $i = 2$).
 
 [Loop Invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) defines a [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant) and shows how to check one.
 

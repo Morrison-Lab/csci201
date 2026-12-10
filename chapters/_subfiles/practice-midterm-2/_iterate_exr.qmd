@@ -1,7 +1,8 @@
 ::: {#exr-pm2-iterate answer-space="2.5in"}
 #### Solving a recurrence by iteration (3 points)
 
-A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `split` makes two recursive calls on $n - 1$ and 3 more steps of its own when $n \ge 1$,
+A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `split` makes two recursive calls on $n - 1$ and 3 more steps of its own
+when $n \ge 1$,
 and 2 steps when $n = 0$.
 So its number of steps $T(n)$ has $T(0) = 2$ and
 $$

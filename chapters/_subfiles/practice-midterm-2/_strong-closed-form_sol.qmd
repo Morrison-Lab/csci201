@@ -4,11 +4,13 @@ Let $P(n)$ be the equation $c_n = 3^n + 1$.
 
 **[Base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).**
 $c_0 = 2 = 3^0 + 1$ and $c_1 = 4 = 3^1 + 1$.
-Two are needed, since the recurrence uses the two terms before $c_n$,
+Two are needed,
+since the recurrence uses the two terms before $c_n$,
 so it applies only from $n = 2$.
 
 **Inductive hypothesis.**
-Let $k \ge 1$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), and suppose $P(m)$ holds for every integer $m$ with $0 \le m$ and $m \le k$.
+Let $k \ge 1$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers),
+and suppose $P(m)$ holds for every integer $m$ with $0 \le m$ and $m \le k$.
 
 **Inductive step.**
 The goal is $c_{k + 1} = 3^{k + 1} + 1$.

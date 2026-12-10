@@ -1,7 +1,9 @@
 ::: {#sol-pm2-stops}
 
-It stops exactly when $n$ is even.
-Each call subtracts 2, so the [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) are $n$, $n - 2$, $n - 4$, and so on,
+It stops exactly
+when $n$ is even.
+Each call subtracts 2,
+so the [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) are $n$, $n - 2$, $n - 4$, and so on,
 which all have the same parity as $n$.
 For even $n$ they reach the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) $0$.
 For [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$ they go from $1$ to $-1$ and then keep decreasing,

@@ -6,7 +6,8 @@ which exists only when $n - 3 \ge 0$,
 so the step works only for $n \ge 3$.
 So $n = 0$, $1$ and $2$ must be [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction),
 and (a) and (b) leave some of them unproved.
-In (d), $n = 3$ is not needed as a base case, since the step covers it from $u_2$ and $u_0$.
+In (d), $n = 3$ is not needed as a base case,
+since the step covers it from $u_2$ and $u_0$.
 
 [Mathematical Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) defines [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) and explains how many base cases a step needs.
 
