@@ -7,7 +7,7 @@ Struggling does not mean you do not belong in computer science.
 It means it is time to change something,
 and the sooner you change it,
 the more options you have.
-This section lists those options,
+This section lists those options, <!-- check-term-links: allow: the verb, not the list data structure -->
 roughly from the smallest change to the largest.
 
 #### Ask for Help Early {.unnumbered}
@@ -25,24 +25,24 @@ you do not need to have a specific math question.
 
 Other places to get help with the material:
 
-- **Office hours**, mine and the TAs',
+- Office hours, mine and the TAs',
   and the TA in your lab section
   (see [Sections](#sections)).
-- **The [CS Tutors Program](https://cs.wwu.edu/cs-tutors-program)**,
+- The [CS Tutors Program](https://cs.wwu.edu/cs-tutors-program),
   free drop-in help with CSCI classes from student tutors,
   in person in Communication Facility 162 and 164,
   Monday to Friday, 4 to 7pm,
   except in the first week of the quarter and finals week.
-- **The [Tutoring Center](https://library.wwu.edu/use/tutoring-center/welcome)**,
+- The [Tutoring Center](https://library.wwu.edu/use/tutoring-center/welcome),
   in Wilson Library 280,
   for one-on-one study skills appointments:
   how to study actively,
   plan your week
   and keep up with several classes.
-- **The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws)**
+- The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws)
   (see [Library Writing Resources](#library-writing-resources)),
   for feedback on
-  how clearly your proofs read to someone else.
+  how clearly your [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) read to someone else.
   A proof is an argument written for a reader,
   and the Studio's staff can tell you
   where they lost the thread,
@@ -80,7 +80,7 @@ between classmates.
 
 The CS department's [CS Mentoring Program](https://cs.wwu.edu/cs-mentoring-program)
 pairs you with a more experienced student in the department,
-who can help you plan your courses and your path through the major.
+who can help you plan your courses and your path through the major. <!-- check-term-links: allow: a route through a degree program, not a path in a graph -->
 
 #### Take Care of Yourself {.unnumbered}
 
@@ -111,10 +111,10 @@ once they are under control.
   The [Basic Needs Hub](https://basicneeds.wwu.edu/)
   covers food, housing and emergency funds.
   The [WHOLE Pantry](https://basicneeds.wwu.edu/whole-pantry),
-  in Viking Union 435,
+  in Viking Union 435, <!-- check-term-links: allow: the Viking Union building, not a set union -->
   gives free food and hygiene items to any WWU student,
   and [Student Emergency Funding](https://basicneeds.wwu.edu/student-emergency-funding)
-  lists grants and short-term loans for unexpected costs.
+  lists grants and short-term loans for unexpected costs. <!-- check-term-links: allow: the verb, not the list data structure -->
 
 If something outside the course affects your work,
 tell me in a Canvas message,
@@ -143,7 +143,7 @@ That is a normal, sensible decision, not a failure,
 and an [academic advisor](https://aacr.wwu.edu/aa/home)
 or your [CS department advisor](https://cs.wwu.edu/advisors)
 can tell you
-how each option below affects your degree plan,
+how each option below affects your degree plan, <!-- check-term-links: allow: an academic degree, not the degree of a vertex -->
 your financial aid and your time to graduation.
 Talk to them, and to me,
 before you decide.
@@ -193,4 +193,4 @@ before you decide.
   gives you a whole quarter of proof practice
   before you see this course's pace.
   Ask an advisor
-  whether either counts toward your degree.
+  whether either counts toward your degree. <!-- check-term-links: allow: an academic degree, not the degree of a vertex -->
