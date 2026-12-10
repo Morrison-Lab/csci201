@@ -14,7 +14,7 @@ homework:
     books:
       epp: "Epp sections 1.1, 2.1--2.2, 3.1--3.3"
       fleck: "Fleck chapter 2"
-      rosen: "Rosen chapter 1"
+      rosen: "Rosen sections 1.1--1.5"
   homework-2:
     name: "Homework 2"
     notes:
@@ -27,7 +27,7 @@ homework:
     books:
       epp: "Epp sections 2.3, 3.4, 4.1--4.2, 4.4--4.5, 4.7--4.8"
       fleck: "Fleck chapters 3, 18"
-      rosen: "Rosen chapter 1"
+      rosen: "Rosen sections 1.6--1.8"
   homework-3:
     name: "Homework 3"
     notes:
@@ -42,7 +42,7 @@ homework:
     books:
       epp: "Epp sections 1.2, 5.1--5.5, 6.1--6.3"
       fleck: "Fleck chapters 5, 12"
-      rosen: "Rosen chapters 2, 5"
+      rosen: "Rosen sections 2.1--2.2, 5.1--5.2, 5.5"
   homework-4:
     name: "Homework 4"
     notes:
@@ -55,7 +55,7 @@ homework:
     books:
       epp: "Epp sections 5.6--5.9, 11.1--11.4"
       fleck: "Fleck chapters 13, 15"
-      rosen: "Rosen chapters 3, 5, 8"
+      rosen: "Rosen sections 3.2--3.3, 5.3--5.4, 8.1--8.2"
   homework-5:
     name: "Homework 5"
     notes:
@@ -66,7 +66,7 @@ homework:
     books:
       epp: "Epp sections 1.3--1.4, 8.1--8.3, 10.1--10.3"
       fleck: "Fleck chapters 6, 9"
-      rosen: "Rosen chapters 9--10"
+      rosen: "Rosen sections 9.1, 9.3, 9.5, 10.1--10.4"
   homework-6:
     name: "Homework 6"
     notes:
@@ -77,4 +77,4 @@ homework:
     books:
       epp: "Epp section 12.2"
       fleck: "Fleck chapter 19"
-      rosen: "Rosen chapter 13"
+      rosen: "Rosen sections 13.2--13.3"

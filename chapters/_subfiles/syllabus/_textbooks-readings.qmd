@@ -23,7 +23,7 @@ but nothing graded depends on them.
   the readings give its chapters.
 - [*Discrete Mathematics and Its Applications*](https://highered.mheducation.com/sites/125967651x/information_center_view0/) (8th ed.),
   by Kenneth Rosen (McGraw Hill, 2019);
-  the readings give its chapters.
+  the readings give its sections.
 
 For the functional programming half of the course:
 
