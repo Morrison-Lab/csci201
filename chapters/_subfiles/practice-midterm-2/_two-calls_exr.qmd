@@ -1,0 +1,14 @@
+::: {#exr-pm2-two-calls answer-space="1.5in"}
+#### When a function calls itself twice (2 points)
+
+```racket
+(define (q n)
+  (cond [(= n 0) 1]
+        [(even? n) (* 2 (q (- n 1)))]
+        [else (+ (q (- n 1)) (q (- n 1)))]))
+```
+
+For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$ does the call `(q n)` call `q` twice directly, rather than once?
+Explain why.
+
+:::

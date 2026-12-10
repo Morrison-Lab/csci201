@@ -1,0 +1,14 @@
+::: {#exr-pm1-subset-membership answer-space="0.5in"}
+#### Membership and subsets (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Let $A = \set{3, \set{4, 5}, \emptyset}$.
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true?
+
+a. $4 \in A$
+b. $\set{3} \in A$
+c. $\set{4, 5} \subseteq A$
+d. $\set{\emptyset, 3} \subseteq A$
+
+:::

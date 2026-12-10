@@ -1,0 +1,21 @@
+::: {#sol-pm2-product-positives}
+
+```racket
+(define (product-of-positives lst)
+  (cond [(empty? lst) 1]
+        [(> (first lst) 0)
+         (* (first lst) (product-of-positives (rest lst)))]
+        [else (product-of-positives (rest lst))]))
+```
+
+An answer written with nested `if`s is equally good.
+
+Full credit needs the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction),
+which returns `1` for the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
+a recursive case that multiplies by the first element only when it is positive, <!-- check-term-links: allow: an element of a list, not of a set -->
+and a recursive call on `(rest lst)` in both recursive cases.
+Small syntax slips are fine on paper.
+
+[The structure of a recursive function](https://morrison-lab.github.io/ifp/chapters/recursive-functions.html) builds functions like this one from a base case and a recursive case.
+
+:::

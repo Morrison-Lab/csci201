@@ -3,7 +3,7 @@
 
 Let `x` hold the value 2.
 
-Is this Python expression `True` or `False`?
+Is this Python [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) `True` or `False`?
 
 ```python
 not (x % 3 == 0) and (x > 4 or x == 2)

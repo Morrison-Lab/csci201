@@ -4,6 +4,7 @@ subtitle: "How its topics build on earlier courses and feed later ones"
 number-sections: false
 format:
   html:
+    include-after-body: ../diagram-natural-size.html
     # The site theme's Mermaid colors put blue text on gray boxes;
     # the neutral theme stays readable in every theme of the picker.
     mermaid:

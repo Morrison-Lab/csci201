@@ -15,14 +15,14 @@ This book is recommended, not required:
 its readings and exercises give more practice,
 but nothing graded depends on it.
 
-For the functional programming half of the course:
+For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/),
   free on the [Racket](https://racket-lang.org/) website,
   is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.),
   by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi,
-  free online, teaches a step-by-step recipe for designing functions.
+  free online, teaches a step-by-step recipe for designing [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function).
   It uses its own teaching languages rather than `#lang racket`,
   so its code may need small changes to run in the labs.
 - [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.),
@@ -44,16 +44,16 @@ Other useful references for discrete mathematics:
   [the author's webpage](https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html).
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf),
   by Vladlen Koltun (Stanford University, 2008),
-  free notes on sets, induction, number theory, relations, functions and logic.
+  free notes on [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), number theory, [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), functions and logic.
 - [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735),
   by Jack Pope (Chapman & Hall/CRC, 2026),
   which presents logic, sets, functions, counting and probability with data science applications.
 - *Practical Discrete Mathematics*,
   by Ryan White and Archana Tikayat Ray (Packt, 2021),
-  which works through sets, logic, counting, graphs and trees in [Python](https://www.python.org/);
+  which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/);
   its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.),
-  by Oscar Levin, a free textbook covering logic, proofs, graphs, counting, sequences, recurrences and induction.
+  by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf),
   by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018),
   a free and more advanced textbook, which also covers asymptotics and probability.
@@ -62,8 +62,8 @@ Other useful references for discrete mathematics:
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.),
   by Daniel Solow (Wiley, 2014),
   which teaches how to start a proof you have not seen before:
-  how to choose a technique from the form of the statement,
-  and how to work forward from the hypothesis and backward from the conclusion.
+  how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition),
+  and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.),
   by Daniel Velleman (Cambridge University Press, 2019),
   which starts from logic and sets
@@ -72,12 +72,12 @@ Other useful references for discrete mathematics:
   by Michael Sipser (Cengage, 2012),
   a standard upper-division textbook.
   Its Chapter 0 reviews proofs,
-  and its Chapter 1 covers finite automata and regular languages
+  and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages
   in more depth than this course;
   the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.),
   by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications),
   an optional reading for the logic weeks,
-  with software for building truth tables and proofs.
+  with software for building [truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) and proofs.
   Its software and online grading need a paid registration for each student.
   Nothing in this course uses them.
