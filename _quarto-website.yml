@@ -85,7 +85,6 @@ website:
             href: https://morrison-lab.github.io/ifp/
           - text: "Discrete Structures for Computing"
             href: https://morrison-lab.github.io/dsc/
-      # END lecture-notes-navbar
     right:
       - icon: github
         href: https://github.com/Morrison-Lab/csci201
@@ -134,7 +133,6 @@ website:
             href: https://morrison-lab.github.io/ifp/
           - text: "Discrete Structures for Computing"
             href: https://morrison-lab.github.io/dsc/
-      # END lecture-notes-sidebar
 
 callouty-theorem:
   thm:
