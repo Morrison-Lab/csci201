@@ -1,8 +1,7 @@
 ### Active Learning {.unnumbered}
 
 You are all on your way to becoming professional computer scientists,
-and I want every one of you to succeed,
-regardless of your race, gender, ethnicity, background, personality or learning style.
+and I want every one of you to succeed.
 
 Class time is for working on problems, not only for listening.
 You will be asked to think about questions on your own, write down answers,
