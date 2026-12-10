@@ -203,65 +203,15 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
-div.callout-prp.callout {
-  border-left-color: #827717;
+div.callout-remark.callout {
+  border-left-color: #AD1457;
 }
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
 }
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-solution.callout {
-  border-left-color: #4E342E;
-}
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
-}
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-def.callout {
-  border-left-color: #1B5E20;
-}
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
-}
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-proof.callout {
-  border-left-color: #37474F;
-}
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
-}
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-exm.callout {
   border-left-color: #6A1B9A;
@@ -273,26 +223,6 @@ div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
-}
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
-}
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-exr.callout {
   border-left-color: #FFA500;
 }
@@ -302,6 +232,76 @@ div.callout-exr.callout-style-default .callout-header {
 div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-def.callout {
+  border-left-color: #1B5E20;
+}
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
+}
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-solution.callout {
+  border-left-color: #4E342E;
+}
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
+}
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-proof.callout {
+  border-left-color: #37474F;
+}
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
+}
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -812,7 +812,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-09 19:42:17 (PST)</p>
+      <p class="date">Last modified: 2026-12-09 22:05:55 (PST)</p>
     </div>
   </div>
   
@@ -844,7 +844,7 @@ window.Quarto = {
 <div class="callout-body-container">
 <div id="exr-prereq-boolean" class="theorem exercise">
 <p><span class="theorem-title"><strong>Exercise 1 (A Boolean expression)</strong></span> Let <code>x</code> hold the value 2.</p>
-<p>Is this Python expression <code>True</code> or <code>False</code>?</p>
+<p>Is this Python <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression">expression</a> <code>True</code> or <code>False</code>?</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="kw">not</span> (x <span class="op">%</span> <span class="dv">3</span> <span class="op">==</span> <span class="dv">0</span>) <span class="kw">and</span> (x <span class="op">&gt;</span> <span class="dv">4</span> <span class="kw">or</span> x <span class="op">==</span> <span class="dv">2</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
 </div>
@@ -863,8 +863,8 @@ window.Quarto = {
 <div id="callout-1" class="callout-1-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-boolean" class="proof solution">
-<p><span class="proof-title"><em>Solution 1</em>. </span>The expression is <code>True</code>. Here <code>x % 3</code> is 2, so <code>not (x % 3 == 0)</code> is <code>True</code>. Also <code>x == 2</code> is <code>True</code>, so <code>x &gt; 4 or x == 2</code> is <code>True</code>. Then <code>True and True</code> is <code>True</code>.</p>
-<p>The <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> chapter treats <code>and</code>, <code>or</code> and <code>not</code> as operations on truth values, called <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-logical-connective">logical connectives</a>.</p>
+<p><span class="proof-title"><em>Solution 1</em>. </span>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression">expression</a> is <code>True</code>. Here <code>x % 3</code> is 2, so <code>not (x % 3 == 0)</code> is <code>True</code>. Also <code>x == 2</code> is <code>True</code>, so <code>x &gt; 4 or x == 2</code> is <code>True</code>. Then <code>True and True</code> is <code>True</code>.</p>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional Logic</a> chapter treats <code>and</code>, <code>or</code> and <code>not</code> as <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation">operations</a> on truth values, called <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-logical-connective">logical connectives</a>.</p>
 </div>
 </div>
 </div>
@@ -876,7 +876,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-integer-division" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 2 (Integer division)</strong></span> In Python, <code>//</code> is integer division.</p>
+<p><span class="theorem-title"><strong>Exercise 2 (Integer division)</strong></span> In Python, <code>//</code> is <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> division.</p>
 <p>What is the value of <code>2027 // 10</code>?</p>
 </div>
 </div>
@@ -895,7 +895,7 @@ window.Quarto = {
 <div id="callout-2" class="callout-2-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-integer-division" class="proof solution">
-<p><span class="proof-title"><em>Solution 2</em>. </span>The value is 202. Dividing a nonnegative integer by 10 with <code>//</code> drops its last decimal digit.</p>
+<p><span class="proof-title"><em>Solution 2</em>. </span>The value is 202. Dividing a nonnegative <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> by 10 with <code>//</code> drops its last decimal digit.</p>
 <p>For nonnegative integers, <code>n // d</code> is the <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor">floor</a> of <span class="math inline">\(n / d\)</span>.</p>
 </div>
 </div>
@@ -908,7 +908,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-remainder" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 3 (A remainder)</strong></span> In Python, <code>%</code> gives the remainder after integer division.</p>
+<p><span class="theorem-title"><strong>Exercise 3 (A remainder)</strong></span> In Python, <code>%</code> gives the remainder after <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> division.</p>
 <p>What is the value of <code>2027 % 10</code>?</p>
 </div>
 </div>
@@ -927,8 +927,8 @@ window.Quarto = {
 <div id="callout-3" class="callout-3-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-remainder" class="proof solution">
-<p><span class="proof-title"><em>Solution 3</em>. </span>The value is 7. The remainder after dividing a nonnegative integer by 10 is its last decimal digit, because <span class="math inline">\(2027 = 202 \cdot 10 + 7\)</span>.</p>
-<p>To review remainders and divisibility, read the definition of <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides">divides</a>.</p>
+<p><span class="proof-title"><em>Solution 3</em>. </span>The value is 7. The remainder after dividing a nonnegative <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> by 10 is its last decimal digit, because <span class="math inline">\(2027 = 202 \cdot 10 + 7\)</span>.</p>
+<p>To review remainders and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides">divisibility</a>, read the definition of <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides">divides</a>.</p>
 </div>
 </div>
 </div>
@@ -976,7 +976,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-trace-recursion" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 5 (Tracing a recursive function)</strong></span> Consider this Python function:</p>
+<p><span class="theorem-title"><strong>Exercise 5 (Tracing a recursive function)</strong></span> Consider this Python <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">function</a>:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> p(b, n):</span>
 <span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> n <span class="op">==</span> <span class="dv">0</span>:</span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="dv">1</span></span>
@@ -1000,7 +1000,7 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-trace-recursion" class="proof solution">
 <p><span class="proof-title"><em>Solution 5</em>. </span><code>p(3, 4)</code> returns 81. The calls are <code>p(3, 4) = 3 * p(3, 3)</code>, <code>p(3, 3) = 3 * p(3, 2)</code>, <code>p(3, 2) = 3 * p(3, 1)</code>, <code>p(3, 1) = 3 * p(3, 0)</code> and <code>p(3, 0) = 1</code>. So <code>p(3, 4)</code> is <span class="math inline">\(3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81\)</span>.</p>
-<p>The course writes functions like this one in Racket, starting in <a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">Functional Programming</a> and continuing in <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">Recursion</a>.</p>
+<p>The course writes <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">functions</a> like this one in Racket, starting in <a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">Functional Programming</a> and continuing in <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">Recursion</a>.</p>
 </div>
 </div>
 </div>
@@ -1012,12 +1012,12 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-recursion-meaning" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 6 (What a recursive function computes)</strong></span> The Python function <code>p</code> computes a familiar quantity:</p>
+<p><span class="theorem-title"><strong>Exercise 6 (What a recursive function computes)</strong></span> The Python <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">function</a> <code>p</code> computes a familiar quantity:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> p(b, n):</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> n <span class="op">==</span> <span class="dv">0</span>:</span>
 <span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>        <span class="cf">return</span> <span class="dv">1</span></span>
 <span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> b <span class="op">*</span> p(b, n <span class="op">-</span> <span class="dv">1</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-<p>In one sentence, what does <code>p(b, n)</code> compute for a nonnegative integer <code>n</code>?</p>
+<p>In one sentence, what does <code>p(b, n)</code> compute for a nonnegative <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <code>n</code>?</p>
 </div>
 </div>
 </div>
@@ -1035,8 +1035,8 @@ window.Quarto = {
 <div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-recursion-meaning" class="proof solution">
-<p><span class="proof-title"><em>Solution 6</em>. </span><code>p(b, n)</code> computes <span class="math inline">\(b^n\)</span>, the <code>n</code>th power of <code>b</code>. Each call multiplies by <code>b</code> once, and the calls stop after <code>n</code> multiplications, when <code>n</code> reaches 0.</p>
-<p>To score yourself, count the exercise as correct if your sentence says that the function raises <code>b</code> to the power <code>n</code>, or multiplies <code>b</code> by itself <code>n</code> times. “It multiplies” or “it recurses” is not enough: the sentence must say what quantity comes out.</p>
+<p><span class="proof-title"><em>Solution 6</em>. </span><code>p(b, n)</code> computes <span class="math inline">\(b^n\)</span>, the <code>n</code>th <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power">power</a> of <code>b</code>. Each call multiplies by <code>b</code> once, and the calls stop after <code>n</code> multiplications, when <code>n</code> reaches 0.</p>
+<p>To score yourself, count the exercise as correct if your sentence says that the <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">function</a> raises <code>b</code> to the power <code>n</code>, or multiplies <code>b</code> by itself <code>n</code> times. “It multiplies” or “it recurses” is not enough: the sentence must say what quantity comes out.</p>
 <p>If this exercise was hard, review recursion from CSCI 145 before the course reaches <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">Recursion</a>.</p>
 </div>
 </div>
@@ -1049,8 +1049,8 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-write-recursion" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 7 (Writing a recursive function)</strong></span> You may use <code>xs == []</code> to test for the empty list, <code>xs[0]</code> for the first element of a list <code>xs</code> and <code>xs[1:]</code> for the list without its first element.</p>
-<p>Write a recursive Python function <code>total(xs)</code> that returns the sum of the numbers in the list <code>xs</code>, without a loop or the built-in <code>sum</code>.</p>
+<p><span class="theorem-title"><strong>Exercise 7 (Writing a recursive function)</strong></span> You may use <code>xs == []</code> to test for the empty <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a>, <code>xs[0]</code> for the first element of a list <code>xs</code> <!-- check-term-links: allow: a list element, not set membership --> and <code>xs[1:]</code> for the list without its first element.</p>
+<p>Write a recursive Python <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">function</a> <code>total(xs)</code> that returns the sum of the numbers in the list <code>xs</code>, without a loop or the built-in <code>sum</code>.</p>
 </div>
 </div>
 </div>
@@ -1075,10 +1075,10 @@ window.Quarto = {
 <span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> xs[<span class="dv">0</span>] <span class="op">+</span> total(xs[<span class="dv">1</span>:])</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>A correct answer has two parts:</p>
 <ul>
-<li>a base case: the sum of the empty list is 0;</li>
-<li>a recursive case that adds the first element to <code>total</code> of the rest of the list.</li>
+<li>a <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">base case</a>: the sum of the empty <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> is 0;</li>
+<li>a recursive case that adds the first element to <code>total</code> of the rest of the list. <!-- check-term-links: allow: a list element, not set membership --></li>
 </ul>
-<p>To score yourself, count the exercise as correct if both parts are there and the recursive call is on a shorter list. If the base case is missing, or the function calls itself on the whole list, the function never stops, so count the exercise as missed. If only a detail is wrong, such as <code>xs[1]</code> where <code>xs[1:]</code> was meant, count it as correct and fix the detail.</p>
+<p>To score yourself, count the exercise as correct if both parts are there and the recursive call is on a shorter list. If the base case is missing, or the <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">function</a> calls itself on the whole list, the function never stops, so count the exercise as missed. If only a detail is wrong, such as <code>xs[1]</code> where <code>xs[1:]</code> was meant, count it as correct and fix the detail.</p>
 <p>Pseudocode or another language is fine, as long as the base case and the recursive call are clear. In Racket, <code>first</code> and <code>rest</code> play the parts of <code>xs[0]</code> and <code>xs[1:]</code> (see <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">Recursion</a>).</p>
 </div>
 </div>
@@ -1091,7 +1091,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-stack" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 8 (A stack)</strong></span> Start with an empty stack and perform these operations in order:</p>
+<p><span class="theorem-title"><strong>Exercise 8 (A stack)</strong></span> Start with an empty <a href="https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack">stack</a> and perform these operations in order: <!-- check-term-links: allow: push and pop are data-structure operations, not the math sense --></p>
 <p>push 5, push 8, push 2, pop, push 7, pop, pop.</p>
 <p>Which values do the three pops return, in order?</p>
 </div>
@@ -1111,8 +1111,8 @@ window.Quarto = {
 <div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-stack" class="proof solution">
-<p><span class="proof-title"><em>Solution 8</em>. </span>The pops return 2, 7 and 8, in that order. A stack is last in, first out: each pop removes the last value pushed that is still on the stack. After the three pops, the stack holds only 5.</p>
-<p>To score yourself, count the exercise as correct only if all three values are right and in order. To review, reread your CSCI 145 notes on stacks and queues.</p>
+<p><span class="proof-title"><em>Solution 8</em>. </span>The pops return 2, 7 and 8, in that order. A <a href="https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack">stack</a> is last in, first out: each pop removes the last value pushed that is still on the stack. After the three pops, the stack holds only 5.</p>
+<p>To score yourself, count the exercise as correct only if all three values are right and in order. To review, reread your CSCI 145 notes on stacks and <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue">queues</a>.</p>
 <p>The course uses stacks to explain how recursive calls run.</p>
 </div>
 </div>
@@ -1125,7 +1125,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-queue" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 9 (A queue)</strong></span> Start with an empty queue and perform these operations in order, where “add” puts a value at the back and “remove” takes the value at the front:</p>
+<p><span class="theorem-title"><strong>Exercise 9 (A queue)</strong></span> Start with an empty <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue">queue</a> and perform these operations in order, <!-- check-term-links: allow: enqueue and dequeue are data-structure operations, not the math sense --> where “add” puts a value at the back and “remove” takes the value at the front:</p>
 <p>add 5, add 8, add 2, remove, add 7, remove, remove.</p>
 <p>Which values do the three removes return, in order?</p>
 </div>
@@ -1145,8 +1145,8 @@ window.Quarto = {
 <div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-queue" class="proof solution">
-<p><span class="proof-title"><em>Solution 9</em>. </span>The removes return 5, 8 and 2, in that order. A queue is first in, first out: each remove takes the value that has waited longest. After the three removes, the queue holds only 7.</p>
-<p>The course uses queues for breadth-first search on <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">Graphs</a>.</p>
+<p><span class="proof-title"><em>Solution 9</em>. </span>The removes return 5, 8 and 2, in that order. A <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue">queue</a> is first in, first out: each remove takes the value that has waited longest. After the three removes, the queue holds only 7.</p>
+<p>The course uses queues for <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs">breadth-first search</a> on <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">Graphs</a>.</p>
 </div>
 </div>
 </div>
@@ -1161,7 +1161,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-power-product" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 10 (Multiplying powers)</strong></span> Write <span class="math inline">\(8^3 \cdot 2^4\)</span> as a single power of 2, such as <span class="math inline">\(2^7\)</span>.</p>
+<p><span class="theorem-title"><strong>Exercise 10 (Multiplying powers)</strong></span> Write <span class="math inline">\(8^3 \cdot 2^4\)</span> as a single <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power">power</a> of 2, such as <span class="math inline">\(2^7\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1192,8 +1192,8 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-power-double" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 11 (Doubling a power)</strong></span> Let <span class="math inline">\(n\)</span> be an integer.</p>
-<p>Write <span class="math inline">\(2^n + 2^n\)</span> as a single power of 2.</p>
+<p><span class="theorem-title"><strong>Exercise 11 (Doubling a power)</strong></span> Let <span class="math inline">\(n\)</span> be an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a>.</p>
+<p>Write <span class="math inline">\(2^n + 2^n\)</span> as a single <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power">power</a> of 2.</p>
 </div>
 </div>
 </div>
@@ -1212,7 +1212,7 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-power-double" class="proof solution">
 <p><span class="proof-title"><em>Solution 11</em>. </span>The sum is <span class="math inline">\(2^{n+1}\)</span>, because <span class="math inline">\(2^n + 2^n = 2 \cdot 2^n = 2^{n+1}\)</span>.</p>
-<p>Steps like this one come up in many <a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> proofs. To review adding exponents, read the rule for <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-power-sum">a power of a sum</a>.</p>
+<p>Steps like this one come up in many <a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">proofs</a>. To review adding <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent">exponents</a>, read the rule for <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-power-sum">a power of a sum</a>.</p>
 </div>
 </div>
 </div>
@@ -1242,7 +1242,7 @@ window.Quarto = {
 <div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-log-power" class="proof solution">
-<p><span class="proof-title"><em>Solution 12</em>. </span>The value is 15. Since <span class="math inline">\(8 = 2^3\)</span>, <span class="math inline">\(8^5 = \mathopen{}\left(2^3\right)\mathclose{}^5 = 2^{15}\)</span>, and the logarithm to the base 2 of <span class="math inline">\(2^{15}\)</span> is 15.</p>
+<p><span class="proof-title"><em>Solution 12</em>. </span>The value is 15. Since <span class="math inline">\(8 = 2^3\)</span>, <span class="math inline">\(8^5 = \mathopen{}\left(2^3\right)\mathclose{}^5 = 2^{15}\)</span>, and the <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">logarithm</a> to the <a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-base">base</a> 2 of <span class="math inline">\(2^{15}\)</span> is 15.</p>
 <p>To review logarithms, read the definition of <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">a logarithm</a> and the rule for <a href="https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-log-exp">a logarithm of a power</a>.</p>
 </div>
 </div>
@@ -1255,7 +1255,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-log-floor" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 13 (Rounding a logarithm down)</strong></span> For a real number <span class="math inline">\(x\)</span>, the floor <span class="math inline">\(\mathopen{}\left\lfloor x\right\rfloor\mathclose{}\)</span> is the largest integer that is at most <span class="math inline">\(x\)</span>.</p>
+<p><span class="theorem-title"><strong>Exercise 13 (Rounding a logarithm down)</strong></span> For a <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers">real number</a> <span class="math inline">\(x\)</span>, the <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor">floor</a> <span class="math inline">\(\mathopen{}\left\lfloor x\right\rfloor\mathclose{}\)</span> is the largest <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> that is at most <span class="math inline">\(x\)</span>.</p>
 <p>Find <span class="math inline">\(\mathopen{}\left\lfloor\log_2 100\right\rfloor\mathclose{}\)</span> without a calculator.</p>
 </div>
 </div>
@@ -1275,7 +1275,7 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-log-floor" class="proof solution">
 <p><span class="proof-title"><em>Solution 13</em>. </span>The value is 6. Since <span class="math inline">\(2^6 = 64 \le 100 &lt; 128 = 2^7\)</span>, <span class="math inline">\(\log_2 100\)</span> is between 6 and 7.</p>
-<p>The value is also the number of times that 100 can be halved before reaching 1, rounding down each time: 100, 50, 25, 12, 6, 3, 1. That count is why logarithms come up so often in computer science, for example as the number of steps of binary search. To review, read the definitions of <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">a logarithm</a> and <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor">the floor</a>.</p>
+<p>The value is also the number of times that 100 can be halved before reaching 1, rounding down each time: 100, 50, 25, 12, 6, 3, 1. That count is why <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">logarithms</a> come up so often in computer science, for example as the number of steps of binary search. To review, read the definitions of <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">a logarithm</a> and <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor">the floor</a>.</p>
 </div>
 </div>
 </div>
@@ -1307,7 +1307,7 @@ window.Quarto = {
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-composition-fg" class="proof solution">
 <p><span class="proof-title"><em>Solution 14</em>. </span>The value is 11. First, <span class="math inline">\(g(2) = 4\)</span>, so <span class="math inline">\(f(g(2)) = f(4) = 3 \cdot 4 - 1 = 11\)</span>.</p>
-<p>The course writes <span class="math inline">\(f(g(x))\)</span> as <span class="math inline">\((f \circ g)(x)\)</span> and uses composition throughout. To review, read the definition of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">composition</a>.</p>
+<p>The course writes <span class="math inline">\(f(g(x))\)</span> as <span class="math inline">\((f \circ g)(x)\)</span> and uses <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">composition</a> throughout. To review, read the definition of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">composition</a>.</p>
 </div>
 </div>
 </div>
@@ -1338,7 +1338,7 @@ window.Quarto = {
 <div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-composition-gf" class="proof solution">
-<p><span class="proof-title"><em>Solution 15</em>. </span>The value is 25. First, <span class="math inline">\(f(2) = 5\)</span>, so <span class="math inline">\(g(f(2)) = g(5) = 25\)</span>. Composing in the other order gives <span class="math inline">\(f(g(2)) = 11\)</span> instead, so the order of a composition matters.</p>
+<p><span class="proof-title"><em>Solution 15</em>. </span>The value is 25. First, <span class="math inline">\(f(2) = 5\)</span>, so <span class="math inline">\(g(f(2)) = g(5) = 25\)</span>. Composing in the other order gives <span class="math inline">\(f(g(2)) = 11\)</span> instead, so the order of a <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">composition</a> matters.</p>
 <p>To review, read the definition of <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">composition</a>.</p>
 </div>
 </div>
@@ -1382,7 +1382,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-summation-write" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 17 (Writing a sum)</strong></span> Write <span class="math inline">\(3 + 6 + 9 + \cdots + 30\)</span> in summation notation.</p>
+<p><span class="theorem-title"><strong>Exercise 17 (Writing a sum)</strong></span> Write <span class="math inline">\(3 + 6 + 9 + \cdots + 30\)</span> in <a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-summation">summation notation</a>.</p>
 </div>
 </div>
 </div>
@@ -1414,7 +1414,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-algebra-square" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 18 (Expanding a square)</strong></span> Let <span class="math inline">\(n\)</span> be an integer.</p>
+<p><span class="theorem-title"><strong>Exercise 18 (Expanding a square)</strong></span> Let <span class="math inline">\(n\)</span> be an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a>.</p>
 <p>Simplify <span class="math inline">\((n + 1)^2 - n^2\)</span>.</p>
 </div>
 </div>
@@ -1433,8 +1433,8 @@ window.Quarto = {
 <div id="callout-18" class="callout-18-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-algebra-square" class="proof solution">
-<p><span class="proof-title"><em>Solution 18</em>. </span>The expression simplifies to <span class="math inline">\(2n + 1\)</span>, because <span class="math inline">\((n + 1)^2 = n^2 + 2n + 1\)</span>.</p>
-<p>Steps like this one make up most of the algebra in <a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> proofs. To review algebra, see the free textbook <span class="citation" data-cites="abramson2021algebra"><span class="nocase">Abramson et al.</span> (<a href="#ref-abramson2021algebra" role="doc-biblioref">2021</a>)</span>.</p>
+<p><span class="proof-title"><em>Solution 18</em>. </span>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression">expression</a> simplifies to <span class="math inline">\(2n + 1\)</span>, because <span class="math inline">\((n + 1)^2 = n^2 + 2n + 1\)</span>.</p>
+<p>Steps like this one make up most of the algebra in <a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">proofs</a>. To review algebra, see the free textbook <span class="citation" data-cites="abramson2021algebra"><span class="nocase">Abramson et al.</span> (<a href="#ref-abramson2021algebra" role="doc-biblioref">2021</a>)</span>.</p>
 </div>
 </div>
 </div>
@@ -1446,7 +1446,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-algebra-fraction" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 19 (Adding to a fraction)</strong></span> Let <span class="math inline">\(n\)</span> be an integer.</p>
+<p><span class="theorem-title"><strong>Exercise 19 (Adding to a fraction)</strong></span> Let <span class="math inline">\(n\)</span> be an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a>.</p>
 <p>Write <span class="math inline">\(\dfrac{n(n + 1)}{2} + (n + 1)\)</span> as one fraction whose numerator is factored.</p>
 </div>
 </div>
@@ -1481,7 +1481,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-inequality-solve" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 20 (Solving an inequality)</strong></span> For which integers <span class="math inline">\(n\)</span> is <span class="math inline">\(3n - 7 &gt; n + 5\)</span>?</p>
+<p><span class="theorem-title"><strong>Exercise 20 (Solving an inequality)</strong></span> For which <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integers</a> <span class="math inline">\(n\)</span> is <span class="math inline">\(3n - 7 &gt; n + 5\)</span>?</p>
 </div>
 </div>
 </div>
@@ -1499,7 +1499,7 @@ window.Quarto = {
 <div id="callout-20" class="callout-20-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-inequality-solve" class="proof solution">
-<p><span class="proof-title"><em>Solution 20</em>. </span>The inequality holds for every integer <span class="math inline">\(n &gt; 6\)</span>, that is, for <span class="math inline">\(n \ge 7\)</span>. Subtracting <span class="math inline">\(n\)</span> from both sides and adding 7 gives <span class="math inline">\(2n &gt; 12\)</span>, and dividing both sides by 2 gives <span class="math inline">\(n &gt; 6\)</span>.</p>
+<p><span class="proof-title"><em>Solution 20</em>. </span>The <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality">inequality</a> holds for every <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> <span class="math inline">\(n &gt; 6\)</span>, that is, for <span class="math inline">\(n \ge 7\)</span>. Subtracting <span class="math inline">\(n\)</span> from both sides and adding 7 gives <span class="math inline">\(2n &gt; 12\)</span>, and dividing both sides by 2 gives <span class="math inline">\(n &gt; 6\)</span>.</p>
 <p>To review, read the rule for <a href="https://morrison-lab.github.io/mds/algebra-basics.html#thm-mult-ineq">multiplying both sides of an inequality by a positive number</a>.</p>
 </div>
 </div>
@@ -1512,7 +1512,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container">
 <div id="exr-prereq-inequality-negate" class="theorem exercise">
-<p><span class="theorem-title"><strong>Exercise 21 (Negating an inequality)</strong></span> True or false: for all real numbers <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>, if <span class="math inline">\(a &lt; b\)</span> then <span class="math inline">\(-a &lt; -b\)</span>.</p>
+<p><span class="theorem-title"><strong>Exercise 21 (Negating an inequality)</strong></span> True or false: <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier">for all</a> <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers">real numbers</a> <span class="math inline">\(a\)</span> and <span class="math inline">\(b\)</span>, if <span class="math inline">\(a &lt; b\)</span> then <span class="math inline">\(-a &lt; -b\)</span>.</p>
 </div>
 </div>
 </div>
@@ -1530,7 +1530,7 @@ window.Quarto = {
 <div id="callout-21" class="callout-21-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <div id="sol-prereq-inequality-negate" class="proof solution">
-<p><span class="proof-title"><em>Solution 21</em>. </span>The statement is false. Multiplying both sides of an inequality by a negative number reverses it, so <span class="math inline">\(a &lt; b\)</span> gives <span class="math inline">\(-a &gt; -b\)</span>. For example, <span class="math inline">\(1 &lt; 2\)</span>, but <span class="math inline">\(-1 &gt; -2\)</span>.</p>
+<p><span class="proof-title"><em>Solution 21</em>. </span>The <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a> is false. Multiplying both sides of an <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality">inequality</a> by a negative number reverses it, so <span class="math inline">\(a &lt; b\)</span> gives <span class="math inline">\(-a &gt; -b\)</span>. For example, <span class="math inline">\(1 &lt; 2\)</span>, but <span class="math inline">\(-1 &gt; -2\)</span>.</p>
 <p>To review, read the rule for <a href="https://morrison-lab.github.io/mds/algebra-basics.html#thm-neg-ineq">negating both sides of an inequality</a>.</p>
 </div>
 </div>
@@ -1550,9 +1550,9 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Boolean expressions, integer division and remainders</td>
+<td style="text-align: left;">Boolean <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression">expressions</a>, <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integer</a> division and remainders</td>
 <td style="text-align: left;">1 to 3</td>
-<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional logic</a>, <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor">the floor</a>, <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides">divisibility</a>; CSCI 141 or 145 notes on loops and operators</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">Propositional logic</a>, <a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor">the floor</a>, <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides">divisibility</a>; CSCI 141 or 145 notes on loops and <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator">operators</a></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">Loops and counting</td>
@@ -1565,27 +1565,27 @@ window.Quarto = {
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">Recursion</a>, <a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">Functional programming</a></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Stacks and queues</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack">Stacks</a> and <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue">queues</a></td>
 <td style="text-align: left;">8 and 9</td>
 <td style="text-align: left;">CSCI 145 notes; <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">Graphs</a> for queues</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Exponents and logarithms</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent">Exponents</a> and <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">logarithms</a></td>
 <td style="text-align: left;">10 to 13</td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mds/algebra-exponentials.html">Exponentials</a>, <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm">logarithms</a></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Function composition</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">Function</a> <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">composition</a></td>
 <td style="text-align: left;">14 and 15</td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition">Functions</a></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Summation notation</td>
+<td style="text-align: left;"><a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-summation">Summation notation</a></td>
 <td style="text-align: left;">16 and 17</td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mds/algebra-sums.html#def-summation">Summation notation</a></td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Algebra and inequalities</td>
+<td style="text-align: left;">Algebra and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality">inequalities</a></td>
 <td style="text-align: left;">18 to 21</td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mds/algebra-basics.html">Basic algebra</a>, <a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Induction</a> for the algebra it uses</td>
 </tr>
@@ -2974,14 +2974,14 @@ document.addEventListener("DOMContentLoaded", function () {
 <span id="cb6-261"><a href="#cb6-261" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-262"><a href="#cb6-262" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Group <span class="pp">|</span> Exercise numbers <span class="pp">|</span> Where to review <span class="pp">|</span></span>
 <span id="cb6-263"><a href="#cb6-263" aria-hidden="true" tabindex="-1"></a><span class="pp">|:------|:----------|:----------------|</span></span>
-<span id="cb6-264"><a href="#cb6-264" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Boolean expressions, integer division and remainders <span class="pp">|</span> 1 to 3 <span class="pp">|</span> <span class="co">[</span><span class="ot">Propositional logic</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)</span>, <span class="co">[</span><span class="ot">the floor</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor)</span>, <span class="co">[</span><span class="ot">divisibility</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides)</span>; CSCI 141 or 145 notes on loops and operators <span class="pp">|</span></span>
+<span id="cb6-264"><a href="#cb6-264" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Boolean <span class="co">[</span><span class="ot">expressions</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression)</span>, <span class="co">[</span><span class="ot">integer</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)</span> division and remainders <span class="pp">|</span> 1 to 3 <span class="pp">|</span> <span class="co">[</span><span class="ot">Propositional logic</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)</span>, <span class="co">[</span><span class="ot">the floor</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor)</span>, <span class="co">[</span><span class="ot">divisibility</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides)</span>; CSCI 141 or 145 notes on loops and <span class="co">[</span><span class="ot">operators</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator)</span> <span class="pp">|</span></span>
 <span id="cb6-265"><a href="#cb6-265" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Loops and counting <span class="pp">|</span> 4 <span class="pp">|</span> <span class="co">[</span><span class="ot">Recurrences and growth</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html)</span> <span class="pp">|</span></span>
 <span id="cb6-266"><a href="#cb6-266" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Recursion <span class="pp">|</span> 5 to 7 <span class="pp">|</span> <span class="co">[</span><span class="ot">Recursion</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html)</span>, <span class="co">[</span><span class="ot">Functional programming</span><span class="co">](https://morrison-lab.github.io/ifp/chapters/functional-programming.html)</span> <span class="pp">|</span></span>
-<span id="cb6-267"><a href="#cb6-267" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Stacks and queues <span class="pp">|</span> 8 and 9 <span class="pp">|</span> CSCI 145 notes; <span class="co">[</span><span class="ot">Graphs</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/graphs.html)</span> for queues <span class="pp">|</span></span>
-<span id="cb6-268"><a href="#cb6-268" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Exponents and logarithms <span class="pp">|</span> 10 to 13 <span class="pp">|</span> <span class="co">[</span><span class="ot">Exponentials</span><span class="co">](https://morrison-lab.github.io/mds/algebra-exponentials.html)</span>, <span class="co">[</span><span class="ot">logarithms</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm)</span> <span class="pp">|</span></span>
-<span id="cb6-269"><a href="#cb6-269" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Function composition <span class="pp">|</span> 14 and 15 <span class="pp">|</span> <span class="co">[</span><span class="ot">Functions</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)</span> <span class="pp">|</span></span>
-<span id="cb6-270"><a href="#cb6-270" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Summation notation <span class="pp">|</span> 16 and 17 <span class="pp">|</span> <span class="co">[</span><span class="ot">Summation notation</span><span class="co">](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation)</span> <span class="pp">|</span></span>
-<span id="cb6-271"><a href="#cb6-271" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Algebra and inequalities <span class="pp">|</span> 18 to 21 <span class="pp">|</span> <span class="co">[</span><span class="ot">Basic algebra</span><span class="co">](https://morrison-lab.github.io/mds/algebra-basics.html)</span>, <span class="co">[</span><span class="ot">Induction</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/induction.html)</span> for the algebra it uses <span class="pp">|</span></span>
+<span id="cb6-267"><a href="#cb6-267" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">Stacks</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack)</span> and <span class="co">[</span><span class="ot">queues</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue)</span> <span class="pp">|</span> 8 and 9 <span class="pp">|</span> CSCI 145 notes; <span class="co">[</span><span class="ot">Graphs</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/graphs.html)</span> for queues <span class="pp">|</span></span>
+<span id="cb6-268"><a href="#cb6-268" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">Exponents</span><span class="co">](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent)</span> and <span class="co">[</span><span class="ot">logarithms</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm)</span> <span class="pp">|</span> 10 to 13 <span class="pp">|</span> <span class="co">[</span><span class="ot">Exponentials</span><span class="co">](https://morrison-lab.github.io/mds/algebra-exponentials.html)</span>, <span class="co">[</span><span class="ot">logarithms</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm)</span> <span class="pp">|</span></span>
+<span id="cb6-269"><a href="#cb6-269" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">Function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="co">[</span><span class="ot">composition</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)</span> <span class="pp">|</span> 14 and 15 <span class="pp">|</span> <span class="co">[</span><span class="ot">Functions</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition)</span> <span class="pp">|</span></span>
+<span id="cb6-270"><a href="#cb6-270" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="co">[</span><span class="ot">Summation notation</span><span class="co">](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation)</span> <span class="pp">|</span> 16 and 17 <span class="pp">|</span> <span class="co">[</span><span class="ot">Summation notation</span><span class="co">](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation)</span> <span class="pp">|</span></span>
+<span id="cb6-271"><a href="#cb6-271" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Algebra and <span class="co">[</span><span class="ot">inequalities</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality)</span> <span class="pp">|</span> 18 to 21 <span class="pp">|</span> <span class="co">[</span><span class="ot">Basic algebra</span><span class="co">](https://morrison-lab.github.io/mds/algebra-basics.html)</span>, <span class="co">[</span><span class="ot">Induction</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/induction.html)</span> for the algebra it uses <span class="pp">|</span></span>
 <span id="cb6-272"><a href="#cb6-272" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb6-273"><a href="#cb6-273" aria-hidden="true" tabindex="-1"></a>If you are unsure whether you are ready for the course,</span>
 <span id="cb6-274"><a href="#cb6-274" aria-hidden="true" tabindex="-1"></a>the exercises you missed matter more than the total:</span>
