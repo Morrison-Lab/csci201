@@ -6,7 +6,8 @@ with an emphasis on formal definitions and logical precision.
 You will learn to write mathematical [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof)
 using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)
-within a mathematically grounded framework.
+within a mathematically grounded framework,
+and the course weighs [what the style does well and what it costs](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming).
 
 ### Course Outcomes {.unnumbered}
 
