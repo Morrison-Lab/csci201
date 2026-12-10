@@ -15,6 +15,6 @@ the factor of 3,
 a reason that $2x + 3y$ is an integer,
 and the contradiction.
 
-[Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) out [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction).
+[Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) sets out [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction). <!-- check-term-links: allow: the verb "sets out", not a set -->
 
 :::
