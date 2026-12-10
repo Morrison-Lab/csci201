@@ -5,7 +5,8 @@ often because [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.
 and sometimes because of something outside the course.
 Struggling does not mean you do not belong in computer science.
 It means it is time to change something,
-and the sooner you change it, the more options you have.
+and the sooner you change it,
+the more options you have.
 This section lists those options,
 roughly from the smallest change to the largest.
 
@@ -40,13 +41,16 @@ Other places to get help with the material:
   and keep up with several classes.
 - **The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws)**
   (see [Library Writing Resources](#library-writing-resources)),
-  for feedback on how clearly your proofs read to someone else.
+  for feedback on
+  how clearly your proofs read to someone else.
   A proof is an argument written for a reader,
-  and the Studio's staff can tell you where they lost the thread,
+  and the Studio's staff can tell you
+  where they lost the thread,
   though they will not check your math.
 - **[How to Succeed in CSCI 201](how-to-succeed.qmd)**,
   my advice on studying for a proof-based course,
-  such as trying each problem before you compare answers
+  such as trying each problem
+  before you compare answers,
   and studying for exams by redoing worksheet problems instead of rereading.
 
 #### Study with Other Students {.unnumbered}
@@ -63,10 +67,12 @@ for what you may and may not share).
 
 A study partner can also hold you to your plans:
 tell them what you plan to finish this week,
-and have them ask you at the end of the week whether you did.
+and have them ask you at the end of the week
+whether you did.
 Committing to another student,
 not only to yourself,
-makes it easier to start the homework on Monday rather than on Friday night.
+makes it easier to start the homework on Monday
+rather than on Friday night.
 This is the same idea as the commitments you and I make to each other
 (see [Accountability Partners](#accountability-partners)),
 between classmates.
@@ -120,7 +126,8 @@ The course is built so that a bad week does not sink your grade:
 - The lowest worksheet score is dropped,
   and the lab attendance penalty is waived for one lab
   (see [Grading](#grading)).
-- The optional final exam replaces all three midterm grades if it is higher than their average
+- The optional final exam replaces all three midterm grades
+  if it is higher than their average
   (see [Exams](#exams)),
   so a weak midterm early on can still be made up by the end of the quarter.
 
@@ -175,5 +182,6 @@ Talk to them, and to me, before you decide.
   (see [Similar Courses](#similar-courses)).
   Taking one of them first,
   then returning to CSCI 201,
-  gives you a whole quarter of proof practice before you see this course's pace.
+  gives you a whole quarter of proof practice
+  before you see this course's pace.
   Ask an advisor whether either counts toward your degree.
