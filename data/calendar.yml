@@ -102,7 +102,7 @@ readings:
 
 # The notes chapters each homework covers, by link name.
 # Each must be linked by a class on or before the homework's `due` date;
-# data/readings.yml lists them, with their book sections, for the homework in mcsg.
+# data/readings.json lists them, with their book sections, for the homework in mcsg.
 homework:
   - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv]}
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [dp, cc, ncs]}
