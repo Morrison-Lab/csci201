@@ -6,7 +6,7 @@ How its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-10 02:03:04 (PST)
+Last modified: 2026-12-10 02:31:18 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 
@@ -85,7 +85,7 @@ flowchart LR
 
 Figure 1: The courses before and after CSCI 201, by their catalog prerequisites.
 
-CSCI 405 also needs MATH 341 or 441, and several later courses need MATH 204 or 341 as well; the diagram leaves those math courses out. These courses also need CSCI 305, but their catalog descriptions suggest no topic link to CSCI 201, so the diagrams below leave them out:
+CSCI 405 also needs MATH 341 or 441, and several later courses need MATH 204 or 341 as well; the diagram leaves those math courses out. [MATH 309, Introduction to Proof in Discrete Mathematics](https://morrison-lab.github.io/swc/course/MATH-309.html) covers much of the discrete mathematics of CSCI 201, but neither course lists the other as a prerequisite, so the diagram leaves it out too. These courses also need CSCI 305, but their catalog descriptions suggest no topic link to CSCI 201, so the diagrams below leave them out:
 
 - [CSCI 321 Game Programming](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=321)
 - [CSCI 345 Object Oriented Design](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=345)
