@@ -12,8 +12,9 @@ chapters/_subfiles/course-connections/:
 - _links-table.qmd: every topic link, with its basis
 - _other-courses.qmd: courses that need CSCI 305 but name no 201 topic
 - _modules.mmd: CSCI 201's modules and how they build on each other
-- _topics-within.mmd: CSCI 201's topics, by module, and every link among them
+- _topics-<thread>.mmd: one per thread, its topics by module, and the links into them
 - _topics-within.qmd: the reason for each link inside CSCI 201
+- _site-legend.qmd: the colors of the notes sites
 
 It also rewrites the "Lecture Notes" navbar menu and sidebar section in
 _quarto-website.yml, after their `# BEGIN lecture-notes-*` marker comments
@@ -204,9 +205,20 @@ def module_url(d, module):
     return topic_url(d, first)
 
 
+def module_site(d, module):
+    """The notes site that teaches a module: the site its topics link to."""
+    return notes_site(module_url(d, module))
+
+
+def site_style(d, site):
+    """Mermaid style values that color a module by its notes site."""
+    c = d["site_colors"][site]
+    return f'fill:{c["fill"]},stroke:{c["stroke"]},stroke-width:2px'
+
+
 def mermaid_modules(d):
-    """One box per module of CSCI 201, with an arrow wherever a topic of one
-    module links to a topic of another."""
+    """One box per module of CSCI 201, colored by notes site, with an arrow
+    wherever a topic of one module links to a topic of another."""
     module_of = {t["id"]: t["module"] for t in within_topics(d)}
     pairs = {(module_of[l["from"]], module_of[l["to"]]) for l in within_links(d)}
     lines = [f"%% {HEADER}", "flowchart TB"]
@@ -219,23 +231,66 @@ def mermaid_modules(d):
             if a != b and (a, b) in pairs:
                 lines.append(f'  {nid("m", a)} --> {nid("m", b)}')
     for m in d["modules"]:
+        lines.append(f'  style {nid("m", m["id"])} {site_style(d, module_site(d, m))}')
+    for m in d["modules"]:
         lines.append(click(nid("m", m["id"]), module_url(d, m), "Open the notes"))
     return "\n".join(lines) + "\n"
 
 
-def mermaid_within(d):
-    """CSCI 201's topics, grouped by module, with every link among them."""
-    # Top to bottom, so the page's width holds the drawing.
+def mermaid_thread(d, thread):
+    """The topics of one thread's modules, grouped by module and colored by
+    notes site, with the links among them.
+    One diagram per thread, without the other threads' topics, keeps each
+    narrow enough for the page; the module diagram and the list of reasons
+    show the links between threads."""
+    module_of = {t["id"]: t["module"] for t in within_topics(d)}
+    mine = {m["id"] for m in d["modules"] if m["thread"] == thread["id"]}
+    links = [l for l in within_links(d)
+             if module_of[l["from"]] in mine and module_of[l["to"]] in mine]
+    shown = {t["id"] for t in within_topics(d) if t["module"] in mine}
+    # No module boxes: Mermaid widens a box to reach every edge that leaves
+    # it, which made these diagrams wider than the page (2026-12-10).
+    # Each topic is colored by its module's notes site instead.
     lines = [f"%% {HEADER}", "flowchart TB"]
-    for m in d["modules"]:
-        lines.append(f'  subgraph {nid("m", m["id"])}{label(m["label"])}')
-        for t in within_topics(d):
-            if t["module"] == m["id"]:
-                lines.append(f'    {nid("t", t["id"])}{label(t["label"])}')
-        lines.append("  end")
-    for link in within_links(d):
+    by_module = {m["id"]: m for m in d["modules"]}
+    for t in within_topics(d):
+        if t["id"] in shown:
+            lines.append(f'  {nid("t", t["id"])}{label(t["label"])}')
+    for link in links:
         lines.append(f'  {nid("t", link["from"])} {ARROW[link["basis"]]} {nid("t", link["to"])}')
-    lines += click_lines(d, within_topics(d))
+    for t in within_topics(d):
+        if t["id"] in shown:
+            site = module_site(d, by_module[t["module"]])
+            lines.append(f'  style {nid("t", t["id"])} {site_style(d, site)}')
+    lines += click_lines(d, [t for t in within_topics(d) if t["id"] in shown])
+    return "\n".join(lines) + "\n"
+
+
+def thread_figures(d):
+    """A heading and a Mermaid figure per thread, for chapters/topic-map.qmd
+    to include; the `file:` paths are relative to that page."""
+    lines = [f"<!-- {HEADER} -->"]
+    for th in d["threads"]:
+        lines += [
+            "",
+            f'### {th["label"]}',
+            "",
+            "```{mermaid}",
+            f'%%| label: fig-topics-{th["id"]}',
+            f'%%| fig-cap: "The topics of the {th["label"].lower()} thread, '
+            'with an arrow from each topic to the topics that build on it."',
+            f'%%| file: _subfiles/course-connections/_topics-{th["id"]}.mmd',
+            "```",
+        ]
+    return "\n".join(lines) + "\n"
+
+
+def site_legend(d):
+    """The color key: one bullet per notes site, linked."""
+    lines = [f"<!-- {HEADER} -->", ""]
+    for key in notes_sites(d):
+        c = d["site_colors"][key]
+        lines.append(f'- {c["name"]}: [{d["notes_sites"][key]}]({NOTES_HOST}{key}/)')
     return "\n".join(lines) + "\n"
 
 
@@ -419,6 +474,14 @@ def check_data(d):
                for k in named if k not in titled]
     errors += [f"notes_sites: no CSCI 201 topic links {k}; remove it"
                for k in titled if k not in named]
+    colors = d.get("site_colors") or {}
+    errors += [f"site_colors: no color for notes site {k}" for k in named if k not in colors]
+    errors += [f"site_colors: {k} is not a notes site; remove it" for k in colors if k not in named]
+    for m in d["modules"]:
+        sites = {notes_site(t.get("url")) for t in d["topics"] if t.get("module") == m["id"]}
+        if len(sites) > 1:
+            errors.append(f'module {m["id"]}: its topics link {sorted(map(str, sites))}; '
+                          "a module's topics must all be on one notes site")
     return errors
 
 
@@ -444,9 +507,12 @@ def main():
         "_links-table.qmd": links_table(d),
         "_other-courses.qmd": other_courses(d),
         "_modules.mmd": mermaid_modules(d),
-        "_topics-within.mmd": mermaid_within(d),
         "_topics-within.qmd": within_list(d),
+        "_site-legend.qmd": site_legend(d),
+        "_topics-by-thread.qmd": thread_figures(d),
     }
+    for th in d["threads"]:
+        files[f'_topics-{th["id"]}.mmd'] = mermaid_thread(d, th)
     stale = []
     if not args.check:
         OUT.mkdir(parents=True, exist_ok=True)

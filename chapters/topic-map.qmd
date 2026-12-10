@@ -12,7 +12,7 @@ format:
 ---
 
 This page shows how the topics of CSCI 201 build on each other.
-The course has three threads:
+Its topics fall into a few threads, each drawn below:
 logic and proof,
 the discrete structures
 ([sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set),
@@ -33,27 +33,29 @@ draws every definition and [theorem](https://morrison-lab.github.io/mcs/chapters
 ## Module by Module
 
 An arrow runs from a module to a module that uses it.
+Each module's color shows which notes site teaches it:
+
+{{< include _subfiles/course-connections/_site-legend.qmd >}}
+
 Click a module to open its notes.
 
 ```{mermaid}
 %%| label: fig-modules
-%%| fig-cap: "The modules of CSCI 201, with an arrow from each module to the modules that build on it."
+%%| fig-cap: "The modules of CSCI 201, colored by notes site, with an arrow from each module to the modules that build on it."
 %%| file: _subfiles/course-connections/_modules.mmd
 ```
 
 ## Topic by Topic
 
-Each box is a module, holding its topics.
+There is one diagram per thread.
+Each box is a topic, colored by the notes site that teaches it, as in the module diagram.
+The module diagram above and the list below show the links between threads.
 A solid arrow follows the order the notes teach the topics in;
 a dashed arrow joins topics that the notes teach apart,
 where the later one uses the earlier one.
 Click a topic to open its notes.
 
-```{mermaid}
-%%| label: fig-topics-within
-%%| fig-cap: "The topics of CSCI 201, grouped by module, with an arrow from each topic to the topics that build on it."
-%%| file: _subfiles/course-connections/_topics-within.mmd
-```
+{{< include _subfiles/course-connections/_topics-by-thread.qmd >}}
 
 ## Why Each Link Holds
 

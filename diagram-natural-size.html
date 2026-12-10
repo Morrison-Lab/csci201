@@ -1,13 +1,23 @@
 <script>
 // Mermaid shrinks a wide diagram to fit the text column, which makes its labels tiny.
-// Once a diagram is drawn, give it its natural width, and let the figure scroll sideways.
+// Once a diagram is drawn, give it its natural width, shrunk to fit the column
+// when that keeps its labels at least MIN_SCALE of their size;
+// a wider one keeps its natural width, starts at the column's left edge
+// (centered, its left part could not be scrolled to) and scrolls sideways.
+var MIN_SCALE = 0.8;
 document.addEventListener("DOMContentLoaded", function () {
   function widen(svg) {
     var box = svg.viewBox && svg.viewBox.baseVal;
     if (!box || !box.width) return;
-    svg.style.setProperty("max-width", "none", "important");
+    var column = svg.parentElement.clientWidth;
     svg.style.setProperty("width", box.width + "px", "important");
+    if (box.width * MIN_SCALE <= column) {
+      svg.style.setProperty("max-width", "100%", "important");
+      return;
+    }
+    svg.style.setProperty("max-width", "none", "important");
     svg.parentElement.style.overflowX = "auto";
+    svg.parentElement.style.textAlign = "left";
   }
   function widenAll() {
     document.querySelectorAll("svg[id^='fig-']").forEach(widen);

@@ -138,6 +138,14 @@ notes_sites:
   ifp: Introduction to Functional Programming
   dsc: Discrete Structures for Computing
 
+# The color of each notes site's modules on the "How the Topics Connect" page.
+# Light fills keep the dark label text readable; `name` is the color's name
+# in the page's key.
+site_colors:
+  mcs: {name: Blue, fill: "#DCEAF9", stroke: "#1565C0"}
+  ifp: {name: Green, fill: "#E2F2DA", stroke: "#2E7D32"}
+  dsc: {name: Orange, fill: "#FCE6CF", stroke: "#E65100"}
+
 # The modules of CSCI 201, in the order the notes teach them.
 # Each CSCI 201 topic names its module, and the "How the Topics Connect"
 # page draws one box per module.
@@ -146,17 +154,18 @@ notes_sites:
 # page's list of reasons.
 threads:
   - {id: logic-proof, label: Logic and Proof}
-  - {id: structures, label: Discrete Structures}
+  - {id: sets-functions, label: "Sets, Functions and Relations"}
+  - {id: structures, label: "Graphs, Trees and Automata"}
   - {id: recursion, label: Recursion}
 modules:
   - {id: logic, label: Logic, thread: logic-proof}
   - {id: proofs, label: Proofs, thread: logic-proof}
-  - {id: sets, label: Sets, thread: structures}
-  - {id: functions, label: Functions, thread: structures}
+  - {id: sets, label: Sets, thread: sets-functions}
+  - {id: functions, label: Functions, thread: sets-functions}
   - {id: induction, label: Induction and Recursion, thread: recursion}
   - {id: growth, label: Recurrences and Growth, thread: recursion}
   - {id: fp, label: Functional Programming, thread: recursion}
-  - {id: relations, label: Relations, thread: structures}
+  - {id: relations, label: Relations, thread: sets-functions}
   - {id: graphs, label: Graphs, thread: structures}
   - {id: trees, label: Trees, thread: structures}
   - {id: automata, label: State Machines and Automata, thread: structures}
@@ -209,6 +218,11 @@ topics:
     module: sets
     label: sets
     url: https://morrison-lab.github.io/mcs/chapters/sets.html
+  - id: set-proofs
+    course: csci201
+    module: sets
+    label: proofs with sets
+    url: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
   - id: functions
     course: csci201
     module: functions
@@ -423,7 +437,7 @@ links:
   - {from: growth, to: asymptotic, basis: sequence,
      why: "asymptotic notation names classes of growth rates"}
   - {from: sets, to: functions, basis: sequence,
-     why: "a function assigns to each element of its domain, a set, one element of its codomain, another set"}
+     why: "a function assigns to each element of one set, its domain, one element of another set, its codomain"}
   - {from: functions, to: relations, basis: sequence,
      why: "a function is a relation in which each input has exactly one output"}
   - {from: relations, to: graphs, basis: sequence,
@@ -448,7 +462,10 @@ links:
   - {from: logic, to: sets, basis: inferred,
      why: "union, intersection and complement are defined by or, and and not"}
   - {from: predicates, to: sets, basis: inferred,
-     why: "set-builder notation defines a set by a predicate"}
+     why: "set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional"}
+  - {from: sets, to: set-proofs, basis: sequence}
+  - {from: [logic, proof-direct], to: set-proofs, basis: inferred,
+     why: "a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional"}
   - {from: sets, to: relations, basis: inferred,
      why: "a relation is a set of ordered pairs, a subset of a Cartesian product"}
   - {from: induction, to: recurrences, basis: inferred,

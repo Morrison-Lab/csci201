@@ -8,17 +8,18 @@
 - [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html): Most theorems are quantified conditionals, and a direct proof assumes the hypothesis about an arbitrary element.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) and [proofs by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html): A proof is a chain of inference rules and logical equivalences applied to propositions.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Union, intersection and complement are defined by or, and and not.
-- [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Set-builder notation defines a set by a predicate.
+- [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional.
+- [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) and [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) to [proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html): A set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional.
 
 #### From Proofs
 
 - [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) to [contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html): A proof by contrapositive is a direct proof of the contrapositive.
 
-### Discrete Structures
+### Sets, Functions and Relations
 
 #### From Sets
 
-- [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [functions](https://morrison-lab.github.io/mcs/chapters/functions.html): A function assigns to each element of its domain, a set, one element of its codomain, another set.
+- [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [functions](https://morrison-lab.github.io/mcs/chapters/functions.html): A function assigns to each element of one set, its domain, one element of another set, its codomain.
 - [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [relations](https://morrison-lab.github.io/dsc/chapters/relations.html): A relation is a set of ordered pairs, a subset of a Cartesian product.
 
 #### From Functions
@@ -30,6 +31,8 @@
 #### From Relations
 
 - [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) to [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): A directed graph is a relation on its set of vertices.
+
+### Graphs, Trees and Automata
 
 #### From Graphs
 

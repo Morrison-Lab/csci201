@@ -13,6 +13,7 @@ flowchart TB
   m_automata["State Machines and Automata"]
   m_logic --> m_proofs
   m_logic --> m_sets
+  m_proofs --> m_sets
   m_proofs --> m_induction
   m_sets --> m_functions
   m_sets --> m_relations
@@ -26,6 +27,17 @@ flowchart TB
   m_relations --> m_graphs
   m_graphs --> m_trees
   m_graphs --> m_automata
+  style m_logic fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style m_proofs fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style m_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style m_functions fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style m_induction fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style m_growth fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style m_fp fill:#E2F2DA,stroke:#2E7D32,stroke-width:2px
+  style m_relations fill:#FCE6CF,stroke:#E65100,stroke-width:2px
+  style m_graphs fill:#FCE6CF,stroke:#E65100,stroke-width:2px
+  style m_trees fill:#FCE6CF,stroke:#E65100,stroke-width:2px
+  style m_automata fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   click m_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
   click m_proofs "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
   click m_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
