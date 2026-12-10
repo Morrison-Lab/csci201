@@ -6,7 +6,7 @@ Induction, loop invariants, recursion, recurrences and growth
 
 Published
 
-Last modified: 2026-12-09 15:39:39 (PST)
+Last modified: 2026-12-10 02:39:55 (PST)
 
 This sheet comes printed with Midterm 2. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-2.pdf) to print it.
 
@@ -14,7 +14,7 @@ This sheet comes printed with Midterm 2. You may not bring your own notes, so st
 
 |  |  |
 |----|----|
-| [Integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), rationals, [reals](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) | $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
+| [Integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), [rationals](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-rational-numbers), [reals](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) | $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
 | [Even](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-even-odd) | $(n \text{ even}) \Leftrightarrow (\exists k \in \mathbb{Z}, n = 2 k)$ |
 | [Odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) | $(n \text{ odd}) \Leftrightarrow (\exists k \in \mathbb{Z}, n = 2 k + 1)$ |
 | Parity | $\forall n \in \mathbb{Z}, (((n \text{ even}) \lor (n \text{ odd})) \land (\neg ((n \text{ even}) \land (n \text{ odd}))))$ |
@@ -32,8 +32,8 @@ Table 1: Integers.
 |----|----|
 | Sum | $\sum_{i=1}^{n} a_i = a_1 + a_2 + \cdots + a_n$ |
 | [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($b, k, n \in \mathbb{Z}$) | $(P(b) \land (\forall k \ge b, (P(k) \Rightarrow P(k + 1)))) \Rightarrow (\forall n \ge b, P(n))$ |
-| Base case | $P(b)$ |
-| Inductive step | assume $P(k)$ (the induction hypothesis), show $P(k + 1)$ |
+| [Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) | $P(b)$ |
+| Inductive step | assume $P(k)$ (the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)), show $P(k + 1)$ |
 
 Table 2: Induction.
 
@@ -94,8 +94,8 @@ Table 6: Recurrences.
 | [Big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) ($c \in \mathbb{R}$; $N, n \in \mathbb{Z}$) | $(f(n) = O(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \le c \mathopen{}\left|g(n)\right|\mathclose{})$ |
 | [Big-Omega](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-omega) | $(f(n) = \Omega(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \ge c \mathopen{}\left|g(n)\right|\mathclose{})$ |
 | [Big-Theta](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-theta) | $(f(n) = \Theta(g(n))) \Leftrightarrow ((f(n) = O(g(n))) \land (f(n) = \Omega(g(n))))$ |
-| Witnesses | the numbers $c$ and $N$ |
+| [Witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness) | the numbers $c$ and $N$ |
 
-Table 7: Growth of functions.
+Table 7: Growth of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 Back to top

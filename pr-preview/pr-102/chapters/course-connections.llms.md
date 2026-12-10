@@ -6,7 +6,7 @@ How its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-09 15:39:39 (PST)
+Last modified: 2026-12-10 02:39:55 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 
@@ -85,7 +85,7 @@ flowchart LR
 
 Figure 1: The courses before and after CSCI 201, by their catalog prerequisites.
 
-CSCI 405 also needs MATH 341 or 441, and several later courses need MATH 204 or 341 as well; the diagram leaves those math courses out. These courses also need CSCI 305, but their catalog descriptions suggest no topic link to CSCI 201, so the diagrams below leave them out:
+CSCI 405 also needs MATH 341 or 441, and several later courses need MATH 204 or 341 as well; the diagram leaves those math courses out. [MATH 309, Introduction to Proof in Discrete Mathematics](https://morrison-lab.github.io/swc/course/MATH-309.html) covers much of the discrete mathematics of CSCI 201, but neither course lists the other as a prerequisite, so the diagram leaves it out too. These courses also need CSCI 305, but their catalog descriptions suggest no topic link to CSCI 201, so the diagrams below leave them out:
 
 - [CSCI 321 Game Programming](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=321)
 - [CSCI 345 Object Oriented Design](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=345)
@@ -311,21 +311,21 @@ flowchart LR
   click t_state_machines "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
   click t_automata "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
   click t_trees "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
-  click t_t305_general "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_search "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_balanced "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_hash "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_sorting "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_dnc "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_correctness "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_runtime "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_general "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_search "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_balanced "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_hash "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_sorting "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_dnc "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_correctness "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_runtime "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
   click t_t401_machines "https://morrison-lab.github.io/ccds/models-of-computation.html" "Open the notes" _blank
-  click t_t401_languages "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401" "Open the catalog entry" _blank
-  click t_t401_grammars "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401" "Open the catalog entry" _blank
-  click t_t510_fsm "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510" "Open the catalog entry" _blank
-  click t_t510_stack "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510" "Open the catalog entry" _blank
+  click t_t401_languages "https://morrison-lab.github.io/afl/chapters/regular-languages.html" "Open the notes" _blank
+  click t_t401_grammars "https://morrison-lab.github.io/afl/chapters/context-free-grammars.html" "Open the notes" _blank
+  click t_t510_fsm "https://morrison-lab.github.io/afl/chapters/regular-languages.html" "Open the notes" _blank
+  click t_t510_stack "https://morrison-lab.github.io/afl/chapters/pushdown-automata.html" "Open the notes" _blank
   click t_t510_turing "https://morrison-lab.github.io/ccds/models-of-computation.html" "Open the notes" _blank
-  click t_t510_chomsky "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510" "Open the catalog entry" _blank
+  click t_t510_chomsky "https://morrison-lab.github.io/afl/chapters/chomsky-hierarchy.html" "Open the notes" _blank
 ```
 
 Figure 3: The topics of CSCI 201 that CSCI 305, 401 and 510 build on.
@@ -393,16 +393,16 @@ flowchart LR
   click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
   click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
   click t_spanning_trees "https://morrison-lab.github.io/dsc/chapters/spanning-trees.html" "Open the notes" _blank
-  click t_t305_correctness "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
-  click t_t305_runtime "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305" "Open the catalog entry" _blank
+  click t_t305_correctness "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t305_runtime "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
   click t_t405_time "https://morrison-lab.github.io/ccds/p-and-np.html" "Open the notes" _blank
   click t_t405_space "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
-  click t_t405_paths "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
-  click t_t405_spanning "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
-  click t_t405_flows "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
-  click t_t405_dp "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
-  click t_t405_greedy "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
-  click t_t405_random "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
+  click t_t405_paths "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t405_spanning "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t405_flows "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t405_dp "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t405_greedy "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
+  click t_t405_random "https://morrison-lab.github.io/dsa/" "Open the notes" _blank
   click t_t405_proofs "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405" "Open the catalog entry" _blank
   click t_t405_np "https://morrison-lab.github.io/ccds/reductions.html" "Open the notes" _blank
 ```
@@ -547,37 +547,37 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 201: spanning trees](https://morrison-lab.github.io/dsc/chapters/spanning-trees.html) | sequence |  |
 | [CSCI 201: state machines](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | sequence |  |
 | [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | [CSCI 201: functional programming in Racket](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) | sequence |  |
-| [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: general trees](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | named |  |
-| [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: search trees](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | named |  |
-| [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: balanced trees](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | named |  |
-| [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | [CSCI 305: divide and conquer](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | a divide-and-conquer algorithm calls itself on smaller parts |
-| [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 305: divide and conquer](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | a divide-and-conquer algorithm’s running time is a recurrence |
-| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 305: runtime analysis](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | running times are stated in asymptotic notation |
-| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 305: runtime analysis](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | running times are stated in asymptotic notation |
-| [CSCI 201: induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction) | [CSCI 305: correctness proofs](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | correctness proofs of recursive algorithms are induction proofs |
-| [CSCI 201: strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | [CSCI 305: correctness proofs](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | correctness proofs of recursive algorithms are induction proofs |
-| [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | [CSCI 305: correctness proofs](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | correctness proofs of loops use loop invariants |
-| [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | [CSCI 305: hash tables](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | a hash table stores a function from keys to values |
-| [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | [CSCI 305: sorting algorithms](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | inferred | the standard proofs that insertion and selection sort work are loop invariants |
+| [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: general trees](https://morrison-lab.github.io/dsa/) | named |  |
+| [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: search trees](https://morrison-lab.github.io/dsa/) | named |  |
+| [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: balanced trees](https://morrison-lab.github.io/dsa/) | named |  |
+| [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | [CSCI 305: divide and conquer](https://morrison-lab.github.io/dsa/) | inferred | a divide-and-conquer algorithm calls itself on smaller parts |
+| [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 305: divide and conquer](https://morrison-lab.github.io/dsa/) | inferred | a divide-and-conquer algorithm’s running time is a recurrence |
+| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | inferred | running times are stated in asymptotic notation |
+| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | inferred | running times are stated in asymptotic notation |
+| [CSCI 201: induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction) | [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | inferred | correctness proofs of recursive algorithms are induction proofs |
+| [CSCI 201: strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | inferred | correctness proofs of recursive algorithms are induction proofs |
+| [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | inferred | correctness proofs of loops use loop invariants |
+| [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | [CSCI 305: hash tables](https://morrison-lab.github.io/dsa/) | inferred | a hash table stores a function from keys to values |
+| [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | [CSCI 305: sorting algorithms](https://morrison-lab.github.io/dsa/) | inferred | the standard proofs that insertion and selection sort work are loop invariants |
 | [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 401: Turing machines](https://morrison-lab.github.io/ccds/models-of-computation.html) | inferred | a Turing machine extends a finite automaton with an unbounded tape |
-| [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 401: formal languages](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401) | inferred | a formal language is a set of strings |
-| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 401: grammars](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=401) | inferred | the languages that finite automata accept are the languages of regular grammars |
-| [CSCI 201: state machines](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: finite state machines](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510) | named |  |
-| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: finite state machines](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510) | named |  |
-| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: stack machines](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510) | inferred | a stack machine extends a finite automaton with a stack |
+| [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 401: formal languages](https://morrison-lab.github.io/afl/chapters/regular-languages.html) | inferred | a formal language is a set of strings |
+| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 401: grammars](https://morrison-lab.github.io/afl/chapters/context-free-grammars.html) | inferred | the languages that finite automata accept are the languages of regular grammars |
+| [CSCI 201: state machines](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: finite state machines](https://morrison-lab.github.io/afl/chapters/regular-languages.html) | named |  |
+| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: finite state machines](https://morrison-lab.github.io/afl/chapters/regular-languages.html) | named |  |
+| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: stack machines](https://morrison-lab.github.io/afl/chapters/pushdown-automata.html) | inferred | a stack machine extends a finite automaton with a stack |
 | [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: Turing machines](https://morrison-lab.github.io/ccds/models-of-computation.html) | inferred | a Turing machine extends a finite automaton with an unbounded tape |
-| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: the Chomsky hierarchy](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=510) | inferred | the hierarchy sorts languages by the machine that accepts them, and the finite automaton is the weakest |
-| [CSCI 305: runtime analysis](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | [CSCI 405: time complexity](https://morrison-lab.github.io/ccds/p-and-np.html) | named |  |
+| [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: the Chomsky hierarchy](https://morrison-lab.github.io/afl/chapters/chomsky-hierarchy.html) | inferred | the hierarchy sorts languages by the machine that accepts them, and the finite automaton is the weakest |
+| [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | [CSCI 405: time complexity](https://morrison-lab.github.io/ccds/p-and-np.html) | named |  |
 | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 405: time complexity](https://morrison-lab.github.io/ccds/p-and-np.html) | inferred | time and space bounds are stated in asymptotic notation |
 | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 405: space complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | time and space bounds are stated in asymptotic notation |
 | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 405: time complexity](https://morrison-lab.github.io/ccds/p-and-np.html) | inferred | time and space bounds are stated in asymptotic notation |
 | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 405: space complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | time and space bounds are stated in asymptotic notation |
-| [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 405: shortest paths](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | a network in these problems is a weighted graph |
-| [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 405: flows](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | a network in these problems is a weighted graph |
-| [CSCI 201: breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) | [CSCI 405: shortest paths](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | shortest-path algorithms extend breadth-first search |
-| [CSCI 201: spanning trees](https://morrison-lab.github.io/dsc/chapters/spanning-trees.html) | [CSCI 405: spanning trees](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | named |  |
-| [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 405: dynamic programming](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | dynamic programming evaluates a recurrence bottom-up |
-| [CSCI 305: correctness proofs](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=305) | [CSCI 405: formal proofs of correctness](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | named |  |
+| [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 405: shortest paths](https://morrison-lab.github.io/dsa/) | inferred | a network in these problems is a weighted graph |
+| [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 405: flows](https://morrison-lab.github.io/dsa/) | inferred | a network in these problems is a weighted graph |
+| [CSCI 201: breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) | [CSCI 405: shortest paths](https://morrison-lab.github.io/dsa/) | inferred | shortest-path algorithms extend breadth-first search |
+| [CSCI 201: spanning trees](https://morrison-lab.github.io/dsc/chapters/spanning-trees.html) | [CSCI 405: spanning trees](https://morrison-lab.github.io/dsa/) | named |  |
+| [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 405: dynamic programming](https://morrison-lab.github.io/dsa/) | inferred | dynamic programming evaluates a recurrence bottom-up |
+| [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | [CSCI 405: formal proofs of correctness](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | named |  |
 | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | [CSCI 405: formal proofs of correctness](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | correctness proofs use the direct, contrapositive and contradiction methods |
 | [CSCI 201: contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | [CSCI 405: formal proofs of correctness](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | correctness proofs use the direct, contrapositive and contradiction methods |
 | [CSCI 201: proofs by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | [CSCI 405: formal proofs of correctness](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | correctness proofs use the direct, contrapositive and contradiction methods |

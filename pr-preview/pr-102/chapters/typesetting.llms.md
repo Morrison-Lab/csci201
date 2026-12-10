@@ -6,7 +6,7 @@ How to type math, proofs and code for CSCI 201, with Quarto or the tool you alre
 
 Published
 
-Last modified: 2026-12-09 15:39:39 (PST)
+Last modified: 2026-12-10 02:39:55 (PST)
 
 The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
 
@@ -137,7 +137,7 @@ Each row shows what to type between dollar signs and what you get.
 | `A \times B`, `\mathcal{P}(A)`, `\lvert A \rvert` | $A \times B$, $\mathcal{P}(A)$, $\lvert A \rvert$ |
 | `\mathbb{N}`, `\mathbb{Z}`, `\mathbb{Q}`, `\mathbb{R}` | $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
 
-Plain `{` and `}` are invisible in LaTeX math, so set braces need the backslash: `\{` and `\}`.
+Plain `{` and `}` are invisible in LaTeX math, so [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) braces need the backslash: `\{` and `\}`.
 
 ### Numbers and functions
 
@@ -177,7 +177,7 @@ $$\begin{aligned}
 
 ### Truth tables
 
-In Quarto, Jupyter and other Markdown, write a truth table as a Markdown table:
+In Quarto, Jupyter and other Markdown, write a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) as a Markdown table:
 
 ``` markdown
 | $p$ | $q$ | $p \to q$ |
@@ -201,7 +201,7 @@ If a symbol is not here, draw it in [Detexify](https://detexify.kirelabs.org/cla
 
 ## Diagrams
 
-Graphs, trees and automata are often quicker to draw by hand. Draw them neatly on paper or a tablet. Take a photo or scan, then put the image in your document:
+[Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata are often quicker to draw by hand. Draw them neatly on paper or a tablet. Take a photo or scan, then put the image in your document:
 
 ``` markdown
 ![The graph for Problem 3.](problem-3.jpg)
