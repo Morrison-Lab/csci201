@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 01:43:59 (PST)
+Last modified: 2026-12-10 02:03:04 (PST)
 
 > **NOTE:**
 >
@@ -445,7 +445,17 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 **Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum.
 
-**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
+
+- a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
+- an AI code assistant, such as [GitHub Copilot](https://docs.github.com/en/copilot)’s code completion;
+- an AI tutor;
+- an AI answer in a search engine;
+- an app that writes out worked solutions to math problems.
+
+Spell checkers, grammar checkers that do not rewrite your sentences, and [DrRacket](https://docs.racket-lang.org/drracket/)’s ordinary completion of names you have defined are not AI tools here.
+
+Use AI tools like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
 
 Exams are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 

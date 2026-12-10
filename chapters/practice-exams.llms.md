@@ -6,7 +6,7 @@ Practice midterms with solutions, to take under exam conditions
 
 Published
 
-Last modified: 2026-12-10 01:43:59 (PST)
+Last modified: 2026-12-10 02:03:04 (PST)
 
 Each practice exam has the length, point total and topics of its midterm, with new exercises of the same kinds. None is graded. Take each one on paper, in 50 minutes, with only the [note sheet](../chapters/note-sheets.llms.md) for that exam, and then check your answers against the solutions on its page.
 
