@@ -32,3 +32,12 @@ are university holidays, with no class.
 The midterm dates are tentative.
 If a midterm's date changes, I will announce the change
 at least two weeks before that exam is given.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The Reading column's section numbers come from each book's table of contents:
+Epp's 5th edition as listed on [WebAssign's page for the book](https://www.webassign.net/features/textbooks/eppdiscmath5/details.html),
+the [contents of version 1.4](https://mfleck.cs.illinois.edu/building-blocks/version-1.4/building-blocks.html) of Fleck's book,
+and the contents pages of Rosen's 8th edition.
+:::
