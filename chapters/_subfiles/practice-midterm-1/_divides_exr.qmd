@@ -3,7 +3,7 @@
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
 
-Which statement is true?
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true?
 
 a. $3 \mid 10$
 b. $0 \mid 6$

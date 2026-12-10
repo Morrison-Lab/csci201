@@ -1,11 +1,12 @@
 ::: {#sol-pm1-converse}
 
 (a).
-The converse of $P \Rightarrow Q$ is $Q \Rightarrow P$.
-Option (b) is the inverse,
-option (c) is the contrapositive,
-and option (d) is the negation.
+The [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) of $P \Rightarrow Q$ is $Q \Rightarrow P$.
+Option (b) is the [inverse](https://en.wikipedia.org/wiki/Inverse_(logic)),
+option (c) is the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive),
+and option (d) is the [negation](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not).
 
-[Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) defines the converse, inverse and contrapositive.
+[Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) defines the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse),
+and [Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive).
 
 :::

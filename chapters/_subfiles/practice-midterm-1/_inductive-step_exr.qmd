@@ -3,7 +3,7 @@
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
 
-A proof by induction shows that $2^n > n + 1$ for every integer $n \ge 2$.
+A [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) shows that $2^n > n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 2$.
 Which is the inductive step?
 
 a. Assume that $2^n > n + 1$ for every integer $n \ge 2$, and show that $2^{k + 1} > k + 2$.

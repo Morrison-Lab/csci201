@@ -12,9 +12,9 @@
 | F | F | F | F | T | T | F |
 
 Full credit needs all eight rows right.
-A conditional with a false hypothesis is true,
+A [conditional](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) with a false hypothesis is true,
 which decides the last four rows of both $P \Rightarrow$ columns.
 
-[Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) gives the truth table of each connective.
+[Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) gives the [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) of each connective.
 
 :::

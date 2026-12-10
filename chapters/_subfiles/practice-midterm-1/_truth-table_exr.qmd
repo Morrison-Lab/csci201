@@ -1,7 +1,7 @@
 ::: {#exr-pm1-truth-table answer-space="2.5in"}
 #### A truth table (4 points)
 
-Make a truth table for $P \Rightarrow (Q \land R)$ and $(P \Rightarrow Q) \land R$,
+Make a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) for $P \Rightarrow (Q \land R)$ and $(P \Rightarrow Q) \land R$,
 with a column for each of $Q \land R$ and $P \Rightarrow Q$.
 
 :::

@@ -1,11 +1,11 @@
 ::: {#sol-pm1-induction-sum}
 
-Base case ($n = 1$):
+[Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($n = 1$):
 the left side is $4 \cdot 1 - 3 = 1$,
 and the right side is $1 \cdot (2 \cdot 1 - 1) = 1$.
 
 Inductive step:
-suppose that $\sumto{i}{k} (4i - 3) = k(2k - 1)$ for some integer $k \ge 1$.
+suppose that $\sumto{i}{k} (4i - 3) = k(2k - 1)$ for some [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k \ge 1$.
 Then
 
 $$
@@ -22,7 +22,7 @@ $$
 
 The second line uses the inductive hypothesis.
 So the claim holds for $k + 1$,
-and by induction it holds for every integer $n \ge 1$.
+and by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) it holds for every integer $n \ge 1$.
 
 Full credit needs the base case,
 an inductive hypothesis for one integer $k$,

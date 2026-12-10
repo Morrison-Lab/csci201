@@ -1,9 +1,9 @@
 ::: {#sol-pm1-contrapositive-proof}
 
-We prove the contrapositive:
-for every integer $n$, if $n$ is odd, then $n^3 + 5$ is even.
+We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive):
+for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even.
 
-Let $n$ be an odd integer.
+Let $n$ be an [odd integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd).
 Then $n = 2k + 1$ for some integer $k$.
 So
 
@@ -21,7 +21,7 @@ Here $4k^3 + 6k^2 + 3k + 3$ is an integer,
 because sums and products of integers are integers.
 So $n^3 + 5$ is even.
 The contrapositive is true,
-so the original statement is true.
+so the original [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true.
 
 Full credit needs the odd form of $n$,
 the expansion,

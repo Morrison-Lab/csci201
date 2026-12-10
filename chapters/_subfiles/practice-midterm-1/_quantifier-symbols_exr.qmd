@@ -1,7 +1,7 @@
 ::: {#exr-pm1-quantifier-symbols answer-space="1in"}
 #### Writing a statement in symbols (2 points)
 
-Write this statement in symbols, with quantifiers:
-"there is a real number whose square is greater than every real number."
+Write this [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) in symbols, with [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier):
+"there is a [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) whose square is greater than every real number."
 
 :::

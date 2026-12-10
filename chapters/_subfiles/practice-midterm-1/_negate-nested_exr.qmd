@@ -3,8 +3,8 @@
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
 
-Which statement is the negation of
-"for every integer $n$, there is an integer $m$ such that $m + n = 0$"?
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is the [negation](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not) of
+"for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, there is an integer $m$ such that $m + n = 0$"?
 
 a. For every integer $n$, there is an integer $m$ such that $m + n \neq 0$.
 b. There is an integer $n$ and an integer $m$ such that $m + n \neq 0$.

@@ -14,4 +14,4 @@ and then check your answers against the solutions on its page.
 
 - [Practice Midterm 1](practice-exams/midterm-1.qmd)
   ([PDF without solutions](practice-exams/midterm-1-exercises.pdf)):
-  logic, integers, sets and induction.
+  logic, [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).

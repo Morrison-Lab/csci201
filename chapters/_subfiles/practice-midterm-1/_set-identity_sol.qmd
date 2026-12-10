@@ -1,6 +1,6 @@
 ::: {#sol-pm1-set-identity}
 
-We show that each side is a subset of the other.
+We show that each side is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of the other.
 
 ($\subseteq$)
 Let $x \in (A \cup B) \setminus C$.
@@ -22,11 +22,11 @@ In either case $x \in A \cup B$ and $x \notin C$,
 so $x \in (A \cup B) \setminus C$.
 
 Each side is a subset of the other,
-so the two sets are equal.
+so the two [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) are equal.
 
 Full credit needs both inclusions,
 each with the two cases.
 
-[Set Proofs](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) works proofs of set identities by element chasing.
+[Set Proofs](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) works proofs of set identities by [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) chasing.
 
 :::

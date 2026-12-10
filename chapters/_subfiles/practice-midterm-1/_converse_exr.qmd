@@ -3,7 +3,7 @@
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
 
-Which statement is the converse of
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) of
 "if a triangle is equilateral, then it is isosceles"?
 
 a. If a triangle is isosceles, then it is equilateral.

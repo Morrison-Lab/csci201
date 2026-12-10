@@ -1,7 +1,7 @@
 ::: {#sol-pm1-negate-nested}
 
 (c).
-Negating a statement flips each quantifier and negates the predicate,
+Negating a [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) flips each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) and negates the [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate),
 so $\forall n \in \bbZ, \exists m \in \bbZ, m + n = 0$
 becomes $\exists n \in \bbZ, \forall m \in \bbZ, m + n \neq 0$.
 Option (a) flips no quantifier,
