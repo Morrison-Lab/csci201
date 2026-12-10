@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 00:55:20 (PST)
+Last modified: 2026-12-10 01:26:34 (PST)
 
 > **NOTE:**
 >
@@ -111,7 +111,7 @@ Textbooks that teach discrete mathematics through a [functional programming](htt
 
 - [*Discrete Mathematics and Functional Programming*](https://cs.wheaton.edu/~tvandrun/dmfp/), by Thomas VanDrunen (Franklin, Beedle and Associates, 2012), which teaches the two subjects together, in Standard ML.
 - *Discrete Mathematics Using a Computer*, by John O’Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006), which implements each topic in [Haskell](https://www.haskell.org/); its [companion page](https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/) has the software.
-- *The Haskell Road to Logic, Maths and Programming*, by Kees Doets and Jan van Eijck (College Publications, 2004), free as a PDF from [the CWI repository](https://ir.cwi.nl/pub/17769/).
+- [*The Haskell Road to Logic, Maths and Programming*](https://www.collegepublications.co.uk/computing/?00004), by Kees Doets and Jan van Eijck (2nd edition, College Publications, 2012).
 
 Other useful references for discrete mathematics:
 
