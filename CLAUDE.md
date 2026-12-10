@@ -56,6 +56,10 @@ Authoritative style guides:
   so edit the YAML and rerun it (`check-generated-files.yml`, gha's `check-generated-files`, fails on stale output).
   The script also writes the "Lecture Notes" navbar menu and sidebar section in `_quarto-website.yml`, after their `BEGIN lecture-notes-*` comments (each block runs to the next line indented less than its comment, so it stays last in its list),
   with one link per notes site that CSCI 201's topics link to (`notes_sites` in the YAML titles them)
+- `chapters/practice-exams.qmd`, `chapters/practice-exams/`, `chapters/_subfiles/practice-midterm-*/` --- the ungraded practice midterms and their solutions
+  ([csci201#91](https://github.com/Morrison-Lab/csci201/issues/91)).
+  They are public, so their sources live here and not in the grading repository;
+  write each item new, and keep the graded exams' items out of them
 - `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
   Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
   Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here

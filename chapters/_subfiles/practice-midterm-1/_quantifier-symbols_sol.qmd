@@ -1,0 +1,10 @@
+::: {#sol-pm1-quantifier-symbols}
+
+$\exists x \in \bbR, \forall y \in \bbR, x^2 > y$.
+The order matters:
+one number $x$ must work for every $y$,
+so $\exists x$ comes first.
+
+[Predicates and Quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) covers nested quantifiers.
+
+:::
