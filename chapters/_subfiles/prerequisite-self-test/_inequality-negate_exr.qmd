@@ -2,7 +2,7 @@
 #### Negating an inequality
 
 True or false:
-for all real numbers $a$ and $b$,
+[for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) [real numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $a$ and $b$,
 if $a < b$ then $-a < -b$.
 
 :::
