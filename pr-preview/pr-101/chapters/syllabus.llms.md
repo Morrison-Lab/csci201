@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 23:58:33 (PST)
+Last modified: 2026-12-11 01:17:19 (PST)
 
 > **NOTE:**
 >
@@ -371,7 +371,7 @@ Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145]
 
 When writing up your work:
 
-- Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. A full LaTeX document or the equation editor in Word or Google Docs also works. [Typesetting Your Homework](../chapters/typesetting.llms.md) shows how to set each of these up, with a cheat sheet of the math notation this course uses.
+- Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. The simplest route is a Markdown editor such as [Obsidian](https://obsidian.md/), which exports to PDF by itself. A full LaTeX document or the equation editor in Word or Google Docs also works. [Typesetting Your Homework](../chapters/typesetting.llms.md) shows how to set each of these up, with a cheat sheet of the math notation this course uses.
 - If a disability makes typing hard, arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)). If your tools break before a deadline, submit a clear scan of handwritten work, and say so in the submission comment. Exams are written by hand, in class.
 - Hand-drawn diagrams are welcome when they help illustrate a concept, as long as they are legible.
 - Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
