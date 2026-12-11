@@ -1,9 +1,13 @@
 ::: {#sol-pm3-tree-leaves-mc}
 
 (d).
-A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with $16$ vertices has $15$ edges ([the number of edges of a tree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#thm-tree-edges)),
-so by the [handshake theorem](https://morrison-lab.github.io/dsc/chapters/graphs.html#thm-handshake) its [degrees](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) add up to $2 \cdot 15 = 30$.
-If $x$ vertices have degree $1$, the other $16 - x$ have degree $3$, so
+A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with $16$ vertices has $15$ edges
+([the number of edges of a tree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#thm-tree-edges)),
+so by the [handshake theorem](https://morrison-lab.github.io/dsc/chapters/graphs.html#thm-handshake)
+its [degrees](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) add up to $2 \cdot 15 = 30$.
+If $x$ vertices have degree $1$,
+the other $16 - x$ have degree $3$,
+so
 
 $$
 x + 3 (16 - x) = 30,

@@ -2,11 +2,15 @@
 
 (c).
 The [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) starts in $p$.
-From $p$ and from $q$, both inputs lead to $p$ or $q$, <!-- check-term-links: allow: a DFA's input symbols, not a function's argument -->
-so every [run](https://morrison-lab.github.io/dsc/chapters/automata.html#def-run) stays in $p$ and $q$ and never enters $r$.
-The empty [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) the DFA in $p$, and $\mathtt{b}$ leaves it in $q$,
+From $p$ and from $q$,
+both inputs lead to $p$ or $q$, <!-- check-term-links: allow: a DFA's input symbols, not a function's argument -->
+so every [run](https://morrison-lab.github.io/dsc/chapters/automata.html#def-run) stays in $p$ and $q$
+and never enters $r$.
+The empty [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) leaves the DFA in $p$, <!-- check-term-links: allow: the verb leaves, not the leaves of a tree -->
+and $\mathtt{b}$ leaves it in $q$, <!-- check-term-links: allow: the verb leaves, not the leaves of a tree -->
 so (a), (b) and (d) are wrong.
-The row of $r$ never matters: the DFA [accepts](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-accept) the same strings without it.
+The row of $r$ never matters:
+the DFA [accepts](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-accept) the same strings without it.
 
 [State-Transition Tables](https://morrison-lab.github.io/dsc/chapters/transition-tables.html) shows how to follow a run in a table.
 

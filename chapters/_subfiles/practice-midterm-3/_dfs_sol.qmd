@@ -2,12 +2,15 @@
 
 $d, f, b, e, c, a, g$.
 
-From $d$ the search goes to $f$, then $b$, then $e$, then $c$, then $a$,
+From $d$ the search goes to $f$,
+then $b$, then $e$, then $c$, then $a$,
 whose [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent) $d$ and $c$ are already marked.
-It returns to $e$, whose last neighbor $g$ is not yet marked.
+It returns to $e$,
+whose last neighbor $g$ is not yet marked.
 
 Full credit needs the whole order;
-a search that finishes $f$'s list before going deeper is breadth-first, not depth-first. <!-- check-term-links: allow: the verb list, not a list data structure -->
+a search that finishes $f$'s list before going deeper <!-- check-term-links: allow: a vertex's adjacency list, not a list data structure -->
+is breadth-first, not depth-first.
 
 [Graph Search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) traces [depth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-dfs).
 

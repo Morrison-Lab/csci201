@@ -16,6 +16,6 @@ Which state is the DFA never in, whatever [string](https://morrison-lab.github.i
 a. $p$
 b. $q$
 c. $r$
-d. None: for each state, some string [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) the DFA in it.
+d. None: for each state, some string leaves the DFA in it. <!-- check-term-links: allow: the verb leaves, not the leaves of a tree -->
 
 :::

@@ -2,8 +2,10 @@
 
 $-5, -2, 1, 4, 7, 10$.
 
-$b \in [1]$ when $1 \sim b$, that is, when $3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $1 + 2 b$.
-Since $1 + 2 b = 3 b - (b - 1)$, that happens exactly when $3$ divides $b - 1$:
+$b \in [1]$ when $1 \sim b$,
+that is, when $3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $1 + 2 b$.
+Since $1 + 2 b = 3 b - (b - 1)$,
+that happens exactly when $3$ divides $b - 1$:
 the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of $[1]$ are the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $3 k + 1$.
 
 Full credit needs all six elements and no others.
