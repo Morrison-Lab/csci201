@@ -29,7 +29,7 @@ Other places to get help with the material:
   and the TA in your lab section
   (see [Sections](#sections)).
 - The [CS Tutors Program](https://cs.wwu.edu/cs-tutors-program),
-  free drop-in help with CSCI classes from student tutors,
+  free drop-in help with CSCI classes from student tutors, <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
   in person in Communication Facility 162 and 164,
   Monday to Friday, 4 to 7pm,
   except in the first week of the quarter and finals week.
@@ -159,7 +159,7 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   can petition the Office of Student Life for a
   [Dean's Withdrawal](https://osl.wwu.edu/deans-withdrawals)
   from one class until the Friday of week 8,
-  or from all of their classes until the last Friday of classes.
+  or from all of their classes until the last Friday of classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
 - **Repeat the course.**
   If you finish with a grade
   you are unhappy with,
