@@ -90,6 +90,9 @@ dates:
   worksheet-9:
     long: "Monday, February 1"
     short: "Monday, Feb 1"
+  mid-quarter-survey-open:
+    long: "Wednesday, February 3"
+    short: "Wednesday, Feb 3"
   worksheet-11:
     long: "Wednesday, February 3"
     short: "Wednesday, Feb 3"
@@ -108,6 +111,9 @@ dates:
   worksheet-13:
     long: "Monday, February 8"
     short: "Monday, Feb 8"
+  mid-quarter-survey-close:
+    long: "Wednesday, February 10"
+    short: "Wednesday, Feb 10"
   worksheet-14:
     long: "Wednesday, February 10"
     short: "Wednesday, Feb 10"

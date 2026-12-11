@@ -32,17 +32,17 @@
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 4**               | [Mathematical                | [Mathematical                | Lab 4: the Natural Number    | **Midterm 1**                |
-|                          | induction][ind]              | induction][ind], continued   | Game                         |                              |
-| Jan 24 -- Jan 30         | [induction]{.module}         | [induction]{.module}         |                              | **Homework 3 released**      |
-|                          |                              |                              |                              |                              |
+| **Week 4**               | [Mathematical                | [Mathematical                | Lab 4: the Natural Number    | [**Midterm                   |
+|                          | induction][ind]              | induction][ind], continued   | Game                         | 1**][exam-midterm-1]         |
+| Jan 24 -- Jan 30         | [induction]{.module}         | [induction]{.module}         |                              |                              |
+|                          |                              |                              |                              | **Homework 3 released**      |
 |                          | **Lab 3 due**                | **Review** in the second     |                              |                              |
 |                          |                              | half of class                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5                        | [Recurrence relations][rg]   |
 |                          | [induction]{.module}         | [induction]{.module}         |                              | [growth]{.module}            |
 | Jan 31 -- Feb 6          |                              |                              |                              |                              |
-|                          | **Lab 4 due**                |                              |                              | **Homework 3 due**           |
+|                          | **Lab 4 due**                | Mid-quarter survey opens     |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 4 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -50,34 +50,34 @@
 |                          | continued [growth]{.module}  | functions][rg]: big-O        |                              | [growth]{.module}            |
 | Feb 7 -- Feb 13          |                              | [growth]{.module}            |                              |                              |
 |                          | **Lab 5 due**                |                              |                              | **Homework 4 due**           |
-|                          |                              |                              |                              |                              |
+|                          |                              | Mid-quarter survey closes    |                              |                              |
 |                          |                              |                              |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 7**               | **No class: Presidents'      | **Midterm 2**                | Lab 7: multiplication in the | [Relations][rel]             |
-|                          | Day**                        |                              | Natural Number Game          | [relations]{.module}         |
-| Feb 14 -- Feb 20         |                              | **Lab 6 due**                |                              |                              |
-|                          |                              |                              |                              | **Homework 5 released**      |
+| **Week 7**               | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel]             |
+|                          | Day**                        | 2**][exam-midterm-2]         | Natural Number Game          | [relations]{.module}         |
+| Feb 14 -- Feb 20         |                              |                              |                              |                              |
+|                          |                              | **Lab 6 due**                |                              | **Homework 5 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 8**               | [Equivalence relations;      | [Graphs][gr]: paths, cycles, | Lab 8                        | [Graphs][gr]: breadth-first  |
-|                          | functions][rel]              | connectivity                 |                              | and depth-first traversal    |
-| Feb 21 -- Feb 27         | [relations]{.module}         | [graphs]{.module}            |                              | [graphs]{.module}            |
-|                          |                              |                              |                              |                              |
-|                          | **Lab 7 due**                |                              |                              | **Homework 5 due**           |
-|                          |                              |                              |                              |                              |
+| **Week 8**               | [Equivalence                 | [Graphs][gr]: paths, cycles, | Lab 8                        | [Graphs][gr]: breadth-first  |
+|                          | relations][rel];             | connectivity                 |                              | and depth-first traversal    |
+| Feb 21 -- Feb 27         | [functions][fr]              | [graphs]{.module}            |                              | [graphs]{.module}            |
+|                          | [relations]{.module}         |                              |                              |                              |
+|                          |                              |                              |                              | **Homework 5 due**           |
+|                          | **Lab 7 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 6 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | Lab 9                        | [Finite automata][aut]       |
+| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | Lab 9                        | [Finite automata][dfa]       |
 |                          | continued [graphs]{.module}  | [automata]{.module}          |                              | [automata]{.module}          |
 | Feb 28 -- Mar 6          |                              |                              |                              |                              |
 |                          | **Lab 8 due**                |                              |                              | **Homework 6 due** (no       |
 |                          |                              |                              |                              | extension)                   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [Trees][tr] [trees]{.module} | [Tree traversal][tr]         | Lab 10                       | **Midterm 3**                |
-|                          |                              | [trees]{.module}             |                              |                              |
+| **Week 10**              | [Trees][tr] [trees]{.module} | [Tree traversal][tr]         | Lab 10                       | [**Midterm                   |
+|                          |                              | [trees]{.module}             |                              | 3**][exam-midterm-3]         |
 | Mar 7 -- Mar 13          | **Lab 9 due**                |                              |                              |                              |
 |                          |                              | **Review** (second half)     |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Finals week**          | **Final exam** (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals                             |
+| **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
 | Mar 14 -- Mar 20         |                                                                                                                           |
 |                          | Section 13746 (11:00 lecture): **Tuesday, Mar 16**                                                                        |
@@ -106,3 +106,9 @@
 [gr]: https://morrison-lab.github.io/dsc/chapters/graphs.html
 [aut]: https://morrison-lab.github.io/dsc/chapters/automata.html
 [tr]: https://morrison-lab.github.io/dsc/chapters/trees.html
+[fr]: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
+[dfa]: https://morrison-lab.github.io/dsc/chapters/dfa.html
+[exam-midterm-1]: syllabus.qmd#exam-midterm-1
+[exam-midterm-2]: syllabus.qmd#exam-midterm-2
+[exam-midterm-3]: syllabus.qmd#exam-midterm-3
+[exam-final]: syllabus.qmd#exam-final
