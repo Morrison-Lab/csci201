@@ -124,7 +124,13 @@ A few things to notice:
 Quarto's own [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html)
 page covers lists, tables, bold and italics, and images.
 
-## A Markdown editor (simplest) {#markdown-editors}
+## Other tools
+
+Use whichever of these you already know.
+The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto, Jupyter and the Markdown editors in the next section.
+Word and Google Docs accept most of it.
+
+### A Markdown editor (simplest) {#markdown-editors}
 
 [Markdown](https://commonmark.org/) is plain text with a few marks for formatting,
 such as `##` for a heading.
@@ -136,7 +142,7 @@ so the homework template above works in them too,
 without its first five lines (the `---` block).
 
 - [Obsidian](https://obsidian.md/) is free.
-  To make the PDF, run **Export to PDF** from the note's menu
+  To make the PDF, run Export to PDF from the note's menu
   or the command palette
   ([the Obsidian help on PDF export](https://obsidian.md/help/pdf)).
   Export works in the desktop app, not the phone app.
@@ -160,12 +166,6 @@ without its first five lines (the `---` block).
 Before you submit,
 open the PDF and check that every equation shows as math,
 not as the dollar-sign source.
-
-## Other tools
-
-Use whichever of these you already know.
-The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto, Jupyter and the Markdown editors above.
-Word and Google Docs accept most of it.
 
 ### LaTeX
 
