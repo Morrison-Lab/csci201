@@ -1,0 +1,24 @@
+::: {#exr-pm2-recurrence-mc answer-space="0.5in"}
+#### A recurrence from a function (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Here `(quotient n 3)` is $n / 3$ rounded down.
+
+```racket
+(define (digits3 n)
+  (if (< n 3)
+      1
+      (+ 1 (digits3 (quotient n 3)))))
+```
+
+Let $T(n)$ be the number of calls of `digits3` that the call `(digits3 n)` makes, counting itself.
+Then $T(n) = 1$ for $n < 3$.
+For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$, which recurrence holds?
+
+a. $T(n) = T(n - 1) + 1$
+b. $T(n) = T(\floor{n / 3}) + 1$
+c. $T(n) = 3 T(\floor{n / 3}) + 1$
+d. $T(n) = T(n - 3) + 1$
+
+:::

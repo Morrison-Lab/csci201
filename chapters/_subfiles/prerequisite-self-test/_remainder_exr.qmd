@@ -1,7 +1,7 @@
 :::{#exr-prereq-remainder}
 #### A remainder
 
-In Python, `%` gives the remainder after integer division.
+In Python, `%` gives the remainder after [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division.
 
 What is the value of `2027 % 10`?
 
