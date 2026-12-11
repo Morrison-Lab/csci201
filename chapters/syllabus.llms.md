@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 11:00:58 (PST)
+Last modified: 2026-12-11 11:24:58 (PST)
 
 > **NOTE:**
 >
@@ -311,7 +311,7 @@ Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/
 
 ### Mid-Quarter Survey
 
-In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
+In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. It opens on Wednesday, February 3 and closes on Wednesday, February 10; Canvas gives the closing time. Every question is optional, and it is not graded. In the class after it closes, I will summarize the responses, with what I will change, and what I will keep and why.
 
 > **NOTE:**
 >
