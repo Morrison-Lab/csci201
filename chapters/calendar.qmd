@@ -10,6 +10,7 @@ The topics and dates of future lectures may change.
 The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week;
 this calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
+[How the Topics Connect](topic-map.qmd) shows how each topic builds on earlier ones.
 
 Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027,
 and the last week, March 15 to 19, is finals week.

@@ -8,6 +8,7 @@ using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.ht
 [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)
 within a mathematically grounded framework,
 and the course compares [what functional programming does well with what it does less well](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming).
+[How the Topics Connect](topic-map.qmd) diagrams how these topics build on each other.
 
 ### Course Outcomes {.unnumbered}
 
