@@ -6,9 +6,9 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 01:40:54 (PST)
+Last modified: 2026-12-11 02:19:59 (PST)
 
-The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [How the Topics Connect](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones.
+The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [How the Topics Connect](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each topic below names its module, numbered in the order the course first teaches it; the module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
 Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027, and the last week, March 15 to 19, is finals week. Lectures meet on Mondays, Wednesdays and Fridays. Each section’s two-hour lab meets once a week, on Thursday or Friday; the [syllabus](../chapters/syllabus.llms.md#sections) lists the times and rooms. There is no class on Monday, January 18 (Martin Luther King Jr. Day) or Monday, February 15 (Presidents’ Day). Both are Washington state holidays, set as the third Mondays of January and February ([WAC 357-31-005](https://app.leg.wa.gov/Wac/default.aspx?cite=357-31-005)).
 
