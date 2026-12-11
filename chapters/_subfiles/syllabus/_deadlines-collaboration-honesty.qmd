@@ -34,7 +34,7 @@ You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/c
 but write your own math and code,
 and submit your own answers.
 Do not copy from classmates, the internet or a forum.
-The one exception is code a lab gives you:
+The one exception is code that a lab gives you:
 you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
 **AI tools.**
@@ -50,7 +50,7 @@ Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generati
 - an app that writes out worked solutions to math problems.
 
 Spell checkers, grammar checkers that do not rewrite your sentences,
-and [DrRacket](https://docs.racket-lang.org/drracket/)'s ordinary completion of names you have defined
+and [DrRacket](https://docs.racket-lang.org/drracket/)'s ordinary completion of names that you have defined
 are not AI tools here.
 
 Where AI tools are allowed,
@@ -90,7 +90,7 @@ found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073)
 of the [Western Washington University](https://www.wwu.edu/) Course Catalog;
 [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/)
 explains the procedures and the appeal process.
-Credit every source you use in your work,
+Credit every source that you use in your work,
 such as open-source code or a website.
 Cheating on an exam will result in failing the course (grade of F),
 and I will file documentation of the incident with the university.
