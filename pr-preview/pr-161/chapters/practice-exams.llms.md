@@ -1,0 +1,17 @@
+# Practice Exams
+
+Code
+
+Practice midterms with solutions, to take under exam conditions
+
+Published
+
+Last modified: 2026-12-11 13:27:10 (PST)
+
+Each practice exam has the length, point total and topics of its midterm, with new exercises of the same kinds. None is graded. Take each one on paper, in 50 minutes, with only the [note sheet](../chapters/note-sheets.llms.md) for that exam, and then check your answers against the solutions on its page.
+
+- [Practice Midterm 1](../chapters/practice-exams/midterm-1.llms.md) ([PDF without solutions](practice-exams/midterm-1-exercises.pdf)): logic, [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
+- [Practice Midterm 2](../chapters/practice-exams/midterm-2.llms.md) ([PDF without solutions](practice-exams/midterm-2-exercises.pdf)): [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction), recursion, [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and growth rates.
+- [Practice Midterm 3](../chapters/practice-exams/midterm-3.llms.md) ([PDF without solutions](practice-exams/midterm-3-exercises.pdf)): [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree).
+
+Back to top
