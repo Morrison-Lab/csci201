@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-10 23:13:49 (PST)
+Last modified: 2026-12-10 23:58:33 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
