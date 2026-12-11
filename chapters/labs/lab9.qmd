@@ -1,0 +1,256 @@
+---
+title: "Lab 9"
+subtitle: "Walks in graphs"
+---
+
+\providecommand{\cb}[1]{\mathopen{}\left\{#1\right\}\mathclose{}}
+\providecommand{\set}[1]{{\cb{#1}}}
+\providecommand{\walkvertex}[1]{{v_{#1}}}
+\providecommand{\walkedge}[1]{{e_{#1}}}
+
+CSCI 201, Winter 2027.
+Week 9 lab.
+
+## Before you start
+
+### The big idea
+
+A [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) can be stored as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of its edges or as an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list),
+and a program needs to turn one into the other.
+In this lab you build an adjacency list from a list of edges,
+check whether a list of vertices is a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) or a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path),
+and count walks with a recursion that matches the notes' [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on [powers](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of the [adjacency matrix](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-matrix).
+
+### What you submit
+
+Submit one file, `lab9.rkt`, on Canvas by the deadline.
+Start from [`lab9.rkt`](lab9/lab9.rkt), put your name on its `Name:` line,
+and write your answers that are not code as comments under its label for each task, such as `;; Task 1`.
+Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
+
+The syllabus's rules on
+[collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools)
+apply.
+You may use AI tools on this assignment,
+including for writing answers and code.
+AI tools are not allowed on exams,
+and students who rely heavily on them often struggle there.
+My advice is to use them like a tutor:
+ask for hints, not for answers.
+Naming the AI tools that you used is a request, not a graded rule.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes.
+On the `AI tools used` line at the top of your file, after the colon, please name each AI tool that you used, or write `none`.
+
+### Checking your work
+
+Download [`lab9-test.rkt`](lab9/lab9-test.rkt), put it in the same folder as your `lab9.rkt`, open it in DrRacket and click **Run**. 
+If every test passes, it prints nothing;
+otherwise it names each test that failed,
+including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet.
+Passing the tests does not by itself mean your answers are right:
+the TA also reads your file.
+
+### Rules for this lab
+
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `second`, `rest`, `cons`, `list` and `empty?`.
+You may use `append`, `equal?`, `member` and `assoc`,
+and as always `define`, `cond`, `if`, `and`, `or`, `not`, arithmetic and comparisons.
+Do not use `map`, `filter`, `foldl`, `foldr`, `remove-duplicates` or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as `for` and `for/sum`:
+write out the recursion yourself.
+You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own,
+and you may copy `neighbors` from the notes, as below.
+
+## Tasks
+
+### Storing a graph
+
+Every [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) in this lab is a [simple graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-simple-graph), with no [loops](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-loop) and no [parallel edges](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-parallel-edges).
+An **edge [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)** has one two-element list for each edge, such as `'(1 2)` for the edge $\set{1, 2}$, 
+with each edge listed once, in either order.
+An **[adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list)**, as in
+[the notes](https://morrison-lab.github.io/dsc/chapters/graph-search.html#exr-racket-assoc),
+has one list for each vertex,
+which starts with the vertex and goes on with its [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent).
+The notes' `neighbors` returns the neighbors of a vertex `v` in an adjacency list `G`:
+
+```racket
+(define (neighbors G v)
+  (rest (assoc v G)))
+```
+
+Task 3 asks you to copy it, for the later tasks to use.
+
+#### Task 1 {.unnumbered}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `others` takes a vertex `v` and an edge [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `E`,
+and returns the list of the other ends of the edges of `E` that have `v` as an end,
+in the order the edges appear in `E`.
+For example:
+
+```racket
+(others 'p '((p q) (r s) (t p)))           ; returns '(q t)
+```
+
+Define `others`.
+
+#### Task 2 {.unnumbered}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `adjacency` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `vs` of vertices and an edge list `E`,
+and returns the [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) with one list for each vertex of `vs`, in the order of `vs`.
+For example:
+
+```racket
+(adjacency '(p q r) '((p q) (r q)))        ; returns '((p q) (q p r) (r q))
+```
+
+Define `adjacency`.
+
+### Walks and paths
+
+A [**walk**](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length $n$ is a [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) of vertices and edges $\walkvertex{0}, \walkedge{1}, \walkvertex{1}, \ldots, \walkedge{n}, \walkvertex{n}$
+in which each edge $\walkedge{i}$ has ends $\walkvertex{i - 1}$ and $\walkvertex{i}$.
+In a [simple graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-simple-graph), there is only one edge between two [adjacent vertices](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent),
+so a walk is fixed by its [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of vertices $\walkvertex{0}, \walkvertex{1}, \ldots, \walkvertex{n}$:
+the list is a walk when each vertex in it is adjacent to the next one.
+A [**path**](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path) is a walk whose vertices are all different.
+
+#### Task 3 {.unnumbered}
+
+First, copy `neighbors` from the section Storing a [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) into your file, for `walk?` to use.
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `walk?` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `vs` of vertices of `G` with at least one element,
+and returns `#t`
+if `vs` is a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) in `G`,
+and `#f` otherwise.
+A list of one vertex is a walk of length 0.
+
+```racket
+(walk? '((p q) (q p r) (r q)) '(p q r q))  ; returns #t
+(walk? '((p q) (q p r) (r q)) '(p r))      ; returns #f
+```
+
+Define `walk?`.
+
+#### Task 4 {.unnumbered}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-different?` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)
+and returns `#t` if no element appears in it twice,
+and `#f` otherwise.
+
+```racket
+(all-different? '(p q r))                  ; returns #t
+```
+
+Define `all-different?`.
+
+#### Task 5 {.unnumbered}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `path?` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `vs` of vertices of `G` with at least one element,
+and returns `#t`
+if `vs` is a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path) in `G`,
+and `#f` otherwise.
+
+```racket
+(path? '((p q) (q p r) (r q)) '(p q r q))  ; returns #f
+```
+
+Define `path?`.
+
+### Counting walks
+
+A [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length $k \ge 1$ from $u$ to $v$ starts with a step from $u$ to one of its [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent) $w$,
+and goes on with a walk of length $k - 1$ from $w$ to $v$.
+So the number of walks of length $k$ from $u$ to $v$ is the sum,
+over the neighbors $w$ of $u$, of the number of walks of length $k - 1$ from $w$ to $v$.
+
+#### Task 6 {.unnumbered}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` counts [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk).
+You define it in Task 7.
+In comments, say what the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) of `count-walks` is,
+and justify it by saying how many walks of length 0 there are from `u` to `v`.
+
+#### Task 7 {.unnumbered}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) `k` $\ge 0$,
+and returns the number of [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length `k` from `u` to `v`.
+
+```racket
+(count-walks '((p q) (q p r) (r q)) 'p 'r 2)  ; returns 1
+(count-walks '((p q) (q p r) (r q)) 'p 'r 3)  ; returns 0
+```
+
+You will need a helper that goes through a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent) and adds up their counts.
+
+Define `count-walks`.
+
+#### Task 8 {.unnumbered}
+
+The **house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges)** has vertices $1, 2, 3, 4, 5$ and edges 
+$\set{1, 2}$, $\set{2, 3}$, $\set{3, 4}$, $\set{4, 1}$, $\set{1, 5}$ and $\set{2, 5}$:
+a square $1, 2, 3, 4$ with a roof $5$ on the edge $\set{1, 2}$.
+
+In your `lab9.rkt`, define `house` as its [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list), using `adjacency` with the vertices in the order 1, 2, 3, 4, 5.
+
+#### Task 9 {.unnumbered}
+
+In a comment, draw the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) in ASCII art, with the roof 5 above the edge $\set{1, 2}$.
+
+#### Task 10 {.unnumbered}
+
+In a comment, say whether `'(1 5 2 3 4)` is not a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk), a walk that is not a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), or a path in the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
+
+#### Task 11 {.unnumbered}
+
+In a comment, say whether `'(1 2 5 1)` is not a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk), a walk that is not a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), or a path in the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
+
+#### Task 12 {.unnumbered}
+
+In a comment, say whether `'(3 4 1 5 2 3)` is not a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk), a walk that is not a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), or a path in the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
+
+#### Task 13 {.unnumbered}
+
+In comments, count, by hand, the [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length 3 from 1 to 2 in the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), by listing each one by its vertices.
+
+#### Task 14 {.unnumbered}
+
+Use `house` from Task 8.
+To check your answers to Tasks 10 to 12, run `walk?` and `path?` on each of their [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) in DrRacket's interactions window, 
+and copy each call and its result into a comment.
+Do not leave the calls as code in your file.
+
+#### Task 15 {.unnumbered}
+
+Use `house` from Task 8.
+To check your count in Task 13, run `count-walks` in DrRacket's interactions window,
+and copy the call and its result into a comment.
+Do not leave the call as code in your file.
+
+#### Task 16 {.unnumbered}
+
+The notes prove that
+[the entries of the powers of the adjacency matrix count walks](https://morrison-lab.github.io/dsc/chapters/walks.html#thm-count-walks).
+
+In comments, say which entry of which power of the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges)'s adjacency matrix is your count in Task 13.
+Give the row, the column and the power, as "the entry in row $r$ and column $c$ of $A^k$",
+where $A$ is that matrix, with its rows and columns in the order 1, 2, 3, 4, 5.
+
+## Wrapping up
+
+### Before you submit
+
+Check that your `lab9.rkt`:
+
+- starts with `#lang racket`;
+- defines `others`, `adjacency`, `neighbors`, `walk?`, `all-different?`, `path?` and `count-walks`, each with a comment saying what it does;
+- defines `house`;
+- uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
+- passes `lab9-test.rkt`;
+- has your answers to Tasks 6 and 9 to 16 as comments.
+
+### Resources
+
+- [Racket documentation](https://docs.racket-lang.org)
+- [Graphs in Racket, in the course notes](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-racket-graphs)
+- [Walks, trails and paths, in the course notes](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-walks)
