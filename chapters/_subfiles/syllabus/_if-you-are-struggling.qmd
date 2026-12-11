@@ -38,7 +38,7 @@ Other places to get help with the material:
   for one-on-one study skills appointments:
   how to study actively,
   plan your week
-  and keep up with several classes.
+  and keep up with several classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
 - The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws)
   (see [Library Writing Resources](#library-writing-resources)),
   for feedback on
@@ -158,7 +158,7 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   a student facing a serious hardship, such as an illness or injury,
   can petition the Office of Student Life for a
   [Dean's Withdrawal](https://osl.wwu.edu/deans-withdrawals)
-  from one class until the Friday of week 8,
+  from one class until the Friday of week 8, <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
   or from all of their classes until the last Friday of classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
 - **Repeat the course.**
   If you finish with a grade
