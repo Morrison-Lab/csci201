@@ -17,8 +17,10 @@ by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 - The [syllabus](chapters/syllabus.qmd) gives the course policies, grading and the week-by-week schedule.
 - The [prerequisite self-test](chapters/prerequisite-self-test.qmd) checks the background the course assumes, before it starts.
 - The [calendar](chapters/calendar.qmd) gives the day-by-day plan of lectures, labs and due dates.
-- The lecture notes are on separate sites, which the Lecture Notes menu links;
-  [Where CSCI 201 Fits](chapters/course-connections.qmd) shows which topics each site covers.
+- The lecture notes are on separate sites,
+  which the Lecture Notes menu links;
+  [Where CSCI 201 Fits](chapters/course-connections.qmd) shows
+  which topics each site covers.
 
 [Canvas](https://wwu.instructure.com/) lists every due date and is the place to submit work. <!-- check-term-links: allow: "lists" is the verb here, not the defined term list -->
 
@@ -27,4 +29,5 @@ by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 Except where noted, the course content on this site is released under the
 [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license (CC BY 4.0),
 and its code under the [MIT License](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE).
-The [`LICENSE.md`](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE.md) file in the [repository](https://github.com/Morrison-Lab/csci201) says which covers what.
+The [`LICENSE.md`](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE.md) file in the [repository](https://github.com/Morrison-Lab/csci201) says
+which covers what.
