@@ -39,7 +39,8 @@ you may copy into your lab file any code that the lab page gives you or tells yo
 
 **AI tools.**
 AI tools such as large language model chatbots
-are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or Quiz 0**.
+are **allowed on homework, worksheets, labs and the syllabus quiz,
+but not on exams or in-class quizzes, such as Quiz 0**.
 Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
@@ -69,9 +70,9 @@ This is a request, not a graded rule:
 it tells me how students use these tools.
 I have used AI tools to help prepare some of the course materials.
 
-Exams are solo:
-work alone, without help from anyone else and without AI tools;
-the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+Exams and in-class quizzes are solo:
+work alone, without help from anyone else and without AI tools.
+On an exam, the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
 ::: {.callout-note collapse="true"}
 #### Source
