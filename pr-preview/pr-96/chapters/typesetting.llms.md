@@ -6,9 +6,9 @@ How to type math, proofs and code for CSCI 201, with Quarto or the tool you alre
 
 Published
 
-Last modified: 2026-12-10 00:17:16 (PST)
+Last modified: 2026-12-11 00:20:28 (PST)
 
-The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
+The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. The simplest route is a [Markdown editor](#markdown-editors) that exports to PDF by itself. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
 
 ## Why type your homework
 
@@ -88,7 +88,18 @@ Quarto’s own [Markdown basics](https://quarto.org/docs/authoring/markdown-basi
 
 ## Other tools
 
-Use whichever of these you already know. The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto and Jupyter. Word and Google Docs accept most of it.
+Use whichever of these you already know. The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto, Jupyter and the Markdown editors in the next section. Word and Google Docs accept most of it.
+
+### A Markdown editor (simplest)
+
+[Markdown](https://commonmark.org/) is plain text with a few marks for formatting, such as `##` for a heading. Several Markdown editors show the math as you type it and export the note to PDF with one command, with nothing else to install. Each one takes the same `$...$` and `$$...$$` math as Quarto, so the homework template above works in them too, without its first five lines (the `---` block).
+
+- [Obsidian](https://obsidian.md/) is free. To make the PDF, choose Export to PDF from the note’s menu or the command palette ([the Obsidian help on PDF export](https://obsidian.md/help/pdf)). Export works in the desktop app, not the phone app.
+- [Typora](https://typora.io/) costs a one-time fee after a free trial. Turn on inline math first, under Preferences \> Markdown, then restart Typora ([the Typora help on math](https://support.typora.io/Math/)). To make the PDF, use File \> Export \> PDF ([the Typora help on export](https://support.typora.io/Export/)).
+- [Zettlr](https://zettlr.com/) is free and open source. Its Simple PDF export needs no LaTeX installation ([the Zettlr help on installing LaTeX](https://docs.zettlr.com/en/getting-started/installing-latex.html)).
+- [HackMD](https://hackmd.io/) works in a web browser, with nothing to install. Its own PDF export needs a paid plan, so instead switch the note to View mode, scroll to the end so every equation renders, and print the page to PDF from your browser ([the HackMD help on PDF export](https://hackmd.io/@docs/export-to-pdf-en)).
+
+Before you submit, open the PDF and check that every equation shows as math, not as the dollar-sign source.
 
 ### LaTeX
 

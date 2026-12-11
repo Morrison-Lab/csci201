@@ -6,7 +6,7 @@ Loop invariants, strong induction, recursion, recurrences and growth rates, with
 
 Published
 
-Last modified: 2026-12-10 00:17:16 (PST)
+Last modified: 2026-12-11 00:20:28 (PST)
 
 This practice exam has the length and point total of Midterm 2: 15 exercises worth 48 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -94,7 +94,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > **Exercise 4 (A recurrence from a function (2 points))**  
 >
-> Here `(quotient n 3)` is $n / 3$ rounded down.
+> Here [`(quotient n 3)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._quotient%29%29 "quotient in the Racket documentation") is $n / 3$ rounded down.
 >
 > ``` racket
 > (define (digits3 n)
@@ -157,9 +157,9 @@ Show your work and give reasons for each answer.
 >         [else (product-of-positives (rest lst))]))
 > ```
 >
-> An answer written with nested `if`s is equally good.
+> An answer written with nested [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation")s is equally good.
 >
-> Full credit needs the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which returns `1` for the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), a recursive case that multiplies by the first element only when it is positive, and a recursive call on `(rest lst)` in both recursive cases. Small syntax slips are fine on paper.
+> Full credit needs the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which returns `1` for the empty [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), a recursive case that multiplies by the first element only when it is positive, and a recursive call on [`(rest lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation") in both recursive cases. Small syntax slips are fine on paper.
 >
 > [The structure of a recursive function](https://morrison-lab.github.io/ifp/chapters/recursive-functions.html) builds functions like this one from a base case and a recursive case.
 
@@ -178,7 +178,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 7*. It stops exactly when $n$ is even. Each call subtracts 2, so the [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) are $n$, $n - 2$, $n - 4$, and so on, which all have the same parity as $n$. For even $n$ they reach the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) $0$. For [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$ they go from $1$ to $-1$ and then keep decreasing, so they never equal $0$ and the calls never stop. (Testing `(<= n 0)` instead of `(= n 0)` would make it stop for every $n$.)
+> *Solution 7*. It stops exactly when $n$ is even. Each call subtracts 2, so the [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) are $n$, $n - 2$, $n - 4$, and so on, which all have the same parity as $n$. For even $n$ they reach the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) $0$. For [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$ they go from $1$ to $-1$ and then keep decreasing, so they never equal $0$ and the calls never stop. (Testing [`(<= n 0)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c~3d%29%29 "<= in the Racket documentation") instead of [`(= n 0)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29 "= in the Racket documentation") would make it stop for every $n$.)
 >
 > Full credit needs the answer “the even $n$” and the reason that odd arguments skip over the base case.
 >
@@ -273,9 +273,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 10*. For the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$. When $n \ge 1$ is even, the second clause makes one call, `(q (- n 1))`, and doubles its value. When $n$ is odd, the `else` clause computes `(q (- n 1))` twice and adds the two values.
+> *Solution 10*. For the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$. When $n \ge 1$ is even, the second clause makes one call, `(q (- n 1))`, and doubles its value. When $n$ is odd, the [`else`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._else%29%29 "else in the Racket documentation") clause computes `(q (- n 1))` twice and adds the two values.
 >
-> Full credit needs “odd $n$” and a reason that points to the two calls in the `else` clause.
+> Full credit needs “odd $n$” and a reason that points to the two calls in the [`else`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._else%29%29 "else in the Racket documentation") clause.
 >
 > [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) counts the calls of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that call themselves twice.
 
