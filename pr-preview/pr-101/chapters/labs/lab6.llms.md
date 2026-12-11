@@ -2,17 +2,17 @@
 
 Code
 
-Relations as lists of pairs
+Counting the work recursion does
 
 Published
 
-Last modified: 2026-12-11 01:54:58 (PST)
+Last modified: 2026-12-11 02:25:01 (PST)
 
-CSCI 201, Winter 2027. Week 8 lab.
+CSCI 201, Winter 2027. Week 6 lab.
 
 ## The big idea
 
-A [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs, so the recursion you used on lists in Lab 4 works on relations too. In this lab you write the [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) and the [composition of relations](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition), then use them to test a relation for transitivity, as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in the notes says you can.
+Two recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can return the same values and still do very different amounts of work. In this lab you write the Fibonacci numbers two ways, count the calls each way makes, and time both to see the counts show up as [running time](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-running-time).
 
 ## What you submit
 
@@ -28,141 +28,115 @@ Download [`lab6-test.rkt`](lab6/lab6-test.rkt), put it in the same folder as you
 
 ## Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"), [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation") and [`member`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29 "member in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation"), [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation") and comparisons. Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation"), [`remove-duplicates`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._remove-duplicates%29%29 "remove-duplicates in the Racket documentation") or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation") and [`for/and`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%2Fand%29%29 "for/and in the Racket documentation"): write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own.
+Write every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with recursion, using [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") or [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation") and [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation"), arithmetic and comparisons. Do not use loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"), and do not use mutation such as [`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation").
 
-## Storing a relation
+## The Fibonacci numbers
 
-As in [the notes](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#exr-racket-member), a [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is stored as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on ${\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}$ is
-
-``` racket
-(define lt '((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))
-```
-
-[`(first p)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`(second p)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation") are the two entries of a pair `p`. [`(member x L)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29 "member in the Racket documentation") returns `#f` when `x` is not an element of the list `L`, and something other than `#f` when it is.
+The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-fibonacci-sequence) has ${F_{1}} = 1$, ${F_{2}} = 1$, and ${F_{n}} = {F_{n-1}} + {F_{n-2}}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$, so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
 
 ### Task 1
 
-Define `targets`, which takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and a value `a`, and returns the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of every `b` with `(a b)` in `R`, in the order the pairs appear in `R`:
+Define `fib`, which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns ${F_{n}}$, by following the definition directly: answer `n` of 1 or 2 with 1, and otherwise add `(fib (- n 1))` and `(fib (- n 2))`.
 
 ``` racket
-(targets '((a x) (b x) (a y)) 'a)  ; returns '(x y)
-(targets '((a x) (b x) (a y)) 'c)  ; returns '()
+(fib 1)  ; returns 1
+(fib 7)  ; returns 13
 ```
 
-## Inverses
+## Counting the calls
 
-The [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) ${R^{-1}}$ of a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ reverses each pair of $R$.
+The notes count the calls of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that calls itself twice in [an exercise on the double-minus-one sequence](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#exr-twice-calls). Each call of `fib` with `n` at least 3 makes two more calls, so `(fib n)` makes many calls of `fib` in all.
 
 ### Task 2
 
-Define `inverse`, which takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) and returns its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation), with the pairs in the same order:
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns the number of calls of `fib` that evaluating `(fib n)` makes, counting the call `(fib n)` itself. For example, `(fib 3)` calls `(fib 2)` and `(fib 1)`, which make no more calls, so `(fib-calls 3)` returns 3.
 
-``` racket
-(inverse '((a x) (b y)))  ; returns '((x a) (y b))
-```
+`fib-calls` does not call `fib`: it follows the same two cases as `fib`, but adds up calls instead of Fibonacci numbers. Ask how many calls `(fib n)` makes when `n` is 1 or 2, and, when `n` is at least 3, how the calls of `(fib n)` are made up of the call itself and the calls that `(fib (- n 1))` and `(fib (- n 2))` make.
+
+Define `fib-calls`.
 
 ### Task 3
 
-In a comment, say what `(inverse (inverse R))` returns, and why.
-
-## Composition
-
-The [composition](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition) $Q \circ R$ of two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) relates $a$ to $e$ when $a \mathrel{R} b$ and $b \mathrel{Q} e$ for some $b$. The relation used first, $R$, is written on the right. Two different pairs of $R$ can give the same pair of $Q \circ R$, so a pair of $Q \circ R$ is added only when it is not there already.
-
-You write [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation") in three steps.
+In comments, make a table with a row for ${F_{n}}$ and a row for `(fib-calls n)`, for $n$ from 1 to 7, with $n$ written across the top.
 
 ### Task 4
 
-Define `add-all`, which takes two [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L` and `M`, and returns `M` with each element of `L` that is not already in `M` added, in any order:
-
-``` racket
-(add-all '(1 2) '(2 3))  ; returns '(1 2 3), in some order
-```
+In comments, guess a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) for `(fib-calls n)` in terms of ${F_{n}}$.
 
 ### Task 5
 
-Define `pair-with`, which takes a value `a` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L`, and returns the list of the pairs `(a e)`, one for each element `e` of `L`, in order:
+In comments, check your guess from Task 4 at $n = 8$, using your `fib` and `fib-calls`.
 
-``` racket
-(pair-with 'a '(x y))  ; returns '((a x) (a y))
-```
+## Calling once instead of twice
+
+`fib` finds the same Fibonacci numbers over and over: `(fib 5)` calls `(fib 3)` twice, and each of those calls `(fib 1)`. A faster way keeps two consecutive Fibonacci numbers, and steps them along together: from ${F_{i}}$ and ${F_{i+1}}$, the next pair is ${F_{i+1}}$ and ${F_{i}} + {F_{i+1}}$.
 
 ### Task 6
 
-Define [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation"), which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `Q` and `R`, and returns $Q \circ R$, with each pair once, in any order:
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `k`. If `k` is 1, it returns `a`. Otherwise it calls itself once, with the next pair, `b` and [`(+ a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation"), and with `k` one less.
 
 ``` racket
-(compose '((x p) (y p)) '((a x) (a y)))  ; returns '((a p))
+(fib-iter 5 8 1)  ; returns 5
+(fib-iter 5 8 3)  ; returns 13
 ```
 
-## Testing for transitivity
-
-A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of a relation $Q$ when every pair of $R$ is a pair of $Q$. The notes prove that [a relation](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition) $R$ on a set is transitive if and only if $R \circ R$ is a subset of $R$.
+Define `fib-iter`.
 
 ### Task 7
 
-Define `subrelation?`, which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and `Q`, and returns `#t` if every pair of `R` is a pair of `Q`, and `#f` otherwise:
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns ${F_{n}}$, by calling your `fib-iter` from Task 6 with `a` and `b` both 1, which are ${F_{1}}$ and ${F_{2}}$, and with `k` equal to `n`.
 
 ``` racket
-(subrelation? '((a x)) '((b y) (a x)))  ; returns #t
-(subrelation? '((a x) (a y)) '((a x)))  ; returns #f
+(fast-fib 7)  ; returns 13
 ```
+
+Define `fast-fib`.
 
 ### Task 8
 
-A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) is [antisymmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric) if $a \mathrel{R} b$ and $b \mathrel{R} a$ together imply $a = b$. To test it, go through the pairs $(a, b)$ of `R`, and ask, for each one, whether $a = b$ or $(b, a)$ is not in `R`.
+In comments, say how many calls of `fib-iter` evaluating `(fast-fib n)` makes, counting the first one, and why.
 
-Define `antisymmetric?`, which takes a relation `R` and returns `#t` if it is antisymmetric, and `#f` otherwise:
+## Timing the two
+
+Racket’s [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") evaluates an [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression), prints how long it took in milliseconds, and returns its value:
 
 ``` racket
-(antisymmetric? '((a a) (a b)))  ; returns #t
-(antisymmetric? '((a b) (b a)))  ; returns #f
+(time (fast-fib 30))
 ```
+
+prints a line such as `cpu time: 0 real time: 0 gc time: 0`, then the value. Look at the `real time`. A time of 0 is not a mistake: it means less than one millisecond.
 
 ### Task 9
 
-Let `lt` be the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) “less than” on ${\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}$, as in [Storing a relation](#storing-a-relation), and let `s5` be the relation on ${\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}$ that relates $a$ to $b$ when $a + b = 5$.
+In the interactions window, run [`(time (fib 30))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"), [`(time (fib 35))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"), [`(time (fib 40))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") and [`(time (fast-fib 40))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"). `(fib 40)` may take under a second to several seconds, depending on your computer. Do not put the [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") calls in your `lab6.rkt`, or the tests will run them too.
 
-Write `s5` as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs, in any order, and put the definitions of `lt` and `s5` in your `lab6.rkt`.
+In comments, write down the four times.
 
 ### Task 10
 
-In a comment, find $\text{lt} \circ\text{lt}$ by hand.
+In comments, say about how many times longer `(fib 40)` takes than `(fib 35)`.
 
 ### Task 11
 
-In a comment, say in words when $\text{lt} \circ\text{lt}$ relates $a$ to $b$.
+In comments, use your formula from Task 4 and your answer to Task 8 to explain the difference between `(fib 40)` and `(fast-fib 40)`.
 
 ### Task 12
 
-In a comment, find $\text{s5} \circ\text{s5}$ by hand.
-
-### Task 13
-
-In a comment, state what [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation") returns for `lt` and `lt`, and for `s5` and `s5`, and whether each matches your hand answer. There is no need to paste the output. Its pairs may come out in a different order.
-
-### Task 14
-
-In a comment, use `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive) [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \circ R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of $R$ to decide whether each of `lt` and `s5` is transitive.
-
-### Task 15
-
-In a comment, use `antisymmetric?` to decide whether each of `lt` and `s5` is [antisymmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric), and for each one that is not, name two pairs that show it.
+In comments, use your [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) from Task 4 and ${F_{40}} / {F_{35}}$ to explain your answer to Task 10.
 
 ## Before you submit
 
 Check that your `lab6.rkt`:
 
 - starts with `#lang racket`;
-- defines `targets`, `inverse`, `add-all`, `pair-with`, [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation"), `subrelation?` and `antisymmetric?`, each with a comment saying what it does;
-- defines `lt` and `s5`;
-- uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
+- defines `fib`, `fib-calls`, `fib-iter` and `fast-fib`, each with a comment saying what it does;
+- uses no loops and no [`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation");
 - passes `lab6-test.rkt`;
-- has your answers to Tasks 3 and 10 to 15 as comments.
+- has your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") calls.
 
 ## Resources
 
 - [Racket documentation](https://docs.racket-lang.org)
-- [Relations in Racket, in the course notes](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#sec-racket-relations)
+- [Running times of recursive algorithms, in the course notes](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recursive-running-time)
 
 Back to top

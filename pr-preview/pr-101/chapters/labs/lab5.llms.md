@@ -2,17 +2,17 @@
 
 Code
 
-Counting the work recursion does
+Recursion on lists
 
 Published
 
-Last modified: 2026-12-11 01:54:58 (PST)
+Last modified: 2026-12-11 02:25:01 (PST)
 
-CSCI 201, Winter 2027. Week 6 lab.
+CSCI 201, Winter 2027. Week 5 lab.
 
 ## The big idea
 
-Two recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can return the same values and still do very different amounts of work. In this lab you write the Fibonacci numbers two ways, count the calls each way makes, and time both to see the counts show up as [running time](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-running-time).
+A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is either empty, or a first element followed by the rest of the list. A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on lists can follow the same two cases: answer the empty list directly, and otherwise combine the first element with the answer for the rest. In this lab you write five functions this way, ending with a sorting [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm).
 
 ## What you submit
 
@@ -28,115 +28,110 @@ Download [`lab5-test.rkt`](lab5/lab5-test.rkt), put it in the same folder as you
 
 ## Rules for this lab
 
-Write every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with recursion, using [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") or [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation") and [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation"), arithmetic and comparisons. Do not use loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"), and do not use mutation such as [`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation").
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") and [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), arithmetic and comparisons such as [`<=`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c~3d%29%29 "<= in the Racket documentation"). Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation") or loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"), and do not use Racket’s own [`reverse`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._reverse%29%29 "reverse in the Racket documentation"), [`remove`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._remove%29%29 "remove in the Racket documentation"), [`remove*`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._remove%2A%29%29 "remove* in the Racket documentation") or [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation"): write out the recursion yourself.
 
-## The Fibonacci numbers
+## Three questions
 
-The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-fibonacci-sequence) has ${F_{1}} = 1$, ${F_{2}} = 1$, and ${F_{n}} = {F_{n-1}} + {F_{n-2}}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$, so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
+The course notes give [three questions for writing a recursive function](https://morrison-lab.github.io/mcs/chapters/recursion.html#rem-racket-recursion): which [inputs](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) it answers directly (the **[base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)**), which smaller input it calls itself on (the **recursive call**), and how it turns that call’s result into its own answer (the **combination**). For a function on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), the base case is usually the empty list, and the recursive call is usually on the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
 
 ### Task 1
 
-Define `fib`, which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns ${F_{n}}$, by following the definition directly: answer `n` of 1 or 2 with 1, and otherwise add `(fib (- n 1))` and `(fib (- n 2))`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `sum-list` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns their sum:
 
 ``` racket
-(fib 1)  ; returns 1
-(fib 7)  ; returns 13
+(sum-list '(1 2 3 4))  ; returns 10
+(sum-list '())         ; returns 0
 ```
 
-## Counting the calls
-
-The notes count the calls of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that calls itself twice in [an exercise on the double-minus-one sequence](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#exr-twice-calls). Each call of `fib` with `n` at least 3 makes two more calls, so `(fib n)` makes many calls of `fib` in all.
+In comments, answer the three questions for `sum-list`.
 
 ### Task 2
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns the number of calls of `fib` that evaluating `(fib n)` makes, counting the call `(fib n)` itself. For example, `(fib 3)` calls `(fib 2)` and `(fib 1)`, which make no more calls, so `(fib-calls 3)` returns 3.
+Define `sum-list`.
 
-`fib-calls` does not call `fib`: it follows the same two cases as `fib`, but adds up calls instead of Fibonacci numbers. Ask how many calls `(fib n)` makes when `n` is 1 or 2, and, when `n` is at least 3, how the calls of `(fib n)` are made up of the call itself and the calls that `(fib (- n 1))` and `(fib (- n 2))` make.
-
-Define `fib-calls`.
+## Leaving elements out
 
 ### Task 3
 
-In comments, make a table with a row for ${F_{n}}$ and a row for `(fib-calls n)`, for $n$ from 1 to 7, with $n$ written across the top.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `remove-all` takes a value `x` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), and returns the list with every element equal to `x` left out, keeping the other elements in their order:
+
+``` racket
+(remove-all 3 '(3 1 3 2 3))  ; returns '(1 2)
+(remove-all 'b '(a b c b))   ; returns '(a c)
+(remove-all 9 '(1 2 3))      ; returns '(1 2 3)
+```
+
+Use [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation") to compare an element with `x`. Your function has two cases for a list that is not empty: one when its first element equals `x`, and one when it does not.
+
+Define `remove-all`.
+
+## Reversing a list
 
 ### Task 4
 
-In comments, guess a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) for `(fib-calls n)` in terms of ${F_{n}}$.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `rev` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and returns its elements in the opposite order:
+
+``` racket
+(rev '(1 2 3))          ; returns '(3 2 1)
+(rev '((1 2) (3 4) 5))  ; returns '(5 (3 4) (1 2))
+(rev '())               ; returns '()
+```
+
+Reverse the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), then put the [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") element at the end with [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"). [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") joins two lists, so the element must be in a list of its own: [`(list 1)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") is `'(1)`.
+
+Define `rev`.
 
 ### Task 5
 
-In comments, check your guess from Task 4 at $n = 8$, using your `fib` and `fib-calls`.
-
-## Calling once instead of twice
-
-`fib` finds the same Fibonacci numbers over and over: `(fib 5)` calls `(fib 3)` twice, and each of those calls `(fib 1)`. A faster way keeps two consecutive Fibonacci numbers, and steps them along together: from ${F_{i}}$ and ${F_{i+1}}$, the next pair is ${F_{i+1}}$ and ${F_{i}} + {F_{i+1}}$.
+In comments, trace `(rev '(1 2 3))` by hand, writing one line for each step, as the notes do for [appending two lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#exm-append): first replace each call to `rev` by what it returns in terms of a smaller call, down to `(rev '())`, then evaluate the [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation")s, innermost first. A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) such as [`(list 3)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") may stay as it is until an [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") joins it.
 
 ### Task 6
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `k`. If `k` is 1, it returns `a`. Otherwise it calls itself once, with the next pair, `b` and [`(+ a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation"), and with `k` one less.
+In comments, say how many calls to `rev` evaluating `(rev '(1 2 3))` makes, counting the first one.
 
-``` racket
-(fib-iter 5 8 1)  ; returns 5
-(fib-iter 5 8 3)  ; returns 13
-```
+## Sorting by inserting
 
-Define `fib-iter`.
+A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers is **sorted** when each element is less than or equal to the one after it, such as `'(2 4 4 6)`. To sort a list, sort its [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), then put its [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") element into the right place in that sorted list.
 
 ### Task 7
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns ${F_{n}}$, by calling your `fib-iter` from Task 6 with `a` and `b` both 1, which are ${F_{1}}$ and ${F_{2}}$, and with `k` equal to `n`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `insert` takes a number `x` and a sorted [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers, and returns the sorted list with `x` added in its place:
 
 ``` racket
-(fast-fib 7)  ; returns 13
+(insert 5 '(2 4 6))  ; returns '(2 4 5 6)
+(insert 9 '(2 4 6))  ; returns '(2 4 6 9)
+(insert 4 '(2 4 6))  ; returns '(2 4 4 6)
 ```
 
-Define `fast-fib`.
+Ask whether `x` belongs before the first element of the list; if not, it goes somewhere in the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
+
+Define `insert`.
 
 ### Task 8
 
-In comments, say how many calls of `fib-iter` evaluating `(fast-fib n)` makes, counting the first one, and why.
-
-## Timing the two
-
-Racket’s [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") evaluates an [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression), prints how long it took in milliseconds, and returns its value:
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `insertion-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns the same numbers, sorted:
 
 ``` racket
-(time (fast-fib 30))
+(insertion-sort '(5 3 5 1 3))  ; returns '(1 3 3 5 5)
 ```
 
-prints a line such as `cpu time: 0 real time: 0 gc time: 0`, then the value. Look at the `real time`. A time of 0 is not a mistake: it means less than one millisecond.
+Use your `insert` from Task 7.
 
-### Task 9
-
-In the interactions window, run [`(time (fib 30))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"), [`(time (fib 35))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"), [`(time (fib 40))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") and [`(time (fast-fib 40))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"). `(fib 40)` may take under a second to several seconds, depending on your computer. Do not put the [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") calls in your `lab5.rkt`, or the tests will run them too.
-
-In comments, write down the four times.
-
-### Task 10
-
-In comments, say about how many times longer `(fib 40)` takes than `(fib 35)`.
-
-### Task 11
-
-In comments, use your formula from Task 4 and your answer to Task 8 to explain the difference between `(fib 40)` and `(fast-fib 40)`.
-
-### Task 12
-
-In comments, use your [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) from Task 4 and ${F_{40}} / {F_{35}}$ to explain your answer to Task 10.
+Define `insertion-sort`.
 
 ## Before you submit
 
 Check that your `lab5.rkt`:
 
 - starts with `#lang racket`;
-- defines `fib`, `fib-calls`, `fib-iter` and `fast-fib`, each with a comment saying what it does;
-- uses no loops and no [`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation");
+- defines `sum-list`, `remove-all`, `rev`, `insert` and `insertion-sort`, each with a comment saying what it does;
+- uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
 - passes `lab5-test.rkt`;
-- has your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") calls.
+- has your answers to Task 1, the trace for Task 5 and the count for Task 6 as comments.
 
 ## Resources
 
 - [Racket documentation](https://docs.racket-lang.org)
-- [Running times of recursive algorithms, in the course notes](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recursive-running-time)
+- [Lists, in the course notes](https://morrison-lab.github.io/mcs/chapters/recursion.html#sec-lists)
 
 Back to top

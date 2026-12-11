@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Lab 8: binary search trees
+;; Lab 8: relations as lists of pairs
 ;; CSCI 201, Winter 2027
 ;;
 ;; Name:

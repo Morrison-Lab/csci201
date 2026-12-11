@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Tests for Lab 5: counting the work recursion does
+;; Tests for Lab 5: recursion on lists
 ;; CSCI 201, Winter 2027
 ;;
 ;; Put this file in the same folder as your lab5.rkt,
@@ -32,62 +32,81 @@
        (fail (format "~a is not defined in lab5.rkt" name))))
    submission-ns))
 
-(define fib (lookup 'fib))
-(define fib-calls (lookup 'fib-calls))
-(define fib-iter (lookup 'fib-iter))
-(define fast-fib (lookup 'fast-fib))
+(define sum-list (lookup 'sum-list))
+(define remove-all (lookup 'remove-all))
+(define rev (lookup 'rev))
+(define insert (lookup 'insert))
+(define insertion-sort (lookup 'insertion-sort))
 
 ;; ------------------------------------------------------------
-;; Task 1: fib
+;; Task 2: sum-list
 ;; ------------------------------------------------------------
 
-(test-case "fib 1"
-  (check-equal? (fib 1) 1))
-(test-case "fib 2"
-  (check-equal? (fib 2) 1))
-(test-case "fib 6"
-  (check-equal? (fib 6) 8))
-(test-case "fib 20"
-  (check-equal? (fib 20) 6765))
+(test-case "sum-list of the empty list"
+  (check-equal? (sum-list '()) 0))
+(test-case "sum-list of one number"
+  (check-equal? (sum-list '(7)) 7))
+(test-case "sum-list '(1 2 3 4)"
+  (check-equal? (sum-list '(1 2 3 4)) 10))
+(test-case "sum-list with negative numbers"
+  (check-equal? (sum-list '(5 -2 -3 4)) 4))
 
 ;; ------------------------------------------------------------
-;; Task 2: fib-calls
+;; Task 3: remove-all
 ;; ------------------------------------------------------------
 
-(test-case "fib-calls 1"
-  (check-equal? (fib-calls 1) 1))
-(test-case "fib-calls 2"
-  (check-equal? (fib-calls 2) 1))
-(test-case "fib-calls 12"
-  (check-equal? (fib-calls 12) 287))
-(test-case "fib-calls 20"
-  (check-equal? (fib-calls 20) 13529))
+(test-case "remove-all from the empty list"
+  (check-equal? (remove-all 3 '()) '()))
+(test-case "remove-all removes every copy"
+  (check-equal? (remove-all 3 '(3 1 3 2 3)) '(1 2)))
+(test-case "remove-all of a missing value"
+  (check-equal? (remove-all 9 '(1 2 3)) '(1 2 3)))
+(test-case "remove-all of symbols"
+  (check-equal? (remove-all 'b '(a b c b)) '(a c)))
+(test-case "remove-all of every element"
+  (check-equal? (remove-all 0 '(0 0 0)) '()))
 
 ;; ------------------------------------------------------------
-;; Task 6: fib-iter
+;; Task 4: rev
 ;; ------------------------------------------------------------
 
-(test-case "fib-iter with k = 1 returns a"
-  (check-equal? (fib-iter 5 8 1) 5))
-(test-case "fib-iter steps the pair along"
-  (check-equal? (fib-iter 5 8 3) 13))
+(test-case "rev of the empty list"
+  (check-equal? (rev '()) '()))
+(test-case "rev of one element"
+  (check-equal? (rev '(a)) '(a)))
+(test-case "rev '(1 2 3)"
+  (check-equal? (rev '(1 2 3)) '(3 2 1)))
+(test-case "rev keeps inner lists whole"
+  (check-equal? (rev '((1 2) (3 4) 5)) '(5 (3 4) (1 2))))
+(test-case "rev twice gives the list back"
+  (check-equal? (rev (rev '(4 8 15 16 23 42))) '(4 8 15 16 23 42)))
 
 ;; ------------------------------------------------------------
-;; Task 7: fast-fib
+;; Task 7: insert
 ;; ------------------------------------------------------------
 
-(test-case "fast-fib 1"
-  (check-equal? (fast-fib 1) 1))
-(test-case "fast-fib 2"
-  (check-equal? (fast-fib 2) 1))
-(test-case "fast-fib agrees with fib up to 20"
-  (for ([n (in-range 1 21)])
-    (check-equal? (fast-fib n) (fib n) (format "fast-fib ~a" n))))
-;; A fast-fib that calls itself twice would take hours on 50,
-;; so this test gives up after 5 seconds.
-(test-case "fast-fib 50, within 5 seconds"
-  (define answer (box 'too-slow))
-  (define worker (thread (lambda () (set-box! answer (fast-fib 50)))))
-  (unless (sync/timeout 5 worker)
-    (kill-thread worker))
-  (check-equal? (unbox answer) 12586269025))
+(test-case "insert into the empty list"
+  (check-equal? (insert 5 '()) '(5)))
+(test-case "insert at the front"
+  (check-equal? (insert 1 '(2 4 6)) '(1 2 4 6)))
+(test-case "insert in the middle"
+  (check-equal? (insert 5 '(2 4 6)) '(2 4 5 6)))
+(test-case "insert at the end"
+  (check-equal? (insert 9 '(2 4 6)) '(2 4 6 9)))
+(test-case "insert a copy of an element"
+  (check-equal? (insert 4 '(2 4 6)) '(2 4 4 6)))
+
+;; ------------------------------------------------------------
+;; Task 8: insertion-sort
+;; ------------------------------------------------------------
+
+(test-case "insertion-sort of the empty list"
+  (check-equal? (insertion-sort '()) '()))
+(test-case "insertion-sort '(3 1 2)"
+  (check-equal? (insertion-sort '(3 1 2)) '(1 2 3)))
+(test-case "insertion-sort keeps repeated numbers"
+  (check-equal? (insertion-sort '(5 3 5 1 3)) '(1 3 3 5 5)))
+(test-case "insertion-sort of a sorted list"
+  (check-equal? (insertion-sort '(1 2 3 4)) '(1 2 3 4)))
+(test-case "insertion-sort of a reversed list"
+  (check-equal? (insertion-sort '(9 7 5 3 1)) '(1 3 5 7 9)))

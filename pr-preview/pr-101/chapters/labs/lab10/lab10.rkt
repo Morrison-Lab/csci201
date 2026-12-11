@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Lab 7: walks in graphs
+;; Lab 10: binary search trees
 ;; CSCI 201, Winter 2027
 ;;
 ;; Name:
@@ -11,7 +11,7 @@
 ;; under the label for each task.
 ;; Give each function a comment starting with ;; that says
 ;; what it takes and what it returns.
-;; Check your work by running lab7-test.rkt.
+;; Check your work by running lab10-test.rkt.
 ;; ------------------------------------------------------------
 
 ;; Task 1
@@ -57,6 +57,3 @@
 
 
 ;; Task 15
-
-
-;; Task 16

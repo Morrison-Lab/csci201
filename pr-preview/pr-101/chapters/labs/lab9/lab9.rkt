@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Lab 4: recursion on lists
+;; Lab 9: walks in graphs
 ;; CSCI 201, Winter 2027
 ;;
 ;; Name:
@@ -11,7 +11,7 @@
 ;; under the label for each task.
 ;; Give each function a comment starting with ;; that says
 ;; what it takes and what it returns.
-;; Check your work by running lab4-test.rkt.
+;; Check your work by running lab9-test.rkt.
 ;; ------------------------------------------------------------
 
 ;; Task 1
@@ -36,3 +36,27 @@
 
 
 ;; Task 8
+
+
+;; Task 9
+
+
+;; Task 10
+
+
+;; Task 11
+
+
+;; Task 12
+
+
+;; Task 13
+
+
+;; Task 14
+
+
+;; Task 15
+
+
+;; Task 16

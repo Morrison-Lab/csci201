@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Lab 5: counting the work recursion does
+;; Lab 5: recursion on lists
 ;; CSCI 201, Winter 2027
 ;;
 ;; Name:
@@ -36,15 +36,3 @@
 
 
 ;; Task 8
-
-
-;; Task 9
-
-
-;; Task 10
-
-
-;; Task 11
-
-
-;; Task 12

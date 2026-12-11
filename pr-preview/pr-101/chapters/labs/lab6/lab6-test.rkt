@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Tests for Lab 6: relations as lists of pairs
+;; Tests for Lab 6: counting the work recursion does
 ;; CSCI 201, Winter 2027
 ;;
 ;; Put this file in the same folder as your lab6.rkt,
@@ -32,106 +32,62 @@
        (fail (format "~a is not defined in lab6.rkt" name))))
    submission-ns))
 
-(define targets (lookup 'targets))
-(define inverse (lookup 'inverse))
-(define add-all (lookup 'add-all))
-(define pair-with (lookup 'pair-with))
-(define compose (lookup 'compose))
-(define subrelation? (lookup 'subrelation?))
-(define antisymmetric? (lookup 'antisymmetric?))
-
-;; The same elements, in any order, each as often.
-(define (same-lists? a b)
-  (and (list? a)
-       (equal? (sort (map ~a a) string<?) (sort (map ~a b) string<?))))
+(define fib (lookup 'fib))
+(define fib-calls (lookup 'fib-calls))
+(define fib-iter (lookup 'fib-iter))
+(define fast-fib (lookup 'fast-fib))
 
 ;; ------------------------------------------------------------
-;; Task 1: targets
+;; Task 1: fib
 ;; ------------------------------------------------------------
 
-(test-case "targets in the empty relation"
-  (check-equal? (targets '() 'a) '()))
-(test-case "targets keeps the order of the pairs"
-  (check-equal? (targets '((a x) (b x) (a y) (c z) (a w)) 'a) '(x y w)))
-(test-case "targets of a value in one pair"
-  (check-equal? (targets '((a x) (b x) (a y)) 'b) '(x)))
-(test-case "targets of a value in no pair"
-  (check-equal? (targets '((a x) (b x)) 'x) '()))
+(test-case "fib 1"
+  (check-equal? (fib 1) 1))
+(test-case "fib 2"
+  (check-equal? (fib 2) 1))
+(test-case "fib 6"
+  (check-equal? (fib 6) 8))
+(test-case "fib 20"
+  (check-equal? (fib 20) 6765))
 
 ;; ------------------------------------------------------------
-;; Task 2: inverse
+;; Task 2: fib-calls
 ;; ------------------------------------------------------------
 
-(test-case "inverse of the empty relation"
-  (check-equal? (inverse '()) '()))
-(test-case "inverse reverses each pair, in order"
-  (check-equal? (inverse '((a x) (b y) (b x))) '((x a) (y b) (x b))))
-(test-case "inverse keeps a pair (a a)"
-  (check-equal? (inverse '((a a) (a b))) '((a a) (b a))))
+(test-case "fib-calls 1"
+  (check-equal? (fib-calls 1) 1))
+(test-case "fib-calls 2"
+  (check-equal? (fib-calls 2) 1))
+(test-case "fib-calls 12"
+  (check-equal? (fib-calls 12) 287))
+(test-case "fib-calls 20"
+  (check-equal? (fib-calls 20) 13529))
 
 ;; ------------------------------------------------------------
-;; Task 4: add-all
+;; Task 6: fib-iter
 ;; ------------------------------------------------------------
 
-(test-case "add-all of the empty list"
-  (check same-lists? (add-all '() '(p q)) '(p q)))
-(test-case "add-all to the empty list"
-  (check same-lists? (add-all '(p q) '()) '(p q)))
-(test-case "add-all leaves out what is already there"
-  (check same-lists? (add-all '(p q r) '(q s)) '(p q r s)))
-(test-case "add-all of pairs"
-  (check same-lists? (add-all '((a x) (b y)) '((b y))) '((a x) (b y))))
+(test-case "fib-iter with k = 1 returns a"
+  (check-equal? (fib-iter 5 8 1) 5))
+(test-case "fib-iter steps the pair along"
+  (check-equal? (fib-iter 5 8 3) 13))
 
 ;; ------------------------------------------------------------
-;; Task 5: pair-with
+;; Task 7: fast-fib
 ;; ------------------------------------------------------------
 
-(test-case "pair-with the empty list"
-  (check-equal? (pair-with 'a '()) '()))
-(test-case "pair-with keeps the order"
-  (check-equal? (pair-with 'a '(x y z)) '((a x) (a y) (a z))))
-
-;; ------------------------------------------------------------
-;; Task 6: compose
-;; ------------------------------------------------------------
-
-(test-case "compose with the empty relation"
-  (check-equal? (compose '() '((a x))) '())
-  (check-equal? (compose '((x p)) '()) '()))
-(test-case "compose follows R, then Q"
-  (check same-lists?
-         (compose '((x p) (x q) (y r)) '((a x) (b y) (c z)))
-         '((a p) (a q) (b r))))
-(test-case "compose lists each pair once"
-  (check same-lists?
-         (compose '((x p) (y p) (y q)) '((a x) (a y) (b y)))
-         '((a p) (a q) (b p) (b q))))
-(test-case "compose uses R first"
-  (check-equal? (compose '((m n)) '((k m))) '((k n)))
-  (check-equal? (compose '((k m)) '((m n))) '()))
-
-;; ------------------------------------------------------------
-;; Task 7: subrelation?
-;; ------------------------------------------------------------
-
-(test-case "the empty relation is a subrelation"
-  (check-true (subrelation? '() '((a x)))))
-(test-case "subrelation? in any order"
-  (check-true (subrelation? '((b y) (a x)) '((a x) (c z) (b y)))))
-(test-case "subrelation? with a missing pair"
-  (check-false (subrelation? '((a x) (b y)) '((a x) (y b)))))
-(test-case "a nonempty relation is not a subrelation of the empty one"
-  (check-false (subrelation? '((a x)) '())))
-
-;; ------------------------------------------------------------
-;; Task 8: antisymmetric?
-;; ------------------------------------------------------------
-
-(test-case "the empty relation is antisymmetric"
-  (check-true (antisymmetric? '())))
-(test-case "pairs (a a) do not break antisymmetry"
-  (check-true (antisymmetric? '((a a) (b b) (a b)))))
-(test-case "a chain is antisymmetric"
-  (check-true (antisymmetric? '((p q) (q r) (r s)))))
-(test-case "a pair and its reverse are not antisymmetric"
-  (check-false (antisymmetric? '((p q) (q r) (r q)))))
+(test-case "fast-fib 1"
+  (check-equal? (fast-fib 1) 1))
+(test-case "fast-fib 2"
+  (check-equal? (fast-fib 2) 1))
+(test-case "fast-fib agrees with fib up to 20"
+  (for ([n (in-range 1 21)])
+    (check-equal? (fast-fib n) (fib n) (format "fast-fib ~a" n))))
+;; A fast-fib that calls itself twice would take hours on 50,
+;; so this test gives up after 5 seconds.
+(test-case "fast-fib 50, within 5 seconds"
+  (define answer (box 'too-slow))
+  (define worker (thread (lambda () (set-box! answer (fast-fib 50)))))
+  (unless (sync/timeout 5 worker)
+    (kill-thread worker))
+  (check-equal? (unbox answer) 12586269025))

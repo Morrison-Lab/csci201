@@ -1,7 +1,7 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Lab 6: relations as lists of pairs
+;; Lab 6: counting the work recursion does
 ;; CSCI 201, Winter 2027
 ;;
 ;; Name:
@@ -48,12 +48,3 @@
 
 
 ;; Task 12
-
-
-;; Task 13
-
-
-;; Task 14
-
-
-;; Task 15

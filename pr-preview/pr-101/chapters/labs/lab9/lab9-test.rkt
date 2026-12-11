@@ -1,14 +1,14 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Tests for Lab 7: walks in graphs
+;; Tests for Lab 9: walks in graphs
 ;; CSCI 201, Winter 2027
 ;;
-;; Put this file in the same folder as your lab7.rkt,
+;; Put this file in the same folder as your lab9.rkt,
 ;; open it in DrRacket and click Run.
 ;; If every test passes, nothing is printed;
 ;; otherwise each failing test is named.
-;; From a terminal, `raco test lab7-test.rkt` does the same
+;; From a terminal, `raco test lab9-test.rkt` does the same
 ;; and prints a count.
 ;;
 ;; A function you have not defined yet fails its own tests
@@ -17,19 +17,19 @@
 
 (require rackunit racket/runtime-path)
 
-(define-runtime-path submission-path "lab7.rkt")
+(define-runtime-path submission-path "lab9.rkt")
 
 (dynamic-require submission-path #f)
 (define submission-ns (module->namespace submission-path))
 
-;; Look up a definition in lab7.rkt.
+;; Look up a definition in lab9.rkt.
 ;; If it is missing, return a function that fails the test calling it.
 (define (lookup name)
   (namespace-variable-value
    name #t
    (lambda ()
      (lambda args
-       (fail (format "~a is not defined in lab7.rkt" name))))
+       (fail (format "~a is not defined in lab9.rkt" name))))
    submission-ns))
 
 (define others (lookup 'others))
