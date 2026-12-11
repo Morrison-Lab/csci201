@@ -5,7 +5,7 @@ The [course calendar](calendar.qmd) gives the day-by-day agenda,
 including every deadline;
 the table below gives the topics and readings week by week.
 The required reading is the notes chapters each topic links.
-The Reading column lists the matching parts of three optional books,
+The Reading column lists the matching parts of three optional books, <!-- check-term-links: allow: the verb, not a Racket list -->
 described under [Textbooks and Readings](#textbooks-and-readings):
 sections of Epp and Rosen, and chapters of Fleck.
 Each homework lists its own reading too.

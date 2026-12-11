@@ -9,7 +9,7 @@ which also cover background mathematics this course builds on.
 These notes are the required text;
 you do not need to buy a textbook.
 
-The [schedule](#schedule) and each homework also list optional readings in three books.
+The [schedule](#schedule) and each homework also list optional readings in three books. <!-- check-term-links: allow: the verb, not a Racket list -->
 They are recommended, not required:
 their readings and exercises give more practice,
 but nothing graded depends on them.
