@@ -5,7 +5,7 @@ The [course calendar](calendar.qmd) gives the day-by-day agenda,
 including every deadline;
 the table below gives the topics and readings week by week.
 Readings are sections of Epp's [*Discrete Mathematics with Applications*](https://condor.depaul.edu/sepp/DM5e.htm) (5th ed.), which is recommended, not required.
-Classes begin on {{< var dates.term-start.long >}},
+Classes begin on {{< var dates.term-start.long >}}, <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
 so the first lecture is on {{< var dates.first-lecture.long >}}.
 {{< var dates.mlk-day.long >}} (Martin Luther King Jr. Day)
 and {{< var dates.presidents-day.long >}} (Presidents' Day)
