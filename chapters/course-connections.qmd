@@ -67,7 +67,7 @@ In these diagrams, the arrows mean:
   The table at the end of the page gives the reason for each one.
 
 The syllabi of the other courses were not consulted,
-so the topics listed for them are only those their catalog descriptions name.
+so the topics listed for them are only those that their catalog descriptions name.
 
 ### Into CSCI 201
 
