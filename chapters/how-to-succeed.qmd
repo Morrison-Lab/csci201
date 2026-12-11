@@ -156,6 +156,15 @@ ask a classmate to read it and tell you where they got lost,
 or set it aside and read it fresh the next day,
 as if someone else had written it.
 
+Stanford's CS103 staff list what to look for on that reread <!-- check-term-links: allow: "list" is the verb here, not the Racket data structure -->
+in their [Proofwriting Checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/proofwriting_checklist):
+state what you assume and what you will show,
+introduce every variable before you use it,
+and make every sentence do work in the argument,
+among other items, each with worked examples.
+They also post a [checklist for proofs about discrete structures](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/discrete_structures_checklist)
+and an [induction checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/induction_checklist).
+
 ## Study for Exams by Doing, Not Rereading
 
 Rereading notes feels productive but builds little.
