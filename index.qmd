@@ -20,7 +20,7 @@ by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 - The lecture notes are on separate sites, which the Lecture Notes menu links;
   [Where CSCI 201 Fits](chapters/course-connections.qmd) shows which topics each site covers.
 
-[Canvas](https://wwu.instructure.com/) lists every due date and is the place to submit work.
+[Canvas](https://wwu.instructure.com/) lists every due date and is the place to submit work. <!-- check-term-links: allow: "lists" is the verb here, not the defined term list -->
 
 ## License {.unnumbered}
 
