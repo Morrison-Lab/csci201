@@ -66,7 +66,11 @@ Authoritative style guides:
   and the script writes the numbers to `chapters/_module-numbers.yml`, from which `module-tags.lua` turns the calendar's `[sets]{.module}` tags into linked "(Module 4)"s
 - `data/calendar.yml`, `tools/calendar.py` --- the one place the course's dates are written.
   The script writes the Calendar page's table (`chapters/_subfiles/calendar/_table.qmd`),
-  `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools)
+  `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools),
+  `chapters/_subfiles/syllabus/_exam-coverage.qmd`
+  (what each exam covers, from the YAML's `exams`;
+  each exam's calendar cell links to its line,
+  and the script fails when an exam covers a page that no earlier class links)
   and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`).
   Never type a course date into a page: add a key in the YAML and use its variable.
   Each lecture topic's text ends with its module tag, such as `[sets]{.module}`.

@@ -20,6 +20,9 @@
 # In text, {day} becomes the item's date as "Tuesday, Mar 16",
 # and {day:KEY} the date of another key, as "Tuesday, Jan 5".
 # Reference-style links ([Sets][sets]) use the `links` below.
+# `exams` says what each exam covers: tools/calendar.py writes that list into the
+# syllabus's Exams section, links each exam's calendar cell to it, and fails
+# when an exam covers a page that no class before the exam links.
 
 term:
   name: Winter 2027
@@ -55,6 +58,32 @@ links:
   gr: https://morrison-lab.github.io/dsc/chapters/graphs.html
   aut: https://morrison-lab.github.io/dsc/chapters/automata.html
   tr: https://morrison-lab.github.io/dsc/chapters/trees.html
+  fr: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
+  dfa: https://morrison-lab.github.io/dsc/chapters/dfa.html
+  sind: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
+  rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
+  gro: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+
+# What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
+exams:
+  - name: Midterm 1
+    id: exam-midterm-1
+    keys: [midterm-1]
+    covers: ["[logic][prop]", "[proofs][dp]", "[sets][sets]", "[induction][ind]"]
+  - name: Midterm 2
+    id: exam-midterm-2
+    keys: [midterm-2]
+    covers: ["[loop invariants][li]", "[strong induction][sind]", "[recursion][rec]",
+             "[recurrence relations][rr]", "[growth rates][gro]"]
+  - name: Midterm 3
+    id: exam-midterm-3
+    keys: [midterm-3]
+    covers: ["[relations][rel] and [functions][fr]", "[graphs][gr]", "[finite automata][dfa]",
+             "[trees][tr]"]
+  - name: The final exam
+    id: exam-final
+    keys: [final-13746, final-13748]
+    covers: ["the whole course"]
 
 weeks:
   - start: 2027-01-03
@@ -170,7 +199,7 @@ weeks:
 
   - start: 2027-02-21
     mon:
-      - "[Equivalence relations; functions][rel] [relations]{.module}"
+      - "[Equivalence relations][rel]; [functions][fr] [relations]{.module}"
       - {text: "**Lab 7 due**", key: lab-7-due}
       - {key: worksheet-17, show: false}
     wed:
@@ -195,7 +224,7 @@ weeks:
     lab:
       - Lab 9
     fri:
-      - "[Finite automata][aut] [automata]{.module}"
+      - "[Finite automata][dfa] [automata]{.module}"
       - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - {key: worksheet-22, show: false}
 
@@ -217,7 +246,7 @@ weeks:
 finals:
   start: 2027-03-14
   items:
-    - "**Final exam** (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals schedule](https://registrar.wwu.edu/calendars/finals):"
+    - "[**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals schedule](https://registrar.wwu.edu/calendars/finals):"
     - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
     - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
     - {text: "**Lab 10 due** {day}", key: lab-10-due, date: 2027-03-15}
