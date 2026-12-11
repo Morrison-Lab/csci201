@@ -6,7 +6,7 @@ How its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-11 00:16:06 (PST)
+Last modified: 2026-12-11 00:19:40 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 
@@ -165,6 +165,8 @@ flowchart LR
   click t_t145_stacks "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=145" "Open the catalog entry" _blank
   click t_t145_lists "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=145" "Open the catalog entry" _blank
   click t_t145_queues "https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=145" "Open the catalog entry" _blank
+  click t_tcalc_rates "https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative" "Open the notes" _blank
+  click t_tcalc_growth "https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay" "Open the notes" _blank
   click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click t_loop_invariants "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html" "Open the notes" _blank
   click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
@@ -469,8 +471,8 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 145: lists](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=145) | [CSCI 201: functional programming in Racket](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) | inferred | Racket programs are built on lists |
 | [CSCI 141: control structures](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=141) | [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | inferred | loop invariants reason about the loops students already write |
 | [CSCI 141: procedures and functions](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=141) | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | inferred | the math function is contrasted with the programming function |
-| Calculus: growth and decay | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | inferred | comparing growth rates uses the growth of exponentials and logarithms |
-| Calculus: rates of change | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | inferred | asymptotic comparisons use limits, which calculus develops |
+| [Calculus: growth and decay](https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay) | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | inferred | comparing growth rates uses the growth of exponentials and logarithms |
+| [Calculus: rates of change](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | inferred | asymptotic comparisons use limits, which calculus develops |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | sequence | a predicate becomes a proposition once each of its variables is given a value or quantified |
 | [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | sequence | most theorems are quantified conditionals, and a direct proof assumes the hypothesis about an arbitrary element |
 | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | [CSCI 201: contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | sequence | a proof by contrapositive is a direct proof of the contrapositive |
