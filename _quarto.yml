@@ -29,6 +29,9 @@ filters:
   # Links each Racket name in code to its definition in the Racket
   # documentation, as code-link does for R.
   - Morrison-Lab/racket-doc-links
+  # Turns the calendar's `[sets]{.module}` into a linked "(Module 4)",
+  # numbered from data/course-connections.yml.
+  - module-tags.lua
 
 format:
   pdf:

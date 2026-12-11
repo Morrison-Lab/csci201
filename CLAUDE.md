@@ -61,7 +61,9 @@ Authoritative style guides:
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
   so edit the YAML and rerun it (`check-generated-files.yml`, gha's `check-generated-files`, fails on stale output).
   The script also writes the "Lecture Notes" navbar menu and sidebar section in `_quarto-website.yml`, after their `BEGIN lecture-notes-*` comments (each block runs to the next line indented less than its comment, so it stays last in its list),
-  with one link per notes site that CSCI 201's topics link to (`notes_sites` in the YAML titles them)
+  with one link per notes site that CSCI 201's topics link to (`notes_sites` in the YAML titles them).
+  Each module's `number` (the order the course first teaches it) labels its box in the module diagram,
+  and the script writes the numbers to `chapters/_module-numbers.yml`, from which `module-tags.lua` turns the calendar's `[sets]{.module}` tags into linked "(Module 4)"s
 - `chapters/practice-exams.qmd`, `chapters/practice-exams/`, `chapters/_subfiles/practice-midterm-*/` --- the ungraded practice midterms and their solutions
   ([csci201#91](https://github.com/Morrison-Lab/csci201/issues/91)).
   They are public, so their sources live here and not in the grading repository;
