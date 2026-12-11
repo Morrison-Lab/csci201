@@ -18,3 +18,7 @@ jobs:
     uses: Morrison-Lab/gha/.github/workflows/check-merge-drops.yml@v3
     with:
       fail: true
+      # tools/calendar.py writes the calendar table from data/calendar.yml;
+      # a merge resolves it by regenerating, which rewrites every row, so its
+      # lines are checked in the YAML instead (as check-term-links skips it).
+      paths-ignore: 'chapters/_subfiles/calendar/**'

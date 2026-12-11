@@ -1,11 +1,60 @@
 ### Similar Courses {.unnumbered #similar-courses}
 
-Other universities teach courses much like this one,
+Other courses, at Western Washington University and elsewhere, are much like this one,
 and many post their materials at no cost.
 They are a good place to see a topic explained a second way.
 
-Discrete mathematics and proofs:
+Logic and [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof):
 
+- Western Washington University's [MATH 302 *Introduction to Proofs Via Number Theory*](https://morrison-lab.github.io/swc/course/MATH-302.html)
+  teaches proof writing through the [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers),
+  [primes](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime)
+  and [congruences](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence).
+  Amites Sarkar's [Winter 2025 syllabus](https://faculty.sarkara.wwu.edu/302%28Winter2025%29syll.pdf)
+  has students invent proofs of [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on problem sheets and present them in class.
+- Western Washington University's [PHIL 201 *Logic I*](https://morrison-lab.github.io/swc/course/PHIL-201.html)
+  builds a symbolic language and a [formal proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-formal-proof) system,
+  and [PHIL 202 *Logic II*](https://morrison-lab.github.io/swc/course/PHIL-202.html)
+  extends it to natural deduction with [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) and [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate).
+  Together they teach the logic of this course's first weeks in more depth.
+- Stanford's [Math 56 *Proofs and Modern Mathematics*](https://math.stanford.edu/~ionel/Math56-S26.html) (Spring 2026)
+  introduces proofs through [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra) and [real analysis](https://en.wikipedia.org/wiki/Real_analysis),
+  for students with little experience writing proofs.
+  Its page gives a weekly schedule with textbook sections,
+  starting from [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), logic and proof techniques;
+  its notes and homework are on Stanford's Canvas.
+
+Mathematics departments usually call the subject *discrete mathematics*,
+and computer science departments call it *discrete structures*.
+The two kinds of course share [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html),
+[sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set),
+[functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
+and [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
+A discrete mathematics course such as [MATH 309](https://morrison-lab.github.io/swc/course/MATH-309.html) adds [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) and counting,
+and its main goal is writing proofs.
+A discrete structures course such as [CISS 301](https://morrison-lab.github.io/swc/course/CISS-301.html) adds [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation),
+[trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)
+and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa),
+the structures that computing uses.
+[CSCI 201](https://morrison-lab.github.io/swc/course/CSCI-201.html) covers the structures of the second kind,
+asks for the proofs of the first kind,
+and adds [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming).
+Each course's page linked here gives its catalog description.
+
+[Discrete mathematics](https://en.wikipedia.org/wiki/Discrete_mathematics) and discrete structures:
+
+- Western Washington University's [MATH 309 *Introduction to Proof in Discrete Mathematics*](https://morrison-lab.github.io/swc/course/MATH-309.html)
+  covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html),
+  [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set),
+  [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function),
+  [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence),
+  counting
+  and [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) theory.
+  Branko Ćurgus's [Winter 2019 course site](https://faculty.curgus.wwu.edu/Courses/309_201910/309.html)
+  posts its daily topics, exercise lists and final exam topics. <!-- check-term-links: allow: lists of assigned exercises, not the list data structure -->
+- Western Washington University's [CISS 301 *Discrete Structures for Cybersecurity*](https://morrison-lab.github.io/swc/course/CISS-301.html)
+  covers much the same discrete mathematics and automata,
+  with [modular arithmetic](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) in place of [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming).
 - MIT's [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/)
   (Spring 2015, on MIT OpenCourseWare),
   with recorded lectures, readings and problem sets.
@@ -13,9 +62,29 @@ Discrete mathematics and proofs:
   with lecture slides and problem sets.
 - The University of Washington's [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/),
   with lecture slides and homework from past quarters.
+- Stanford's [Math 61DM *Modern Mathematics: Discrete Methods*](https://stanford.edu/~jacobfox/61DM) (Fall 2018),
+  a rigorous first-year introduction to [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra) and discrete mathematics.
+  Many of its lectures follow Jiří Matoušek's
+  [*Thirty-three Miniatures*](https://kam.mff.cuni.cz/~matousek/stml-53-matousek-1.pdf),
+  which applies linear algebra to problems about counting, codes and [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
+  Jacob Fox's [syllabus](https://stanford.edu/~jacobfox/61DMfiles/Math61DMSyllabusFall2018.pdf) schedules each lecture,
+  and the [course files](https://stanford.edu/~jacobfox/61DMfiles/) hold its homework, some solutions, practice exams
+  and handouts on counting, inclusion-exclusion and generating functions.
+  It goes well past CSCI 201,
+  so read it after this course.
 
-Functional programming:
+[Functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming):
 
+- Western Washington University's [CSCI 301 *Formal Languages and Functional Programming*](https://morrison-lab.github.io/swc/course/CSCI-301.html),
+  last offered in Fall 2026,
+  taught [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation),
+  [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree),
+  proof techniques
+  and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) with a [functional](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language.
+  CSCI 201, CSCI 305 and CSCI 401 took over its topics
+  ([Where CSCI 201 Fits](course-connections.qmd)).
+  Scott Wehrwein's [Spring 2025 course site](https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci301_25s/)
+  posts lecture notes, [Racket](https://racket-lang.org/) code and labs.
 - Stanford's [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107)
   (Spring 2008, on Stanford Engineering Everywhere),
   whose recorded lectures 19 to 23 and handouts introduce [Scheme](https://www.scheme.org/), [Racket](https://racket-lang.org/)'s parent language.

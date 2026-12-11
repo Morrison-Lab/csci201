@@ -1,0 +1,258 @@
+# The CSCI 201 Winter 2027 calendar: the one place its dates are written.
+#
+# tools/calendar.py reads this file and writes:
+#   - chapters/_subfiles/calendar/_table.qmd, the table on the Calendar page;
+#   - data/dates.yml, every keyed date, which the Canvas setup
+#     (mcsg canvas-setup.yml, through teaching-tools setup_course.py) reads;
+#   - _variables.yml, the same dates spelled out for prose,
+#     used in pages as {{< var dates.midterm-1.long >}} ("Friday, January 29").
+# Edit this file, then run `python3 tools/calendar.py`;
+# check-generated-files.yml fails when the generated files are stale.
+#
+# Each week gives its Sunday (`start`) and the items of each day:
+# mon, wed and fri are the lecture days, and lab is the week's lab,
+# which meets on Thursday or Friday depending on the section, so it has no date.
+# An item is either Markdown text or a mapping:
+#   text: the Markdown shown in the cell
+#   key:  a stable name for that day's date (never reuse a key for something else)
+#   show: false to keep the item out of the table (a worksheet, say)
+#   date: only in `finals` and `dates`, where there is no day column
+# In text, {day} becomes the item's date as "Tuesday, Mar 16",
+# and {day:KEY} the date of another key, as "Tuesday, Jan 5".
+# Reference-style links ([Sets][sets]) use the `links` below.
+# `exams` says what each exam covers: tools/calendar.py writes that list into the
+# syllabus's Exams section, links each exam's calendar cell to it, and fails
+# when an exam covers a page that no class before the exam links.
+
+term:
+  name: Winter 2027
+  first-day: 2027-01-05
+  last-day: 2027-03-19
+
+# Keyed dates that sit in no table cell.
+dates:
+  term-start: 2027-01-05
+  term-end: 2027-03-19
+  finals-start: 2027-03-15
+  # Labs meet on a different day per section, so their dates sit here.
+  lab-1-13748: 2027-01-07
+  lab-1-13746: 2027-01-08
+  # WWU's registration deadlines for Winter 2027, from the Registrar's
+  # registration deadline calendar (read 2026-12-10):
+  # https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293
+  add-deadline: 2027-01-11  # last day to add a class without an override
+  drop-deadline: 2027-01-17  # last day to drop a class without a W on the transcript
+  withdraw-deadline: 2027-02-21  # last day to withdraw from a class
+
+links:
+  syl: syllabus.qmd
+  q0: syllabus.qmd#quiz-0
+  fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
+  prop: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
+  pq: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
+  eqv: https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html
+  dp: https://morrison-lab.github.io/mcs/chapters/direct-proof.html
+  cc: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
+  ncs: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
+  sets: https://morrison-lab.github.io/mcs/chapters/sets.html
+  setproof: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
+  ind: https://morrison-lab.github.io/mcs/chapters/induction.html
+  li: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
+  rec: https://morrison-lab.github.io/mcs/chapters/recursion.html
+  rg: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html
+  rel: https://morrison-lab.github.io/dsc/chapters/relations.html
+  gr: https://morrison-lab.github.io/dsc/chapters/graphs.html
+  aut: https://morrison-lab.github.io/dsc/chapters/automata.html
+  tr: https://morrison-lab.github.io/dsc/chapters/trees.html
+  fr: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
+  dfa: https://morrison-lab.github.io/dsc/chapters/dfa.html
+  sind: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
+  rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
+  gro: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+
+# What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
+exams:
+  - name: Midterm 1
+    id: exam-midterm-1
+    keys: [midterm-1]
+    covers: ["[logic][prop]", "[proofs][dp]", "[sets][sets]", "[induction][ind]"]
+  - name: Midterm 2
+    id: exam-midterm-2
+    keys: [midterm-2]
+    covers: ["[loop invariants][li]", "[strong induction][sind]", "[recursion][rec]",
+             "[recurrence relations][rr]", "[growth rates][gro]"]
+  - name: Midterm 3
+    id: exam-midterm-3
+    keys: [midterm-3]
+    covers: ["[relations][rel] and [functions][fr]", "[graphs][gr]", "[finite automata][dfa]",
+             "[trees][tr]"]
+  - name: The final exam
+    id: exam-final
+    keys: [final-13746, final-13748]
+    covers: ["the whole course"]
+
+weeks:
+  - start: 2027-01-03
+    mon:
+      - "*Classes begin {day:term-start}*"
+    wed:
+      - {text: "[Syllabus][syl]", key: first-lecture}
+      - "[Functional programming][fp] [fp]{.module}"
+      - "[Propositional logic][prop] [logic]{.module}"
+      - {key: worksheet-1, show: false}
+    lab:
+      - Lab 1
+    fri:
+      - "[Predicates and quantifiers][pq] [logic]{.module}"
+      - {text: "**Syllabus quiz due**", key: syllabus-quiz}
+      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
+      - {text: "**Homework 1 released**", key: homework-1-release}
+      - {key: worksheet-2, show: false}
+      - {key: survey-due, show: false}
+
+  - start: 2027-01-10
+    mon:
+      - "[Logical equivalence and negation][eqv] [logic]{.module}"
+      - {text: "**Lab 1 due**", key: lab-1-due}
+      - {key: worksheet-3, show: false}
+    wed:
+      - "[Inference and direct proof][dp] [proofs]{.module}"
+      - {key: worksheet-4, show: false}
+    lab:
+      - Lab 2
+    fri:
+      - "[Contrapositive and contradiction][cc] [proofs]{.module}"
+      - "[Proving non-conditional statements][ncs] [proofs]{.module}"
+      - {text: "**Homework 1 due**", key: homework-1-due}
+      - {text: "**Homework 2 released**", key: homework-2-release}
+      - {key: worksheet-5, show: false}
+
+  - start: 2027-01-17
+    mon:
+      - {text: "**No class: Martin Luther King Jr. Day**", key: mlk-day}
+    wed:
+      - "[Sets][sets] [sets]{.module}"
+      - {text: "**Lab 2 due**", key: lab-2-due}
+      - {key: worksheet-6, show: false}
+    lab:
+      - Lab 3
+    fri:
+      - "[Sets][sets]: subsets, power sets, Cartesian products; [proofs with sets][setproof] [sets]{.module}"
+      - {text: "**Homework 2 due**", key: homework-2-due}
+      - {key: worksheet-7, show: false}
+
+  - start: 2027-01-24
+    mon:
+      - "[Mathematical induction][ind] [induction]{.module}"
+      - {text: "**Lab 3 due**", key: lab-3-due}
+      - {key: worksheet-8, show: false}
+    wed:
+      - "[Mathematical induction][ind], continued [induction]{.module}"
+      - "**Review** in the second half of class"
+      - {key: worksheet-10, show: false}
+    lab:
+      - "Lab 4: the Natural Number Game"
+    fri:
+      - {text: "**Midterm 1**", key: midterm-1}
+      - {text: "**Homework 3 released**", key: homework-3-release}
+
+  - start: 2027-01-31
+    mon:
+      - "[Loop invariants][li] [induction]{.module}"
+      - {text: "**Lab 4 due**", key: lab-4-due}
+      - {key: worksheet-9, show: false}
+    wed:
+      - "[Recursive functions][rec] [induction]{.module}"
+      - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
+      - {key: worksheet-11, show: false}
+    lab:
+      - Lab 5
+    fri:
+      - "[Recurrence relations][rg] [growth]{.module}"
+      - {text: "**Homework 3 due**", key: homework-3-due}
+      - {text: "**Homework 4 released**", key: homework-4-release}
+      - {key: worksheet-12, show: false}
+
+  - start: 2027-02-07
+    mon:
+      - "[Recurrence relations][rg], continued [growth]{.module}"
+      - {text: "**Lab 5 due**", key: lab-5-due}
+      - {key: worksheet-13, show: false}
+    wed:
+      - "[Growth rates of functions][rg]: big-O [growth]{.module}"
+      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
+      - {key: worksheet-14, show: false}
+    lab:
+      - Lab 6
+    fri:
+      - "[Asymptotic notation][rg] [growth]{.module}"
+      - {text: "**Homework 4 due**", key: homework-4-due}
+      - "**Review** (second half)"
+      - {key: worksheet-15, show: false}
+
+  - start: 2027-02-14
+    mon:
+      - {text: "**No class: Presidents' Day**", key: presidents-day}
+    wed:
+      - {text: "**Midterm 2**", key: midterm-2}
+      - {text: "**Lab 6 due**", key: lab-6-due}
+    lab:
+      - "Lab 7: multiplication in the Natural Number Game"
+    fri:
+      - "[Relations][rel] [relations]{.module}"
+      - {text: "**Homework 5 released**", key: homework-5-release}
+      - {key: worksheet-16, show: false}
+
+  - start: 2027-02-21
+    mon:
+      - "[Equivalence relations][rel]; [functions][fr] [relations]{.module}"
+      - {text: "**Lab 7 due**", key: lab-7-due}
+      - {key: worksheet-17, show: false}
+    wed:
+      - "[Graphs][gr]: paths, cycles, connectivity [graphs]{.module}"
+      - {key: worksheet-18, show: false}
+    lab:
+      - Lab 8
+    fri:
+      - "[Graphs][gr]: breadth-first and depth-first traversal [graphs]{.module}"
+      - {text: "**Homework 5 due**", key: homework-5-due}
+      - {text: "**Homework 6 released**", key: homework-6-release}
+      - {key: worksheet-19, show: false}
+
+  - start: 2027-02-28
+    mon:
+      - "[Graph traversal][gr], continued [graphs]{.module}"
+      - {text: "**Lab 8 due**", key: lab-8-due}
+      - {key: worksheet-20, show: false}
+    wed:
+      - "[State machines][aut] [automata]{.module}"
+      - {key: worksheet-21, show: false}
+    lab:
+      - Lab 9
+    fri:
+      - "[Finite automata][dfa] [automata]{.module}"
+      - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
+      - {key: worksheet-22, show: false}
+
+  - start: 2027-03-07
+    mon:
+      - "[Trees][tr] [trees]{.module}"
+      - {text: "**Lab 9 due**", key: lab-9-due}
+      - {key: worksheet-23, show: false}
+    wed:
+      - "[Tree traversal][tr] [trees]{.module}"
+      - "**Review** (second half)"
+      - {key: worksheet-24, show: false}
+    lab:
+      - Lab 10
+    fri:
+      - {text: "**Midterm 3**", key: midterm-3}
+      - {key: worksheet-25, show: false}
+
+finals:
+  start: 2027-03-14
+  items:
+    - "[**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals schedule](https://registrar.wwu.edu/calendars/finals):"
+    - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
+    - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
+    - {text: "**Lab 10 due** {day}", key: lab-10-due, date: 2027-03-15}

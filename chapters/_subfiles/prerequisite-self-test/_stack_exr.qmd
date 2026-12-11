@@ -1,7 +1,7 @@
 :::{#exr-prereq-stack}
 #### A stack
 
-Start with an empty stack and perform these operations in order:
+Start with an empty [stack](https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack) and perform these operations in order: <!-- check-term-links: allow: push and pop are data-structure operations, not the math sense -->
 
 push 5, push 8, push 2, pop, push 7, pop, pop.
 

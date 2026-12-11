@@ -1,11 +1,11 @@
 :::{#sol-prereq-queue}
 
 The removes return 5, 8 and 2, in that order.
-A queue is first in, first out:
+A [queue](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) is first in, first out:
 each remove takes the value that has waited longest.
 After the three removes,
 the queue holds only 7.
 
-The course uses queues for breadth-first search on [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html).
+The course uses queues for [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs) on [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html).
 
 :::
