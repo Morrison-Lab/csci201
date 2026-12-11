@@ -20,6 +20,10 @@ numbered in the order the course first teaches it;
 the module's link opens the [module diagram](topic-map.qmd#module-by-module),
 which shows the same numbers.
 
+{{< include _subfiles/calendar/_table.qmd >}}
+
+## Term dates {#sec-term-dates}
+
 Winter quarter runs from {{< var dates.term-start.long >}} to {{< var dates.term-end.long >}}, 2027,
 and the last week, from {{< var dates.finals-start.long >}}, is finals week.
 Lectures meet on Mondays, Wednesdays and Fridays.
@@ -30,6 +34,8 @@ or {{< var dates.presidents-day.long >}} (Presidents' Day).
 Both are Washington state holidays,
 set as the third Mondays of January and February
 ([WAC 357-31-005](https://app.leg.wa.gov/Wac/default.aspx?cite=357-31-005)).
+
+## Due dates {#sec-due-dates}
 
 Canvas lists every due date and is the place to submit work.
 
@@ -42,6 +48,8 @@ Canvas lists every due date and is the place to submit work.
 - [Quiz 0](syllabus.qmd#quiz-0) is given in class on {{< var dates.quiz-0.long >}}.
 - The syllabus quiz, on Canvas, is due {{< var dates.syllabus-quiz.long >}}, at 10pm.
 
+## Midterms {#sec-midterms}
+
 Midterms 1, 2 and 3 are in class,
 tentatively on {{< var dates.midterm-1.long >}}, {{< var dates.midterm-2.long >}}
 and {{< var dates.midterm-3.long >}}.
@@ -52,6 +60,8 @@ so both lecture sections (9:00 and 11:00) get the same review.
 Labs do not review for exams:
 the Friday lab section meets after Midterm 1 and Midterm 3,
 while the Thursday section meets before them.
+
+## Final exam {#sec-final-exam}
 
 The final exam is optional
 (see [Exams](syllabus.qmd#exams) in the syllabus).
@@ -66,5 +76,3 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 - Lectures starting between 8:30 and 9:29am (our 9:00 section)
   take their final on {{< var dates.final-13748.long >}}.
 - A class's lab does not change its exam slot.
-
-{{< include _subfiles/calendar/_table.qmd >}}
