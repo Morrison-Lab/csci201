@@ -176,7 +176,8 @@ modules:
 # For CSCI 201, it is the notes page (or section) that teaches the topic.
 # For the other courses, each topic is a phrase from that course's catalog
 # description, and with no `url` it links to the course's catalog entry
-# (there is none for the calculus node, which names a choice of courses).
+# (there is none for the calculus node, which names a choice of courses,
+# so its topics link to the calculus pages of the lab's mds notes).
 topics:
   # Prerequisites
   - {id: t141-functions, course: csci141, label: procedures and functions}
@@ -185,8 +186,14 @@ topics:
   - {id: t145-stacks, course: csci145, label: stacks}
   - {id: t145-lists, course: csci145, label: lists}
   - {id: t145-queues, course: csci145, label: queues}
-  - {id: tcalc-rates, course: calculus, label: rates of change}
-  - {id: tcalc-growth, course: calculus, label: growth and decay}
+  - id: tcalc-rates
+    course: calculus
+    label: rates of change
+    url: https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative
+  - id: tcalc-growth
+    course: calculus
+    label: growth and decay
+    url: https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay
   # CSCI 201
   - id: logic
     course: csci201
