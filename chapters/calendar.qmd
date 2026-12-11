@@ -2,6 +2,10 @@
 title: "Calendar"
 subtitle: "Winter 2027"
 number-sections: false
+# Each module's number, for the `[sets]{.module}` tags below (module-tags.lua);
+# written by tools/course_connections.py.
+metadata-files:
+  - _module-numbers.yml
 format:
   html: default
 ---
@@ -11,6 +15,10 @@ The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week
 this calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
 [How the Topics Connect](topic-map.qmd) shows how each topic builds on earlier ones.
+Each topic below names its module,
+numbered in the order the course first teaches it;
+the module's link opens the [module diagram](topic-map.qmd#module-by-module),
+which shows the same numbers.
 
 Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027,
 and the last week, March 15 to 19, is finals week.
@@ -62,59 +70,71 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 +:=========================+:=============================+:=============================+:=============================+:=============================+
 | **Week 1**               | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1                        | [Predicates and              |
 |                          | 5*                           |                              |                              | quantifiers][pq]             |
-| Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              |                              |
+| Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              | [logic]{.module}             |
+|                          |                              | [fp]{.module}                |                              |                              |
 |                          |                              |                              |                              | **Syllabus quiz due**        |
 |                          |                              | [Propositional logic][prop]  |                              |                              |
-|                          |                              |                              |                              |                              |
+|                          |                              | [logic]{.module}             |                              |                              |
 |                          |                              |                              |                              | **[Quiz 0][q0]** in class    |
+|                          |                              |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 2**               | [Logical equivalence and     | [Inference and direct        | Lab 2                        | [Contrapositive and          |
 |                          | negation][eqv]               | proof][dp]                   |                              | contradiction][cc]           |
-| Jan 10 -- Jan 16         |                              |                              |                              |                              |
+| Jan 10 -- Jan 16         | [logic]{.module}             | [proofs]{.module}            |                              | [proofs]{.module}            |
+|                          |                              |                              |                              |                              |
 |                          | **Lab 1 due**                |                              |                              | [Proving non-conditional     |
 |                          |                              |                              |                              | statements][ncs]             |
+|                          |                              |                              |                              | [proofs]{.module}            |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 1 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 3**               | **No class: Martin Luther    | [Sets][sets]                 | Lab 3                        | [Sets][sets]: subsets, power |
-|                          | King Jr. Day**               |                              |                              | sets, Cartesian products;    |
-| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
+|                          | King Jr. Day**               | [sets]{.module}              |                              | sets, Cartesian products;    |
+| Jan 17 -- Jan 23         |                              |                              |                              | [proofs with sets][setproof] |
+|                          |                              | **Lab 2 due**                |                              | [sets]{.module}              |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 4**               | [Mathematical                | [Mathematical                | Lab 4: the Natural Number    | **Midterm 1**                |
 |                          | induction][ind]              | induction][ind], continued   | Game                         |                              |
-| Jan 24 -- Jan 30         |                              | **Review** in the second     |                              |                              |
+| Jan 24 -- Jan 30         | [induction]{.module}         | [induction]{.module}         |                              |                              |
+|                          |                              | **Review** in the second     |                              |                              |
 |                          | **Lab 3 due**                | half of class                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5                        | [Recurrence relations][rg]   |
-|                          |                              |                              |                              |                              |
-| Jan 31 -- Feb 6          |                              |                              |                              | **Homework 3 due**           |
+|                          | [induction]{.module}         | [induction]{.module}         |                              | [growth]{.module}            |
+| Jan 31 -- Feb 6          |                              |                              |                              |                              |
+|                          |                              |                              |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
 |                          | **Lab 4 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | Lab 6                        | [Asymptotic notation][rg]    |
-|                          | continued                    | functions][rg]: big-O        |                              |                              |
-| Feb 7 -- Feb 13          |                              |                              |                              | **Homework 4 due**           |
+|                          | continued                    | functions][rg]: big-O        |                              | [growth]{.module}            |
+| Feb 7 -- Feb 13          | [growth]{.module}            | [growth]{.module}            |                              |                              |
+|                          |                              |                              |                              | **Homework 4 due**           |
 |                          | **Lab 5 due**                |                              |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 7**               | **No class: Presidents'      | **Midterm 2**                | Lab 7: multiplication in     | [Relations][rel]             |
-|                          | Day**                        |                              | the Natural Number Game      |                              |
+|                          | Day**                        |                              | the Natural Number Game      | [relations]{.module}         |
 | Feb 14 -- Feb 20         |                              | **Lab 6 due**                |                              |                              |
+|                          |                              |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 8**               | [Equivalence relations;      | [Graphs][gr]: paths, cycles, | Lab 8                        | [Graphs][gr]: breadth-first  |
 |                          | functions][rel]              | connectivity                 |                              | and depth-first traversal    |
-| Feb 21 -- Feb 27         |                              |                              |                              |                              |
+| Feb 21 -- Feb 27         | [relations]{.module}         | [graphs]{.module}            |                              | [graphs]{.module}            |
+|                          |                              |                              |                              |                              |
 |                          | **Lab 7 due**                |                              |                              | **Homework 5 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | Lab 9                        | [Finite automata][aut]       |
-|                          | continued                    |                              |                              |                              |
-| Feb 28 -- Mar 6          |                              |                              |                              | **Homework 6 due** (no       |
+|                          | continued                    | [automata]{.module}          |                              | [automata]{.module}          |
+| Feb 28 -- Mar 6          | [graphs]{.module}            |                              |                              |                              |
+|                          |                              |                              |                              | **Homework 6 due** (no       |
 |                          | **Lab 8 due**                |                              |                              | extension)                   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 10**              | [Trees][tr]                  | [Tree traversal][tr]         | Lab 10                       | **Midterm 3**                |
-|                          |                              | **Review** (second half)     |                              |                              |
-| Mar 7 -- Mar 13          | **Lab 9 due**                |                              |                              |                              |
+|                          | [trees]{.module}             | [trees]{.module}             |                              |                              |
+| Mar 7 -- Mar 13          |                              | **Review** (second half)     |                              |                              |
+|                          | **Lab 9 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | **Final exam** (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals                             |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |

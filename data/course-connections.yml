@@ -152,23 +152,31 @@ site_colors:
 # A module links to the page of its first topic.
 # Each module belongs to one of the course's threads, which group the
 # page's list of reasons.
+# `number` is the order in which the course first teaches the module,
+# by the first lecture on it in chapters/calendar.qmd; the module diagram
+# shows it on each box, and the calendar tags each topic with it.
+# Functional Programming is first: the first lecture introduces it,
+# and the labs use Racket from then on.
+# Functions takes its place from the syllabus schedule (week 3), since the
+# calendar has no lecture row for it.
+# The numbers run from 1 with no gaps.
 threads:
   - {id: logic-proof, label: Logic and Proof}
   - {id: sets-functions, label: "Sets, Functions and Relations"}
   - {id: structures, label: "Graphs, Trees and Automata"}
   - {id: recursion, label: Recursion}
 modules:
-  - {id: logic, label: Logic, thread: logic-proof}
-  - {id: proofs, label: Proofs, thread: logic-proof}
-  - {id: sets, label: Sets, thread: sets-functions}
-  - {id: functions, label: Functions, thread: sets-functions}
-  - {id: induction, label: Induction and Recursion, thread: recursion}
-  - {id: growth, label: Recurrences and Growth, thread: recursion}
-  - {id: fp, label: Functional Programming, thread: recursion}
-  - {id: relations, label: Relations, thread: sets-functions}
-  - {id: graphs, label: Graphs, thread: structures}
-  - {id: trees, label: Trees, thread: structures}
-  - {id: automata, label: State Machines and Automata, thread: structures}
+  - {id: logic, number: 2, label: Logic, thread: logic-proof}
+  - {id: proofs, number: 3, label: Proofs, thread: logic-proof}
+  - {id: sets, number: 4, label: Sets, thread: sets-functions}
+  - {id: functions, number: 5, label: Functions, thread: sets-functions}
+  - {id: induction, number: 6, label: Induction and Recursion, thread: recursion}
+  - {id: growth, number: 7, label: Recurrences and Growth, thread: recursion}
+  - {id: fp, number: 1, label: Functional Programming, thread: recursion}
+  - {id: relations, number: 8, label: Relations, thread: sets-functions}
+  - {id: graphs, number: 9, label: Graphs, thread: structures}
+  - {id: trees, number: 11, label: Trees, thread: structures}
+  - {id: automata, number: 10, label: State Machines and Automata, thread: structures}
 
 # Topics, one concept per node.
 # `url` is the page a node links to.
