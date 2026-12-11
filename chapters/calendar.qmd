@@ -2,6 +2,10 @@
 title: "Calendar"
 subtitle: "Winter 2027"
 number-sections: false
+# Each module's number, for the `[sets]{.module}` tags below (module-tags.lua);
+# written by tools/course_connections.py.
+metadata-files:
+  - _module-numbers.yml
 format:
   html: default
 ---
@@ -11,6 +15,10 @@ The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week
 this calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
 [How the Topics Connect](topic-map.qmd) shows how each topic builds on earlier ones.
+Each topic below names its module,
+numbered in the order the course first teaches it;
+the module's link opens the [module diagram](topic-map.qmd#module-by-module),
+which shows the same numbers.
 
 Winter quarter runs from {{< var dates.term-start.long >}} to {{< var dates.term-end.long >}}, 2027,
 and the last week, from {{< var dates.finals-start.long >}}, is finals week.
