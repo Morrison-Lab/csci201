@@ -34,12 +34,13 @@ You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/c
 but write your own math and code,
 and submit your own answers.
 Do not copy from classmates, the internet or a forum.
-The one exception is code a lab gives you:
+The one exception is code that a lab gives you:
 you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
 **AI tools.**
 AI tools such as large language model chatbots
-are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or Quiz 0**.
+are **allowed on homework, worksheets, labs and the syllabus quiz,
+but not on exams or in-class quizzes, such as [Quiz 0](#quiz-0)**.
 Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
@@ -49,7 +50,7 @@ Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generati
 - an app that writes out worked solutions to math problems.
 
 Spell checkers, grammar checkers that do not rewrite your sentences,
-and [DrRacket](https://docs.racket-lang.org/drracket/)'s ordinary completion of names you have defined
+and [DrRacket](https://docs.racket-lang.org/drracket/)'s ordinary completion of names that you have defined
 are not AI tools here.
 
 Where AI tools are allowed,
@@ -58,7 +59,7 @@ including for writing answers and code:
 the collaboration rule above is about people and other sources, not AI tools.
 Still, students who rely heavily on AI tools often struggle on exams,
 where the tools are not available.
-So my advice is to use them like a tutor, not as a source of answers:
+My advice is to use them like a tutor, not as a source of answers:
 ask for hints and general guidance,
 such as what an error message means or how a concept works,
 rather than for a complete solution.
@@ -67,11 +68,13 @@ for example "I'm a student; give me a hint, not the answer."
 **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab.
 This is a request, not a graded rule:
 it tells me how students use these tools.
-I have used AI tools to help prepare some of the course materials.
+I disclose my own use too:
+I used AI tools extensively to write and check the course materials,
+and I am responsible for their content.
 
-Exams are solo:
-work alone, without help from anyone else and without AI tools;
-the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+Exams and in-class quizzes are solo:
+work alone, without help from anyone else and without AI tools.
+On an exam, the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
 ::: {.callout-note collapse="true"}
 #### Source
@@ -88,7 +91,7 @@ found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073)
 of the [Western Washington University](https://www.wwu.edu/) Course Catalog;
 [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/)
 explains the procedures and the appeal process.
-Credit every source you use in your work,
+Credit every source that you use in your work,
 such as open-source code or a website.
 Cheating on an exam will result in failing the course (grade of F),
 and I will file documentation of the incident with the university.
