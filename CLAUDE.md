@@ -39,7 +39,13 @@ Authoritative style guides:
   vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels)),
   and `Morrison-Lab/rainbow-parens`, which colors matching brackets by nesting depth in HTML math and code
   (from [`Morrison-Lab/rainbow-parens`](https://github.com/Morrison-Lab/rainbow-parens);
-  update it with `quarto add Morrison-Lab/rainbow-parens`, not by hand)
+  update it with `quarto add Morrison-Lab/rainbow-parens`, not by hand),
+  and `Morrison-Lab/racket-doc-links`, which links Racket names to their definitions in the [Racket documentation](https://docs.racket-lang.org/), as `code-link` does for R:
+  names in inline code in every format, and names in racket code blocks in HTML and revealjs only;
+  a name the page binds with one of the forms listed in [its README](https://github.com/Morrison-Lab/racket-doc-links#readme) is not linked (it expands no macros)
+  (from [`Morrison-Lab/racket-doc-links`](https://github.com/Morrison-Lab/racket-doc-links);
+  update it with `quarto add Morrison-Lab/racket-doc-links`, not by hand).
+  Since v0.2.0 it also links Python library names in python code blocks to the [Python documentation](https://docs.python.org/3/) the same way
 - `tools/install-extensions.py` --- `pre-render` step that fetches `coatless-quarto/custom-callout`, which is under the AGPL 3.0, so it is not vendored
   ([csci201#32](https://github.com/Morrison-Lab/csci201/issues/32)); a copy of mcs's script.
   The filters list it by path, because Quarto resolves an extension by name before the `pre-render` step runs

@@ -37,6 +37,7 @@ dates:
 
 links:
   syl: syllabus.qmd
+  q0: syllabus.qmd#quiz-0
   fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   prop: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
   pq: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
@@ -69,7 +70,7 @@ weeks:
     fri:
       - "[Predicates and quantifiers][pq]"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
-      - {text: "**Quiz 0** in class", key: quiz-0}
+      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
       - {text: "**Homework 1 released**", key: homework-1-release}
       - {key: worksheet-2, show: false}
       - {key: survey-due, show: false}

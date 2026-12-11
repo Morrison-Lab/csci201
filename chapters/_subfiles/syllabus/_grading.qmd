@@ -40,6 +40,8 @@ The syllabus quiz is a short take-home quiz on Canvas about this syllabus,
 due {{< var dates.syllabus-quiz.long >}}, at 10pm.
 You may take it as many times as you like before the deadline,
 and your highest score counts.
+It is open book:
+you may use the syllabus, your notes and AI tools.
 
 #### Homework and Worksheets {.unnumbered}
 
@@ -54,10 +56,16 @@ meaning whether you made a solid effort to solve each problem:
 
 The lowest worksheet score is dropped.
 
+[]{#quiz-0}
 Quiz 0 is a short quiz in class on {{< var dates.quiz-0.long >}},
-that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes.
-It is graded on completion and counts as one worksheet,
+that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes.
+It is graded on completion and counts as one worksheet in your grade,
 and its main purpose is to show you (and me) what to review.
+Unlike a worksheet, it is closed book:
+no books, notes, calculators, phones, laptops or AI tools.
+To prepare for it,
+take the [prerequisite self-test](prerequisite-self-test.qmd),
+which is ungraded and covers the same background.
 
 When writing up your work:
 
@@ -65,6 +73,8 @@ When writing up your work:
   I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$),
   for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook,
   which you can then render to PDF.
+  The simplest route is a Markdown editor such as [Obsidian](https://obsidian.md/),
+  which exports to PDF by itself.
   A full LaTeX document or the equation editor in Word or Google Docs also works.
   [Typesetting Your Homework](typesetting.qmd) shows how to set each of these up,
   with a cheat sheet of the math notation this course uses.

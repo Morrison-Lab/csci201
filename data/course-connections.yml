@@ -138,12 +138,46 @@ notes_sites:
   ifp: Introduction to Functional Programming
   dsc: Discrete Structures for Computing
 
+# The color of each notes site's modules on the "How the Topics Connect" page.
+# Light fills keep the dark label text readable; `name` is the color's name
+# in the page's key.
+site_colors:
+  mcs: {name: Blue, fill: "#DCEAF9", stroke: "#1565C0"}
+  ifp: {name: Green, fill: "#E2F2DA", stroke: "#2E7D32"}
+  dsc: {name: Orange, fill: "#FCE6CF", stroke: "#E65100"}
+
+# The modules of CSCI 201, in the order the notes teach them.
+# Each CSCI 201 topic names its module, and the "How the Topics Connect"
+# page draws one box per module.
+# A module links to the page of its first topic.
+# Each module belongs to one of the course's threads, which group the
+# page's list of reasons.
+threads:
+  - {id: logic-proof, label: Logic and Proof}
+  - {id: sets-functions, label: "Sets, Functions and Relations"}
+  - {id: structures, label: "Graphs, Trees and Automata"}
+  - {id: recursion, label: Recursion}
+modules:
+  - {id: logic, label: Logic, thread: logic-proof}
+  - {id: proofs, label: Proofs, thread: logic-proof}
+  - {id: sets, label: Sets, thread: sets-functions}
+  - {id: functions, label: Functions, thread: sets-functions}
+  - {id: induction, label: Induction and Recursion, thread: recursion}
+  - {id: growth, label: Recurrences and Growth, thread: recursion}
+  - {id: fp, label: Functional Programming, thread: recursion}
+  - {id: relations, label: Relations, thread: sets-functions}
+  - {id: graphs, label: Graphs, thread: structures}
+  - {id: trees, label: Trees, thread: structures}
+  - {id: automata, label: State Machines and Automata, thread: structures}
+
 # Topics, one concept per node.
 # `url` is the page a node links to.
+# `module` (CSCI 201 topics only) is the module that teaches it.
 # For CSCI 201, it is the notes page (or section) that teaches the topic.
 # For the other courses, each topic is a phrase from that course's catalog
 # description, and with no `url` it links to the course's catalog entry
-# (there is none for the calculus node, which names a choice of courses).
+# (there is none for the calculus node, which names a choice of courses,
+# so its topics link to the calculus pages of the lab's mds notes).
 topics:
   # Prerequisites
   - {id: t141-functions, course: csci141, label: procedures and functions}
@@ -152,111 +186,148 @@ topics:
   - {id: t145-stacks, course: csci145, label: stacks}
   - {id: t145-lists, course: csci145, label: lists}
   - {id: t145-queues, course: csci145, label: queues}
-  - {id: tcalc-rates, course: calculus, label: rates of change}
-  - {id: tcalc-growth, course: calculus, label: growth and decay}
+  - id: tcalc-rates
+    course: calculus
+    label: rates of change
+    url: https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative
+  - id: tcalc-growth
+    course: calculus
+    label: growth and decay
+    url: https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay
   # CSCI 201
   - id: logic
     course: csci201
+    module: logic
     label: propositional logic
     url: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
   - id: predicates
     course: csci201
+    module: logic
     label: predicates and quantifiers
     url: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
   - id: proof-direct
     course: csci201
+    module: proofs
     label: direct proofs
     url: https://morrison-lab.github.io/mcs/chapters/direct-proof.html
   - id: proof-contrapositive
     course: csci201
+    module: proofs
     label: contrapositive proofs
     url: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
   - id: proof-contradiction
     course: csci201
+    module: proofs
     label: proofs by contradiction
     url: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
   - id: sets
     course: csci201
+    module: sets
     label: sets
     url: https://morrison-lab.github.io/mcs/chapters/sets.html
+  - id: set-proofs
+    course: csci201
+    module: sets
+    label: proofs with sets
+    url: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
   - id: functions
     course: csci201
+    module: functions
     label: functions
     url: https://morrison-lab.github.io/mcs/chapters/functions.html
   - id: induction
     course: csci201
+    module: induction
     label: induction
     url: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction
   - id: strong-induction
     course: csci201
+    module: induction
     label: strong induction
     url: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
   - id: loop-invariants
     course: csci201
+    module: induction
     label: loop invariants
     url: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
   - id: recursion
     course: csci201
+    module: induction
     label: recursion
     url: https://morrison-lab.github.io/mcs/chapters/recursion.html
   - id: recurrences
     course: csci201
+    module: growth
     label: recurrence relations
     url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
   - id: growth
     course: csci201
+    module: growth
     label: growth rates
     url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
   - id: asymptotic
     course: csci201
+    module: growth
     label: asymptotic notation
     url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation
   - id: fp
     course: csci201
+    module: fp
     label: functional programming in Racket
     url: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   - id: relations
     course: csci201
+    module: relations
     label: relations
     url: https://morrison-lab.github.io/dsc/chapters/relations.html
   - id: graphs
     course: csci201
+    module: graphs
     label: graphs
     url: https://morrison-lab.github.io/dsc/chapters/graphs.html
   - id: paths
     course: csci201
+    module: graphs
     label: paths
     url: https://morrison-lab.github.io/dsc/chapters/graphs.html
   - id: connectivity
     course: csci201
+    module: graphs
     label: connectivity
     url: https://morrison-lab.github.io/dsc/chapters/graphs.html
   - id: bfs
     course: csci201
+    module: graphs
     label: breadth-first search
     url: https://morrison-lab.github.io/dsc/chapters/graph-search.html
   - id: dfs
     course: csci201
+    module: graphs
     label: depth-first search
     url: https://morrison-lab.github.io/dsc/chapters/graph-search.html
   - id: state-machines
     course: csci201
+    module: automata
     label: state machines
     url: https://morrison-lab.github.io/dsc/chapters/dfa.html
   - id: automata
     course: csci201
+    module: automata
     label: finite automata
     url: https://morrison-lab.github.io/dsc/chapters/dfa.html
   - id: trees
     course: csci201
+    module: trees
     label: trees
     url: https://morrison-lab.github.io/dsc/chapters/trees.html
   - id: traversals
     course: csci201
+    module: trees
     label: tree traversals
     url: https://morrison-lab.github.io/dsc/chapters/trees.html
   - id: spanning-trees
     course: csci201
+    module: trees
     label: spanning trees
     url: https://morrison-lab.github.io/dsc/chapters/spanning-trees.html
   # Courses that require CSCI 201
@@ -349,26 +420,75 @@ links:
      why: "comparing growth rates uses the growth of exponentials and logarithms"}
   - {from: tcalc-rates, to: asymptotic, basis: inferred,
      why: "asymptotic comparisons use limits, which calculus develops"}
-  # Inside CSCI 201 (the notes' own order)
-  - {from: logic, to: predicates, basis: sequence}
-  - {from: predicates, to: proof-direct, basis: sequence}
-  - {from: proof-direct, to: proof-contrapositive, basis: sequence}
+  # Inside CSCI 201 (the notes' own order).
+  # A `why` here says how the later topic uses the earlier one;
+  # the "How the Topics Connect" page lists every link inside CSCI 201 that has one.
+  - {from: logic, to: predicates, basis: sequence,
+     why: "a predicate becomes a proposition once each of its variables is given a value or quantified"}
+  - {from: predicates, to: proof-direct, basis: sequence,
+     why: "most theorems are quantified conditionals, and a direct proof assumes the hypothesis about an arbitrary element"}
+  - {from: proof-direct, to: proof-contrapositive, basis: sequence,
+     why: "a proof by contrapositive is a direct proof of the contrapositive"}
   - {from: proof-contrapositive, to: proof-contradiction, basis: sequence}
   - {from: proof-contradiction, to: induction, basis: sequence}
-  - {from: induction, to: [strong-induction, loop-invariants, recursion], basis: sequence}
-  - {from: recursion, to: recurrences, basis: sequence}
-  - {from: recurrences, to: growth, basis: sequence}
-  - {from: growth, to: asymptotic, basis: sequence}
-  - {from: sets, to: functions, basis: sequence}
-  - {from: functions, to: relations, basis: sequence}
-  - {from: relations, to: graphs, basis: sequence}
+  - {from: induction, to: strong-induction, basis: sequence,
+     why: "strong induction assumes every smaller case, not only the one just before"}
+  - {from: induction, to: loop-invariants, basis: sequence,
+     why: "a loop invariant is proved by induction on the number of passes through the loop"}
+  - {from: induction, to: recursion, basis: sequence,
+     why: "a recursive definition has the shape of an induction proof: base cases, then each case built from smaller ones"}
+  - {from: recursion, to: recurrences, basis: sequence,
+     why: "the running time of a recursive algorithm satisfies a recurrence"}
+  - {from: recurrences, to: growth, basis: sequence,
+     why: "solving a recurrence tells how fast its sequence grows"}
+  - {from: growth, to: asymptotic, basis: sequence,
+     why: "asymptotic notation names classes of growth rates"}
+  - {from: sets, to: functions, basis: sequence,
+     why: "a function assigns to each element of one set, its domain, one element of another set, its codomain"}
+  - {from: functions, to: relations, basis: sequence,
+     why: "a function is a relation in which each input has exactly one output"}
+  - {from: relations, to: graphs, basis: sequence,
+     why: "a directed graph is a relation on its set of vertices"}
   - {from: graphs, to: paths, basis: sequence}
-  - {from: paths, to: connectivity, basis: sequence}
-  - {from: connectivity, to: [bfs, dfs], basis: sequence}
-  - {from: graphs, to: trees, basis: sequence}
-  - {from: trees, to: [traversals, spanning-trees], basis: sequence}
-  - {from: state-machines, to: automata, basis: sequence}
-  - {from: recursion, to: fp, basis: sequence}
+  - {from: paths, to: connectivity, basis: sequence,
+     why: "two vertices are connected when a path joins them"}
+  - {from: connectivity, to: [bfs, dfs], basis: sequence,
+     why: "breadth-first and depth-first search find the vertices connected to a starting vertex"}
+  - {from: graphs, to: trees, basis: sequence,
+     why: "a tree is a connected graph with no cycles"}
+  - {from: trees, to: traversals, basis: sequence}
+  - {from: trees, to: spanning-trees, basis: sequence,
+     why: "a spanning tree of a connected graph is a tree inside it that reaches every vertex"}
+  - {from: state-machines, to: automata, basis: sequence,
+     why: "a finite automaton is a state machine that accepts or rejects each input string"}
+  - {from: recursion, to: fp, basis: sequence,
+     why: "a Racket function repeats by calling itself, so recursion takes the place of loops"}
+  # Inside CSCI 201, across the notes' order
+  - {from: logic, to: [proof-direct, proof-contrapositive, proof-contradiction], basis: inferred,
+     why: "a proof is a chain of inference rules and logical equivalences applied to propositions"}
+  - {from: logic, to: sets, basis: inferred,
+     why: "union, intersection and complement are defined by or, and and not"}
+  - {from: predicates, to: sets, basis: inferred,
+     why: "set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional"}
+  - {from: sets, to: set-proofs, basis: sequence}
+  - {from: [logic, proof-direct], to: set-proofs, basis: inferred,
+     why: "a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional"}
+  - {from: sets, to: relations, basis: inferred,
+     why: "a relation is a set of ordered pairs, a subset of a Cartesian product"}
+  - {from: induction, to: recurrences, basis: inferred,
+     why: "induction proves that a guessed closed form solves a recurrence"}
+  - {from: functions, to: fp, basis: inferred,
+     why: "a Racket function, like a math function, gives each input one output"}
+  - {from: recursion, to: trees, basis: inferred,
+     why: "a rooted tree is a root together with a list of smaller rooted trees, a recursive definition"}
+  - {from: recursion, to: traversals, basis: inferred,
+     why: "a traversal visits the root and then traverses each subtree, recursively"}
+  - {from: fp, to: trees, basis: inferred,
+     why: "a nested Racket list is a rooted tree"}
+  - {from: graphs, to: state-machines, basis: inferred,
+     why: "a state diagram is a directed graph whose edges are labeled with inputs"}
+  - {from: functions, to: automata, basis: inferred,
+     why: "a deterministic automaton's transitions are a function from a state and a symbol to a state"}
   # Into the courses that require CSCI 201
   - {from: trees, to: [t305-general, t305-search, t305-balanced], basis: named}
   - {from: recursion, to: t305-dnc, basis: inferred,

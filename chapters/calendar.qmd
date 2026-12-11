@@ -10,6 +10,7 @@ The topics and dates of future lectures may change.
 The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week;
 this calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
+[How the Topics Connect](topic-map.qmd) shows how each topic builds on earlier ones.
 
 Winter quarter runs from {{< var dates.term-start.long >}} to {{< var dates.term-end.long >}}, 2027,
 and the last week, from {{< var dates.finals-start.long >}}, is finals week.
@@ -30,7 +31,7 @@ Canvas lists every due date and is the place to submit work.
   Homework 6 has no extension.
 - Each lab is due at 10pm on the Monday after the lab,
   or on the next class day when that Monday is a holiday.
-- Quiz 0 is given in class on {{< var dates.quiz-0.long >}}.
+- [Quiz 0](syllabus.qmd#quiz-0) is given in class on {{< var dates.quiz-0.long >}}.
 - The syllabus quiz, on Canvas, is due {{< var dates.syllabus-quiz.long >}}, at 10pm.
 
 Midterms 1, 2 and 3 are in class,

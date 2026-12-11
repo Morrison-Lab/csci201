@@ -21,6 +21,11 @@ project:
     # directly: macros-table.qmd uses DT::datatable() (an HTML widget) that
     # errors when the project also renders to PDF.
     - "!latex-macros/"
+  # Each notes site's topic-neighborhoods.lua filter fetches this file to put
+  # a "how this page connects" diagram on its pages;
+  # tools/course_connections.py writes it.
+  resources:
+    - topic-neighborhoods.json
 
 website:
   title: "CSCI 201 Course Logistics"
@@ -58,8 +63,12 @@ website:
         href: chapters/typesetting.qmd
       - text: "Prerequisite Self-Test"
         href: chapters/prerequisite-self-test.qmd
-      - text: "Where 201 Fits"
-        href: chapters/course-connections.qmd
+      - text: "Course Maps"
+        menu:
+          - text: "Where 201 Fits"
+            href: chapters/course-connections.qmd
+          - text: "How the Topics Connect"
+            href: chapters/topic-map.qmd
       - text: "Calendar"
         href: chapters/calendar.qmd
       - text: "Labs"
@@ -121,7 +130,10 @@ website:
       - text: "Typesetting Homework"
         href: chapters/typesetting.qmd
       - chapters/prerequisite-self-test.qmd
-      - chapters/course-connections.qmd
+      - section: "Course Maps"
+        contents:
+          - chapters/course-connections.qmd
+          - chapters/topic-map.qmd
       - chapters/calendar.qmd
       # The sidebar lists the Labs page and not each lab: a glob over
       # chapters/labs/*.qmd stops the render while that folder holds no page,
