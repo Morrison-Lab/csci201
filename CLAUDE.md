@@ -70,8 +70,10 @@ Authoritative style guides:
   `chapters/_subfiles/syllabus/_exam-coverage.qmd`
   (what each exam covers, from the YAML's `exams`;
   each exam's calendar cell links to its line,
-  and the script fails when an exam covers a page that no earlier class links)
-  and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`).
+  and the script fails when an exam covers a page that no earlier class links),
+  `data/readings.json` (each homework's reading, from the YAML's `readings` and `homework`, which mcsg's `tools/homework_readings.py` reads)
+  and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`,
+  and each week's optional book sections, used in the syllabus schedule as `{{< var readings.w4 >}}`).
   Never type a course date into a page: add a key in the YAML and use its variable.
   Each lecture topic's text ends with its module tag, such as `[sets]{.module}`.
   `check-generated-files.yml` also fails when these outputs are stale

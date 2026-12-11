@@ -39,43 +39,48 @@
 |                          | **Lab 3 due**                | **Review** in the second     |                              |                              |
 |                          |                              | half of class                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5: recursion on lists    | [Recurrence relations][rg]   |
+| **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5: recursion on lists    | [Recurrence relations][rr]   |
 |                          | [induction]{.module}         | [induction]{.module}         |                              | [growth]{.module}            |
 | Jan 31 -- Feb 6          |                              |                              |                              |                              |
 |                          | **Lab 4 due**                |                              |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 4 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | Lab 6: counting the work     | [Asymptotic notation][rg]    |
-|                          | continued [growth]{.module}  | functions][rg]: big-O        | recursion does               | [growth]{.module}            |
+| **Week 6**               | [Recurrence relations][rr],  | [Growth rates of             | Lab 6: counting the work     | [Asymptotic notation][gro]   |
+|                          | continued [growth]{.module}  | functions][gro]: big-O       | recursion does               | [growth]{.module}            |
 | Feb 7 -- Feb 13          |                              | [growth]{.module}            |                              |                              |
 |                          | **Lab 5 due**                |                              |                              | **Homework 4 due**           |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 7**               | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel]             |
-|                          | Day**                        | 2**][exam-midterm-2]         | Natural Number Game          | [relations]{.module}         |
-| Feb 14 -- Feb 20         |                              |                              |                              |                              |
-|                          |                              | **Lab 6 due**                |                              | **Homework 5 released**      |
+| **Week 7**               | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel] and [their  |
+|                          | Day**                        | 2**][exam-midterm-2]         | Natural Number Game          | properties][relprop]         |
+| Feb 14 -- Feb 20         |                              |                              |                              | [relations]{.module}         |
+|                          |                              | **Lab 6 due**                |                              |                              |
+|                          |                              |                              |                              | **Homework 5 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 8**               | [Equivalence                 | [Graphs][gr]: paths, cycles, | Lab 8: relations as lists of | [Graphs][gr]: breadth-first  |
-|                          | relations][rel];             | connectivity                 | pairs                        | and depth-first traversal    |
-| Feb 21 -- Feb 27         | [functions][fr]              | [graphs]{.module}            |                              | [graphs]{.module}            |
-|                          | [relations]{.module}         |                              |                              |                              |
+| **Week 8**               | [Equivalence                 | [Graphs][gr] and [their      | Lab 8: relations as lists of | [Graph search][gsearch]:     |
+|                          | relations][eqrel];           | representations][sgr];       | pairs                        | breadth-first and            |
+| Feb 21 -- Feb 27         | [functions][fr] and [their   | [walks and                   |                              | depth-first                  |
+|                          | composition][invf]           | connectivity][walks]         |                              | [graphs]{.module}            |
+|                          | [relations]{.module}         | [graphs]{.module}            |                              |                              |
 |                          |                              |                              |                              | **Homework 5 due**           |
 |                          | **Lab 7 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 6 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | Lab 9: walks in graphs       | [Finite automata][dfa]       |
-|                          | continued [graphs]{.module}  | [automata]{.module}          |                              | [automata]{.module}          |
-| Feb 28 -- Mar 6          |                              |                              |                              |                              |
-|                          | **Lab 8 due**                |                              |                              | **Homework 6 due** (no       |
+| **Week 9**               | [Graph search][gsearch],     | [State machines][aut]        | Lab 9: walks in graphs       | [Finite automata][dfa] and   |
+|                          | continued [graphs]{.module}  | [automata]{.module}          |                              | [state-transition            |
+| Feb 28 -- Mar 6          |                              |                              |                              | tables][tt]                  |
+|                          | **Lab 8 due**                |                              |                              | [automata]{.module}          |
+|                          |                              |                              |                              |                              |
+|                          |                              |                              |                              | **Homework 6 due** (no       |
 |                          |                              |                              |                              | extension)                   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [Trees][tr] [trees]{.module} | [Tree traversal][tr]         | Lab 10: binary search trees  | [**Midterm                   |
-|                          |                              | [trees]{.module}             |                              | 3**][exam-midterm-3]         |
-| Mar 7 -- Mar 13          | **Lab 9 due**                |                              |                              |                              |
+| **Week 10**              | [Trees][tr] and [rooted      | [Tree traversal][ttrav]      | Lab 10: binary search trees  | [**Midterm                   |
+|                          | trees][rtree]                | [trees]{.module}             |                              | 3**][exam-midterm-3]         |
+| Mar 7 -- Mar 13          | [trees]{.module}             |                              |                              |                              |
 |                          |                              | **Review** (second half)     |                              |                              |
+|                          | **Lab 9 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
@@ -101,13 +106,23 @@
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
 [li]: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
 [rec]: https://morrison-lab.github.io/mcs/chapters/recursion.html
-[rg]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html
 [rel]: https://morrison-lab.github.io/dsc/chapters/relations.html
 [gr]: https://morrison-lab.github.io/dsc/chapters/graphs.html
 [aut]: https://morrison-lab.github.io/dsc/chapters/automata.html
 [tr]: https://morrison-lab.github.io/dsc/chapters/trees.html
 [fr]: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
 [dfa]: https://morrison-lab.github.io/dsc/chapters/dfa.html
+[rr]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
+[gro]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+[relprop]: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
+[eqrel]: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html
+[invf]: https://morrison-lab.github.io/dsc/chapters/inverse-functions.html
+[sgr]: https://morrison-lab.github.io/dsc/chapters/special-graphs.html
+[walks]: https://morrison-lab.github.io/dsc/chapters/walks.html
+[gsearch]: https://morrison-lab.github.io/dsc/chapters/graph-search.html
+[tt]: https://morrison-lab.github.io/dsc/chapters/transition-tables.html
+[rtree]: https://morrison-lab.github.io/dsc/chapters/rooted-trees.html
+[ttrav]: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
 [exam-midterm-1]: syllabus.qmd#exam-midterm-1
 [exam-midterm-2]: syllabus.qmd#exam-midterm-2
 [exam-midterm-3]: syllabus.qmd#exam-midterm-3
