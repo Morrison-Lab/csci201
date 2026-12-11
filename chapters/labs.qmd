@@ -4,7 +4,10 @@ subtitle: "The weekly Racket labs, with their starter and test files"
 format:
   html: default
 listing:
-  contents: labs/*.qmd
+  # lab?.qmd before lab??.qmd, so Lab 10 follows Lab 9 rather than Lab 1
+  contents:
+    - labs/lab?.qmd
+    - labs/lab??.qmd
   type: table
   fields: [title, subtitle]
   sort: false
