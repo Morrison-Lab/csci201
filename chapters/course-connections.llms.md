@@ -6,7 +6,7 @@ How its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-11 10:37:44 (PST)
+Last modified: 2026-12-11 11:00:58 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 

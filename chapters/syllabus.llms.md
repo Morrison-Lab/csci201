@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 10:37:44 (PST)
+Last modified: 2026-12-11 11:00:58 (PST)
 
 > **NOTE:**
 >
@@ -26,7 +26,7 @@ Website
 [*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/)
 
 Term  
-Winter 2027 (January 5 to March 19, 2027)
+Winter 2027 (Tuesday, January 5 to Friday, March 19, 2027)
 
 Credits  
 4 (three hours of lecture and two hours of lab each week)
@@ -202,10 +202,10 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
-| 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html), including [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | **Midterm 1**, Friday, Jan 29; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
+| 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html), including [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | **Midterm 1**, Friday, Jan 29; Lab 4 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | 5.1–5.2 |
 | 5 | Feb 1–5 | [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html); [recursive functions](https://morrison-lab.github.io/mcs/chapters/recursion.html); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | 5.4–5.6 |
 | 6 | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | 11.2–11.3 |
-| 7 | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 ([Lean](https://lean-lang.org/)) | 1.4, 8.1–8.3, 10.1 |
+| 7 | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | 1.4, 8.1–8.3, 10.1 |
 | 8 | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | 10.1, 10.3, class notes |
 | 9 | Mar 1–5 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 9; Homework 6 | 12.2 |
 | 10 | Mar 8–12 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 10; **Midterm 3**, Friday, Mar 12 | 10.4–10.6 |
