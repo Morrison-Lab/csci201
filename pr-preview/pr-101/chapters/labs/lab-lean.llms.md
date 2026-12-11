@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
@@ -19,9 +19,15 @@ A proof assistant is a program that checks every step of a proof. In this lab yo
 Submit two files on Canvas by the deadline:
 
 - `nng-progress.json`, your game progress, downloaded from the game (see [Saving your progress](#saving-your-progress));
-- `lean-lab.pdf`, your typed answers to Tasks 3 to 6, made with any tool you like.
+- `lean-lab.pdf`, your typed answers to Tasks 3 to 6, typed in any editor or word processor you like.
 
-The game checks Tasks 1 and 2 itself, so the PDF needs nothing for them.
+The game checks Tasks 1 and 2 itself, so the PDF needs no answers for them.
+
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+In this lab, your answers and code are your Lean [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) in the game and your written proofs in `lean-lab.pdf`.
+
+At the top of `lean-lab.pdf`, write “AI tools used:” followed by the name of each AI tool you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
 
 ## Playing the game
 
@@ -36,7 +42,7 @@ The game saves your progress only in the browser you play in. It keeps nothing o
 
 ### Notation
 
-The game writes `ℕ` for the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) ${\mathopen{}\left\{0, 1, 2, \ldots\right\}\mathclose{}}$. The course notes [denote](https://morrison-lab.github.io/mcs/chapters/functions.html#def-denotes) that set by ${\mathbb{Z}_{\geq 0}}$, since some books leave 0 out of the [natural numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers). The game’s `ℕ` includes 0, so it is exactly ${\mathbb{Z}_{\geq 0}}$.
+The game writes `ℕ` for the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) ${\mathopen{}\left\{0, 1, 2, \ldots\right\}\mathclose{}}$. The course notes [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) that set by ${\mathbb{Z}_{\geq 0}}$, since some books leave 0 out of the [natural numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers). The game’s `ℕ` includes 0, so it is exactly ${\mathbb{Z}_{\geq 0}}$.
 
 The game builds ${\mathbb{Z}_{\geq 0}}$ from `0` and a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `succ`, the **successor**, where `succ n` stands for $n + 1$: every element of ${\mathbb{Z}_{\geq 0}}$ is either 0 or ${\operatorname{succ}\mathopen{}\left(n\right)\mathclose{}}$ for some $n$ in ${\mathbb{Z}_{\geq 0}}$. This is the recursive description of ${\mathbb{Z}_{\geq 0}}$ in the course notes’ chapter on recursion.
 
@@ -60,7 +66,7 @@ $$a + {\operatorname{succ}\mathopen{}\left(b\right)\mathclose{}} = {\operatornam
 
 The game calls (A1) `add_zero` and (A2) `add_succ`.
 
-In Tasks 3 to 5, prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by induction, on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
+In Tasks 3 to 5, prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by induction, on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
 
 - the statement $P$ you prove, and the variable you induct on;
 - a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which proves $P(0)$;
@@ -90,7 +96,7 @@ Check that:
 
 - the game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lean-lab.pdf` has your name and your answers to Tasks 3 to 6;
+- `lean-lab.pdf` has your name, your “AI tools used:” line and your answers to Tasks 3 to 6;
 - each step of Tasks 3 to 5 gives its reason.
 
 ## Resources

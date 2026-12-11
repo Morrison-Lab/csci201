@@ -6,7 +6,7 @@ Power sets
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
@@ -18,13 +18,17 @@ The [power set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-
 
 Submit one file, `lab3.rkt`, on Canvas by the deadline. Start from [`lab3.rkt`](lab3/lab3.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+
 ## Checking your work
 
 Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `rest`, `cons` and `empty?`. Do not use `map`, and do not use loops such as `for`: write out the recursion yourself. You may use `append`, though you need it in only one place, and `length` and `sort`, which the section on sorting introduces.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), and do not use loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"): write out the recursion yourself. You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"), though you need it in only one place, and [`length`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._length%29%29 "length in the Racket documentation") and [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation"), which the section on sorting introduces.
 
 ## Splitting the subsets
 
@@ -80,9 +84,9 @@ Define `sublists`, which takes a [list](https://morrison-lab.github.io/mcs/chapt
 (sublists '(1 2 3))  ; returns '(() (3) (2) (2 3) (1) (1 3) (1 2) (1 2 3))
 ```
 
-Follow the recursive description. If the list is empty, the answer is simple. Otherwise, find the sublists of its `rest`; these play the part of $A_0$. Then add its `first` to each of them with `distribute`, which gives $A_1$, and `append` the two.
+Follow the recursive description. If the list is empty, the answer is simple. Otherwise, find the sublists of its [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"); these play the part of $A_0$. Then add its [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") to each of them with `distribute`, which gives $A_1$, and [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") the two.
 
-Compute $A_0$ once and use it twice: calling `sublists` on the `rest` twice gives the same answer but does the work twice, and the work doubles again at every level. To name a value inside a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), use `let`:
+Compute $A_0$ once and use it twice: calling `sublists` on the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation") twice gives the same answer but does the work twice, and the work doubles again at every level. To name a value inside a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), use [`let`](https://docs.racket-lang.org/reference/let.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._let%29%29 "let in the Racket documentation"):
 
 ``` racket
 (let ([name expression])
@@ -101,7 +105,7 @@ The order `sublists` gives is not the order a person would write. The [function]
 ;           (1 2 3) (1 2 4) (1 3 4) (2 3 4) (1 2 3 4))
 ```
 
-Racket’s `sort` takes a list and a two-argument function that says whether its first [argument](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) comes first:
+Racket’s [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation") takes a list and a two-argument function that says whether its first [argument](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) comes first:
 
 ``` racket
 (sort '(3 5 2 9 1) <)  ; returns '(1 2 3 5 9)
@@ -120,7 +124,7 @@ Define `element-ordered?`, which takes two [lists](https://morrison-lab.github.i
 
 ### Task 8
 
-Racket’s `length` gives the number of elements of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list).
+Racket’s [`length`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._length%29%29 "length in the Racket documentation") gives the number of elements of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list).
 
 Define `length-ordered?`, which takes two lists of numbers, and returns `#t` if the first is shorter, `#f` if it is longer, and the result of `element-ordered?` if they are the same length:
 
@@ -130,7 +134,7 @@ Define `length-ordered?`, which takes two lists of numbers, and returns `#t` if 
 
 ### Task 9
 
-You may use Racket’s `sort`, which only reorders the [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): it removes nothing.
+You may use Racket’s [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation"), which only reorders the [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): it removes nothing.
 
 Define `subsets`, which sorts the result of `sublists` with `length-ordered?`.
 
@@ -140,7 +144,7 @@ Check that your `lab3.rkt`:
 
 - starts with `#lang racket`;
 - defines `distribute`, `sublists`, `element-ordered?`, `length-ordered?` and `subsets`, each with a comment saying what it does;
-- uses no `map` and no loops;
+- uses no [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation") and no loops;
 - passes `lab3-test.rkt`;
 - has your answers to Tasks 1 to 4 as comments.
 

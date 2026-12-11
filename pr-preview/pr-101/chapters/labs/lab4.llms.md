@@ -6,17 +6,21 @@ Recursion on lists
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 5 lab.
 
 ## The big idea
 
-A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is either empty, or a first element followed by the rest of the list. A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on lists can follow the same two cases: answer the empty list directly, and otherwise combine the first element with the answer for the rest. In this lab you write five functions this way, ending with a sorting [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm).
+A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is either empty, or a first element followed by the rest of the list. A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on lists can follow the same two cases: answer the empty list directly, and otherwise combine the first element with the answer for the rest. In this lab you write five functions this way, ending with a sorting [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm).
 
 ## What you submit
 
 Submit one file, `lab4.rkt`, on Canvas by the deadline. Start from [`lab4.rkt`](lab4/lab4.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
+
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
 
 ## Checking your work
 
@@ -24,11 +28,11 @@ Download [`lab4-test.rkt`](lab4/lab4-test.rkt), put it in the same folder as you
 
 ## Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `rest`, `cons`, `list` and `empty?`. You may use `append` and `equal?`, and as always `define`, `cond`, `if`, arithmetic and comparisons such as `<=`. Do not use `map`, `filter`, `foldl`, `foldr` or loops such as `for`, and do not use Racket’s own `reverse`, `remove`, `remove*` or `sort`: write out the recursion yourself.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") and [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), arithmetic and comparisons such as [`<=`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c~3d%29%29 "<= in the Racket documentation"). Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation") or loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"), and do not use Racket’s own [`reverse`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._reverse%29%29 "reverse in the Racket documentation"), [`remove`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._remove%29%29 "remove in the Racket documentation"), [`remove*`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._remove%2A%29%29 "remove* in the Racket documentation") or [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation"): write out the recursion yourself.
 
 ## Three questions
 
-The course notes give [three questions for writing a recursive function](https://morrison-lab.github.io/mcs/chapters/recursion.html#rem-racket-recursion): which [inputs](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) it answers directly (the **[base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)**), which smaller input it calls itself on (the **recursive call**), and how it turns that call’s result into its own answer (the **combination**). For a function on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), the base case is usually the empty list, and the recursive call is usually on the `rest`.
+The course notes give [three questions for writing a recursive function](https://morrison-lab.github.io/mcs/chapters/recursion.html#rem-racket-recursion): which [inputs](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) it answers directly (the **[base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)**), which smaller input it calls itself on (the **recursive call**), and how it turns that call’s result into its own answer (the **combination**). For a function on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), the base case is usually the empty list, and the recursive call is usually on the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
 
 ### Task 1
 
@@ -57,7 +61,7 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 (remove-all 9 '(1 2 3))      ; returns '(1 2 3)
 ```
 
-Use `equal?` to compare an element with `x`. Your function has two cases for a list that is not empty: one when its first element equals `x`, and one when it does not.
+Use [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation") to compare an element with `x`. Your function has two cases for a list that is not empty: one when its first element equals `x`, and one when it does not.
 
 Define `remove-all`.
 
@@ -73,13 +77,13 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 (rev '())               ; returns '()
 ```
 
-Reverse the `rest`, then put the `first` element at the end with `append`. `append` joins two lists, so the element must be in a list of its own: `(list 1)` is `'(1)`.
+Reverse the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), then put the [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") element at the end with [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"). [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") joins two lists, so the element must be in a list of its own: [`(list 1)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") is `'(1)`.
 
 Define `rev`.
 
 ### Task 5
 
-In comments, trace `(rev '(1 2 3))` by hand, writing one line for each step, as the notes do for [appending two lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#exm-append): first replace each call to `rev` by what it returns in terms of a smaller call, down to `(rev '())`, then evaluate the `append`s, innermost first. A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) such as `(list 3)` may stay as it is until an `append` joins it.
+In comments, trace `(rev '(1 2 3))` by hand, writing one line for each step, as the notes do for [appending two lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#exm-append): first replace each call to `rev` by what it returns in terms of a smaller call, down to `(rev '())`, then evaluate the [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation")s, innermost first. A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) such as [`(list 3)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") may stay as it is until an [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") joins it.
 
 ### Task 6
 
@@ -87,7 +91,7 @@ In comments, say how many calls to `rev` evaluating `(rev '(1 2 3))` makes, coun
 
 ## Sorting by inserting
 
-A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers is **sorted** when each element is less than or equal to the one after it, such as `'(2 4 4 6)`. To sort a list, sort its `rest`, then put its `first` element into the right place in that sorted list.
+A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers is **sorted** when each element is less than or equal to the one after it, such as `'(2 4 4 6)`. To sort a list, sort its [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), then put its [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") element into the right place in that sorted list.
 
 ### Task 7
 
@@ -99,7 +103,7 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 (insert 4 '(2 4 6))  ; returns '(2 4 4 6)
 ```
 
-Ask whether `x` belongs before the first element of the list; if not, it goes somewhere in the `rest`.
+Ask whether `x` belongs before the first element of the list; if not, it goes somewhere in the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
 
 Define `insert`.
 

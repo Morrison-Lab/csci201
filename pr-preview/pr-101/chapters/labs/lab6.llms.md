@@ -6,7 +6,7 @@ Relations as lists of pairs
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 8 lab.
 
@@ -18,13 +18,17 @@ A [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set)
 
 Submit one file, `lab6.rkt`, on Canvas by the deadline. Start from [`lab6.rkt`](lab6/lab6.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+
 ## Checking your work
 
 Download [`lab6-test.rkt`](lab6/lab6-test.rkt), put it in the same folder as your `lab6.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `second`, `rest`, `cons`, `list` and `empty?`. You may use `append`, `equal?` and `member`, and as always `define`, `cond`, `if`, `and`, `or`, `not` and comparisons. Do not use `map`, `filter`, `foldl`, `foldr`, `remove-duplicates` or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as `for` and `for/and`: write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"), [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation") and [`member`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29 "member in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation"), [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation") and comparisons. Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation"), [`remove-duplicates`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._remove-duplicates%29%29 "remove-duplicates in the Racket documentation") or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation") and [`for/and`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%2Fand%29%29 "for/and in the Racket documentation"): write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own.
 
 ## Storing a relation
 
@@ -34,7 +38,7 @@ As in [the notes](https://morrison-lab.github.io/dsc/chapters/relation-propertie
 (define lt '((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))
 ```
 
-`(first p)` and `(second p)` are the two entries of a pair `p`. `(member x L)` returns `#f` when `x` is not an element of the list `L`, and something other than `#f` when it is.
+[`(first p)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`(second p)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation") are the two entries of a pair `p`. [`(member x L)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29 "member in the Racket documentation") returns `#f` when `x` is not an element of the list `L`, and something other than `#f` when it is.
 
 ### Task 1
 
@@ -65,7 +69,7 @@ In a comment, say what `(inverse (inverse R))` returns, and why.
 
 The [composition](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition) $Q \circ R$ of two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) relates $a$ to $e$ when $a \mathrel{R} b$ and $b \mathrel{Q} e$ for some $b$. The relation used first, $R$, is written on the right. Two different pairs of $R$ can give the same pair of $Q \circ R$, so a pair of $Q \circ R$ is added only when it is not there already.
 
-You write `compose` in three steps.
+You write [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation") in three steps.
 
 ### Task 4
 
@@ -85,7 +89,7 @@ Define `pair-with`, which takes a value `a` and a [list](https://morrison-lab.gi
 
 ### Task 6
 
-Define `compose`, which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `Q` and `R`, and returns $Q \circ R$, with each pair once, in any order:
+Define [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation"), which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `Q` and `R`, and returns $Q \circ R$, with each pair once, in any order:
 
 ``` racket
 (compose '((x p) (y p)) '((a x) (a y)))  ; returns '((a p))
@@ -135,7 +139,7 @@ In a comment, find $\text{s5} \circ\text{s5}$ by hand.
 
 ### Task 13
 
-In a comment, state what `compose` returns for `lt` and `lt`, and for `s5` and `s5`, and whether each matches your hand answer. There is no need to paste the output. Its pairs may come out in a different order.
+In a comment, state what [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation") returns for `lt` and `lt`, and for `s5` and `s5`, and whether each matches your hand answer. There is no need to paste the output. Its pairs may come out in a different order.
 
 ### Task 14
 
@@ -150,7 +154,7 @@ In a comment, use `antisymmetric?` to decide whether each of `lt` and `s5` is [a
 Check that your `lab6.rkt`:
 
 - starts with `#lang racket`;
-- defines `targets`, `inverse`, `add-all`, `pair-with`, `compose`, `subrelation?` and `antisymmetric?`, each with a comment saying what it does;
+- defines `targets`, `inverse`, `add-all`, `pair-with`, [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._compose%29%29 "compose in the Racket documentation"), `subrelation?` and `antisymmetric?`, each with a comment saying what it does;
 - defines `lt` and `s5`;
 - uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
 - passes `lab6-test.rkt`;

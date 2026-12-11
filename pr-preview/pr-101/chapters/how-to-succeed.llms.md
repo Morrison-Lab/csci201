@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -32,7 +32,7 @@ Everyone gets stuck in this course, on a homework problem, a step in a proof, or
 
 You can ask for help too early. If you ask before trying anything, you miss the practice of choosing a technique and finding out where it fails, and the exams will ask you to do that alone. Listening to someone else’s solution in office hours is not the same as finding one.
 
-You can also ask for help too late. Hours of staring at the same problem with no new ideas is exhausting and teaches little. Once you have made a real attempt and run out of things to try, come ask: in class, in office hours, or in a Canvas message. That is what they are for. The same goes for an AI tool: ask it for a hint only after a real attempt, never for the whole solution (see [Collaboration and AI Tools](../chapters/syllabus.llms.md#collaboration-and-ai-tools)).
+You can also ask for help too late. Hours of staring at the same problem with no new ideas is exhausting and teaches little. Once you have made a real attempt and run out of things to try, come ask: in class, in office hours, or in a Canvas message. That is what they are for. The same goes for an AI tool: ask it for a hint only after a real attempt, not for the whole solution (see [Collaboration and AI Tools](../chapters/syllabus.llms.md#collaboration-and-ai-tools)).
 
 Starting assignments early gives you room for both. A problem that seems impossible tonight often makes sense after a night’s sleep, but only if you left yourself that night.
 

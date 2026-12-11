@@ -6,7 +6,7 @@ Counting the work recursion does
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 6 lab.
 
@@ -18,13 +18,17 @@ Two recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.
 
 Submit one file, `lab5.rkt`, on Canvas by the deadline. Start from [`lab5.rkt`](lab5/lab5.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+
 ## Checking your work
 
 Download [`lab5-test.rkt`](lab5/lab5-test.rkt), put it in the same folder as your `lab5.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## Rules for this lab
 
-Write every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with recursion, using `define`, `if` or `cond`, `and`, `or` and `not`, arithmetic and comparisons. Do not use loops such as `for`, and do not use mutation such as `set!`.
+Write every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) with recursion, using [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") or [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation") and [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation"), arithmetic and comparisons. Do not use loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"), and do not use mutation such as [`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation").
 
 ## The Fibonacci numbers
 
@@ -69,7 +73,7 @@ In comments, check your guess from Task 4 at $n = 8$, using your `fib` and `fib-
 
 ### Task 6
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `k`. If `k` is 1, it returns `a`. Otherwise it calls itself once, with the next pair, `b` and `(+ a b)`, and with `k` one less.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `k`. If `k` is 1, it returns `a`. Otherwise it calls itself once, with the next pair, `b` and [`(+ a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation"), and with `k` one less.
 
 ``` racket
 (fib-iter 5 8 1)  ; returns 5
@@ -94,7 +98,7 @@ In comments, say how many calls of `fib-iter` evaluating `(fast-fib n)` makes, c
 
 ## Timing the two
 
-Racket’s `time` evaluates an [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression), prints how long it took in milliseconds, and returns its value:
+Racket’s [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") evaluates an [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression), prints how long it took in milliseconds, and returns its value:
 
 ``` racket
 (time (fast-fib 30))
@@ -104,7 +108,7 @@ prints a line such as `cpu time: 0 real time: 0 gc time: 0`, then the value. Loo
 
 ### Task 9
 
-In the interactions window, run `(time (fib 30))`, `(time (fib 35))`, `(time (fib 40))` and `(time (fast-fib 40))`. `(fib 40)` may take under a second to several seconds, depending on your computer. Do not put the `time` calls in your `lab5.rkt`, or the tests will run them too.
+In the interactions window, run [`(time (fib 30))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"), [`(time (fib 35))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"), [`(time (fib 40))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") and [`(time (fast-fib 40))`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation"). `(fib 40)` may take under a second to several seconds, depending on your computer. Do not put the [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") calls in your `lab5.rkt`, or the tests will run them too.
 
 In comments, write down the four times.
 
@@ -126,9 +130,9 @@ Check that your `lab5.rkt`:
 
 - starts with `#lang racket`;
 - defines `fib`, `fib-calls`, `fib-iter` and `fast-fib`, each with a comment saying what it does;
-- uses no loops and no `set!`;
+- uses no loops and no [`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation");
 - passes `lab5-test.rkt`;
-- has your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no `time` calls.
+- has your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no [`time`](https://docs.racket-lang.org/reference/time.html#%28form._%28%28lib._racket%2Fprivate%2Fmore-scheme..rkt%29._time%29%29 "time in the Racket documentation") calls.
 
 ## Resources
 

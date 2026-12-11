@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
@@ -17,6 +17,10 @@ A [loop](https://en.wikipedia.org/wiki/Control_flow#Loops) that adds up terms un
 ## What you submit
 
 Submit one file, `lab2.rkt`, on Canvas by the deadline. Start from [`lab2.rkt`](lab2/lab2.rkt), and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what the function takes and what it returns.
+
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
 
 ## Checking your work
 
@@ -54,7 +58,7 @@ The recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.h
 (pi-sum numerator denominator sum tolerance)
 ```
 
-takes one row of the table as its first three [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument). If the next term, `numerator` divided by `denominator`, is smaller in [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) than `tolerance`, `pi-sum` returns `sum`. Otherwise it calls itself with the next row of the table and the same `tolerance`. Racket’s `abs` gives the absolute value of a number. Write the step to the next denominator as adding `2`, not `2.0`. Use `cond` to choose between the two cases, and write no loops and no assignments (`set!`): the recursion does the repeating.
+takes one row of the table as its first three [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument). If the next term, [`numerator`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._numerator%29%29 "numerator in the Racket documentation") divided by [`denominator`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._denominator%29%29 "denominator in the Racket documentation"), is smaller in [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) than `tolerance`, `pi-sum` returns `sum`. Otherwise it calls itself with the next row of the table and the same `tolerance`. Racket’s [`abs`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._abs%29%29 "abs in the Racket documentation") gives the absolute value of a number. Write the step to the next denominator as adding `2`, not `2.0`. Use [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation") to choose between the two cases, and write no loops and no assignments ([`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation")): the recursion does the repeating.
 
 Define `pi-sum`.
 
@@ -66,7 +70,7 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 (make-pi tolerance)
 ```
 
-calls `pi-sum` on the first row of the table. `make-pi` must *return* its answer, not print it, so that `(+ (make-pi 0.1) (make-pi 0.1))` works.
+calls `pi-sum` on the first row of the table. `make-pi` must *return* its answer, not print it, so that [`(+ (make-pi 0.1) (make-pi 0.1))`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation") works.
 
 Define `make-pi`. It should return, for example:
 

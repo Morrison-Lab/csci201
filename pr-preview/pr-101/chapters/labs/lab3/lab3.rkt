@@ -5,6 +5,7 @@
 ;; CSCI 201, Winter 2027
 ;;
 ;; Name:
+;; AI tools used (name each one, or write none):
 ;;
 ;; Write your definitions and your answers below,
 ;; under the label for each task.

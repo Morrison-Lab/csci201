@@ -6,7 +6,7 @@ Walks in graphs
 
 Published
 
-Last modified: 2026-12-10 13:47:41 (PST)
+Last modified: 2026-12-10 17:10:06 (PST)
 
 CSCI 201, Winter 2027. Week 9 lab.
 
@@ -18,13 +18,17 @@ A [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vert
 
 Submit one file, `lab7.rkt`, on Canvas by the deadline. Start from [`lab7.rkt`](lab7/lab7.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+
 ## Checking your work
 
 Download [`lab7-test.rkt`](lab7/lab7-test.rkt), put it in the same folder as your `lab7.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ## Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `second`, `rest`, `cons`, `list` and `empty?`. You may use `append`, `equal?`, `member` and `assoc`, and as always `define`, `cond`, `if`, `and`, `or`, `not`, arithmetic and comparisons. Do not use `map`, `filter`, `foldl`, `foldr`, `remove-duplicates` or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as `for` and `for/sum`: write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own, and you may copy `neighbors` from the notes, as below.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"), [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation"), [`member`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._member%29%29 "member in the Racket documentation") and [`assoc`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._assoc%29%29 "assoc in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation"), [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation"), arithmetic and comparisons. Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation"), [`remove-duplicates`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._remove-duplicates%29%29 "remove-duplicates in the Racket documentation") or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation") and [`for/sum`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%2Fsum%29%29 "for/sum in the Racket documentation"): write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own, and you may copy `neighbors` from the notes, as below.
 
 ## Storing a graph
 
@@ -86,13 +90,13 @@ Define `all-different?`.
 
 ### Task 5
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `path?` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `vs` of vertices of `G` with at least one element, and returns `#t` if `vs` is a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path) in `G`, and `#f` otherwise.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) [`path?`](https://docs.racket-lang.org/reference/Manipulating_Paths.html#%28def._%28%28quote._~23~25kernel%29._path~3f%29%29 "path? in the Racket documentation") takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `vs` of vertices of `G` with at least one element, and returns `#t` if `vs` is a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path) in `G`, and `#f` otherwise.
 
 ``` racket
 (path? '((p q) (q p r) (r q)) '(p q r q))  ; returns #f
 ```
 
-Define `path?`.
+Define [`path?`](https://docs.racket-lang.org/reference/Manipulating_Paths.html#%28def._%28%28quote._~23~25kernel%29._path~3f%29%29 "path? in the Racket documentation").
 
 ## Counting walks
 
@@ -143,7 +147,7 @@ In comments, count, by hand, the [walks](https://morrison-lab.github.io/dsc/chap
 
 ### Task 14
 
-Use `house` from Task 8. To check your answers to Tasks 10 to 12, run `walk?` and `path?` on each of their [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) in DrRacket’s interactions window, and copy each call and its result into a comment. Do not leave the calls as code in your file.
+Use `house` from Task 8. To check your answers to Tasks 10 to 12, run `walk?` and [`path?`](https://docs.racket-lang.org/reference/Manipulating_Paths.html#%28def._%28%28quote._~23~25kernel%29._path~3f%29%29 "path? in the Racket documentation") on each of their [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) in DrRacket’s interactions window, and copy each call and its result into a comment. Do not leave the calls as code in your file.
 
 ### Task 15
 
@@ -160,7 +164,7 @@ In comments, say which entry of which power of the house [graph](https://morriso
 Check that your `lab7.rkt`:
 
 - starts with `#lang racket`;
-- defines `others`, `adjacency`, `neighbors`, `walk?`, `all-different?`, `path?` and `count-walks`, each with a comment saying what it does;
+- defines `others`, `adjacency`, `neighbors`, `walk?`, `all-different?`, [`path?`](https://docs.racket-lang.org/reference/Manipulating_Paths.html#%28def._%28%28quote._~23~25kernel%29._path~3f%29%29 "path? in the Racket documentation") and `count-walks`, each with a comment saying what it does;
 - defines `house`;
 - uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
 - passes `lab7-test.rkt`;
