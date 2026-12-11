@@ -260,13 +260,24 @@ def page_of(url):
     return url.split("#", 1)[0]
 
 
-def mermaid_neighborhood(d, page):
-    """The topics a notes page teaches, drawn bold, with the CSCI 201 topics
-    just before and just after them, each colored by its notes site.
-    A notes page shows it under its title (see `neighborhoods`)."""
+def mermaid_neighborhood(d, page, side=None):
+    """The topics a notes page teaches, drawn bold, with CSCI 201 topics
+    next to them, each colored by its notes site.
+
+    `side` picks the neighbors: "before" draws the topics the page builds on
+    (and the links among the page's own topics), "after" the topics that
+    build on it, and None both. Returns None when that side has no link.
+    A notes page shows "before" under its title and "after" at its end
+    (see `neighborhoods`).
+    """
     module_site_of = {m["id"]: module_site(d, m) for m in d["modules"]}
     here = {t["id"] for t in within_topics(d) if page_of(topic_url(d, t)) == page}
-    links = [l for l in within_links(d) if l["from"] in here or l["to"] in here]
+    into = side in (None, "before")
+    out_of = side in (None, "after")
+    links = [l for l in within_links(d)
+             if (into and l["to"] in here) or (out_of and l["from"] in here and l["to"] not in here)]
+    if not links:
+        return None
     shown = here | {l["from"] for l in links} | {l["to"] for l in links}
     topics = [t for t in within_topics(d) if t["id"] in shown]
     lines = [f"%% {HEADER}", "flowchart TB"]
@@ -284,8 +295,14 @@ def mermaid_neighborhood(d, page):
 
 
 def neighborhoods(d):
-    """JSON mapping each notes page that teaches a CSCI 201 topic to its
-    neighborhood diagram; the site publishes it for the notes sites' filter."""
+    """JSON for the notes sites' topic-neighborhood filter, which the site publishes.
+
+    For each notes page that teaches a CSCI 201 topic, `before` holds the diagram
+    of the topics it builds on and `after` the diagram of the topics that build on it;
+    a page with no link on a side has no entry there.
+    `pages` holds both sides in one diagram, for filters vendored before the split
+    (drop it once every notes site has the split filter).
+    """
     pages = list(dict.fromkeys(page_of(topic_url(d, t)) for t in within_topics(d)))
     data = {
         "generated_by": HEADER,
@@ -293,6 +310,9 @@ def neighborhoods(d):
         "map": "https://morrison-lab.github.io/csci201/chapters/topic-map.html",
         "pages": {p: mermaid_neighborhood(d, p) for p in pages},
     }
+    for side in ("before", "after"):
+        diagrams = {p: mermaid_neighborhood(d, p, side) for p in pages}
+        data[side] = {p: m for p, m in diagrams.items() if m}
     return json.dumps(data, indent=1, ensure_ascii=False) + "\n"
 
 
