@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees
 
 Published
 
-Last modified: 2026-12-10 00:56:53 (PST)
+Last modified: 2026-12-10 18:57:20 (PST)
 
 This sheet comes printed with Midterm 3. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-3.pdf) to print it.
 
@@ -77,7 +77,7 @@ Table 3: [Finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html
 | [Tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) | a [connected graph](https://morrison-lab.github.io/dsc/chapters/walks.html#def-connected) with no [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) |
 | [Edges of a tree](https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-edges) | a tree with $n$ vertices has $n - 1$ edges |
 | [Binary tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-binary-tree) | $\mathtt{nil}$, or $\operatorname{node}(x, L, R)$: root [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) $x$, [subtrees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) $L$ and $R$ |
-| In Racket | $\mathtt{nil}$ is `'()`, $\operatorname{node}(x, L, R)$ is `(list x L R)` |
+| In Racket | $\mathtt{nil}$ is `'()`, $\operatorname{node}(x, L, R)$ is [`(list x L R)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") |
 | [Preorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-preorder) | root, preorder of $L$, preorder of $R$ |
 | [Inorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-inorder) | inorder of $L$, root, inorder of $R$ |
 | [Postorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-postorder) | postorder of $L$, postorder of $R$, root |

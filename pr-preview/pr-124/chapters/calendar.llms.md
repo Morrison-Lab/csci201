@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 00:56:53 (PST)
+Last modified: 2026-12-10 18:57:20 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [How the Topics Connect](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones.
 
@@ -16,7 +16,7 @@ Canvas lists every due date and is the place to submit work.
 
 - Homework is due on Friday at 10pm, with no penalty until 10pm that Sunday. Homework 6 has no extension.
 - Each lab is due at 10pm on the Monday after the lab, or on the next class day when that Monday is a holiday.
-- Quiz 0 is given in class on Friday, January 8.
+- [Quiz 0](../chapters/syllabus.llms.md#quiz-0) is given in class on Friday, January 8.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
 Midterms 1, 2 and 3 are in class, tentatively on Wednesday, January 27, Wednesday, February 17 and Friday, March 12. If a midterm’s date changes, I will announce the change at least two weeks before that exam.

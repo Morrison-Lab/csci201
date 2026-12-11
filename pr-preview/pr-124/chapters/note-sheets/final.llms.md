@@ -6,7 +6,7 @@ The whole course: the tables of the three midterm sheets
 
 Published
 
-Last modified: 2026-12-10 00:56:53 (PST)
+Last modified: 2026-12-10 18:57:20 (PST)
 
 This sheet comes printed with the final exam. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](final.pdf) to print it.
 
@@ -57,7 +57,7 @@ Table 3: Quantifiers.
 | Parity | $\forall n \in \mathbb{Z}, (((n \text{ even}) \lor (n \text{ odd})) \land (\neg ((n \text{ even}) \land (n \text{ odd}))))$ |
 | Closure | $(a, b \in \mathbb{Z}) \Rightarrow ((a + b \in \mathbb{Z}) \land (a - b \in \mathbb{Z}) \land (a b \in \mathbb{Z}))$ |
 | [Divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) ($a, b \in \mathbb{Z}$) | $(a \mid b) \Leftrightarrow (\exists k \in \mathbb{Z}, b = a k)$ |
-| [Congruence](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) ($a, b, n \in \mathbb{Z}$, $n > 0$) | $(a \equiv b \pmod{n}) \Leftrightarrow (n \mid (a - b))$ |
+| [Congruence](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-congruence) ($a, b, n \in \mathbb{Z}$, $n > 0$) | $(a \equiv b \pmod{n}) \Leftrightarrow (n \mid (a - b))$ |
 | Remainder $r$ of $a$ by $n$ ($a, n \in \mathbb{Z}$, $n > 0$) | the unique $r$ with $\exists q \in \mathbb{Z}, ((a = q n + r) \land (0 \le r < n))$ |
 | [Rational](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-rational-numbers) | $(x \in \mathbb{Q}) \Leftrightarrow (\exists a, b \in \mathbb{Z}, ((b \ne 0) \land (x = a / b)))$ |
 
@@ -113,16 +113,16 @@ Table 8: Loop invariants.
 
 |  |  |
 |----|----|
-| [Define a function](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-racket-define) | `(define (f x y) body)` |
-| [Conditionals](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-if-cond) | `(if test then-expr else-expr)` |
-|  | `(cond [test1 expr1] [test2 expr2] [else expr3])` |
-| [Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) | `'()` empty, `(list 1 2 3)` gives `'(1 2 3)` |
-|  | `(cons x lst)` puts `x` in front, `(empty? lst)` is `#t` if `lst` is `'()` |
-|  | `(first lst)`, `(second lst)`, `(third lst)`, `(rest lst)` all but the first |
-| Arithmetic | `(+ a b) (- a b) (* a b) (quotient n d) (remainder n d)` |
-| Comparison | `(= a b) (< a b) (<= a b) (> a b) (>= a b)` |
-|  | `(equal? a b)` is `#t` if `a` and `b` are the same value, lists included |
-| Logic | `(and a b) (or a b) (not a)` |
+| [Define a function](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-racket-define) | [`(define (f x y) body)`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation") |
+| [Conditionals](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-if-cond) | [`(if test then-expr else-expr)`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") |
+|  | [`(cond [test1 expr1] [test2 expr2] [else expr3])`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation") |
+| [Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) | `'()` empty, [`(list 1 2 3)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") gives `'(1 2 3)` |
+|  | [`(cons x lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation") puts `x` in front, [`(empty? lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation") is `#t` if `lst` is `'()` |
+|  | [`(first lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`(second lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`(third lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation"), [`(rest lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation") all but the first |
+| Arithmetic | [`(+ a b) (- a b) (* a b) (quotient n d) (remainder n d)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation") |
+| Comparison | [`(= a b) (< a b) (<= a b) (> a b) (>= a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29 "= in the Racket documentation") |
+|  | [`(equal? a b)`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation") is `#t` if `a` and `b` are the same value, lists included |
+| Logic | [`(and a b) (or a b) (not a)`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation") |
 
 Table 9: Racket.
 
@@ -218,7 +218,7 @@ Table 14: [Finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.htm
 | [Tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) | a [connected graph](https://morrison-lab.github.io/dsc/chapters/walks.html#def-connected) with no [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) |
 | [Edges of a tree](https://morrison-lab.github.io/dsc/chapters/trees.html#thm-tree-edges) | a tree with $n$ vertices has $n - 1$ edges |
 | [Binary tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-binary-tree) | $\mathtt{nil}$, or $\operatorname{node}(x, L, R)$: root [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) $x$, [subtrees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) $L$ and $R$ |
-| In Racket | $\mathtt{nil}$ is `'()`, $\operatorname{node}(x, L, R)$ is `(list x L R)` |
+| In Racket | $\mathtt{nil}$ is `'()`, $\operatorname{node}(x, L, R)$ is [`(list x L R)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") |
 | [Preorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-preorder) | root, preorder of $L$, preorder of $R$ |
 | [Inorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-inorder) | inorder of $L$, root, inorder of $R$ |
 | [Postorder](https://morrison-lab.github.io/dsc/chapters/trees.html#def-postorder) | postorder of $L$, postorder of $R$, root |
