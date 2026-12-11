@@ -15,6 +15,14 @@ the day an assignment is due is too late.
 If you miss a deadline or an exam because of a medical emergency,
 contact me as soon as possible to discuss arrangements.
 
+::: {.callout-note collapse="true"}
+#### Source
+
+The homework deadline, its automatic extension and the advance-notice rule are adapted from the "Assignments" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::
+
 ### Collaboration and AI Tools {.unnumbered}
 
 **Collaboration.**
@@ -22,30 +30,58 @@ You may work together on homework and worksheets
 unless an assignment or problem says it is individual.
 A group of about three works best,
 since it is hard for everyone to contribute in a large group.
-You may discuss the steps of an algorithm or proof on a whiteboard,
+You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard,
 but write your own math and code,
 and submit your own answers.
-Do not copy from classmates, the internet, a chatbot, or a forum.
+Do not copy from classmates, the internet or a forum.
+The one exception is code that a lab gives you:
+you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
 **AI tools.**
 AI tools such as large language model chatbots
-are **allowed on homework, worksheets and labs, but not on exams**.
-Use them like a tutor, not as a source of answers:
+are **allowed on homework, worksheets, labs and the syllabus quiz,
+but not on exams or in-class quizzes, such as [Quiz 0](#quiz-0)**.
+Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
+
+- a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
+- an AI code assistant, such as [GitHub Copilot](https://docs.github.com/en/copilot)'s code completion;
+- an AI tutor;
+- an AI answer in a search engine;
+- an app that writes out worked solutions to math problems.
+
+Spell checkers, grammar checkers that do not rewrite your sentences,
+and [DrRacket](https://docs.racket-lang.org/drracket/)'s ordinary completion of names that you have defined
+are not AI tools here.
+
+Where AI tools are allowed,
+you may use them however you like,
+including for writing answers and code:
+the collaboration rule above is about people and other sources, not AI tools.
+Still, students who rely heavily on AI tools often struggle on exams,
+where the tools are not available.
+My advice is to use them like a tutor, not as a source of answers:
 ask for hints and general guidance,
 such as what an error message means or how a concept works,
 rather than for a complete solution.
 It helps to say so in your request,
 for example "I'm a student; give me a hint, not the answer."
-You must still write your own answers and your own code,
-and you are responsible for understanding them.
-**Say whether you used an AI tool, and name it,** on each assignment.
-Students who rely heavily on AI tools often struggle on exams,
-where the tools are not available.
-I have used AI tools to help prepare some of the course materials.
+**Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab.
+This is a request, not a graded rule:
+it tells me how students use these tools.
+I disclose my own use too:
+I used AI tools extensively to write and check the course materials,
+and I am responsible for their content.
 
-Exams are solo:
-work alone, without help from anyone else and without AI tools;
-the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+Exams and in-class quizzes are solo:
+work alone, without help from anyone else and without AI tools.
+On an exam, the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The collaboration rules and parts of the AI policy are adapted from the "Group Work" and "Artificial Intelligence Policy" sections of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
 
 ### Academic Honesty {.unnumbered}
 
@@ -55,7 +91,7 @@ found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073)
 of the [Western Washington University](https://www.wwu.edu/) Course Catalog;
 [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/)
 explains the procedures and the appeal process.
-Credit every source you use in your work,
+Credit every source that you use in your work,
 such as open-source code or a website.
 Cheating on an exam will result in failing the course (grade of F),
 and I will file documentation of the incident with the university.

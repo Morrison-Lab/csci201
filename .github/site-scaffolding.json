@@ -1,0 +1,27 @@
+{
+  "source_repo": "Morrison-Lab/qwt",
+  "source_ref": "main",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "source_path": ".gitattributes",
+      "commit": "cb0204e2f810812cd34b921094e72a307b368311",
+      "sha256": "44c46cdb021f181c990f8ed56279e2a81b2328f1c9be3664b10327fc44c7871e",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/cb0204e2f810812cd34b921094e72a307b368311/.gitattributes"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
+      "source_path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
+      "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
+      "sha256": "0de80920517311f92feec6d8025f12bf1f91b4da81e460b26ebe69930679a0c4",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/report-an-error.yml"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/request-a-change.yml",
+      "source_path": ".github/ISSUE_TEMPLATE/request-a-change.yml",
+      "commit": "0cfef5de551ce2671434ce083c3d26030ea98dcb",
+      "sha256": "409945e1a7b01f4852fee0ecac80c2f39d01a222ff06ed9c498e6ef90172aa75",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/0cfef5de551ce2671434ce083c3d26030ea98dcb/.github/ISSUE_TEMPLATE/request-a-change.yml"
+    }
+  ]
+}

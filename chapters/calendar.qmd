@@ -10,6 +10,7 @@ The topics and dates of future lectures may change.
 The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week;
 this calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
+[How the Topics Connect](topic-map.qmd) shows how each topic builds on earlier ones.
 
 Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027,
 and the last week, March 15 to 19, is finals week.
@@ -29,7 +30,7 @@ Canvas lists every due date and is the place to submit work.
   Homework 6 has no extension.
 - Each lab is due at 10pm on the Monday after the lab,
   or on the next class day when that Monday is a holiday.
-- Quiz 0 is given in class on Friday, January 8.
+- [Quiz 0](syllabus.qmd#quiz-0) is given in class on Friday, January 8.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
 Midterms 1, 2 and 3 are in class,
@@ -58,7 +59,9 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 |                          | 5*                           |                              |                              | quantifiers][pq]             |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              |                              |
 |                          |                              |                              |                              | **Syllabus quiz due**        |
-|                          |                              | [Propositional logic][prop]  |                              | **Quiz 0** in class          |
+|                          |                              | [Propositional logic][prop]  |                              |                              |
+|                          |                              |                              |                              |                              |
+|                          |                              |                              |                              | **[Quiz 0][q0]** in class    |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 2**               | [Logical equivalence and     | [Inference and direct        | Lab 2                        | [Contrapositive and          |
 |                          | negation][eqv]               | proof][dp]                   |                              | contradiction][cc]           |
@@ -70,7 +73,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 3**               | **No class: Martin Luther    | [Sets][sets]                 | Lab 3                        | [Sets][sets]: subsets, power |
 |                          | King Jr. Day**               |                              |                              | sets, Cartesian products;    |
-| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
+| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setp] |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -119,7 +122,8 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
-[fp]: https://morrison-lab.github.io/fp/chapters/functional-programming.html
+[q0]: syllabus.qmd#quiz-0
+[fp]: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
 [prop]: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
 [pq]: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
 [eqv]: https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html
@@ -127,7 +131,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 [cc]: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
 [ncs]: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
 [sets]: https://morrison-lab.github.io/mcs/chapters/sets.html
-[setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
+[setp]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
 [li]: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
 [rec]: https://morrison-lab.github.io/mcs/chapters/recursion.html

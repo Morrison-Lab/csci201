@@ -1,0 +1,183 @@
+---
+title: "Practice Midterm 2"
+subtitle: "Loop invariants, strong induction, recursion, recurrences and growth rates, with solutions"
+number-sections: false
+format:
+  html: default
+  pdf:
+    output-file: midterm-2-exercises.pdf
+    toc: false
+    # Room to work each exercise by hand on a printed copy.
+    filters:
+      - Morrison-Lab/callouty-theorem
+      # custom-callout is listed by path, not as an extension name: Quarto looks
+      # extensions up before a `pre-render` script runs, so the copy that
+      # tools/install-extensions.py fetches would not be found by name.
+      - ../../_extensions/coatless-quarto/custom-callout/customcallout.lua
+      - ../../_extensions/coatless-quarto/custom-callout/fa.lua
+      - Morrison-Lab/answer-space
+    # Number the exercises 1, 2, 3 rather than 0.1, 0.2:
+    # Quarto numbers them within sections, which this page leaves unnumbered.
+    include-before-body:
+      text: '\counterwithout{exercise}{section}'
+answer-space: 2in
+---
+
+{{< include ../../latex-macros/macros.qmd >}}
+
+This practice exam has the length and point total of Midterm 2:
+15 exercises worth 48 points,
+to finish in 50 minutes.
+It covers the same topics,
+and its exercises are new ones of the same kinds.
+It is not graded.
+
+::: {.content-visible when-format="html"}
+Take it on paper first,
+in 50 minutes,
+with only the [Midterm 2 note sheet](../note-sheets/midterm-2.qmd),
+as you will in the exam.
+Download the [exercises as a PDF](midterm-2-exercises.pdf),
+which has no solutions.
+Then check your answers against the solution after each exercise.
+:::
+
+::: {.content-visible when-format="pdf"}
+Take it in 50 minutes,
+with only the Midterm 2 note sheet.
+The solutions are on the course site,
+<https://morrison-lab.github.io/csci201/>,
+under Practice Exams.
+:::
+
+Each solution says what a full-credit answer includes
+and names the chapter of the notes to review if you missed the exercise.
+
+# Multiple choice
+
+Exercises 1 to 5 are worth 2 points each.
+Circle one answer for each.
+
+{{< include ../_subfiles/practice-midterm-2/_invariant-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_invariant-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_base-cases-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_base-cases-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_trace-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_trace-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_recurrence-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_recurrence-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_big-o-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_big-o-mc_sol.qmd >}}
+
+:::
+
+# Written exercises
+
+Show your work and give reasons for each answer.
+
+{{< include ../_subfiles/practice-midterm-2/_product-positives_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_product-positives_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_stops_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_stops_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_power-sum-invariant_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_power-sum-invariant_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_strong-closed-form_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_strong-closed-form_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_two-calls_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_two-calls_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_halves-recurrence_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_halves-recurrence_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_iterate_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_iterate_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_check-closed-form_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_check-closed-form_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_witnesses_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_witnesses_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-2/_not-big-o_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-2/_not-big-o_sol.qmd >}}
+
+:::

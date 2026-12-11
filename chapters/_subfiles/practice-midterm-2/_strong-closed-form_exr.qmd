@@ -1,0 +1,11 @@
+::: {#exr-pm2-strong-closed-form answer-space="4in"}
+#### A proof by strong induction (8 points)
+
+A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $c_0 = 2$, $c_1 = 4$, and
+$$
+c_n = 4 c_{n-1} - 3 c_{n-2} \quad\text{for every integer } n \ge 2.
+$$
+Prove by [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) that $c_n = 3^n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 0$.
+Label your [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), inductive hypothesis and inductive step.
+
+:::

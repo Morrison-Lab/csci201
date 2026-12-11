@@ -1,0 +1,15 @@
+::: {#sol-pm2-two-calls}
+
+For the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$.
+When $n \ge 1$ is even,
+the second clause makes one call, `(q (- n 1))`,
+and doubles its value.
+When $n$ is odd,
+the `else` clause computes `(q (- n 1))` twice
+and adds the two values.
+
+Full credit needs "odd $n$" and a reason that points to the two calls in the `else` clause.
+
+[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) counts the calls of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that call themselves twice.
+
+:::
