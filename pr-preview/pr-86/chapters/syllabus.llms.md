@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 11:29:02 (PST)
+Last modified: 2026-12-11 11:46:52 (PST)
 
 > **NOTE:**
 >
@@ -534,6 +534,59 @@ I am glad to meet with you to discuss your short-, medium-, and long-term career
 ### Other Policies
 
 Please read [Syllabi@WWU](https://syllabi.wwu.edu/) for additional, important policies, including accommodations, equal opportunity, the medical excuse policy, ethical use of WWU computing resources, and the student conduct code.
+
+### If You Are Struggling
+
+Many students struggle in this course at some point, often because [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) are new to them, and sometimes because of something outside the course. Struggling does not mean you do not belong in computer science. It means it is time to change something, and the sooner you change it, the more options you have. This section lists those options, roughly from the smallest change to the largest.
+
+#### Ask for Help Early
+
+Talk to me as soon as you notice you are falling behind, not after the next exam. You will never lose points for asking for help, and the conversation is easier in week 3 than in week 9. Send me a Canvas message (see [Communication](#communication)) or come to office hours (see [Course Information](#course-information)), and tell me what is going wrong; you do not need to have a specific math question.
+
+Other places to get help with the material:
+
+- Office hours, mine and the TAs’, and the TA in your lab section (see [Sections](#sections)).
+- The [CS Tutors Program](https://cs.wwu.edu/cs-tutors-program), free drop-in help with CSCI classes from student tutors, in person in Communication Facility 162 and 164, Monday to Friday, 4 to 7pm, except in the first week of the quarter and finals week.
+- The [Tutoring Center](https://library.wwu.edu/use/tutoring-center/welcome), in Wilson Library 280, for one-on-one study skills appointments: how to study actively, plan your week and keep up with several classes.
+- The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws) (see [Library Writing Resources](#library-writing-resources)), for feedback on how clearly your [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) read to someone else. A proof is an argument written for a reader, and the Studio’s staff can tell you where they lost the thread, though they will not check your math.
+- **[How to Succeed in CSCI 201](../chapters/how-to-succeed.llms.md)**, my advice on studying for a proof-based course, such as trying each problem before you compare answers, and studying for exams by redoing worksheet problems instead of rereading.
+
+#### Study with Other Students
+
+Find one to three classmates to study with, for example from your worksheet group. Meet at a regular time each week, try the problems on your own first, then compare answers, and argue about the ones you disagree on (see [Collaboration and AI Tools](#collaboration-and-ai-tools) for what you may and may not share).
+
+A study partner can also hold you to your plans: tell them what you plan to finish this week, and have them ask you at the end of the week whether you did. Committing to another student, not only to yourself, makes it easier to start the homework on Monday rather than on Friday night. This is the same idea as the commitments you and I make to each other (see [Accountability Partners](#accountability-partners)), between classmates.
+
+The CS department’s [CS Mentoring Program](https://cs.wwu.edu/cs-mentoring-program) pairs you with a more experienced student in the department, who can help you plan your courses and your path through the major.
+
+#### Take Care of Yourself
+
+Trouble in a course often starts outside it: stress, illness, family, money, housing or work. Those are worth getting help with for their own sake, and the course gets easier once they are under control.
+
+- **Counseling.** The [Counseling and Wellness Center](https://cwc.wwu.edu/) offers counseling to WWU students (see [Student Services](#student-services) for its phone number and other health services).
+- **Accommodations.** If a disability affects your work in this course, the [Disability Access Center](https://disability.wwu.edu/) can arrange accommodations (see [Disabilities](#disabilities)). Contact the Center as early in the quarter as you can, since setting up an accommodation takes time.
+- **Crises and emergencies.** The [Office of Student Life](https://osl.wwu.edu/), which works as Western’s dean of students office, helps students in a crisis or a difficult situation find the resources they need on and off campus.
+- **Food, housing and money.** The [Basic Needs Hub](https://basicneeds.wwu.edu/) covers food, housing and emergency funds. The [WHOLE Pantry](https://basicneeds.wwu.edu/whole-pantry), in Viking Union 435, gives free food and hygiene items to any WWU student, and [Student Emergency Funding](https://basicneeds.wwu.edu/student-emergency-funding) lists grants and short-term loans for unexpected costs.
+
+If something outside the course affects your work, tell me in a Canvas message, in as much or as little detail as you like. I cannot help with what I do not know about.
+
+#### Use the Course’s Second Chances
+
+The course is built so that a bad week does not sink your grade:
+
+- Homework has an automatic, no-penalty extension to Sunday (see [Deadlines and Late Work](#deadlines-and-late-work)).
+- The lowest worksheet score is dropped, and the lab attendance penalty is waived for one lab (see [Grading](#grading)).
+- The optional final exam replaces all three midterm grades if it is higher than their average (see [Exams](#exams)), so a weak midterm early on can still be made up by the end of the quarter.
+
+#### Change How You Take the Course
+
+Sometimes the right choice is to take the course another way, or another time. That is a normal, sensible decision, not a failure, and an [academic advisor](https://aacr.wwu.edu/aa/home) or your [CS department advisor](https://cs.wwu.edu/advisors) can tell you how each option below affects your degree plan, your financial aid and your time to graduation. Talk to them, and to me, before you decide.
+
+- **Drop or withdraw, and take it later.** You can drop the course with no record on your transcript through Sunday, January 17, and withdraw from it, with a W on your transcript, through Sunday, February 21 (see the [Registrar’s deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293)). After that deadline, a student facing a serious hardship, such as an illness or injury, can petition the Office of Student Life for a [Dean’s Withdrawal](https://osl.wwu.edu/deans-withdrawals) from one class until the Friday of week 8, or from all of their classes until the last Friday of classes.
+- **Repeat the course.** If you finish with a grade you are unhappy with, you may take the course again; WWU uses the later grade in your grade point average ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)).
+- **Take an Incomplete.** If an emergency late in the quarter keeps you from finishing, after you have done passing work for most of the quarter, we can agree on an Incomplete (a grade of K) and a contract for the remaining work. An unfinished Incomplete becomes an F after four months ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)).
+- **Pass/No Pass.** This course is graded with letter grades. WWU lets you switch some elective courses to Pass/No Pass through the fourth week of the quarter, but a course taken Pass/No Pass cannot count toward your major, minor, supporting courses or General University Requirements ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)), so for most students in this course it is not an option.
+- **Take a slower route through the material.** Two mathematics courses teach proof writing on much of the same ground as the first half of this course, at a slower pace and without the programming: [MATH 309 *Introduction to Proof in Discrete Mathematics*](https://morrison-lab.github.io/swc/course/MATH-309.html) and [MATH 302 *Introduction to Proofs Via Number Theory*](https://morrison-lab.github.io/swc/course/MATH-302.html) (see [Similar Courses](#similar-courses)). Taking one of them first, then returning to CSCI 201, gives you a whole quarter of proof practice before you see this course’s pace. Ask an advisor whether either counts toward your degree.
 
 Back to top
 
