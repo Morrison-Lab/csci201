@@ -73,6 +73,8 @@ When writing up your work:
   I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$),
   for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook,
   which you can then render to PDF.
+  The simplest route is a Markdown editor such as [Obsidian](https://obsidian.md/),
+  which exports to PDF by itself.
   A full LaTeX document or the equation editor in Word or Google Docs also works.
   [Typesetting Your Homework](typesetting.qmd) shows how to set each of these up,
   with a cheat sheet of the math notation this course uses.
