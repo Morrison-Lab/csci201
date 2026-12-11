@@ -68,6 +68,7 @@ for example "I'm a student; give me a hint, not the answer."
 **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab.
 This is a request, not a graded rule:
 it tells me how students use these tools.
+I disclose my own use too:
 I have used AI tools to help prepare some of the course materials.
 
 Exams and in-class quizzes are solo:
