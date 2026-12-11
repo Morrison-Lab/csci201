@@ -1,0 +1,13 @@
+::: {#exr-pm3-equivalence answer-space="3in"}
+#### Divisibility by 3 gives an equivalence relation (5 points)
+
+Define the [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) $\sim$ on $\bbZ$ by
+
+$$
+a \sim b \quad\text{if}\quad 3 \mid a + 2 b,
+$$
+
+that is, if $3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $a + 2 b$.
+Prove that $\sim$ is an [equivalence relation](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-relation).
+
+:::

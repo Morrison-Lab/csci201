@@ -1,0 +1,14 @@
+::: {#sol-pm3-class-count}
+
+Three: $[0]$, $[1]$ and $[2]$.
+
+Since $a + 2 b = (a - b) + 3 b$,
+$3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $a + 2 b$ exactly when $3$ divides $a - b$.
+So $a \sim b$ exactly when $a$ and $b$ have the same [remainder](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-remainder) on division by $3$,
+and there is one class for each of the remainders $0$, $1$ and $2$.
+
+Full credit needs the count $3$ and a reason that names the remainders, or three [classes](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-class) shown to be different and to cover $\bbZ$.
+
+[Equivalence Relations and Partitions](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html) shows that the [equivalence classes](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-class) [partition](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-set-partition) the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set).
+
+:::

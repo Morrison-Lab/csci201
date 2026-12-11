@@ -1,0 +1,7 @@
+::: {#exr-pm3-equivalence-classes answer-space="1.25in"}
+#### Elements of a class (2 points)
+
+For the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of the exercise just before this one,
+list the elements of the [equivalence class](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-class) $[1]$ from $-6$ to $12$. <!-- check-term-links: allow: the verb list, not a list data structure -->
+
+:::

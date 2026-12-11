@@ -1,0 +1,6 @@
+::: {#exr-pm3-not-injective answer-space="1in"}
+#### Not injective (2 points)
+
+Show that the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $g$ of the exercise just before this one is not [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective).
+
+:::

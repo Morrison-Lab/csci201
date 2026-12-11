@@ -1,0 +1,15 @@
+::: {#sol-pm3-dfa-states}
+
+For the [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) of the solution:
+
+- $s_0$: a [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) with no $\mathtt{b}$.
+- $s_1$: a string with exactly one $\mathtt{b}$.
+- $s_2$: a string with exactly two $\mathtt{b}$s.
+- $s_3$: a string with three or more $\mathtt{b}$s.
+
+Full credit needs a meaning for every state that matches its transitions:
+reading $\mathtt{a}$ keeps the count, and reading $\mathtt{b}$ adds one to it.
+
+[Deterministic Finite Automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) designs DFAs by deciding what each state must remember.
+
+:::

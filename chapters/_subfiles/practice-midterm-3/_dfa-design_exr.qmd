@@ -1,0 +1,10 @@
+::: {#exr-pm3-dfa-design answer-space="2.5in"}
+#### Designing a DFA (3 points)
+
+Let $L$ be the [language](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-formal-language) of the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) over $\set{\mathtt{a}, \mathtt{b}}$
+with exactly two $\mathtt{b}$s,
+such as $\mathtt{bb}$ and $\mathtt{abaab}$, but not $\mathtt{b}$ or $\mathtt{bbab}$.
+Give a [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) that [accepts](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-accept) exactly the strings in $L$,
+as a [state-transition table](https://morrison-lab.github.io/dsc/chapters/transition-tables.html#def-transition-table) or a [state diagram](https://morrison-lab.github.io/dsc/chapters/automata.html#def-state-diagram).
+
+:::

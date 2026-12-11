@@ -1,0 +1,13 @@
+::: {#sol-pm3-bfs-order}
+
+$d, f, a, b, g, c, e$.
+
+The [queue](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) holds $d$; then $f, a$; then $a, b, g$; then $b, g, c$; then $g, c, e$;
+and no vertex is marked after $e$.
+
+Full credit needs the whole order;
+a search that goes from $f$ to $b$ before marking $a$ is depth-first, not breadth-first.
+
+[Graph Search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) traces [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs) with its queue.
+
+:::

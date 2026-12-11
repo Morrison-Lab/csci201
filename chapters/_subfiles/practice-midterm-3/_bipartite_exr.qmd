@@ -1,0 +1,8 @@
+::: {#exr-pm3-bipartite answer-space="1in"}
+#### Bipartite or not (2 points)
+
+Is the [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ above [bipartite](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-bipartite)?
+If it is, give the two [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices.
+If it is not, give a [cycle](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) of [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) length.
+
+:::

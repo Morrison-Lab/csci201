@@ -1,0 +1,11 @@
+::: {#sol-pm3-full-tree-mc}
+
+(c).
+By [the count for full $m$-ary trees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#thm-full-m-ary-count),
+a full $m$-ary tree with $i$ [internal vertices](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-internal-vertex) has $(m - 1) i + 1$ [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf),
+here $(2 - 1) \cdot 10 + 1 = 11$.
+Option (d) is the number of vertices, $m i + 1 = 21$.
+
+[Rooted Trees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html) proves the count.
+
+:::

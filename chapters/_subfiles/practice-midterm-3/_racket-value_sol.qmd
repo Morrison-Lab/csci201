@@ -1,0 +1,11 @@
+::: {#sol-pm3-racket-value}
+
+`3`.
+The vertices with exactly one nonempty [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) are $g$ (only a left [child](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-child), $e$),
+$p$ (only a right child, $s$) and $s$ (only a left child, $r$).
+
+Full credit needs the value $3$, from your [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) or from counting those vertices in $T$.
+
+[Tree Traversals](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#sec-racket-trees) stores [binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in Racket.
+
+:::

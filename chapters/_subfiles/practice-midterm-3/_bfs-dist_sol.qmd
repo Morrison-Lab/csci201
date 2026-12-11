@@ -1,0 +1,15 @@
+::: {#sol-pm3-bfs-dist}
+
+| vertex | $d$ | $f$ | $a$ | $b$ | $g$ | $c$ | $e$ |
+|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| `dist` | $0$ | $1$ | $1$ | $2$ | $2$ | $2$ | $3$ |
+
+Each vertex gets `dist` one more than the vertex whose list it was found in: <!-- check-term-links: allow: the verb list, not a list data structure -->
+$e$ is found in $b$'s list, so `dist`$(e) = 3$. <!-- check-term-links: allow: a vertex's adjacency list, not a list data structure -->
+By [the theorem on breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#thm-bfs-distance), each `dist` is the [distance](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-graph-distance) from $d$.
+
+Full credit needs all seven distances.
+
+[Graph Search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) traces breadth-first search with its [queue](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue).
+
+:::

@@ -1,0 +1,16 @@
+::: {#sol-pm3-dfa-runs}
+
+With the [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) of the solution:
+
+- $\mathtt{babaa}$: $s_0, s_1, s_1, s_2, s_2, s_2$,
+  which ends in $s_2$, so the DFA [accepts](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-accept) $\mathtt{babaa}$.
+- $\mathtt{bbab}$: $s_0, s_1, s_2, s_2, s_3$,
+  which ends in $s_3$, so the DFA rejects $\mathtt{bbab}$.
+
+Full credit needs both runs, each starting at the initial state,
+with one more state than the [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) has symbols.
+A correct DFA must accept $\mathtt{babaa}$ and reject $\mathtt{bbab}$.
+
+[State Machines](https://morrison-lab.github.io/dsc/chapters/automata.html) defines a run.
+
+:::

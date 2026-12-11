@@ -1,0 +1,17 @@
+::: {#exr-pm3-inorder answer-space="1in"}
+#### Inorder (2 points)
+
+In Racket, store the empty [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) as `'()`,
+and the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with root label $x$, left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) $L$ and right subtree $R$ as the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `(list x L R)`.
+
+```racket
+(define T
+  '(k (d (b () ())
+         (g (e () ()) ()))
+      (p ()
+         (s (r () ()) ()))))
+```
+
+Write the [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) of $T$.
+
+:::

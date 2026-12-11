@@ -1,0 +1,8 @@
+::: {#exr-pm3-dfs answer-space="1.5in"}
+#### Depth-first search (2 points)
+
+Run [depth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-dfs) from $d$ on the [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ above,
+visiting each vertex's [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent) in the listed order.
+List the vertices in the order they are marked. <!-- check-term-links: allow: the verb list, not a list data structure -->
+
+:::

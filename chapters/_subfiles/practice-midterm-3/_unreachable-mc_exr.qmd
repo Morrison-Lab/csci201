@@ -1,0 +1,21 @@
+::: {#exr-pm3-unreachable-mc answer-space="0.5in"}
+#### A state the DFA never enters (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+A [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) with inputs $\mathtt{a}$ and $\mathtt{b}$ has this [state-transition table](https://morrison-lab.github.io/dsc/chapters/transition-tables.html#def-transition-table): <!-- check-term-links: allow: a DFA's input symbols, not a function's argument -->
+
+| state | $\mathtt{a}$ | $\mathtt{b}$ |
+|:---|:---:|:---:|
+| $\to p$ | $p$ | $q$ |
+| $* \, q$ | $p$ | $q$ |
+| $r$ | $q$ | $r$ |
+
+Which state is the DFA never in, whatever [string](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) it reads?
+
+a. $p$
+b. $q$
+c. $r$
+d. None: for each state, some string [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) the DFA in it.
+
+:::

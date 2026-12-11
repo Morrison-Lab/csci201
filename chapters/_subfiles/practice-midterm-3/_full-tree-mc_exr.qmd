@@ -1,0 +1,16 @@
+::: {#exr-pm3-full-tree-mc answer-space="0.5in"}
+#### Leaves of a full binary tree (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+A [full $m$-ary tree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-full-m-ary-tree) $T$ with $m = 2$,
+in which each [internal vertex](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-internal-vertex) has exactly $2$ [children](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-child),
+has $10$ internal vertices.
+How many [leaves](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) does $T$ have?
+
+a. $9$
+b. $10$
+c. $11$
+d. $21$
+
+:::
