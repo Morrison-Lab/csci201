@@ -6,7 +6,7 @@ Induction, loop invariants, recursion, recurrences and growth
 
 Published
 
-Last modified: 2026-12-10 16:01:10 (PST)
+Last modified: 2026-12-10 16:39:23 (PST)
 
 This sheet comes printed with Midterm 2. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-2.pdf) to print it.
 
@@ -60,16 +60,16 @@ Table 4: Loop invariants.
 
 |  |  |
 |----|----|
-| [Define a function](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-racket-define) | `(define (f x y) body)` |
-| [Conditionals](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-if-cond) | `(if test then-expr else-expr)` |
-|  | `(cond [test1 expr1] [test2 expr2] [else expr3])` |
-| [Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) | `'()` empty, `(list 1 2 3)` gives `'(1 2 3)` |
-|  | `(cons x lst)` puts `x` in front, `(empty? lst)` is `#t` if `lst` is `'()` |
-|  | `(first lst)`, `(second lst)`, `(third lst)`, `(rest lst)` all but the first |
-| Arithmetic | `(+ a b) (- a b) (* a b) (quotient n d) (remainder n d)` |
-| Comparison | `(= a b) (< a b) (<= a b) (> a b) (>= a b)` |
-|  | `(equal? a b)` is `#t` if `a` and `b` are the same value, lists included |
-| Logic | `(and a b) (or a b) (not a)` |
+| [Define a function](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-racket-define) | [`(define (f x y) body)`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation") |
+| [Conditionals](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-if-cond) | [`(if test then-expr else-expr)`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") |
+|  | [`(cond [test1 expr1] [test2 expr2] [else expr3])`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation") |
+| [Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) | `'()` empty, [`(list 1 2 3)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") gives `'(1 2 3)` |
+|  | [`(cons x lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation") puts `x` in front, [`(empty? lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation") is `#t` if `lst` is `'()` |
+|  | [`(first lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`(second lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`(third lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation"), [`(rest lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation") all but the first |
+| Arithmetic | [`(+ a b) (- a b) (* a b) (quotient n d) (remainder n d)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation") |
+| Comparison | [`(= a b) (< a b) (<= a b) (> a b) (>= a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29 "= in the Racket documentation") |
+|  | [`(equal? a b)`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation") is `#t` if `a` and `b` are the same value, lists included |
+| Logic | [`(and a b) (or a b) (not a)`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation") |
 
 Table 5: Racket.
 
