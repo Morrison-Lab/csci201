@@ -259,74 +259,25 @@
     "text": "CSCI 201, Winter 2027. Week 8 lab."
   },
   {
-    "objectID": "chapters/labs/lab8.html#the-big-idea",
-    "href": "chapters/labs/lab8.html#the-big-idea",
+    "objectID": "chapters/labs/lab8.html#before-you-start",
+    "href": "chapters/labs/lab8.html#before-you-start",
     "title": "Lab 8",
-    "section": "The big idea",
-    "text": "The big idea\nA finite relation is a list of pairs, so the recursion you used on lists in Lab 5 works on relations too. In this lab you write the inverse and the composition of relations, then use them to test a relation for transitivity, as a theorem in the notes says you can."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\nA finite relation is a list of pairs, so the recursion you used on lists in Lab 5 works on relations too. In this lab you write the inverse and the composition of relations, then use them to test a relation for transitivity, as a theorem in the notes says you can.\n\n\nWhat you submit\nSubmit one file, lab8.rkt, on Canvas by the deadline. Start from lab8.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none.\n\n\nChecking your work\nDownload lab8-test.rkt, put it in the same folder as your lab8.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.\n\n\nRules for this lab\nWork through lists with recursion, using first, second, rest, cons, list and empty?. You may use append, equal? and member, and as always define, cond, if, and, or, not and comparisons. Do not use map, filter, foldl, foldr, remove-duplicates or loops such as for and for/and: write out the recursion yourself. You may define helper functions of your own."
   },
   {
-    "objectID": "chapters/labs/lab8.html#what-you-submit",
-    "href": "chapters/labs/lab8.html#what-you-submit",
+    "objectID": "chapters/labs/lab8.html#tasks",
+    "href": "chapters/labs/lab8.html#tasks",
     "title": "Lab 8",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit one file, lab8.rkt, on Canvas by the deadline. Start from lab8.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none."
+    "section": "Tasks",
+    "text": "Tasks\n\nStoring a relation\nAs in the notes, a finite relation is stored as a list of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on \\({\\mathopen{}\\left\\{1, 2, 3, 4\\right\\}\\mathclose{}}\\) is\n(define lt '((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))\n(first p) and (second p) are the two entries of a pair p. (member x L) returns #f when x is not an element of the list L, and something other than #f when it is.\n\nTask 1\nDefine targets, which takes a relation R and a value a, and returns the list of every b with (a b) in R, in the order the pairs appear in R:\n(targets '((a x) (b x) (a y)) 'a)  ; returns '(x y)\n(targets '((a x) (b x) (a y)) 'c)  ; returns '()\n\n\n\nInverses\nThe inverse \\({R^{-1}}\\) of a relation \\(R\\) reverses each pair of \\(R\\).\n\nTask 2\nDefine inverse, which takes a relation and returns its inverse, with the pairs in the same order:\n(inverse '((a x) (b y)))  ; returns '((x a) (y b))\n\n\nTask 3\nIn a comment, say what (inverse (inverse R)) returns, and why.\n\n\n\nComposition\nThe composition \\(Q \\circ R\\) of two relations relates \\(a\\) to \\(e\\) when \\({a} \\mathrel{R} {b}\\) and \\({b} \\mathrel{Q} {e}\\) for some \\(b\\). The relation used first, \\(R\\), is written on the right. Two different pairs of \\(R\\) can give the same pair of \\(Q \\circ R\\), so a pair of \\(Q \\circ R\\) is added only when it is not there already.\nYou write compose in three steps.\n\nTask 4\nDefine add-all, which takes two lists L and M, and returns M with each element of L that is not already in M added, in any order:\n(add-all '(1 2) '(2 3))  ; returns '(1 2 3), in some order\n\n\nTask 5\nDefine pair-with, which takes a value a and a list L, and returns the list of the pairs (a e), one for each element e of L, in order:\n(pair-with 'a '(x y))  ; returns '((a x) (a y))\n\n\nTask 6\nDefine compose, which takes two relations Q and R, and returns \\(Q \\circ R\\), with each pair once, in any order:\n(compose '((x p) (y p)) '((a x) (a y)))  ; returns '((a p))\n\n\n\nTesting for transitivity\nA relation \\(R\\) is a subset of a relation \\(Q\\) when every pair of \\(R\\) is a pair of \\(Q\\). The notes prove that a relation \\(R\\) on a set is transitive if and only if \\(R \\circ R\\) is a subset of \\(R\\).\n\nTask 7\nDefine subrelation?, which takes two relations R and Q, and returns #t if every pair of R is a pair of Q, and #f otherwise:\n(subrelation? '((a x)) '((b y) (a x)))  ; returns #t\n(subrelation? '((a x) (a y)) '((a x)))  ; returns #f\n\n\nTask 8\nA relation \\(R\\) on a set is antisymmetric if \\({a} \\mathrel{R} {b}\\) and \\({b} \\mathrel{R} {a}\\) together imply \\(a = b\\). To test it, go through the pairs \\((a, b)\\) of R, and ask, for each one, whether \\(a = b\\) or \\((b, a)\\) is not in R.\nDefine antisymmetric?, which takes a relation R and returns #t if it is antisymmetric, and #f otherwise:\n(antisymmetric? '((a a) (a b)))  ; returns #t\n(antisymmetric? '((a b) (b a)))  ; returns #f\n\n\nTask 9\nLet lt be the relation “less than” on \\({\\mathopen{}\\left\\{1, 2, 3, 4\\right\\}\\mathclose{}}\\), as in Storing a relation, and let s5 be the relation on \\({\\mathopen{}\\left\\{1, 2, 3, 4\\right\\}\\mathclose{}}\\) that relates \\(a\\) to \\(b\\) when \\(a + b = 5\\).\nWrite s5 as a list of pairs, in any order, and put the definitions of lt and s5 in your lab8.rkt.\n\n\nTask 10\nIn a comment, find \\(\\text{lt} \\circ\\text{lt}\\) by hand.\n\n\nTask 11\nIn a comment, say in words when \\(\\text{lt} \\circ\\text{lt}\\) relates \\(a\\) to \\(b\\).\n\n\nTask 12\nIn a comment, find \\(\\text{s5} \\circ\\text{s5}\\) by hand.\n\n\nTask 13\nIn a comment, state what compose returns for lt and lt, and for s5 and s5, and whether each matches your hand answer. There is no need to paste the output. Its pairs may come out in a different order.\n\n\nTask 14\nIn a comment, use subrelation? and the theorem that \\(R\\) is transitive if and only if \\(R \\circ R\\) is a subset of \\(R\\) to decide whether each of lt and s5 is transitive.\n\n\nTask 15\nIn a comment, use antisymmetric? to decide whether each of lt and s5 is antisymmetric, and for each one that is not, name two pairs that show it."
   },
   {
-    "objectID": "chapters/labs/lab8.html#checking-your-work",
-    "href": "chapters/labs/lab8.html#checking-your-work",
+    "objectID": "chapters/labs/lab8.html#wrapping-up",
+    "href": "chapters/labs/lab8.html#wrapping-up",
     "title": "Lab 8",
-    "section": "Checking your work",
-    "text": "Checking your work\nDownload lab8-test.rkt, put it in the same folder as your lab8.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file."
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#rules-for-this-lab",
-    "href": "chapters/labs/lab8.html#rules-for-this-lab",
-    "title": "Lab 8",
-    "section": "Rules for this lab",
-    "text": "Rules for this lab\nWork through lists with recursion, using first, second, rest, cons, list and empty?. You may use append, equal? and member, and as always define, cond, if, and, or, not and comparisons. Do not use map, filter, foldl, foldr, remove-duplicates or loops such as for and for/and: write out the recursion yourself. You may define helper functions of your own."
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#storing-a-relation",
-    "href": "chapters/labs/lab8.html#storing-a-relation",
-    "title": "Lab 8",
-    "section": "Storing a relation",
-    "text": "Storing a relation\nAs in the notes, a finite relation is stored as a list of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on \\({\\mathopen{}\\left\\{1, 2, 3, 4\\right\\}\\mathclose{}}\\) is\n(define lt '((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))\n(first p) and (second p) are the two entries of a pair p. (member x L) returns #f when x is not an element of the list L, and something other than #f when it is.\n\nTask 1\nDefine targets, which takes a relation R and a value a, and returns the list of every b with (a b) in R, in the order the pairs appear in R:\n(targets '((a x) (b x) (a y)) 'a)  ; returns '(x y)\n(targets '((a x) (b x) (a y)) 'c)  ; returns '()"
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#inverses",
-    "href": "chapters/labs/lab8.html#inverses",
-    "title": "Lab 8",
-    "section": "Inverses",
-    "text": "Inverses\nThe inverse \\({R^{-1}}\\) of a relation \\(R\\) reverses each pair of \\(R\\).\n\nTask 2\nDefine inverse, which takes a relation and returns its inverse, with the pairs in the same order:\n(inverse '((a x) (b y)))  ; returns '((x a) (y b))\n\n\nTask 3\nIn a comment, say what (inverse (inverse R)) returns, and why."
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#composition",
-    "href": "chapters/labs/lab8.html#composition",
-    "title": "Lab 8",
-    "section": "Composition",
-    "text": "Composition\nThe composition \\(Q \\circ R\\) of two relations relates \\(a\\) to \\(e\\) when \\({a} \\mathrel{R} {b}\\) and \\({b} \\mathrel{Q} {e}\\) for some \\(b\\). The relation used first, \\(R\\), is written on the right. Two different pairs of \\(R\\) can give the same pair of \\(Q \\circ R\\), so a pair of \\(Q \\circ R\\) is added only when it is not there already.\nYou write compose in three steps.\n\nTask 4\nDefine add-all, which takes two lists L and M, and returns M with each element of L that is not already in M added, in any order:\n(add-all '(1 2) '(2 3))  ; returns '(1 2 3), in some order\n\n\nTask 5\nDefine pair-with, which takes a value a and a list L, and returns the list of the pairs (a e), one for each element e of L, in order:\n(pair-with 'a '(x y))  ; returns '((a x) (a y))\n\n\nTask 6\nDefine compose, which takes two relations Q and R, and returns \\(Q \\circ R\\), with each pair once, in any order:\n(compose '((x p) (y p)) '((a x) (a y)))  ; returns '((a p))"
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#testing-for-transitivity",
-    "href": "chapters/labs/lab8.html#testing-for-transitivity",
-    "title": "Lab 8",
-    "section": "Testing for transitivity",
-    "text": "Testing for transitivity\nA relation \\(R\\) is a subset of a relation \\(Q\\) when every pair of \\(R\\) is a pair of \\(Q\\). The notes prove that a relation \\(R\\) on a set is transitive if and only if \\(R \\circ R\\) is a subset of \\(R\\).\n\nTask 7\nDefine subrelation?, which takes two relations R and Q, and returns #t if every pair of R is a pair of Q, and #f otherwise:\n(subrelation? '((a x)) '((b y) (a x)))  ; returns #t\n(subrelation? '((a x) (a y)) '((a x)))  ; returns #f\n\n\nTask 8\nA relation \\(R\\) on a set is antisymmetric if \\({a} \\mathrel{R} {b}\\) and \\({b} \\mathrel{R} {a}\\) together imply \\(a = b\\). To test it, go through the pairs \\((a, b)\\) of R, and ask, for each one, whether \\(a = b\\) or \\((b, a)\\) is not in R.\nDefine antisymmetric?, which takes a relation R and returns #t if it is antisymmetric, and #f otherwise:\n(antisymmetric? '((a a) (a b)))  ; returns #t\n(antisymmetric? '((a b) (b a)))  ; returns #f\n\n\nTask 9\nLet lt be the relation “less than” on \\({\\mathopen{}\\left\\{1, 2, 3, 4\\right\\}\\mathclose{}}\\), as in Storing a relation, and let s5 be the relation on \\({\\mathopen{}\\left\\{1, 2, 3, 4\\right\\}\\mathclose{}}\\) that relates \\(a\\) to \\(b\\) when \\(a + b = 5\\).\nWrite s5 as a list of pairs, in any order, and put the definitions of lt and s5 in your lab8.rkt.\n\n\nTask 10\nIn a comment, find \\(\\text{lt} \\circ\\text{lt}\\) by hand.\n\n\nTask 11\nIn a comment, say in words when \\(\\text{lt} \\circ\\text{lt}\\) relates \\(a\\) to \\(b\\).\n\n\nTask 12\nIn a comment, find \\(\\text{s5} \\circ\\text{s5}\\) by hand.\n\n\nTask 13\nIn a comment, state what compose returns for lt and lt, and for s5 and s5, and whether each matches your hand answer. There is no need to paste the output. Its pairs may come out in a different order.\n\n\nTask 14\nIn a comment, use subrelation? and the theorem that \\(R\\) is transitive if and only if \\(R \\circ R\\) is a subset of \\(R\\) to decide whether each of lt and s5 is transitive.\n\n\nTask 15\nIn a comment, use antisymmetric? to decide whether each of lt and s5 is antisymmetric, and for each one that is not, name two pairs that show it."
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#before-you-submit",
-    "href": "chapters/labs/lab8.html#before-you-submit",
-    "title": "Lab 8",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that your lab8.rkt:\n\nstarts with #lang racket;\ndefines targets, inverse, add-all, pair-with, compose, subrelation? and antisymmetric?, each with a comment saying what it does;\ndefines lt and s5;\nuses none of the functions the rules forbid;\npasses lab8-test.rkt;\nhas your answers to Tasks 3 and 10 to 15 as comments."
-  },
-  {
-    "objectID": "chapters/labs/lab8.html#resources",
-    "href": "chapters/labs/lab8.html#resources",
-    "title": "Lab 8",
-    "section": "Resources",
-    "text": "Resources\n\nRacket documentation\nRelations in Racket, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that your lab8.rkt:\n\nstarts with #lang racket;\ndefines targets, inverse, add-all, pair-with, compose, subrelation? and antisymmetric?, each with a comment saying what it does;\ndefines lt and s5;\nuses none of the functions the rules forbid;\npasses lab8-test.rkt;\nhas your answers to Tasks 3 and 10 to 15 as comments.\n\n\n\nResources\n\nRacket documentation\nRelations in Racket, in the course notes"
   },
   {
     "objectID": "chapters/labs/lab6.html",
@@ -336,74 +287,25 @@
     "text": "CSCI 201, Winter 2027. Week 6 lab."
   },
   {
-    "objectID": "chapters/labs/lab6.html#the-big-idea",
-    "href": "chapters/labs/lab6.html#the-big-idea",
+    "objectID": "chapters/labs/lab6.html#before-you-start",
+    "href": "chapters/labs/lab6.html#before-you-start",
     "title": "Lab 6",
-    "section": "The big idea",
-    "text": "The big idea\nTwo recursive functions can return the same values and still do very different amounts of work. In this lab you write the Fibonacci numbers two ways, count the calls each way makes, and time both to see the counts show up as running time."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\nTwo recursive functions can return the same values and still do very different amounts of work. In this lab you write the Fibonacci numbers two ways, count the calls each way makes, and time both to see the counts show up as running time.\n\n\nWhat you submit\nSubmit one file, lab6.rkt, on Canvas by the deadline. Start from lab6.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none.\n\n\nChecking your work\nDownload lab6-test.rkt, put it in the same folder as your lab6.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.\n\n\nRules for this lab\nWrite every function with recursion, using define, if or cond, and, or and not, arithmetic and comparisons. Do not use loops such as for, and do not use mutation such as set!."
   },
   {
-    "objectID": "chapters/labs/lab6.html#what-you-submit",
-    "href": "chapters/labs/lab6.html#what-you-submit",
+    "objectID": "chapters/labs/lab6.html#tasks",
+    "href": "chapters/labs/lab6.html#tasks",
     "title": "Lab 6",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit one file, lab6.rkt, on Canvas by the deadline. Start from lab6.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none."
+    "section": "Tasks",
+    "text": "Tasks\n\nThe Fibonacci numbers\nThe Fibonacci sequence has \\({F_{1}} = 1\\), \\({F_{2}} = 1\\), and \\({F_{n}} = {F_{n-1}} + {F_{n-2}}\\) for every integer \\(n \\ge 3\\), so it begins \\(1, 1, 2, 3, 5, 8, 13, \\ldots\\)\n\nTask 1\nDefine fib, which takes a positive integer n and returns \\({F_{n}}\\), by following the definition directly: answer n of 1 or 2 with 1, and otherwise add (fib (- n 1)) and (fib (- n 2)).\n(fib 1)  ; returns 1\n(fib 7)  ; returns 13\n\n\n\nCounting the calls\nThe notes count the calls of a function that calls itself twice in an exercise on the double-minus-one sequence. Each call of fib with n at least 3 makes two more calls, so (fib n) makes many calls of fib in all.\n\nTask 2\nThe function fib-calls takes a positive integer n and returns the number of calls of fib that evaluating (fib n) makes, counting the call (fib n) itself. For example, (fib 3) calls (fib 2) and (fib 1), which make no more calls, so (fib-calls 3) returns 3.\nfib-calls does not call fib: it follows the same two cases as fib, but adds up calls instead of Fibonacci numbers. Ask how many calls (fib n) makes when n is 1 or 2, and, when n is at least 3, how the calls of (fib n) are made up of the call itself and the calls that (fib (- n 1)) and (fib (- n 2)) make.\nDefine fib-calls.\n\n\nTask 3\nIn comments, make a table with a row for \\({F_{n}}\\) and a row for (fib-calls n), for \\(n\\) from 1 to 7, with \\(n\\) written across the top.\n\n\nTask 4\nIn comments, guess a formula for (fib-calls n) in terms of \\({F_{n}}\\).\n\n\nTask 5\nIn comments, check your guess from Task 4 at \\(n = 8\\), using your fib and fib-calls.\n\n\n\nCalling once instead of twice\nfib finds the same Fibonacci numbers over and over: (fib 5) calls (fib 3) twice, and each of those calls (fib 1). A faster way keeps two consecutive Fibonacci numbers, and steps them along together: from \\({F_{i}}\\) and \\({F_{i+1}}\\), the next pair is \\({F_{i+1}}\\) and \\({F_{i}} + {F_{i+1}}\\).\n\nTask 6\nThe function fib-iter takes two numbers a and b and a positive integer k. If k is 1, it returns a. Otherwise it calls itself once, with the next pair, b and (+ a b), and with k one less.\n(fib-iter 5 8 1)  ; returns 5\n(fib-iter 5 8 3)  ; returns 13\nDefine fib-iter.\n\n\nTask 7\nThe function fast-fib takes a positive integer n and returns \\({F_{n}}\\), by calling your fib-iter from Task 6 with a and b both 1, which are \\({F_{1}}\\) and \\({F_{2}}\\), and with k equal to n.\n(fast-fib 7)  ; returns 13\nDefine fast-fib.\n\n\nTask 8\nIn comments, say how many calls of fib-iter evaluating (fast-fib n) makes, counting the first one, and why.\n\n\n\nTiming the two\nRacket’s time evaluates an expression, prints how long it took in milliseconds, and returns its value:\n(time (fast-fib 30))\nprints a line such as cpu time: 0 real time: 0 gc time: 0, then the value. Look at the real time. A time of 0 is not a mistake: it means less than one millisecond.\n\nTask 9\nIn the interactions window, run (time (fib 30)), (time (fib 35)), (time (fib 40)) and (time (fast-fib 40)). (fib 40) may take under a second to several seconds, depending on your computer. Do not put the time calls in your lab6.rkt, or the tests will run them too.\nIn comments, write down the four times.\n\n\nTask 10\nIn comments, say about how many times longer (fib 40) takes than (fib 35).\n\n\nTask 11\nIn comments, use your formula from Task 4 and your answer to Task 8 to explain the difference between (fib 40) and (fast-fib 40).\n\n\nTask 12\nIn comments, use your formula from Task 4 and \\({F_{40}} / {F_{35}}\\) to explain your answer to Task 10."
   },
   {
-    "objectID": "chapters/labs/lab6.html#checking-your-work",
-    "href": "chapters/labs/lab6.html#checking-your-work",
+    "objectID": "chapters/labs/lab6.html#wrapping-up",
+    "href": "chapters/labs/lab6.html#wrapping-up",
     "title": "Lab 6",
-    "section": "Checking your work",
-    "text": "Checking your work\nDownload lab6-test.rkt, put it in the same folder as your lab6.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file."
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#rules-for-this-lab",
-    "href": "chapters/labs/lab6.html#rules-for-this-lab",
-    "title": "Lab 6",
-    "section": "Rules for this lab",
-    "text": "Rules for this lab\nWrite every function with recursion, using define, if or cond, and, or and not, arithmetic and comparisons. Do not use loops such as for, and do not use mutation such as set!."
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#the-fibonacci-numbers",
-    "href": "chapters/labs/lab6.html#the-fibonacci-numbers",
-    "title": "Lab 6",
-    "section": "The Fibonacci numbers",
-    "text": "The Fibonacci numbers\nThe Fibonacci sequence has \\({F_{1}} = 1\\), \\({F_{2}} = 1\\), and \\({F_{n}} = {F_{n-1}} + {F_{n-2}}\\) for every integer \\(n \\ge 3\\), so it begins \\(1, 1, 2, 3, 5, 8, 13, \\ldots\\)\n\nTask 1\nDefine fib, which takes a positive integer n and returns \\({F_{n}}\\), by following the definition directly: answer n of 1 or 2 with 1, and otherwise add (fib (- n 1)) and (fib (- n 2)).\n(fib 1)  ; returns 1\n(fib 7)  ; returns 13"
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#counting-the-calls",
-    "href": "chapters/labs/lab6.html#counting-the-calls",
-    "title": "Lab 6",
-    "section": "Counting the calls",
-    "text": "Counting the calls\nThe notes count the calls of a function that calls itself twice in an exercise on the double-minus-one sequence. Each call of fib with n at least 3 makes two more calls, so (fib n) makes many calls of fib in all.\n\nTask 2\nThe function fib-calls takes a positive integer n and returns the number of calls of fib that evaluating (fib n) makes, counting the call (fib n) itself. For example, (fib 3) calls (fib 2) and (fib 1), which make no more calls, so (fib-calls 3) returns 3.\nfib-calls does not call fib: it follows the same two cases as fib, but adds up calls instead of Fibonacci numbers. Ask how many calls (fib n) makes when n is 1 or 2, and, when n is at least 3, how the calls of (fib n) are made up of the call itself and the calls that (fib (- n 1)) and (fib (- n 2)) make.\nDefine fib-calls.\n\n\nTask 3\nIn comments, make a table with a row for \\({F_{n}}\\) and a row for (fib-calls n), for \\(n\\) from 1 to 7, with \\(n\\) written across the top.\n\n\nTask 4\nIn comments, guess a formula for (fib-calls n) in terms of \\({F_{n}}\\).\n\n\nTask 5\nIn comments, check your guess from Task 4 at \\(n = 8\\), using your fib and fib-calls."
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#calling-once-instead-of-twice",
-    "href": "chapters/labs/lab6.html#calling-once-instead-of-twice",
-    "title": "Lab 6",
-    "section": "Calling once instead of twice",
-    "text": "Calling once instead of twice\nfib finds the same Fibonacci numbers over and over: (fib 5) calls (fib 3) twice, and each of those calls (fib 1). A faster way keeps two consecutive Fibonacci numbers, and steps them along together: from \\({F_{i}}\\) and \\({F_{i+1}}\\), the next pair is \\({F_{i+1}}\\) and \\({F_{i}} + {F_{i+1}}\\).\n\nTask 6\nThe function fib-iter takes two numbers a and b and a positive integer k. If k is 1, it returns a. Otherwise it calls itself once, with the next pair, b and (+ a b), and with k one less.\n(fib-iter 5 8 1)  ; returns 5\n(fib-iter 5 8 3)  ; returns 13\nDefine fib-iter.\n\n\nTask 7\nThe function fast-fib takes a positive integer n and returns \\({F_{n}}\\), by calling your fib-iter from Task 6 with a and b both 1, which are \\({F_{1}}\\) and \\({F_{2}}\\), and with k equal to n.\n(fast-fib 7)  ; returns 13\nDefine fast-fib.\n\n\nTask 8\nIn comments, say how many calls of fib-iter evaluating (fast-fib n) makes, counting the first one, and why."
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#timing-the-two",
-    "href": "chapters/labs/lab6.html#timing-the-two",
-    "title": "Lab 6",
-    "section": "Timing the two",
-    "text": "Timing the two\nRacket’s time evaluates an expression, prints how long it took in milliseconds, and returns its value:\n(time (fast-fib 30))\nprints a line such as cpu time: 0 real time: 0 gc time: 0, then the value. Look at the real time. A time of 0 is not a mistake: it means less than one millisecond.\n\nTask 9\nIn the interactions window, run (time (fib 30)), (time (fib 35)), (time (fib 40)) and (time (fast-fib 40)). (fib 40) may take under a second to several seconds, depending on your computer. Do not put the time calls in your lab6.rkt, or the tests will run them too.\nIn comments, write down the four times.\n\n\nTask 10\nIn comments, say about how many times longer (fib 40) takes than (fib 35).\n\n\nTask 11\nIn comments, use your formula from Task 4 and your answer to Task 8 to explain the difference between (fib 40) and (fast-fib 40).\n\n\nTask 12\nIn comments, use your formula from Task 4 and \\({F_{40}} / {F_{35}}\\) to explain your answer to Task 10."
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#before-you-submit",
-    "href": "chapters/labs/lab6.html#before-you-submit",
-    "title": "Lab 6",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that your lab6.rkt:\n\nstarts with #lang racket;\ndefines fib, fib-calls, fib-iter and fast-fib, each with a comment saying what it does;\nuses no loops and no set!;\npasses lab6-test.rkt;\nhas your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no time calls."
-  },
-  {
-    "objectID": "chapters/labs/lab6.html#resources",
-    "href": "chapters/labs/lab6.html#resources",
-    "title": "Lab 6",
-    "section": "Resources",
-    "text": "Resources\n\nRacket documentation\nRunning times of recursive algorithms, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that your lab6.rkt:\n\nstarts with #lang racket;\ndefines fib, fib-calls, fib-iter and fast-fib, each with a comment saying what it does;\nuses no loops and no set!;\npasses lab6-test.rkt;\nhas your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no time calls.\n\n\n\nResources\n\nRacket documentation\nRunning times of recursive algorithms, in the course notes"
   },
   {
     "objectID": "chapters/labs/lab4.html",
@@ -413,46 +315,25 @@
     "text": "CSCI 201, Winter 2027. Week 4 lab."
   },
   {
-    "objectID": "chapters/labs/lab4.html#the-big-idea",
-    "href": "chapters/labs/lab4.html#the-big-idea",
+    "objectID": "chapters/labs/lab4.html#before-you-start",
+    "href": "chapters/labs/lab4.html#before-you-start",
     "title": "Lab 4",
-    "section": "The big idea",
-    "text": "The big idea\n\n\n\n\n\n\n\nDefinition 1 (Proof assistant) A proof assistant is a program that checks every step of a proof.\n\n\n\n\n\n\n\n\n\n\n\nExample 1 (Proof assistant) Lean is a proof assistant. When a step of a proof does not follow from the earlier steps, Lean rejects that step, and it marks the proof as unfinished until nothing is left to prove.\n\n\n\n\nIn this lab you prove facts about addition in Lean, a proof assistant, by playing the Natural Number Game. Then you write the same proofs on paper, as proofs by induction in the style of the course notes."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\n\n\n\n\n\n\n\nDefinition 1 (Proof assistant) A proof assistant is a program that checks every step of a proof.\n\n\n\n\n\n\n\n\n\n\n\nExample 1 (Proof assistant) Lean is a proof assistant. When a step of a proof does not follow from the earlier steps, Lean rejects that step, and it marks the proof as unfinished until nothing is left to prove.\n\n\n\n\nIn this lab you prove facts about addition in Lean, a proof assistant, by playing the Natural Number Game. Then you write the same proofs on paper, as proofs by induction in the style of the course notes.\n\n\nWhat you submit\nSubmit two files on Canvas by the deadline:\n\nnng-progress.json, your game progress, downloaded from the game (see Saving your progress);\nlab4.pdf, your typed answers to Tasks 3 to 6, made with any tool you like.\n\nThe game checks Tasks 1 and 2 itself, so the PDF needs nothing for them.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nIn this lab, your answers and code are your Lean proofs in the game and your written proofs in lab4.pdf.\nAt the top of lab4.pdf, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”."
   },
   {
-    "objectID": "chapters/labs/lab4.html#what-you-submit",
-    "href": "chapters/labs/lab4.html#what-you-submit",
+    "objectID": "chapters/labs/lab4.html#tasks",
+    "href": "chapters/labs/lab4.html#tasks",
     "title": "Lab 4",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit two files on Canvas by the deadline:\n\nnng-progress.json, your game progress, downloaded from the game (see Saving your progress);\nlab4.pdf, your typed answers to Tasks 3 to 6, made with any tool you like.\n\nThe game checks Tasks 1 and 2 itself, so the PDF needs nothing for them.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nIn this lab, your answers and code are your Lean proofs in the game and your written proofs in lab4.pdf.\nAt the top of lab4.pdf, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”."
+    "section": "Tasks",
+    "text": "Tasks\n\nPlaying the game\nOpen the Natural Number Game in a web browser. There is nothing to install. Read each level’s introduction before you start it: the game teaches each new tactic there.\n\nSaving your progress\nThe game saves your progress only in the browser you play in. It keeps nothing on a server, so clearing the browser’s history or site data erases it, and a lab computer may clear it when you log out.\n\nBefore you leave the lab, open the game’s menu (the three lines at the top right), choose Download, and keep the file. Download it again after you finish the last level, and rename that file nng-progress.json to submit it.\nTo continue on another computer, open the same menu, choose Upload, and pick that file. Uploading replaces whatever progress that browser already has.\n\n\n\nNotation\nThe game writes ℕ for the set \\({\\mathopen{}\\left\\{0, 1, 2, \\ldots\\right\\}\\mathclose{}}\\). The course notes denote that set by \\({\\mathbb{Z}_{\\geq 0}}\\), since some books leave 0 out of the natural numbers. The game’s ℕ includes 0, so it is exactly \\({\\mathbb{Z}_{\\geq 0}}\\).\nThe game builds \\({\\mathbb{Z}_{\\geq 0}}\\) from 0 and one function, the successor.\n\n\n\n\n\n\n\nDefinition 2 (Successor) The successor function \\(\\operatorname{succ}\\) maps each \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\) to the next one, \\({\\operatorname{succ}\\mathopen{}\\left(n\\right)\\mathclose{}}\\). The game writes \\({\\operatorname{succ}\\mathopen{}\\left(n\\right)\\mathclose{}}\\) as succ n.\n\n\n\n\n\n\n\n\n\n\n\nExample 2 (Successor) \\({\\operatorname{succ}\\mathopen{}\\left(0\\right)\\mathclose{}} = 1\\) and \\({\\operatorname{succ}\\mathopen{}\\left(4\\right)\\mathclose{}} = 5\\). Applying the successor twice to 0 gives \\({\\operatorname{succ}\\mathopen{}\\left({\\operatorname{succ}\\mathopen{}\\left(0\\right)\\mathclose{}}\\right)\\mathclose{}} = 2\\).\n\n\n\n\nEvery element of \\({\\mathbb{Z}_{\\geq 0}}\\) is either 0 or \\({\\operatorname{succ}\\mathopen{}\\left(n\\right)\\mathclose{}}\\) for some \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). This is the recursive description of \\({\\mathbb{Z}_{\\geq 0}}\\) in the course notes’ chapter on recursion.\n\n\nTask 1\nFinish all 8 levels of Tutorial World.\n\n\nTask 2\nFinish all 5 levels of Addition World.\n\n\n\nWriting the proofs on paper\nThe game defines addition by two rules, for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\):\n\\[\na + 0 = a\n\\qquad \\text{(A1)}\n\\]\n\\[\na + {\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}} = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\n\\qquad \\text{(A2)}\n\\]\nThe game calls (A1) add_zero and (A2) add_succ.\nIn Tasks 3 to 5, prove the statement by induction, on paper, typed. Use only (A1), (A2), the induction hypothesis and the tasks before the one you are proving. (A1) and (A2) hold for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\), so you may apply them with any expression in place of \\(a\\) or \\(b\\), such as \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}}\\) or 0. Write the proof in the shape the course notes give for a proof by induction:\n\nthe statement \\(P\\) you prove, and the variable you induct on;\na base case, which proves \\(P(0)\\);\nan inductive step, which supposes \\(P(k)\\) and proves \\(P({\\operatorname{succ}\\mathopen{}\\left(k\\right)\\mathclose{}})\\).\n\nSince \\({\\operatorname{succ}\\mathopen{}\\left(k\\right)\\mathclose{}} = k + 1\\), this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.\n\nTask 3\nProve that \\(0 + n = n\\) for every \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\).\n\n\nTask 4\nProve that \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}} + b = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 5\nProve that \\(a + b = b + a\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 6\nCompare your Lean proof of add_comm (Addition World, level 3) with your paper proof in Task 5. For each tactic in the Lean proof, and for each theorem named inside a rw [...], name the line or part of the paper proof that does the same job."
   },
   {
-    "objectID": "chapters/labs/lab4.html#playing-the-game",
-    "href": "chapters/labs/lab4.html#playing-the-game",
+    "objectID": "chapters/labs/lab4.html#wrapping-up",
+    "href": "chapters/labs/lab4.html#wrapping-up",
     "title": "Lab 4",
-    "section": "Playing the game",
-    "text": "Playing the game\nOpen the Natural Number Game in a web browser. There is nothing to install. Read each level’s introduction before you start it: the game teaches each new tactic there.\n\nSaving your progress\nThe game saves your progress only in the browser you play in. It keeps nothing on a server, so clearing the browser’s history or site data erases it, and a lab computer may clear it when you log out.\n\nBefore you leave the lab, open the game’s menu (the three lines at the top right), choose Download, and keep the file. Download it again after you finish the last level, and rename that file nng-progress.json to submit it.\nTo continue on another computer, open the same menu, choose Upload, and pick that file. Uploading replaces whatever progress that browser already has.\n\n\n\nNotation\nThe game writes ℕ for the set \\({\\mathopen{}\\left\\{0, 1, 2, \\ldots\\right\\}\\mathclose{}}\\). The course notes denote that set by \\({\\mathbb{Z}_{\\geq 0}}\\), since some books leave 0 out of the natural numbers. The game’s ℕ includes 0, so it is exactly \\({\\mathbb{Z}_{\\geq 0}}\\).\nThe game builds \\({\\mathbb{Z}_{\\geq 0}}\\) from 0 and one function, the successor.\n\n\n\n\n\n\n\nDefinition 2 (Successor) The successor function \\(\\operatorname{succ}\\) maps each \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\) to the next one, \\({\\operatorname{succ}\\mathopen{}\\left(n\\right)\\mathclose{}}\\). The game writes \\({\\operatorname{succ}\\mathopen{}\\left(n\\right)\\mathclose{}}\\) as succ n.\n\n\n\n\n\n\n\n\n\n\n\nExample 2 (Successor) \\({\\operatorname{succ}\\mathopen{}\\left(0\\right)\\mathclose{}} = 1\\) and \\({\\operatorname{succ}\\mathopen{}\\left(4\\right)\\mathclose{}} = 5\\). Applying the successor twice to 0 gives \\({\\operatorname{succ}\\mathopen{}\\left({\\operatorname{succ}\\mathopen{}\\left(0\\right)\\mathclose{}}\\right)\\mathclose{}} = 2\\).\n\n\n\n\nEvery element of \\({\\mathbb{Z}_{\\geq 0}}\\) is either 0 or \\({\\operatorname{succ}\\mathopen{}\\left(n\\right)\\mathclose{}}\\) for some \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). This is the recursive description of \\({\\mathbb{Z}_{\\geq 0}}\\) in the course notes’ chapter on recursion.\n\n\nTask 1\nFinish all 8 levels of Tutorial World.\n\n\nTask 2\nFinish all 5 levels of Addition World."
-  },
-  {
-    "objectID": "chapters/labs/lab4.html#writing-the-proofs-on-paper",
-    "href": "chapters/labs/lab4.html#writing-the-proofs-on-paper",
-    "title": "Lab 4",
-    "section": "Writing the proofs on paper",
-    "text": "Writing the proofs on paper\nThe game defines addition by two rules, for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\):\n\\[\na + 0 = a\n\\qquad \\text{(A1)}\n\\]\n\\[\na + {\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}} = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\n\\qquad \\text{(A2)}\n\\]\nThe game calls (A1) add_zero and (A2) add_succ.\nIn Tasks 3 to 5, prove the statement by induction, on paper, typed. Use only (A1), (A2), the induction hypothesis and the tasks before the one you are proving. (A1) and (A2) hold for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\), so you may apply them with any expression in place of \\(a\\) or \\(b\\), such as \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}}\\) or 0. Write the proof in the shape the course notes give for a proof by induction:\n\nthe statement \\(P\\) you prove, and the variable you induct on;\na base case, which proves \\(P(0)\\);\nan inductive step, which supposes \\(P(k)\\) and proves \\(P({\\operatorname{succ}\\mathopen{}\\left(k\\right)\\mathclose{}})\\).\n\nSince \\({\\operatorname{succ}\\mathopen{}\\left(k\\right)\\mathclose{}} = k + 1\\), this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.\n\nTask 3\nProve that \\(0 + n = n\\) for every \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\).\n\n\nTask 4\nProve that \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}} + b = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 5\nProve that \\(a + b = b + a\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 6\nCompare your Lean proof of add_comm (Addition World, level 3) with your paper proof in Task 5. For each tactic in the Lean proof, and for each theorem named inside a rw [...], name the line or part of the paper proof that does the same job."
-  },
-  {
-    "objectID": "chapters/labs/lab4.html#before-you-submit",
-    "href": "chapters/labs/lab4.html#before-you-submit",
-    "title": "Lab 4",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that:\n\nthe game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;\nyou downloaded nng-progress.json after finishing them;\nlab4.pdf has your name and your answers to Tasks 3 to 6;\nlab4.pdf starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);\neach step of Tasks 3 to 5 gives its reason."
-  },
-  {
-    "objectID": "chapters/labs/lab4.html#resources",
-    "href": "chapters/labs/lab4.html#resources",
-    "title": "Lab 4",
-    "section": "Resources",
-    "text": "Resources\n\nThe Natural Number Game\nProof by induction, in the course notes\nRecursively defined sets, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that:\n\nthe game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;\nyou downloaded nng-progress.json after finishing them;\nlab4.pdf has your name and your answers to Tasks 3 to 6;\nlab4.pdf starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);\neach step of Tasks 3 to 5 gives its reason.\n\n\n\nResources\n\nThe Natural Number Game\nProof by induction, in the course notes\nRecursively defined sets, in the course notes"
   },
   {
     "objectID": "chapters/labs/lab2.html",
@@ -619,62 +500,6 @@
     ]
   },
   {
-    "objectID": "chapters/{stem}-slides.html#come-to-class-and-keep-up",
-    "href": "chapters/{stem}-slides.html#come-to-class-and-keep-up",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Come to Class, and Keep Up",
-    "text": "Come to Class, and Keep Up"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#try-every-problem-yourself-before-you-compare",
-    "href": "chapters/{stem}-slides.html#try-every-problem-yourself-before-you-compare",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Try Every Problem Yourself Before You Compare",
-    "text": "Try Every Problem Yourself Before You Compare"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#get-stuck-then-get-help",
-    "href": "chapters/{stem}-slides.html#get-stuck-then-get-help",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Get Stuck, Then Get Help",
-    "text": "Get Stuck, Then Get Help"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#treat-proof-writing-as-a-skill-you-practice",
-    "href": "chapters/{stem}-slides.html#treat-proof-writing-as-a-skill-you-practice",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Treat Proof Writing as a Skill You Practice",
-    "text": "Treat Proof Writing as a Skill You Practice"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#play-with-every-definition",
-    "href": "chapters/{stem}-slides.html#play-with-every-definition",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Play with Every Definition",
-    "text": "Play with Every Definition"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#ask-why-it-isnt-some-other-way",
-    "href": "chapters/{stem}-slides.html#ask-why-it-isnt-some-other-way",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Ask Why It Isn’t Some Other Way",
-    "text": "Ask Why It Isn’t Some Other Way"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#check-your-proofs-before-you-hand-them-in",
-    "href": "chapters/{stem}-slides.html#check-your-proofs-before-you-hand-them-in",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Check Your Proofs Before You Hand Them In",
-    "text": "Check Your Proofs Before You Hand Them In"
-  },
-  {
-    "objectID": "chapters/{stem}-slides.html#study-for-exams-by-doing-not-rereading",
-    "href": "chapters/{stem}-slides.html#study-for-exams-by-doing-not-rereading",
-    "title": "How to Succeed in CSCI 201",
-    "section": "Study for Exams by Doing, Not Rereading",
-    "text": "Study for Exams by Doing, Not Rereading"
-  },
-  {
     "objectID": "chapters/calendar.html",
     "href": "chapters/calendar.html",
     "title": "Calendar",
@@ -769,74 +594,25 @@
     "text": "CSCI 201, Winter 2027. Week 10 lab."
   },
   {
-    "objectID": "chapters/labs/lab10.html#the-big-idea",
-    "href": "chapters/labs/lab10.html#the-big-idea",
+    "objectID": "chapters/labs/lab10.html#before-you-start",
+    "href": "chapters/labs/lab10.html#before-you-start",
     "title": "Lab 10",
-    "section": "The big idea",
-    "text": "The big idea\nA binary search tree keeps its labels in order, so a search can go down one side of the tree and skip the other. In this lab you search a binary search tree, insert labels into one, sort a list by building a tree from it, and see how the order of the insertions sets the tree’s height, and so how long a search takes."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\nA binary search tree keeps its labels in order, so a search can go down one side of the tree and skip the other. In this lab you search a binary search tree, insert labels into one, sort a list by building a tree from it, and see how the order of the insertions sets the tree’s height, and so how long a search takes.\n\n\nWhat you submit\nSubmit one file, lab10.rkt, on Canvas by the deadline. Start from lab10.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none.\n\n\nChecking your work\nDownload lab10-test.rkt, put it in the same folder as your lab10.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.\n\n\nRules for this lab\nWork through lists and trees with recursion, using first, second, third, rest, cons, list and empty?. You may use append and equal?, and as always define, cond, if, and, or, not, arithmetic, max and comparisons such as &lt;. Do not use map, filter, foldl, foldr, sort or loops such as for: write out the recursion yourself. You may define helper functions of your own, and you may copy inorder and height from the notes, as below."
   },
   {
-    "objectID": "chapters/labs/lab10.html#what-you-submit",
-    "href": "chapters/labs/lab10.html#what-you-submit",
+    "objectID": "chapters/labs/lab10.html#tasks",
+    "href": "chapters/labs/lab10.html#tasks",
     "title": "Lab 10",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit one file, lab10.rkt, on Canvas by the deadline. Start from lab10.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none."
+    "section": "Tasks",
+    "text": "Tasks\n\nStoring a binary tree\nAs in the notes, the empty tree is '(), and a tree whose root has the label x, with left subtree L and right subtree R, is the list (list x L R). So (first T) is the root’s label, (second T) the left subtree and (third T) the right subtree. In this lab every label is a number.\n\nTask 1\n\n\n\n\n\n\n\nDefinition 1 (Leaf) In a binary tree stored as above, a leaf is a vertex whose two subtrees are both '(). So the leaves of a stored tree are its leaves as a rooted tree in the course notes.\n\n\n\n\n\n\n\n\n\n\n\nExample 1 (Leaf) In the tree '(4 (1 () ()) (6 () (8 () ()))), the vertices labelled 1 and 8 are leaves. The vertex labelled 6 is not a leaf, because its right subtree holds 8.\n\n\n\n\nDefine leaves, which takes a binary tree and returns its number of leaves:\n(leaves '())                              ; returns 0\n(leaves '(5 (2 () ()) (9 (7 () ()) ())))  ; returns 2\n\n\n\nBinary search trees\n\n\n\n\n\n\n\nDefinition 2 (Binary search tree) A binary tree is a binary search tree when, at every vertex, each label in its left subtree is less than the vertex’s label, and each label in its right subtree is greater than it.\n\n\n\n\n\n\n\n\n\n\n\nExample 2 (Binary search tree) '(5 (2 () ()) (9 (7 () ()) ())) is a binary search tree: 2 is less than 5, 7 and 9 are greater than 5, and 7 is less than 9.\n\n\n\n\nSo in a binary search tree no label appears twice.\nTo check that a tree is a binary search tree, it is not enough to compare each vertex with its two children. For example, in '(5 (2 () ()) (9 (3 () ()) ())), 3 is in the left subtree of 9, as it should be, but it is also in the right subtree of 5, where it should not be. So Tasks 2 and 3 write two helpers that compare a number with every label of a tree.\n\nTask 2\nThe function all-less? takes a tree T and a number x and returns whether every label of T is less than x.\nDefine all-less?.\n\n\nTask 3\nThe function all-greater? takes a tree T and a number x and returns whether every label of T is greater than x.\nDefine all-greater?.\n\n\nTask 4\nThe function bst? takes a binary tree and returns #t if it is a binary search tree, and #f otherwise:\n(bst? '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t\n(bst? '(5 (2 () ()) (9 (3 () ()) ())))  ; returns #f\nUse your all-less? and all-greater? from Tasks 2 and 3.\nDefine bst?.\n\n\nTask 5\nThe function bst-member? takes a number x and a binary search tree T, and returns #t if x is a label of T, and #f otherwise. Use the order: when x is less than the root’s label, it can only be in the left subtree, so look only there, and similarly on the right.\n(bst-member? 7 '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t\n(bst-member? 6 '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #f\nDefine bst-member?.\n\n\nTask 6\nLet the root of T be at level 0, as in the notes, and let T have height \\(h\\). Count each label the search looks at once, including x itself when the search finds it.\nIn a comment, say at most how many labels bst-member? compares with x, in terms of the height of T.\n\n\n\nBuilding a tree\n\nTask 7\nThe function bst-insert takes a number x and a binary search tree T, and returns the binary search tree with x added as a new leaf in the place the search for x ends, or T itself if x is a label of T already:\n(bst-insert 4 '(5 (2 () ()) (9 () ())))  ; returns '(5 (2 () (4 () ())) (9 () ()))\nDefine bst-insert.\n\n\nTask 8\nThe function list-&gt;bst takes a list of numbers and inserts them, from first to last, into the empty tree, so that the first number of the list is the root:\n(list-&gt;bst '(5 9 2))  ; returns '(5 (2 () ()) (9 () ()))\nWrite a helper that takes the list and the tree built so far.\nDefine list-&gt;bst.\n\n\nTask 9\nThe notes list the labels of a binary tree in inorder: first the left subtree, then the root, then the right subtree. Copy inorder into your lab10.rkt from the notes. The function tree-sort takes a list of numbers and returns the same numbers in increasing order, each once, by building a binary search tree from the list and listing its labels in inorder:\n(tree-sort '(5 9 2 7 2))  ; returns '(2 5 7 9)\nDefine tree-sort.\n\n\nTask 10\nIn two or three sentences, in a comment, explain why the inorder list of a binary search tree is in increasing order.\n\n\n\nOrder matters\n\nTask 11\nA tree with one vertex has height 0, and the empty tree has height -1. Copy height into your lab10.rkt from the notes. Let balanced be (list-&gt;bst '(40 20 60 10 30 50 70)) and chain be (list-&gt;bst '(10 20 30 40 50 60 70)), and put both definitions in your lab10.rkt.\nIn a comment, draw both trees by hand, as best you can, and give the height of each.\n\n\nTask 12\nCheck your heights from Task 11 with height.\nIn a comment, write what (height balanced) and (height chain) return.\n\n\nTask 13\nIn a comment, say how many labels bst-member? compares with 70 in each tree, and why. Count each label the search looks at once, including 70 itself.\n\n\nTask 14\nA binary search tree built from the numbers 1 to \\(n\\) in increasing order looks like chain.\nIn a comment, give its height.\n\n\nTask 15\nIn a comment, say how many labels bst-member? compares with \\(n\\) in the tree of Task 14."
   },
   {
-    "objectID": "chapters/labs/lab10.html#checking-your-work",
-    "href": "chapters/labs/lab10.html#checking-your-work",
+    "objectID": "chapters/labs/lab10.html#wrapping-up",
+    "href": "chapters/labs/lab10.html#wrapping-up",
     "title": "Lab 10",
-    "section": "Checking your work",
-    "text": "Checking your work\nDownload lab10-test.rkt, put it in the same folder as your lab10.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file."
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#rules-for-this-lab",
-    "href": "chapters/labs/lab10.html#rules-for-this-lab",
-    "title": "Lab 10",
-    "section": "Rules for this lab",
-    "text": "Rules for this lab\nWork through lists and trees with recursion, using first, second, third, rest, cons, list and empty?. You may use append and equal?, and as always define, cond, if, and, or, not, arithmetic, max and comparisons such as &lt;. Do not use map, filter, foldl, foldr, sort or loops such as for: write out the recursion yourself. You may define helper functions of your own, and you may copy inorder and height from the notes, as below."
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#storing-a-binary-tree",
-    "href": "chapters/labs/lab10.html#storing-a-binary-tree",
-    "title": "Lab 10",
-    "section": "Storing a binary tree",
-    "text": "Storing a binary tree\nAs in the notes, the empty tree is '(), and a tree whose root has the label x, with left subtree L and right subtree R, is the list (list x L R). So (first T) is the root’s label, (second T) the left subtree and (third T) the right subtree. In this lab every label is a number.\n\nTask 1\n\n\n\n\n\n\n\nDefinition 1 (Leaf) In a binary tree stored as above, a leaf is a vertex whose two subtrees are both '(). So the leaves of a stored tree are its leaves as a rooted tree in the course notes.\n\n\n\n\n\n\n\n\n\n\n\nExample 1 (Leaf) In the tree '(4 (1 () ()) (6 () (8 () ()))), the vertices labelled 1 and 8 are leaves. The vertex labelled 6 is not a leaf, because its right subtree holds 8.\n\n\n\n\nDefine leaves, which takes a binary tree and returns its number of leaves:\n(leaves '())                              ; returns 0\n(leaves '(5 (2 () ()) (9 (7 () ()) ())))  ; returns 2"
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#binary-search-trees",
-    "href": "chapters/labs/lab10.html#binary-search-trees",
-    "title": "Lab 10",
-    "section": "Binary search trees",
-    "text": "Binary search trees\n\n\n\n\n\n\n\nDefinition 2 (Binary search tree) A binary tree is a binary search tree when, at every vertex, each label in its left subtree is less than the vertex’s label, and each label in its right subtree is greater than it.\n\n\n\n\n\n\n\n\n\n\n\nExample 2 (Binary search tree) '(5 (2 () ()) (9 (7 () ()) ())) is a binary search tree: 2 is less than 5, 7 and 9 are greater than 5, and 7 is less than 9.\n\n\n\n\nSo in a binary search tree no label appears twice.\nTo check that a tree is a binary search tree, it is not enough to compare each vertex with its two children. For example, in '(5 (2 () ()) (9 (3 () ()) ())), 3 is in the left subtree of 9, as it should be, but it is also in the right subtree of 5, where it should not be. So Tasks 2 and 3 write two helpers that compare a number with every label of a tree.\n\nTask 2\nThe function all-less? takes a tree T and a number x and returns whether every label of T is less than x.\nDefine all-less?.\n\n\nTask 3\nThe function all-greater? takes a tree T and a number x and returns whether every label of T is greater than x.\nDefine all-greater?.\n\n\nTask 4\nThe function bst? takes a binary tree and returns #t if it is a binary search tree, and #f otherwise:\n(bst? '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t\n(bst? '(5 (2 () ()) (9 (3 () ()) ())))  ; returns #f\nUse your all-less? and all-greater? from Tasks 2 and 3.\nDefine bst?.\n\n\nTask 5\nThe function bst-member? takes a number x and a binary search tree T, and returns #t if x is a label of T, and #f otherwise. Use the order: when x is less than the root’s label, it can only be in the left subtree, so look only there, and similarly on the right.\n(bst-member? 7 '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t\n(bst-member? 6 '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #f\nDefine bst-member?.\n\n\nTask 6\nLet the root of T be at level 0, as in the notes, and let T have height \\(h\\). Count each label the search looks at once, including x itself when the search finds it.\nIn a comment, say at most how many labels bst-member? compares with x, in terms of the height of T."
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#building-a-tree",
-    "href": "chapters/labs/lab10.html#building-a-tree",
-    "title": "Lab 10",
-    "section": "Building a tree",
-    "text": "Building a tree\n\nTask 7\nThe function bst-insert takes a number x and a binary search tree T, and returns the binary search tree with x added as a new leaf in the place the search for x ends, or T itself if x is a label of T already:\n(bst-insert 4 '(5 (2 () ()) (9 () ())))  ; returns '(5 (2 () (4 () ())) (9 () ()))\nDefine bst-insert.\n\n\nTask 8\nThe function list-&gt;bst takes a list of numbers and inserts them, from first to last, into the empty tree, so that the first number of the list is the root:\n(list-&gt;bst '(5 9 2))  ; returns '(5 (2 () ()) (9 () ()))\nWrite a helper that takes the list and the tree built so far.\nDefine list-&gt;bst.\n\n\nTask 9\nThe notes list the labels of a binary tree in inorder: first the left subtree, then the root, then the right subtree. Copy inorder into your lab10.rkt from the notes. The function tree-sort takes a list of numbers and returns the same numbers in increasing order, each once, by building a binary search tree from the list and listing its labels in inorder:\n(tree-sort '(5 9 2 7 2))  ; returns '(2 5 7 9)\nDefine tree-sort.\n\n\nTask 10\nIn two or three sentences, in a comment, explain why the inorder list of a binary search tree is in increasing order."
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#order-matters",
-    "href": "chapters/labs/lab10.html#order-matters",
-    "title": "Lab 10",
-    "section": "Order matters",
-    "text": "Order matters\n\nTask 11\nA tree with one vertex has height 0, and the empty tree has height -1. Copy height into your lab10.rkt from the notes. Let balanced be (list-&gt;bst '(40 20 60 10 30 50 70)) and chain be (list-&gt;bst '(10 20 30 40 50 60 70)), and put both definitions in your lab10.rkt.\nIn a comment, draw both trees by hand, as best you can, and give the height of each.\n\n\nTask 12\nCheck your heights from Task 11 with height.\nIn a comment, write what (height balanced) and (height chain) return.\n\n\nTask 13\nIn a comment, say how many labels bst-member? compares with 70 in each tree, and why. Count each label the search looks at once, including 70 itself.\n\n\nTask 14\nA binary search tree built from the numbers 1 to \\(n\\) in increasing order looks like chain.\nIn a comment, give its height.\n\n\nTask 15\nIn a comment, say how many labels bst-member? compares with \\(n\\) in the tree of Task 14."
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#before-you-submit",
-    "href": "chapters/labs/lab10.html#before-you-submit",
-    "title": "Lab 10",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that your lab10.rkt:\n\nstarts with #lang racket;\ndefines leaves, all-less?, all-greater?, bst?, bst-member?, bst-insert, list-&gt;bst, inorder, tree-sort and height, each with a comment saying what it does;\ndefines balanced and chain;\nuses none of the functions the rules forbid;\npasses lab10-test.rkt;\nhas your answers to Tasks 6 and 10 to 15 as comments."
-  },
-  {
-    "objectID": "chapters/labs/lab10.html#resources",
-    "href": "chapters/labs/lab10.html#resources",
-    "title": "Lab 10",
-    "section": "Resources",
-    "text": "Resources\n\nRacket documentation\nBinary trees in Racket, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that your lab10.rkt:\n\nstarts with #lang racket;\ndefines leaves, all-less?, all-greater?, bst?, bst-member?, bst-insert, list-&gt;bst, inorder, tree-sort and height, each with a comment saying what it does;\ndefines balanced and chain;\nuses none of the functions the rules forbid;\npasses lab10-test.rkt;\nhas your answers to Tasks 6 and 10 to 15 as comments.\n\n\n\nResources\n\nRacket documentation\nBinary trees in Racket, in the course notes"
   },
   {
     "objectID": "chapters/labs/lab3.html",
@@ -874,74 +650,25 @@
     "text": "CSCI 201, Winter 2027. Week 5 lab."
   },
   {
-    "objectID": "chapters/labs/lab5.html#the-big-idea",
-    "href": "chapters/labs/lab5.html#the-big-idea",
+    "objectID": "chapters/labs/lab5.html#before-you-start",
+    "href": "chapters/labs/lab5.html#before-you-start",
     "title": "Lab 5",
-    "section": "The big idea",
-    "text": "The big idea\nA list is either empty, or a first element followed by the rest of the list. A function on lists can follow the same two cases: answer the empty list directly, and otherwise combine the first element with the answer for the rest. In this lab you write five functions this way, ending with a sorting algorithm."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\nA list is either empty, or a first element followed by the rest of the list. A function on lists can follow the same two cases: answer the empty list directly, and otherwise combine the first element with the answer for the rest. In this lab you write five functions this way, ending with a sorting algorithm.\n\n\nWhat you submit\nSubmit one file, lab5.rkt, on Canvas by the deadline. Start from lab5.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none.\n\n\nChecking your work\nDownload lab5-test.rkt, put it in the same folder as your lab5.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.\n\n\nRules for this lab\nWork through lists with recursion, using first, rest, cons, list and empty?. You may use append and equal?, and as always define, cond, if, arithmetic and comparisons such as &lt;=. Do not use map, filter, foldl, foldr or loops such as for, and do not use Racket’s own reverse, remove, remove* or sort: write out the recursion yourself."
   },
   {
-    "objectID": "chapters/labs/lab5.html#what-you-submit",
-    "href": "chapters/labs/lab5.html#what-you-submit",
+    "objectID": "chapters/labs/lab5.html#tasks",
+    "href": "chapters/labs/lab5.html#tasks",
     "title": "Lab 5",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit one file, lab5.rkt, on Canvas by the deadline. Start from lab5.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none."
+    "section": "Tasks",
+    "text": "Tasks\n\nThree questions\nThe course notes give three questions for writing a recursive function: which inputs it answers directly (the base case), which smaller input it calls itself on (the recursive call), and how it turns that call’s result into its own answer (the combination). For a function on lists, the base case is usually the empty list, and the recursive call is usually on the rest.\n\nTask 1\nThe function sum-list takes a list of numbers and returns their sum:\n(sum-list '(1 2 3 4))  ; returns 10\n(sum-list '())         ; returns 0\nIn comments, answer the three questions for sum-list.\n\n\nTask 2\nDefine sum-list.\n\n\n\nLeaving elements out\n\nTask 3\nThe function remove-all takes a value x and a list, and returns the list with every element equal to x left out, keeping the other elements in their order:\n(remove-all 3 '(3 1 3 2 3))  ; returns '(1 2)\n(remove-all 'b '(a b c b))   ; returns '(a c)\n(remove-all 9 '(1 2 3))      ; returns '(1 2 3)\nUse equal? to compare an element with x. Your function has two cases for a list that is not empty: one when its first element equals x, and one when it does not.\nDefine remove-all.\n\n\n\nReversing a list\n\nTask 4\nThe function rev takes a list and returns its elements in the opposite order:\n(rev '(1 2 3))          ; returns '(3 2 1)\n(rev '((1 2) (3 4) 5))  ; returns '(5 (3 4) (1 2))\n(rev '())               ; returns '()\nReverse the rest, then put the first element at the end with append. append joins two lists, so the element must be in a list of its own: (list 1) is '(1).\nDefine rev.\n\n\nTask 5\nIn comments, trace (rev '(1 2 3)) by hand, writing one line for each step, as the notes do for appending two lists: first replace each call to rev by what it returns in terms of a smaller call, down to (rev '()), then evaluate the appends, innermost first. A list such as (list 3) may stay as it is until an append joins it.\n\n\nTask 6\nIn comments, say how many calls to rev evaluating (rev '(1 2 3)) makes, counting the first one.\n\n\n\nSorting by inserting\nA list of numbers is sorted when each element is less than or equal to the one after it, such as '(2 4 4 6). To sort a list, sort its rest, then put its first element into the right place in that sorted list.\n\nTask 7\nThe function insert takes a number x and a sorted list of numbers, and returns the sorted list with x added in its place:\n(insert 5 '(2 4 6))  ; returns '(2 4 5 6)\n(insert 9 '(2 4 6))  ; returns '(2 4 6 9)\n(insert 4 '(2 4 6))  ; returns '(2 4 4 6)\nAsk whether x belongs before the first element of the list; if not, it goes somewhere in the rest.\nDefine insert.\n\n\nTask 8\nThe function insertion-sort takes a list of numbers and returns the same numbers, sorted:\n(insertion-sort '(5 3 5 1 3))  ; returns '(1 3 3 5 5)\nUse your insert from Task 7.\nDefine insertion-sort."
   },
   {
-    "objectID": "chapters/labs/lab5.html#checking-your-work",
-    "href": "chapters/labs/lab5.html#checking-your-work",
+    "objectID": "chapters/labs/lab5.html#wrapping-up",
+    "href": "chapters/labs/lab5.html#wrapping-up",
     "title": "Lab 5",
-    "section": "Checking your work",
-    "text": "Checking your work\nDownload lab5-test.rkt, put it in the same folder as your lab5.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#rules-for-this-lab",
-    "href": "chapters/labs/lab5.html#rules-for-this-lab",
-    "title": "Lab 5",
-    "section": "Rules for this lab",
-    "text": "Rules for this lab\nWork through lists with recursion, using first, rest, cons, list and empty?. You may use append and equal?, and as always define, cond, if, arithmetic and comparisons such as &lt;=. Do not use map, filter, foldl, foldr or loops such as for, and do not use Racket’s own reverse, remove, remove* or sort: write out the recursion yourself."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#three-questions",
-    "href": "chapters/labs/lab5.html#three-questions",
-    "title": "Lab 5",
-    "section": "Three questions",
-    "text": "Three questions\nThe course notes give three questions for writing a recursive function: which inputs it answers directly (the base case), which smaller input it calls itself on (the recursive call), and how it turns that call’s result into its own answer (the combination). For a function on lists, the base case is usually the empty list, and the recursive call is usually on the rest.\n\nTask 1\nThe function sum-list takes a list of numbers and returns their sum:\n(sum-list '(1 2 3 4))  ; returns 10\n(sum-list '())         ; returns 0\nIn comments, answer the three questions for sum-list.\n\n\nTask 2\nDefine sum-list."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#leaving-elements-out",
-    "href": "chapters/labs/lab5.html#leaving-elements-out",
-    "title": "Lab 5",
-    "section": "Leaving elements out",
-    "text": "Leaving elements out\n\nTask 3\nThe function remove-all takes a value x and a list, and returns the list with every element equal to x left out, keeping the other elements in their order:\n(remove-all 3 '(3 1 3 2 3))  ; returns '(1 2)\n(remove-all 'b '(a b c b))   ; returns '(a c)\n(remove-all 9 '(1 2 3))      ; returns '(1 2 3)\nUse equal? to compare an element with x. Your function has two cases for a list that is not empty: one when its first element equals x, and one when it does not.\nDefine remove-all."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#reversing-a-list",
-    "href": "chapters/labs/lab5.html#reversing-a-list",
-    "title": "Lab 5",
-    "section": "Reversing a list",
-    "text": "Reversing a list\n\nTask 4\nThe function rev takes a list and returns its elements in the opposite order:\n(rev '(1 2 3))          ; returns '(3 2 1)\n(rev '((1 2) (3 4) 5))  ; returns '(5 (3 4) (1 2))\n(rev '())               ; returns '()\nReverse the rest, then put the first element at the end with append. append joins two lists, so the element must be in a list of its own: (list 1) is '(1).\nDefine rev.\n\n\nTask 5\nIn comments, trace (rev '(1 2 3)) by hand, writing one line for each step, as the notes do for appending two lists: first replace each call to rev by what it returns in terms of a smaller call, down to (rev '()), then evaluate the appends, innermost first. A list such as (list 3) may stay as it is until an append joins it.\n\n\nTask 6\nIn comments, say how many calls to rev evaluating (rev '(1 2 3)) makes, counting the first one."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#sorting-by-inserting",
-    "href": "chapters/labs/lab5.html#sorting-by-inserting",
-    "title": "Lab 5",
-    "section": "Sorting by inserting",
-    "text": "Sorting by inserting\nA list of numbers is sorted when each element is less than or equal to the one after it, such as '(2 4 4 6). To sort a list, sort its rest, then put its first element into the right place in that sorted list.\n\nTask 7\nThe function insert takes a number x and a sorted list of numbers, and returns the sorted list with x added in its place:\n(insert 5 '(2 4 6))  ; returns '(2 4 5 6)\n(insert 9 '(2 4 6))  ; returns '(2 4 6 9)\n(insert 4 '(2 4 6))  ; returns '(2 4 4 6)\nAsk whether x belongs before the first element of the list; if not, it goes somewhere in the rest.\nDefine insert.\n\n\nTask 8\nThe function insertion-sort takes a list of numbers and returns the same numbers, sorted:\n(insertion-sort '(5 3 5 1 3))  ; returns '(1 3 3 5 5)\nUse your insert from Task 7.\nDefine insertion-sort."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#before-you-submit",
-    "href": "chapters/labs/lab5.html#before-you-submit",
-    "title": "Lab 5",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that your lab5.rkt:\n\nstarts with #lang racket;\ndefines sum-list, remove-all, rev, insert and insertion-sort, each with a comment saying what it does;\nuses none of the functions the rules forbid;\npasses lab5-test.rkt;\nhas your answers to Task 1, the trace for Task 5 and the count for Task 6 as comments."
-  },
-  {
-    "objectID": "chapters/labs/lab5.html#resources",
-    "href": "chapters/labs/lab5.html#resources",
-    "title": "Lab 5",
-    "section": "Resources",
-    "text": "Resources\n\nRacket documentation\nLists, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that your lab5.rkt:\n\nstarts with #lang racket;\ndefines sum-list, remove-all, rev, insert and insertion-sort, each with a comment saying what it does;\nuses none of the functions the rules forbid;\npasses lab5-test.rkt;\nhas your answers to Task 1, the trace for Task 5 and the count for Task 6 as comments.\n\n\n\nResources\n\nRacket documentation\nLists, in the course notes"
   },
   {
     "objectID": "chapters/labs/lab7.html",
@@ -951,46 +678,25 @@
     "text": "CSCI 201, Winter 2027. Week 7 lab."
   },
   {
-    "objectID": "chapters/labs/lab7.html#the-big-idea",
-    "href": "chapters/labs/lab7.html#the-big-idea",
+    "objectID": "chapters/labs/lab7.html#before-you-start",
+    "href": "chapters/labs/lab7.html#before-you-start",
     "title": "Lab 7",
-    "section": "The big idea",
-    "text": "The big idea\nIn Lab 4 you proved facts about addition in Lean by playing the Natural Number Game. Multiplication is defined by recursion on its second input, just as addition is. In this lab you prove facts about multiplication in the game, then write the same proofs on paper, as proofs by induction in the style of the course notes."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\nIn Lab 4 you proved facts about addition in Lean by playing the Natural Number Game. Multiplication is defined by recursion on its second input, just as addition is. In this lab you prove facts about multiplication in the game, then write the same proofs on paper, as proofs by induction in the style of the course notes.\n\n\nWhat you submit\nSubmit two files on Canvas by the deadline:\n\nnng-progress.json, your game progress, downloaded from the game after you finish Task 1;\nlab7.pdf, your typed answers to Tasks 2 to 5, made with any tool you like.\n\nThe game checks Task 1 itself, so the PDF needs nothing for it.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nIn this lab, your answers and code are your Lean proofs in the game and your written proofs in lab7.pdf.\nAt the top of lab7.pdf, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Task 1 included, or “none”."
   },
   {
-    "objectID": "chapters/labs/lab7.html#what-you-submit",
-    "href": "chapters/labs/lab7.html#what-you-submit",
+    "objectID": "chapters/labs/lab7.html#tasks",
+    "href": "chapters/labs/lab7.html#tasks",
     "title": "Lab 7",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit two files on Canvas by the deadline:\n\nnng-progress.json, your game progress, downloaded from the game after you finish Task 1;\nlab7.pdf, your typed answers to Tasks 2 to 5, made with any tool you like.\n\nThe game checks Task 1 itself, so the PDF needs nothing for it.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nIn this lab, your answers and code are your Lean proofs in the game and your written proofs in lab7.pdf.\nAt the top of lab7.pdf, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Task 1 included, or “none”."
+    "section": "Tasks",
+    "text": "Tasks\n\nPlaying the game\nOpen the Natural Number Game in a web browser. Multiplication World opens once Addition World is finished, so start from your Lab 4 progress: open the game’s menu (the three lines at the top right), choose Upload, and pick the nng-progress.json you saved in Lab 4. The game keeps your progress only in the browser you play in, so download it again from the same menu before you leave the lab, as in Lab 4.\n\nTask 1\nFinish all 9 levels of Multiplication World.\n\n\n\nWriting the proofs on paper\nThe game defines multiplication by two rules, for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\):\n\\[\na \\times 0 = 0\n\\qquad \\text{(M1)}\n\\]\n\\[\na \\times{\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}} = a \\times b + a\n\\qquad \\text{(M2)}\n\\]\nThe game calls (M1) mul_zero and (M2) mul_succ. Since \\({\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}}\\) is \\(b + 1\\), rule (M2) says that \\(a\\) times \\(b + 1\\) is \\(a\\) times \\(b\\), plus one more \\(a\\).\nIn Tasks 2 to 4, prove the statement by induction, on paper, typed. You may use:\n\n(M1) and (M2);\nthe addition rules (A1) \\(a + 0 = a\\) and (A2) \\(a + {\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}} = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\\) from Lab 4;\nthe facts you proved in Lab 4’s Tasks 3 to 5: \\(0 + n = n\\), \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}} + b = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\\) and \\(a + b = b + a\\);\nthe fact (R) \\((a + b) + c = (a + c) + b\\), which the game calls add_right_comm (Addition World, level 5);\nthe induction hypothesis and the tasks before the one you are proving.\n\nEach rule and fact holds for all its variables in \\({\\mathbb{Z}_{\\geq 0}}\\), so you may apply it with any expression in place of a variable, and to any part of an expression, such as a term inside \\({\\operatorname{succ}\\mathopen{}\\left(\\ldots\\right)\\mathclose{}}\\). Write each proof in the shape you used in Lab 4: the statement \\(P\\) and the variable you induct on, a base case that proves \\(P(0)\\), and an inductive step that supposes \\(P(k)\\) and proves \\(P({\\operatorname{succ}\\mathopen{}\\left(k\\right)\\mathclose{}})\\). Write each equation on its own line, and give the reason for each step in parentheses after it, such as (M2), (induction hypothesis) or (Task 2). Using a rule left to right replaces its left side by its right side, as written above; when you use a rule from right to left, say so, as in (M1, used right to left). You may prove an equation as one chain from its left side to its right side, or as two chains, one from each side, that reach the same expression. Replacing a term by one equal to it needs no other reason.\n\nTask 2\nProve that \\(0 \\times n = 0\\) for every \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\).\n\n\nTask 3\nProve that \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}} \\times b = a \\times b + b\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 4\nProve that \\(a \\times b = b \\times a\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 5\nCompare your Lean proof of mul_comm (Multiplication World, level 4) with your paper proof in Task 4. For each tactic in the Lean proof, and for each theorem named inside a rw [...], name the line or part of the paper proof that does the same job. In the game, rw does not close a goal by itself: rfl closes it once both sides are the same."
   },
   {
-    "objectID": "chapters/labs/lab7.html#playing-the-game",
-    "href": "chapters/labs/lab7.html#playing-the-game",
+    "objectID": "chapters/labs/lab7.html#wrapping-up",
+    "href": "chapters/labs/lab7.html#wrapping-up",
     "title": "Lab 7",
-    "section": "Playing the game",
-    "text": "Playing the game\nOpen the Natural Number Game in a web browser. Multiplication World opens once Addition World is finished, so start from your Lab 4 progress: open the game’s menu (the three lines at the top right), choose Upload, and pick the nng-progress.json you saved in Lab 4. The game keeps your progress only in the browser you play in, so download it again from the same menu before you leave the lab, as in Lab 4.\n\nTask 1\nFinish all 9 levels of Multiplication World."
-  },
-  {
-    "objectID": "chapters/labs/lab7.html#writing-the-proofs-on-paper",
-    "href": "chapters/labs/lab7.html#writing-the-proofs-on-paper",
-    "title": "Lab 7",
-    "section": "Writing the proofs on paper",
-    "text": "Writing the proofs on paper\nThe game defines multiplication by two rules, for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\):\n\\[\na \\times 0 = 0\n\\qquad \\text{(M1)}\n\\]\n\\[\na \\times{\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}} = a \\times b + a\n\\qquad \\text{(M2)}\n\\]\nThe game calls (M1) mul_zero and (M2) mul_succ. Since \\({\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}}\\) is \\(b + 1\\), rule (M2) says that \\(a\\) times \\(b + 1\\) is \\(a\\) times \\(b\\), plus one more \\(a\\).\nIn Tasks 2 to 4, prove the statement by induction, on paper, typed. You may use:\n\n(M1) and (M2);\nthe addition rules (A1) \\(a + 0 = a\\) and (A2) \\(a + {\\operatorname{succ}\\mathopen{}\\left(b\\right)\\mathclose{}} = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\\) from Lab 4;\nthe facts you proved in Lab 4’s Tasks 3 to 5: \\(0 + n = n\\), \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}} + b = {\\operatorname{succ}\\mathopen{}\\left(a + b\\right)\\mathclose{}}\\) and \\(a + b = b + a\\);\nthe fact (R) \\((a + b) + c = (a + c) + b\\), which the game calls add_right_comm (Addition World, level 5);\nthe induction hypothesis and the tasks before the one you are proving.\n\nEach rule and fact holds for all its variables in \\({\\mathbb{Z}_{\\geq 0}}\\), so you may apply it with any expression in place of a variable, and to any part of an expression, such as a term inside \\({\\operatorname{succ}\\mathopen{}\\left(\\ldots\\right)\\mathclose{}}\\). Write each proof in the shape you used in Lab 4: the statement \\(P\\) and the variable you induct on, a base case that proves \\(P(0)\\), and an inductive step that supposes \\(P(k)\\) and proves \\(P({\\operatorname{succ}\\mathopen{}\\left(k\\right)\\mathclose{}})\\). Write each equation on its own line, and give the reason for each step in parentheses after it, such as (M2), (induction hypothesis) or (Task 2). Using a rule left to right replaces its left side by its right side, as written above; when you use a rule from right to left, say so, as in (M1, used right to left). You may prove an equation as one chain from its left side to its right side, or as two chains, one from each side, that reach the same expression. Replacing a term by one equal to it needs no other reason.\n\nTask 2\nProve that \\(0 \\times n = 0\\) for every \\(n\\) in \\({\\mathbb{Z}_{\\geq 0}}\\).\n\n\nTask 3\nProve that \\({\\operatorname{succ}\\mathopen{}\\left(a\\right)\\mathclose{}} \\times b = a \\times b + b\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 4\nProve that \\(a \\times b = b \\times a\\) for all \\(a\\) and \\(b\\) in \\({\\mathbb{Z}_{\\geq 0}}\\). Fix \\(a\\), and use induction on \\(b\\).\n\n\nTask 5\nCompare your Lean proof of mul_comm (Multiplication World, level 4) with your paper proof in Task 4. For each tactic in the Lean proof, and for each theorem named inside a rw [...], name the line or part of the paper proof that does the same job. In the game, rw does not close a goal by itself: rfl closes it once both sides are the same."
-  },
-  {
-    "objectID": "chapters/labs/lab7.html#before-you-submit",
-    "href": "chapters/labs/lab7.html#before-you-submit",
-    "title": "Lab 7",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that:\n\nthe game shows all 9 levels of Multiplication World as solved;\nyou downloaded nng-progress.json after finishing them;\nlab7.pdf has your name and your answers to Tasks 2 to 5;\nlab7.pdf starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);\neach step of Tasks 2 to 4 gives its reason."
-  },
-  {
-    "objectID": "chapters/labs/lab7.html#resources",
-    "href": "chapters/labs/lab7.html#resources",
-    "title": "Lab 7",
-    "section": "Resources",
-    "text": "Resources\n\nThe Natural Number Game\nLab 4, for the addition rules and the shape of a proof\nProof by induction, in the course notes\nRecursive definitions, in the course notes\nProofs about recursive definitions, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that:\n\nthe game shows all 9 levels of Multiplication World as solved;\nyou downloaded nng-progress.json after finishing them;\nlab7.pdf has your name and your answers to Tasks 2 to 5;\nlab7.pdf starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);\neach step of Tasks 2 to 4 gives its reason.\n\n\n\nResources\n\nThe Natural Number Game\nLab 4, for the addition rules and the shape of a proof\nProof by induction, in the course notes\nRecursive definitions, in the course notes\nProofs about recursive definitions, in the course notes"
   },
   {
     "objectID": "chapters/labs/lab9.html",
@@ -1000,67 +706,25 @@
     "text": "CSCI 201, Winter 2027. Week 9 lab."
   },
   {
-    "objectID": "chapters/labs/lab9.html#the-big-idea",
-    "href": "chapters/labs/lab9.html#the-big-idea",
+    "objectID": "chapters/labs/lab9.html#before-you-start",
+    "href": "chapters/labs/lab9.html#before-you-start",
     "title": "Lab 9",
-    "section": "The big idea",
-    "text": "The big idea\nA graph can be stored as a list of its edges or as an adjacency list, and a program needs to turn one into the other. In this lab you build an adjacency list from a list of edges, check whether a list of vertices is a walk or a path, and count walks with a recursion that matches the notes’ theorem on powers of the adjacency matrix."
+    "section": "Before you start",
+    "text": "Before you start\n\nThe big idea\nA graph can be stored as a list of its edges or as an adjacency list, and a program needs to turn one into the other. In this lab you build an adjacency list from a list of edges, check whether a list of vertices is a walk or a path, and count walks with a recursion that matches the notes’ theorem on powers of the adjacency matrix.\n\n\nWhat you submit\nSubmit one file, lab9.rkt, on Canvas by the deadline. Start from lab9.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none.\n\n\nChecking your work\nDownload lab9-test.rkt, put it in the same folder as your lab9.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.\n\n\nRules for this lab\nWork through lists with recursion, using first, second, rest, cons, list and empty?. You may use append, equal?, member and assoc, and as always define, cond, if, and, or, not, arithmetic and comparisons. Do not use map, filter, foldl, foldr, remove-duplicates or loops such as for and for/sum: write out the recursion yourself. You may define helper functions of your own, and you may copy neighbors from the notes, as below."
   },
   {
-    "objectID": "chapters/labs/lab9.html#what-you-submit",
-    "href": "chapters/labs/lab9.html#what-you-submit",
+    "objectID": "chapters/labs/lab9.html#tasks",
+    "href": "chapters/labs/lab9.html#tasks",
     "title": "Lab 9",
-    "section": "What you submit",
-    "text": "What you submit\nSubmit one file, lab9.rkt, on Canvas by the deadline. Start from lab9.rkt, put your name on its Name: line, and write your answers that are not code as comments under its label for each task, such as ;; Task 1. Give each function you write a comment that starts with ;; and says what it takes and what it returns.\nThe syllabus’s rules on collaboration and AI tools apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.\nYou may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the AI tools used line at the top of your file, after the colon, please name each AI tool that you used, or write none."
+    "section": "Tasks",
+    "text": "Tasks\n\nStoring a graph\nEvery graph in this lab is a simple graph, with no loops and no parallel edges. An edge list has one two-element list for each edge, such as '(1 2) for the edge \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\), with each edge listed once, in either order. An adjacency list, as in the notes, has one list for each vertex, which starts with the vertex and goes on with its neighbors. The notes’ neighbors returns the neighbors of a vertex v in an adjacency list G:\n(define (neighbors G v)\n  (rest (assoc v G)))\nTask 3 asks you to copy it, for the later tasks to use.\n\nTask 1\nThe function others takes a vertex v and an edge list E, and returns the list of the other ends of the edges of E that have v as an end, in the order the edges appear in E. For example:\n(others 'p '((p q) (r s) (t p)))           ; returns '(q t)\nDefine others.\n\n\nTask 2\nThe function adjacency takes a list vs of vertices and an edge list E, and returns the adjacency list with one list for each vertex of vs, in the order of vs. For example:\n(adjacency '(p q r) '((p q) (r q)))        ; returns '((p q) (q p r) (r q))\nDefine adjacency.\n\n\n\nWalks and paths\nA walk of length \\(n\\) is a sequence of vertices and edges \\({v_{0}}, {e_{1}}, {v_{1}}, \\ldots, {e_{n}}, {v_{n}}\\) in which each edge \\({e_{i}}\\) has ends \\({v_{i - 1}}\\) and \\({v_{i}}\\). In a simple graph, there is only one edge between two adjacent vertices, so a walk is fixed by its list of vertices \\({v_{0}}, {v_{1}}, \\ldots, {v_{n}}\\): the list is a walk when each vertex in it is adjacent to the next one. A path is a walk whose vertices are all different.\n\nTask 3\nFirst, copy neighbors from the section Storing a graph into your file, for walk? to use.\nThe function walk? takes an adjacency list G and a list vs of vertices of G with at least one element, and returns #t if vs is a walk in G, and #f otherwise. A list of one vertex is a walk of length 0.\n(walk? '((p q) (q p r) (r q)) '(p q r q))  ; returns #t\n(walk? '((p q) (q p r) (r q)) '(p r))      ; returns #f\nDefine walk?.\n\n\nTask 4\nThe function all-different? takes a list and returns #t if no element appears in it twice, and #f otherwise.\n(all-different? '(p q r))                  ; returns #t\nDefine all-different?.\n\n\nTask 5\nThe function path? takes an adjacency list G and a list vs of vertices of G with at least one element, and returns #t if vs is a path in G, and #f otherwise.\n(path? '((p q) (q p r) (r q)) '(p q r q))  ; returns #f\nDefine path?.\n\n\n\nCounting walks\nA walk of length \\(k \\ge 1\\) from \\(u\\) to \\(v\\) starts with a step from \\(u\\) to one of its neighbors \\(w\\), and goes on with a walk of length \\(k - 1\\) from \\(w\\) to \\(v\\). So the number of walks of length \\(k\\) from \\(u\\) to \\(v\\) is the sum, over the neighbors \\(w\\) of \\(u\\), of the number of walks of length \\(k - 1\\) from \\(w\\) to \\(v\\).\n\nTask 6\nThe function count-walks counts walks. You define it in Task 7. In comments, say what the base case of count-walks is, and justify it by saying how many walks of length 0 there are from u to v.\n\n\nTask 7\nThe function count-walks takes an adjacency list G, two vertices u and v of G, and an integer k \\(\\ge 0\\), and returns the number of walks of length k from u to v.\n(count-walks '((p q) (q p r) (r q)) 'p 'r 2)  ; returns 1\n(count-walks '((p q) (q p r) (r q)) 'p 'r 3)  ; returns 0\nYou will need a helper that goes through a list of neighbors and adds up their counts.\nDefine count-walks.\n\n\nTask 8\nThe house graph has vertices \\(1, 2, 3, 4, 5\\) and edges \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{2, 3\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{3, 4\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{4, 1\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{1, 5\\right\\}\\mathclose{}}\\) and \\({\\mathopen{}\\left\\{2, 5\\right\\}\\mathclose{}}\\): a square \\(1, 2, 3, 4\\) with a roof \\(5\\) on the edge \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\).\nIn your lab9.rkt, define house as its adjacency list, using adjacency with the vertices in the order 1, 2, 3, 4, 5.\n\n\nTask 9\nIn a comment, draw the house graph in ASCII art, with the roof 5 above the edge \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\).\n\n\nTask 10\nIn a comment, say whether '(1 5 2 3 4) is not a walk, a walk that is not a path, or a path in the house graph.\n\n\nTask 11\nIn a comment, say whether '(1 2 5 1) is not a walk, a walk that is not a path, or a path in the house graph.\n\n\nTask 12\nIn a comment, say whether '(3 4 1 5 2 3) is not a walk, a walk that is not a path, or a path in the house graph.\n\n\nTask 13\nIn comments, count, by hand, the walks of length 3 from 1 to 2 in the house graph, by listing each one by its vertices.\n\n\nTask 14\nUse house from Task 8. To check your answers to Tasks 10 to 12, run walk? and path? on each of their lists in DrRacket’s interactions window, and copy each call and its result into a comment. Do not leave the calls as code in your file.\n\n\nTask 15\nUse house from Task 8. To check your count in Task 13, run count-walks in DrRacket’s interactions window, and copy the call and its result into a comment. Do not leave the call as code in your file.\n\n\nTask 16\nThe notes prove that the entries of the powers of the adjacency matrix count walks.\nIn comments, say which entry of which power of the house graph’s adjacency matrix is your count in Task 13. Give the row, the column and the power, as “the entry in row \\(r\\) and column \\(c\\) of \\(A^k\\)”, where \\(A\\) is that matrix, with its rows and columns in the order 1, 2, 3, 4, 5."
   },
   {
-    "objectID": "chapters/labs/lab9.html#checking-your-work",
-    "href": "chapters/labs/lab9.html#checking-your-work",
+    "objectID": "chapters/labs/lab9.html#wrapping-up",
+    "href": "chapters/labs/lab9.html#wrapping-up",
     "title": "Lab 9",
-    "section": "Checking your work",
-    "text": "Checking your work\nDownload lab9-test.rkt, put it in the same folder as your lab9.rkt, open it in DrRacket and click Run. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file."
-  },
-  {
-    "objectID": "chapters/labs/lab9.html#rules-for-this-lab",
-    "href": "chapters/labs/lab9.html#rules-for-this-lab",
-    "title": "Lab 9",
-    "section": "Rules for this lab",
-    "text": "Rules for this lab\nWork through lists with recursion, using first, second, rest, cons, list and empty?. You may use append, equal?, member and assoc, and as always define, cond, if, and, or, not, arithmetic and comparisons. Do not use map, filter, foldl, foldr, remove-duplicates or loops such as for and for/sum: write out the recursion yourself. You may define helper functions of your own, and you may copy neighbors from the notes, as below."
-  },
-  {
-    "objectID": "chapters/labs/lab9.html#storing-a-graph",
-    "href": "chapters/labs/lab9.html#storing-a-graph",
-    "title": "Lab 9",
-    "section": "Storing a graph",
-    "text": "Storing a graph\nEvery graph in this lab is a simple graph, with no loops and no parallel edges. An edge list has one two-element list for each edge, such as '(1 2) for the edge \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\), with each edge listed once, in either order. An adjacency list, as in the notes, has one list for each vertex, which starts with the vertex and goes on with its neighbors. The notes’ neighbors returns the neighbors of a vertex v in an adjacency list G:\n(define (neighbors G v)\n  (rest (assoc v G)))\nTask 3 asks you to copy it, for the later tasks to use.\n\nTask 1\nThe function others takes a vertex v and an edge list E, and returns the list of the other ends of the edges of E that have v as an end, in the order the edges appear in E. For example:\n(others 'p '((p q) (r s) (t p)))           ; returns '(q t)\nDefine others.\n\n\nTask 2\nThe function adjacency takes a list vs of vertices and an edge list E, and returns the adjacency list with one list for each vertex of vs, in the order of vs. For example:\n(adjacency '(p q r) '((p q) (r q)))        ; returns '((p q) (q p r) (r q))\nDefine adjacency."
-  },
-  {
-    "objectID": "chapters/labs/lab9.html#walks-and-paths",
-    "href": "chapters/labs/lab9.html#walks-and-paths",
-    "title": "Lab 9",
-    "section": "Walks and paths",
-    "text": "Walks and paths\nA walk of length \\(n\\) is a sequence of vertices and edges \\({v_{0}}, {e_{1}}, {v_{1}}, \\ldots, {e_{n}}, {v_{n}}\\) in which each edge \\({e_{i}}\\) has ends \\({v_{i - 1}}\\) and \\({v_{i}}\\). In a simple graph, there is only one edge between two adjacent vertices, so a walk is fixed by its list of vertices \\({v_{0}}, {v_{1}}, \\ldots, {v_{n}}\\): the list is a walk when each vertex in it is adjacent to the next one. A path is a walk whose vertices are all different.\n\nTask 3\nFirst, copy neighbors from the section Storing a graph into your file, for walk? to use.\nThe function walk? takes an adjacency list G and a list vs of vertices of G with at least one element, and returns #t if vs is a walk in G, and #f otherwise. A list of one vertex is a walk of length 0.\n(walk? '((p q) (q p r) (r q)) '(p q r q))  ; returns #t\n(walk? '((p q) (q p r) (r q)) '(p r))      ; returns #f\nDefine walk?.\n\n\nTask 4\nThe function all-different? takes a list and returns #t if no element appears in it twice, and #f otherwise.\n(all-different? '(p q r))                  ; returns #t\nDefine all-different?.\n\n\nTask 5\nThe function path? takes an adjacency list G and a list vs of vertices of G with at least one element, and returns #t if vs is a path in G, and #f otherwise.\n(path? '((p q) (q p r) (r q)) '(p q r q))  ; returns #f\nDefine path?."
-  },
-  {
-    "objectID": "chapters/labs/lab9.html#counting-walks",
-    "href": "chapters/labs/lab9.html#counting-walks",
-    "title": "Lab 9",
-    "section": "Counting walks",
-    "text": "Counting walks\nA walk of length \\(k \\ge 1\\) from \\(u\\) to \\(v\\) starts with a step from \\(u\\) to one of its neighbors \\(w\\), and goes on with a walk of length \\(k - 1\\) from \\(w\\) to \\(v\\). So the number of walks of length \\(k\\) from \\(u\\) to \\(v\\) is the sum, over the neighbors \\(w\\) of \\(u\\), of the number of walks of length \\(k - 1\\) from \\(w\\) to \\(v\\).\n\nTask 6\nThe function count-walks counts walks. You define it in Task 7. In comments, say what the base case of count-walks is, and justify it by saying how many walks of length 0 there are from u to v.\n\n\nTask 7\nThe function count-walks takes an adjacency list G, two vertices u and v of G, and an integer k \\(\\ge 0\\), and returns the number of walks of length k from u to v.\n(count-walks '((p q) (q p r) (r q)) 'p 'r 2)  ; returns 1\n(count-walks '((p q) (q p r) (r q)) 'p 'r 3)  ; returns 0\nYou will need a helper that goes through a list of neighbors and adds up their counts.\nDefine count-walks.\n\n\nTask 8\nThe house graph has vertices \\(1, 2, 3, 4, 5\\) and edges \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{2, 3\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{3, 4\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{4, 1\\right\\}\\mathclose{}}\\), \\({\\mathopen{}\\left\\{1, 5\\right\\}\\mathclose{}}\\) and \\({\\mathopen{}\\left\\{2, 5\\right\\}\\mathclose{}}\\): a square \\(1, 2, 3, 4\\) with a roof \\(5\\) on the edge \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\).\nIn your lab9.rkt, define house as its adjacency list, using adjacency with the vertices in the order 1, 2, 3, 4, 5.\n\n\nTask 9\nIn a comment, draw the house graph in ASCII art, with the roof 5 above the edge \\({\\mathopen{}\\left\\{1, 2\\right\\}\\mathclose{}}\\).\n\n\nTask 10\nIn a comment, say whether '(1 5 2 3 4) is not a walk, a walk that is not a path, or a path in the house graph.\n\n\nTask 11\nIn a comment, say whether '(1 2 5 1) is not a walk, a walk that is not a path, or a path in the house graph.\n\n\nTask 12\nIn a comment, say whether '(3 4 1 5 2 3) is not a walk, a walk that is not a path, or a path in the house graph.\n\n\nTask 13\nIn comments, count, by hand, the walks of length 3 from 1 to 2 in the house graph, by listing each one by its vertices.\n\n\nTask 14\nUse house from Task 8. To check your answers to Tasks 10 to 12, run walk? and path? on each of their lists in DrRacket’s interactions window, and copy each call and its result into a comment. Do not leave the calls as code in your file.\n\n\nTask 15\nUse house from Task 8. To check your count in Task 13, run count-walks in DrRacket’s interactions window, and copy the call and its result into a comment. Do not leave the call as code in your file.\n\n\nTask 16\nThe notes prove that the entries of the powers of the adjacency matrix count walks.\nIn comments, say which entry of which power of the house graph’s adjacency matrix is your count in Task 13. Give the row, the column and the power, as “the entry in row \\(r\\) and column \\(c\\) of \\(A^k\\)”, where \\(A\\) is that matrix, with its rows and columns in the order 1, 2, 3, 4, 5."
-  },
-  {
-    "objectID": "chapters/labs/lab9.html#before-you-submit",
-    "href": "chapters/labs/lab9.html#before-you-submit",
-    "title": "Lab 9",
-    "section": "Before you submit",
-    "text": "Before you submit\nCheck that your lab9.rkt:\n\nstarts with #lang racket;\ndefines others, adjacency, neighbors, walk?, all-different?, path? and count-walks, each with a comment saying what it does;\ndefines house;\nuses none of the functions the rules forbid;\npasses lab9-test.rkt;\nhas your answers to Tasks 6 and 9 to 16 as comments."
-  },
-  {
-    "objectID": "chapters/labs/lab9.html#resources",
-    "href": "chapters/labs/lab9.html#resources",
-    "title": "Lab 9",
-    "section": "Resources",
-    "text": "Resources\n\nRacket documentation\nGraphs in Racket, in the course notes\nWalks, trails and paths, in the course notes"
+    "section": "Wrapping up",
+    "text": "Wrapping up\n\nBefore you submit\nCheck that your lab9.rkt:\n\nstarts with #lang racket;\ndefines others, adjacency, neighbors, walk?, all-different?, path? and count-walks, each with a comment saying what it does;\ndefines house;\nuses none of the functions the rules forbid;\npasses lab9-test.rkt;\nhas your answers to Tasks 6 and 9 to 16 as comments.\n\n\n\nResources\n\nRacket documentation\nGraphs in Racket, in the course notes\nWalks, trails and paths, in the course notes"
   },
   {
     "objectID": "chapters/note-sheets/final.html",

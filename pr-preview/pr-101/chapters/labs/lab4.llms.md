@@ -6,11 +6,13 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-11 02:25:01 (PST)
+Last modified: 2026-12-11 10:56:14 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
-## The big idea
+## Before you start
+
+### The big idea
 
 > **NOTE:**
 >
@@ -22,7 +24,7 @@ CSCI 201, Winter 2027. Week 4 lab.
 
 In this lab you prove facts about addition in [Lean](https://lean-lang.org/), a [proof assistant](#def-proof-assistant), by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4). Then you write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper, as proofs by induction in the style of the course notes.
 
-## What you submit
+### What you submit
 
 Submit two files on Canvas by the deadline:
 
@@ -37,18 +39,20 @@ In this lab, your answers and code are your Lean [proofs](https://morrison-lab.g
 
 At the top of `lab4.pdf`, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
 
-## Playing the game
+## Tasks
+
+### Playing the game
 
 Open the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4) in a web browser. There is nothing to install. Read each level’s introduction before you start it: the game teaches each new tactic there.
 
-### Saving your progress
+#### Saving your progress
 
 The game saves your progress only in the browser you play in. It keeps nothing on a server, so clearing the browser’s history or site data erases it, and a lab computer may clear it when you log out.
 
 - Before you leave the lab, open the game’s menu (the three lines at the top right), choose **Download**, and keep the file. Download it again after you finish the last level, and rename that file `nng-progress.json` to submit it.
 - To continue on another computer, open the same menu, choose **Upload**, and pick that file. Uploading replaces whatever progress that browser already has.
 
-### Notation
+#### Notation
 
 The game writes `ℕ` for the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) ${\mathopen{}\left\{0, 1, 2, \ldots\right\}\mathclose{}}$. The course notes [denote](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-denotes) that set by ${\mathbb{Z}_{\geq 0}}$, since some books leave 0 out of the [natural numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers). The game’s `ℕ` includes 0, so it is exactly ${\mathbb{Z}_{\geq 0}}$.
 
@@ -64,15 +68,15 @@ The game builds ${\mathbb{Z}_{\geq 0}}$ from `0` and one [function](https://morr
 
 Every element of ${\mathbb{Z}_{\geq 0}}$ is either 0 or ${\operatorname{succ}\mathopen{}\left(n\right)\mathclose{}}$ for some $n$ in ${\mathbb{Z}_{\geq 0}}$. This is the recursive description of ${\mathbb{Z}_{\geq 0}}$ in the course notes’ chapter on recursion.
 
-### Task 1
+#### Task 1
 
 Finish all 8 levels of Tutorial World.
 
-### Task 2
+#### Task 2
 
 Finish all 5 levels of Addition World.
 
-## Writing the proofs on paper
+### Writing the proofs on paper
 
 The game defines addition by two rules, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$:
 
@@ -92,23 +96,25 @@ In Tasks 3 to 5, prove the [statement](https://morrison-lab.github.io/mcs/chapte
 
 Since ${\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}} = k + 1$, this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
 
-### Task 3
+#### Task 3
 
 Prove that $0 + n = n$ for every $n$ in ${\mathbb{Z}_{\geq 0}}$.
 
-### Task 4
+#### Task 4
 
 Prove that ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}} + b = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
 
-### Task 5
+#### Task 5
 
 Prove that $a + b = b + a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
 
-### Task 6
+#### Task 6
 
 Compare your Lean proof of `add_comm` (Addition World, level 3) with your paper proof in Task 5. For each tactic in the Lean proof, and for each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`, name the line or part of the paper proof that does the same job.
 
-## Before you submit
+## Wrapping up
+
+### Before you submit
 
 Check that:
 
@@ -118,7 +124,7 @@ Check that:
 - `lab4.pdf` starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
 - each step of Tasks 3 to 5 gives its reason.
 
-## Resources
+### Resources
 
 - [The Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4)
 - [Proof by induction, in the course notes](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction)

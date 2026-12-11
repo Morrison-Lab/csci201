@@ -6,15 +6,17 @@ Multiplication in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-11 02:25:01 (PST)
+Last modified: 2026-12-11 10:56:14 (PST)
 
 CSCI 201, Winter 2027. Week 7 lab.
 
-## The big idea
+## Before you start
+
+### The big idea
 
 In [Lab 4](../../chapters/labs/lab4.llms.md) you proved facts about addition in [Lean](https://lean-lang.org/) by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4). Multiplication is defined by recursion on its second [input](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument), just as addition is. In this lab you prove facts about multiplication in the game, then write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper, as proofs by induction in the style of the course notes.
 
-## What you submit
+### What you submit
 
 Submit two files on Canvas by the deadline:
 
@@ -29,15 +31,17 @@ In this lab, your answers and code are your Lean [proofs](https://morrison-lab.g
 
 At the top of `lab7.pdf`, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Task 1 included, or “none”.
 
-## Playing the game
+## Tasks
+
+### Playing the game
 
 Open the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4) in a web browser. Multiplication World opens once Addition World is finished, so start from your Lab 4 progress: open the game’s menu (the three lines at the top right), choose **Upload**, and pick the `nng-progress.json` you saved in Lab 4. The game keeps your progress only in the browser you play in, so download it again from the same menu before you leave the lab, as in [Lab 4](../../chapters/labs/lab4.llms.md#saving-your-progress).
 
-### Task 1
+#### Task 1
 
 Finish all 9 levels of Multiplication World.
 
-## Writing the proofs on paper
+### Writing the proofs on paper
 
 The game defines multiplication by two rules, [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$:
 
@@ -59,23 +63,25 @@ In Tasks 2 to 4, prove the [statement](https://morrison-lab.github.io/mcs/chapte
 
 Each rule and fact holds for all its variables in ${\mathbb{Z}_{\geq 0}}$, so you may apply it with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of a variable, and to any part of an expression, such as a term inside ${\operatorname{succ}\mathopen{}\left(\ldots\right)\mathclose{}}$. Write each proof in the shape you used in Lab 4: the statement $P$ and the variable you induct on, a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that proves $P(0)$, and an inductive step that supposes $P(k)$ and proves $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (M2), (induction hypothesis) or (Task 2). Using a rule left to right replaces its left side by its right side, as written above; when you use a rule from right to left, say so, as in (M1, used right to left). You may prove an equation as one chain from its left side to its right side, or as two chains, one from each side, that reach the same expression. Replacing a term by one equal to it needs no other reason.
 
-### Task 2
+#### Task 2
 
 Prove that $0 \times n = 0$ for every $n$ in ${\mathbb{Z}_{\geq 0}}$.
 
-### Task 3
+#### Task 3
 
 Prove that ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}} \times b = a \times b + b$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
 
-### Task 4
+#### Task 4
 
 Prove that $a \times b = b \times a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
 
-### Task 5
+#### Task 5
 
 Compare your Lean proof of `mul_comm` (Multiplication World, level 4) with your paper proof in Task 4. For each tactic in the Lean proof, and for each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`, name the line or part of the paper proof that does the same job. In the game, `rw` does not close a goal by itself: `rfl` closes it once both sides are the same.
 
-## Before you submit
+## Wrapping up
+
+### Before you submit
 
 Check that:
 
@@ -85,7 +91,7 @@ Check that:
 - `lab7.pdf` starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
 - each step of Tasks 2 to 4 gives its reason.
 
-## Resources
+### Resources
 
 - [The Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4)
 - [Lab 4](../../chapters/labs/lab4.llms.md), for the addition rules and the shape of a proof
