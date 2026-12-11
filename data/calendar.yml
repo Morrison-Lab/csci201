@@ -101,7 +101,7 @@ weeks:
       - "[Propositional logic][prop] [logic]{.module}"
       - {key: worksheet-1, show: false}
     lab:
-      - Lab 1
+      - "Lab 1: Racket basics and functions"
     fri:
       - "[Predicates and quantifiers][pq] [logic]{.module}"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
@@ -119,7 +119,7 @@ weeks:
       - "[Inference and direct proof][dp] [proofs]{.module}"
       - {key: worksheet-4, show: false}
     lab:
-      - Lab 2
+      - "Lab 2: approximating pi with recursion"
     fri:
       - "[Contrapositive and contradiction][cc] [proofs]{.module}"
       - "[Proving non-conditional statements][ncs] [proofs]{.module}"
@@ -135,7 +135,7 @@ weeks:
       - {text: "**Lab 2 due**", key: lab-2-due}
       - {key: worksheet-6, show: false}
     lab:
-      - Lab 3
+      - "Lab 3: power sets"
     fri:
       - "[Sets][sets]: subsets, power sets, Cartesian products; [proofs with sets][setproof] [sets]{.module}"
       - {text: "**Homework 2 due**", key: homework-2-due}
@@ -151,7 +151,7 @@ weeks:
       - "**Review** in the second half of class"
       - {key: worksheet-10, show: false}
     lab:
-      - "Lab 4: the Natural Number Game"
+      - "Lab 4: induction in the Natural Number Game"
     fri:
       - {text: "**Midterm 1**", key: midterm-1}
       - {text: "**Homework 3 released**", key: homework-3-release}
@@ -166,7 +166,7 @@ weeks:
       - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
-      - Lab 5
+      - "Lab 5: recursion on lists"
     fri:
       - "[Recurrence relations][rg] [growth]{.module}"
       - {text: "**Homework 3 due**", key: homework-3-due}
@@ -183,7 +183,7 @@ weeks:
       - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
       - {key: worksheet-14, show: false}
     lab:
-      - Lab 6
+      - "Lab 6: counting the work recursion does"
     fri:
       - "[Asymptotic notation][rg] [growth]{.module}"
       - {text: "**Homework 4 due**", key: homework-4-due}
@@ -212,7 +212,7 @@ weeks:
       - "[Graphs][gr]: paths, cycles, connectivity [graphs]{.module}"
       - {key: worksheet-18, show: false}
     lab:
-      - Lab 8
+      - "Lab 8: relations as lists of pairs"
     fri:
       - "[Graphs][gr]: breadth-first and depth-first traversal [graphs]{.module}"
       - {text: "**Homework 5 due**", key: homework-5-due}
@@ -228,7 +228,7 @@ weeks:
       - "[State machines][aut] [automata]{.module}"
       - {key: worksheet-21, show: false}
     lab:
-      - Lab 9
+      - "Lab 9: walks in graphs"
     fri:
       - "[Finite automata][dfa] [automata]{.module}"
       - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
@@ -244,7 +244,7 @@ weeks:
       - "**Review** (second half)"
       - {key: worksheet-24, show: false}
     lab:
-      - Lab 10
+      - "Lab 10: binary search trees"
     fri:
       - {text: "**Midterm 3**", key: midterm-3}
       - {key: worksheet-25, show: false}
