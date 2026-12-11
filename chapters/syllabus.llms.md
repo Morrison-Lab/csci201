@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 15:14:18 (PST)
+Last modified: 2026-12-10 16:01:10 (PST)
 
 > **NOTE:**
 >
@@ -354,7 +354,7 @@ Thresholds for plus and minus grades are at my discretion. The overall grade Can
 
 #### Syllabus Quiz
 
-The syllabus quiz is a short take-home quiz on Canvas about this syllabus, due Friday, January 8, at 10pm. You may take it as many times as you like before the deadline, and your highest score counts.
+The syllabus quiz is a short take-home quiz on Canvas about this syllabus, due Friday, January 8, at 10pm. You may take it as many times as you like before the deadline, and your highest score counts. It is open book: you may use the syllabus, your notes and AI tools.
 
 #### Homework and Worksheets
 
@@ -456,9 +456,9 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 ### Collaboration and AI Tools
 
-**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet, a chatbot, or a forum. The one exception is code a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
+**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet or a forum. The one exception is code a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
-**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets and labs, but not on exams or Quiz 0**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or Quiz 0**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
 - an AI code assistant, such as [GitHub Copilot](https://docs.github.com/en/copilot)’s code completion;
@@ -468,7 +468,7 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 Spell checkers, grammar checkers that do not rewrite your sentences, and [DrRacket](https://docs.racket-lang.org/drracket/)’s ordinary completion of names you have defined are not AI tools here.
 
-Use AI tools like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” You must still write your own answers and your own code, and you are responsible for understanding them. **Say whether you used an AI tool, and name it,** on each assignment. Students who rely heavily on AI tools often struggle on exams, where the tools are not available. I have used AI tools to help prepare some of the course materials.
+Where AI tools are allowed, you may use them however you like, including for writing answers and code: the collaboration rule above is about people and other sources, not AI tools. Still, students who rely heavily on AI tools often struggle on exams, where the tools are not available. So my advice is to use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab. This is a request, not a graded rule: it tells me how students use these tools. I have used AI tools to help prepare some of the course materials.
 
 Exams are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
