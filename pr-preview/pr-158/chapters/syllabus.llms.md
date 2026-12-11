@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 10:45:40 (PST)
+Last modified: 2026-12-11 11:28:37 (PST)
 
 > **NOTE:**
 >
@@ -319,7 +319,7 @@ Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/
 
 ### Mid-Quarter Survey
 
-In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
+In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. It opens on Wednesday, February 3 and closes on Wednesday, February 10; Canvas gives the closing time. Every question is optional, and it is not graded. In the class after it closes, I will summarize the responses, with what I will change, and what I will keep and why.
 
 > **NOTE:**
 >
@@ -406,10 +406,15 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 The course has three in-class midterm exams, tentatively on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+
 - Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
+
 - Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
+
 - The final exam covers the whole course.
+
 - Each midterm lasts 50 minutes. Each midterm is worth 15% of the course grade, unless your final exam grade replaces them.
+
 - The final exam lasts 120 minutes.
 
 The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
