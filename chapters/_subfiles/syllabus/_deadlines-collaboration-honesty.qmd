@@ -59,7 +59,7 @@ including for writing answers and code:
 the collaboration rule above is about people and other sources, not AI tools.
 Still, students who rely heavily on AI tools often struggle on exams,
 where the tools are not available.
-So my advice is to use them like a tutor, not as a source of answers:
+My advice is to use them like a tutor, not as a source of answers:
 ask for hints and general guidance,
 such as what an error message means or how a concept works,
 rather than for a complete solution.
