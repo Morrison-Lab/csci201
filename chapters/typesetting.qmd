@@ -142,7 +142,7 @@ so the homework template above works in them too,
 without its first five lines (the `---` block).
 
 - [Obsidian](https://obsidian.md/) is free.
-  To make the PDF, run Export to PDF from the note's menu
+  To make the PDF, choose Export to PDF from the note's menu
   or the command palette
   ([the Obsidian help on PDF export](https://obsidian.md/help/pdf)).
   Export works in the desktop app, not the phone app.
