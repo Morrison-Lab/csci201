@@ -157,6 +157,8 @@ site_colors:
 # shows it on each box, and the calendar tags each topic with it.
 # Functional Programming is first: the first lecture introduces it,
 # and the labs use Racket from then on.
+# Functions takes its place from the syllabus schedule (week 3), since the
+# calendar has no lecture row for it.
 # The numbers run from 1 with no gaps.
 threads:
   - {id: logic-proof, label: Logic and Proof}
