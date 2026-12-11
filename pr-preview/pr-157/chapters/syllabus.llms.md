@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 10:40:59 (PST)
+Last modified: 2026-12-11 11:28:32 (PST)
 
 > **NOTE:**
 >
@@ -213,6 +213,14 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
+WWU’s Registrar sets these Winter 2027 deadlines in its [registration deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293):
+
+- Monday, January 11: the last day to add a class without an override.
+- Sunday, January 17: the last day to drop a class without a W on your transcript.
+- Sunday, February 21: the last day to withdraw from a class, which leaves a W on your transcript.
+
+The Registrar’s calendar lists the other deadlines, such as for refunds and for switching to Pass/No Pass.
+
 ### Communication
 
 **Outbound.** I will send official class announcements through Canvas Announcements. Please set Canvas to notify you of them right away, so you do not miss important information: in the course’s Canvas notification settings, set the **Announcement** row’s **Email** column to **Notify immediately**.
@@ -311,7 +319,7 @@ Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/
 
 ### Mid-Quarter Survey
 
-In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. Every question is optional. The next week, I will summarize the responses in class, with what I will change, and what I will keep and why.
+In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. It opens on Wednesday, February 3 and closes on Wednesday, February 10; Canvas gives the closing time. Every question is optional, and it is not graded. In the class after it closes, I will summarize the responses, with what I will change, and what I will keep and why.
 
 > **NOTE:**
 >
