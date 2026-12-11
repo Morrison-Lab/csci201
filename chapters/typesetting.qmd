@@ -154,7 +154,7 @@ without its first five lines (the `---` block).
   ([the Typora help on export](https://support.typora.io/Export/)).
 - [Zettlr](https://zettlr.com/) is free and open source.
   Its Simple PDF export needs no LaTeX installation
-  ([the Zettlr help on installing LaTeX](https://docs.zettlr.com/en/getting-started/installing-latex/)).
+  ([the Zettlr help on installing LaTeX](https://docs.zettlr.com/en/getting-started/installing-latex.html)).
 - [HackMD](https://hackmd.io/) works in a web browser,
   with nothing to install.
   Its own PDF export needs a paid plan,
