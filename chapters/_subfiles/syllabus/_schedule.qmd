@@ -8,7 +8,7 @@ The required reading is the notes chapters each topic links.
 The Reading column lists the matching parts of three optional books, <!-- check-term-links: allow: the verb, not a Racket list -->
 described under [Textbooks and Readings](#textbooks-and-readings):
 sections of Epp and Rosen, and chapters of Fleck.
-Each homework lists its own reading too.
+Each homework lists its own reading too. <!-- check-term-links: allow: the verb, not a Racket list -->
 Classes begin on {{< var dates.term-start.long >}},
 so the first lecture is on {{< var dates.first-lecture.long >}}.
 {{< var dates.mlk-day.long >}} (Martin Luther King Jr. Day)
