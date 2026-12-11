@@ -82,7 +82,7 @@ in class, in office hours, or in a Canvas message.
 That is what they are for.
 The same goes for an AI tool:
 ask it for a hint only after a real attempt,
-never for the whole solution
+not for the whole solution
 (see [Collaboration and AI Tools](syllabus.qmd#collaboration-and-ai-tools)).
 
 Starting assignments early gives you room for both.
