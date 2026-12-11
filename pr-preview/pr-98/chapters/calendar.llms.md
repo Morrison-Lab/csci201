@@ -6,9 +6,9 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-09 15:19:56 (PST)
+Last modified: 2026-12-11 00:21:04 (PST)
 
-The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan.
+The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [How the Topics Connect](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones.
 
 Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027, and the last week, from Monday, March 15, is finals week. Lectures meet on Mondays, Wednesdays and Fridays. Each section’s two-hour lab meets once a week, on Thursday or Friday; the [syllabus](../chapters/syllabus.llms.md#sections) lists the times and rooms. There is no class on Monday, January 18 (Martin Luther King Jr. Day) or Monday, February 15 (Presidents’ Day). Both are Washington state holidays, set as the third Mondays of January and February ([WAC 357-31-005](https://app.leg.wa.gov/Wac/default.aspx?cite=357-31-005)).
 
@@ -17,7 +17,7 @@ Canvas lists every due date and is the place to submit work.
 - Each homework is released on the Friday a week before it is due.
 - Homework is due on Friday at 10pm, with no penalty until 10pm that Sunday. Homework 6 has no extension.
 - Each lab is due at 10pm on the Monday after the lab, or on the next class day when that Monday is a holiday.
-- Quiz 0 is given in class on Friday, January 8.
+- [Quiz 0](../chapters/syllabus.llms.md#quiz-0) is given in class on Friday, January 8.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
 Midterms 1, 2 and 3 are in class, tentatively on Friday, January 29, Wednesday, February 17 and Friday, March 12. If a midterm’s date changes, I will announce the change at least two weeks before that exam. The second half of the lecture before each midterm is a review session, so both lecture sections (9:00 and 11:00) get the same review. Labs do not review for exams: the Friday lab section meets after Midterm 1 and Midterm 3, while the Thursday section meets before them.

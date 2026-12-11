@@ -6,9 +6,9 @@ How to type math, proofs and code for CSCI 201, with Quarto or the tool you alre
 
 Published
 
-Last modified: 2026-12-09 15:19:56 (PST)
+Last modified: 2026-12-11 00:21:04 (PST)
 
-The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
+The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. The simplest route is a [Markdown editor](#markdown-editors) that exports to PDF by itself. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
 
 ## Why type your homework
 
@@ -88,7 +88,18 @@ Quarto’s own [Markdown basics](https://quarto.org/docs/authoring/markdown-basi
 
 ## Other tools
 
-Use whichever of these you already know. The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto and Jupyter. Word and Google Docs accept most of it.
+Use whichever of these you already know. The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto, Jupyter and the Markdown editors in the next section. Word and Google Docs accept most of it.
+
+### A Markdown editor (simplest)
+
+[Markdown](https://commonmark.org/) is plain text with a few marks for formatting, such as `##` for a heading. Several Markdown editors show the math as you type it and export the note to PDF with one command, with nothing else to install. Each one takes the same `$...$` and `$$...$$` math as Quarto, so the homework template above works in them too, without its first five lines (the `---` block).
+
+- [Obsidian](https://obsidian.md/) is free. To make the PDF, choose Export to PDF from the note’s menu or the command palette ([the Obsidian help on PDF export](https://obsidian.md/help/pdf)). Export works in the desktop app, not the phone app.
+- [Typora](https://typora.io/) costs a one-time fee after a free trial. Turn on inline math first, under Preferences \> Markdown, then restart Typora ([the Typora help on math](https://support.typora.io/Math/)). To make the PDF, use File \> Export \> PDF ([the Typora help on export](https://support.typora.io/Export/)).
+- [Zettlr](https://zettlr.com/) is free and open source. Its Simple PDF export needs no LaTeX installation ([the Zettlr help on installing LaTeX](https://docs.zettlr.com/en/getting-started/installing-latex.html)).
+- [HackMD](https://hackmd.io/) works in a web browser, with nothing to install. Its own PDF export needs a paid plan, so instead switch the note to View mode, scroll to the end so every equation renders, and print the page to PDF from your browser ([the HackMD help on PDF export](https://hackmd.io/@docs/export-to-pdf-en)).
+
+Before you submit, open the PDF and check that every equation shows as math, not as the dollar-sign source.
 
 ### LaTeX
 
@@ -137,7 +148,7 @@ Each row shows what to type between dollar signs and what you get.
 | `A \times B`, `\mathcal{P}(A)`, `\lvert A \rvert` | $A \times B$, $\mathcal{P}(A)$, $\lvert A \rvert$ |
 | `\mathbb{N}`, `\mathbb{Z}`, `\mathbb{Q}`, `\mathbb{R}` | $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
 
-Plain `{` and `}` are invisible in LaTeX math, so set braces need the backslash: `\{` and `\}`.
+Plain `{` and `}` are invisible in LaTeX math, so [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) braces need the backslash: `\{` and `\}`.
 
 ### Numbers and functions
 
@@ -177,7 +188,7 @@ $$\begin{aligned}
 
 ### Truth tables
 
-In Quarto, Jupyter and other Markdown, write a truth table as a Markdown table:
+In Quarto, Jupyter and other Markdown, write a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) as a Markdown table:
 
 ``` markdown
 | $p$ | $q$ | $p \to q$ |
@@ -201,7 +212,7 @@ If a symbol is not here, draw it in [Detexify](https://detexify.kirelabs.org/cla
 
 ## Diagrams
 
-Graphs, trees and automata are often quicker to draw by hand. Draw them neatly on paper or a tablet. Take a photo or scan, then put the image in your document:
+[Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata are often quicker to draw by hand. Draw them neatly on paper or a tablet. Take a photo or scan, then put the image in your document:
 
 ``` markdown
 ![The graph for Problem 3.](problem-3.jpg)
