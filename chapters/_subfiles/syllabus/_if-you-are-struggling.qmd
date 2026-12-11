@@ -146,7 +146,7 @@ can tell you
 how each option below affects your degree plan, <!-- check-term-links: allow: an academic degree, not the degree of a vertex -->
 your financial aid and your time to graduation.
 Talk to them, and to me,
-before you decide.
+before you decide. <!-- check-term-links: allow: an everyday choice, not a decidable problem -->
 
 - **Drop or withdraw, and take it later.**
   You can drop the course with no record on your transcript
