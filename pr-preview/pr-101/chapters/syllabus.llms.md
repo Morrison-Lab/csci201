@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 01:17:19 (PST)
+Last modified: 2026-12-11 01:54:58 (PST)
 
 > **NOTE:**
 >
@@ -202,8 +202,8 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
-| 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html); [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | **Midterm 1**, Wednesday, Jan 27; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
-| 5 | Feb 1–5 | [Induction, continued](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | 5.4–5.6 |
+| 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html), including [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | **Midterm 1**, Friday, Jan 29; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
+| 5 | Feb 1–5 | [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html); [recursive functions](https://morrison-lab.github.io/mcs/chapters/recursion.html); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | 5.4–5.6 |
 | 6 | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | 11.2–11.3 |
 | 7 | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 ([Lean](https://lean-lang.org/)) | 1.4, 8.1–8.3, 10.1 |
 | 8 | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | 10.1, 10.3, class notes |
@@ -395,7 +395,7 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 
 #### Exams
 
-The course has three in-class midterm exams, tentatively on Wednesday, January 27 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
+The course has three in-class midterm exams, tentatively on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 - Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
