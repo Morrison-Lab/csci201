@@ -55,8 +55,8 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      # Grouped like Stanford CS103's site: Course, Resources, the schedule,
-      # the assignments and the exams.
+      # Grouped like Stanford CS103's site: Course, Resources, the calendar,
+      # the labs and the exams.
       - text: "Course"
         menu:
           - text: "Syllabus"
