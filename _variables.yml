@@ -30,6 +30,9 @@ dates:
   worksheet-2:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
+  add-deadline:
+    long: "Monday, January 11"
+    short: "Monday, Jan 11"
   lab-1-due:
     long: "Monday, January 11"
     short: "Monday, Jan 11"
@@ -48,6 +51,9 @@ dates:
   worksheet-5:
     long: "Friday, January 15"
     short: "Friday, Jan 15"
+  drop-deadline:
+    long: "Sunday, January 17"
+    short: "Sunday, Jan 17"
   mlk-day:
     long: "Monday, January 18"
     short: "Monday, Jan 18"
@@ -84,6 +90,9 @@ dates:
   worksheet-9:
     long: "Monday, February 1"
     short: "Monday, Feb 1"
+  mid-quarter-survey-open:
+    long: "Wednesday, February 3"
+    short: "Wednesday, Feb 3"
   worksheet-11:
     long: "Wednesday, February 3"
     short: "Wednesday, Feb 3"
@@ -102,6 +111,9 @@ dates:
   worksheet-13:
     long: "Monday, February 8"
     short: "Monday, Feb 8"
+  mid-quarter-survey-close:
+    long: "Wednesday, February 10"
+    short: "Wednesday, Feb 10"
   worksheet-14:
     long: "Wednesday, February 10"
     short: "Wednesday, Feb 10"
@@ -126,6 +138,9 @@ dates:
   worksheet-16:
     long: "Friday, February 19"
     short: "Friday, Feb 19"
+  withdraw-deadline:
+    long: "Sunday, February 21"
+    short: "Sunday, Feb 21"
   lab-7-due:
     long: "Monday, February 22"
     short: "Monday, Feb 22"
