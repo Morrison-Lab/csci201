@@ -1,0 +1,9 @@
+WWU's Registrar sets these Winter 2027 deadlines
+in its [registration deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293):
+
+- {{< var dates.add-deadline.long >}}: the last day to add a class without an override.
+- {{< var dates.drop-deadline.long >}}: the last day to drop a class without a W on your transcript.
+- {{< var dates.withdraw-deadline.long >}}: the last day to withdraw from a class,
+  which leaves a W on your transcript.
+
+The Registrar's calendar lists the other deadlines, such as for refunds and for switching to Pass/No Pass.

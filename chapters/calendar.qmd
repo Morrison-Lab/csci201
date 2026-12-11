@@ -67,4 +67,6 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
   take their final on {{< var dates.final-13748.long >}}.
 - A class's lab does not change its exam slot.
 
+{{< include _subfiles/calendar/_registration-deadlines.qmd >}}
+
 {{< include _subfiles/calendar/_table.qmd >}}
