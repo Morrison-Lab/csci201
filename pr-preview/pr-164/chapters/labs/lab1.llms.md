@@ -6,7 +6,7 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-11 14:58:23 (PST)
+Last modified: 2026-12-11 15:16:59 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
@@ -14,16 +14,16 @@ CSCI 201, Winter 2027. Week 1 lab.
 
 ### The big idea
 
-A mathematical [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can be written as a Racket function. This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to express four ideas in a way that matches the mathematics:
+Racket is the programming language of this course’s labs. A mathematical [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can be written as a Racket function. This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to write four mathematical ideas as Racket code, so that the code has the same form as the mathematical definition:
 
 - computation;
 - functions;
 - [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate);
 - recursion.
 
-### First, Worksheet 0
+### Start with Worksheet 0
 
-The lab starts with Worksheet 0, on paper, for about 20 minutes. Work it with your classmates before you open DrRacket, and then use DrRacket to check your answers.
+Worksheet 0 is this week’s worksheet, handed out on paper in the lab. The lab session starts with it, for about 20 minutes. Work it with your classmates before you open DrRacket, and then use DrRacket to check your answers.
 
 ### What you submit
 

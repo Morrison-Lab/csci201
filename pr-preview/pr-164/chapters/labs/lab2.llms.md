@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-11 14:58:23 (PST)
+Last modified: 2026-12-11 15:16:59 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
@@ -26,7 +26,7 @@ You may copy into your file any code that the lab page gives you or tells you to
 
 ### Checking your work
 
-Download [`lab2-test.rkt`](lab2/lab2-test.rkt), put it in the same folder as your `lab2.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab2-test.rkt`](lab2/lab2-test.rkt), put it in the same folder as your `lab2.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file. Run the tests as often as you like while you work; the checklist under “Before you submit” is for the end.
 
 ## Tasks
 
@@ -52,7 +52,7 @@ In comments, say in words how each row of the table is made from the row before 
 
 ### Writing the recursion
 
-DrRacket indents your code for you if you select it and press Tab. Do this before you submit.
+DrRacket indents your code for you if you select all of it (Ctrl+A, or Cmd+A on a Mac) and press Tab. Do this before you submit.
 
 #### Task 3
 
