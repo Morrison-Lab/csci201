@@ -7,7 +7,7 @@
 #   - _variables.yml, the same dates spelled out for prose,
 #     used in pages as {{< var dates.midterm-1.long >}} ("Friday, January 29").
 # Edit this file, then run `python3 tools/calendar.py`;
-# check-course-connections.yml fails when the generated files are stale.
+# check-generated-files.yml fails when the generated files are stale.
 #
 # Each week gives its Sunday (`start`) and the items of each day:
 # mon, wed and fri are the lecture days, and lab is the week's lab,
@@ -40,6 +40,7 @@ dates:
 
 links:
   syl: syllabus.qmd
+  q0: syllabus.qmd#quiz-0
   fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   prop: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
   pq: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
@@ -90,32 +91,32 @@ weeks:
       - "*Classes begin {day:term-start}*"
     wed:
       - {text: "[Syllabus][syl]", key: first-lecture}
-      - "[Functional programming][fp]"
-      - "[Propositional logic][prop]"
+      - "[Functional programming][fp] [fp]{.module}"
+      - "[Propositional logic][prop] [logic]{.module}"
       - {key: worksheet-1, show: false}
     lab:
       - Lab 1
     fri:
-      - "[Predicates and quantifiers][pq]"
+      - "[Predicates and quantifiers][pq] [logic]{.module}"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
-      - {text: "**Quiz 0** in class", key: quiz-0}
+      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
       - {text: "**Homework 1 released**", key: homework-1-release}
       - {key: worksheet-2, show: false}
       - {key: survey-due, show: false}
 
   - start: 2027-01-10
     mon:
-      - "[Logical equivalence and negation][eqv]"
+      - "[Logical equivalence and negation][eqv] [logic]{.module}"
       - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}
     wed:
-      - "[Inference and direct proof][dp]"
+      - "[Inference and direct proof][dp] [proofs]{.module}"
       - {key: worksheet-4, show: false}
     lab:
       - Lab 2
     fri:
-      - "[Contrapositive and contradiction][cc]"
-      - "[Proving non-conditional statements][ncs]"
+      - "[Contrapositive and contradiction][cc] [proofs]{.module}"
+      - "[Proving non-conditional statements][ncs] [proofs]{.module}"
       - {text: "**Homework 1 due**", key: homework-1-due}
       - {text: "**Homework 2 released**", key: homework-2-release}
       - {key: worksheet-5, show: false}
@@ -124,23 +125,23 @@ weeks:
     mon:
       - {text: "**No class: Martin Luther King Jr. Day**", key: mlk-day}
     wed:
-      - "[Sets][sets]"
+      - "[Sets][sets] [sets]{.module}"
       - {text: "**Lab 2 due**", key: lab-2-due}
       - {key: worksheet-6, show: false}
     lab:
       - Lab 3
     fri:
-      - "[Sets][sets]: subsets, power sets, Cartesian products; [proofs with sets][setproof]"
+      - "[Sets][sets]: subsets, power sets, Cartesian products; [proofs with sets][setproof] [sets]{.module}"
       - {text: "**Homework 2 due**", key: homework-2-due}
       - {key: worksheet-7, show: false}
 
   - start: 2027-01-24
     mon:
-      - "[Mathematical induction][ind]"
+      - "[Mathematical induction][ind] [induction]{.module}"
       - {text: "**Lab 3 due**", key: lab-3-due}
       - {key: worksheet-8, show: false}
     wed:
-      - "[Mathematical induction][ind], continued"
+      - "[Mathematical induction][ind], continued [induction]{.module}"
       - "**Review** in the second half of class"
       - {key: worksheet-10, show: false}
     lab:
@@ -151,32 +152,32 @@ weeks:
 
   - start: 2027-01-31
     mon:
-      - "[Loop invariants][li]"
+      - "[Loop invariants][li] [induction]{.module}"
       - {text: "**Lab 4 due**", key: lab-4-due}
       - {key: worksheet-9, show: false}
     wed:
-      - "[Recursive functions][rec]"
+      - "[Recursive functions][rec] [induction]{.module}"
       - {key: worksheet-11, show: false}
     lab:
       - Lab 5
     fri:
-      - "[Recurrence relations][rg]"
+      - "[Recurrence relations][rg] [growth]{.module}"
       - {text: "**Homework 3 due**", key: homework-3-due}
       - {text: "**Homework 4 released**", key: homework-4-release}
       - {key: worksheet-12, show: false}
 
   - start: 2027-02-07
     mon:
-      - "[Recurrence relations][rg], continued"
+      - "[Recurrence relations][rg], continued [growth]{.module}"
       - {text: "**Lab 5 due**", key: lab-5-due}
       - {key: worksheet-13, show: false}
     wed:
-      - "[Growth rates of functions][rg]: big-O"
+      - "[Growth rates of functions][rg]: big-O [growth]{.module}"
       - {key: worksheet-14, show: false}
     lab:
       - Lab 6
     fri:
-      - "[Asymptotic notation][rg]"
+      - "[Asymptotic notation][rg] [growth]{.module}"
       - {text: "**Homework 4 due**", key: homework-4-due}
       - "**Review** (second half)"
       - {key: worksheet-15, show: false}
@@ -190,48 +191,48 @@ weeks:
     lab:
       - "Lab 7: multiplication in the Natural Number Game"
     fri:
-      - "[Relations][rel]"
+      - "[Relations][rel] [relations]{.module}"
       - {text: "**Homework 5 released**", key: homework-5-release}
       - {key: worksheet-16, show: false}
 
   - start: 2027-02-21
     mon:
-      - "[Equivalence relations][rel]; [functions][fr]"
+      - "[Equivalence relations][rel]; [functions][fr] [relations]{.module}"
       - {text: "**Lab 7 due**", key: lab-7-due}
       - {key: worksheet-17, show: false}
     wed:
-      - "[Graphs][gr]: paths, cycles, connectivity"
+      - "[Graphs][gr]: paths, cycles, connectivity [graphs]{.module}"
       - {key: worksheet-18, show: false}
     lab:
       - Lab 8
     fri:
-      - "[Graphs][gr]: breadth-first and depth-first traversal"
+      - "[Graphs][gr]: breadth-first and depth-first traversal [graphs]{.module}"
       - {text: "**Homework 5 due**", key: homework-5-due}
       - {text: "**Homework 6 released**", key: homework-6-release}
       - {key: worksheet-19, show: false}
 
   - start: 2027-02-28
     mon:
-      - "[Graph traversal][gr], continued"
+      - "[Graph traversal][gr], continued [graphs]{.module}"
       - {text: "**Lab 8 due**", key: lab-8-due}
       - {key: worksheet-20, show: false}
     wed:
-      - "[State machines][aut]"
+      - "[State machines][aut] [automata]{.module}"
       - {key: worksheet-21, show: false}
     lab:
       - Lab 9
     fri:
-      - "[Finite automata][dfa]"
+      - "[Finite automata][dfa] [automata]{.module}"
       - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - {key: worksheet-22, show: false}
 
   - start: 2027-03-07
     mon:
-      - "[Trees][tr]"
+      - "[Trees][tr] [trees]{.module}"
       - {text: "**Lab 9 due**", key: lab-9-due}
       - {key: worksheet-23, show: false}
     wed:
-      - "[Tree traversal][tr]"
+      - "[Tree traversal][tr] [trees]{.module}"
       - "**Review** (second half)"
       - {key: worksheet-24, show: false}
     lab:

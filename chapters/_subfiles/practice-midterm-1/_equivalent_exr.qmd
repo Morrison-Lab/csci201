@@ -1,0 +1,8 @@
+::: {#exr-pm1-equivalent answer-space="1in"}
+#### Equivalent or not (2 points)
+
+Use your table from @exr-pm1-truth-table
+to decide whether $P \Rightarrow (Q \land R)$ and $(P \Rightarrow Q) \land R$ are [logically equivalent](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#def-logically-equivalent).
+Give a reason.
+
+:::

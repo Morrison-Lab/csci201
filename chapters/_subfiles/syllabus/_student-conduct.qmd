@@ -8,3 +8,11 @@ the ethical code adopted by nearly every software professional.
 A pattern of failing to follow the ACM Code of Ethics and Professional Conduct
 can negatively affect course grades, up to and including a failing grade for the course.
 Conduct is also considered when determining admission to the major.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+This section is adapted from the "Disruptive Behavior Clause and Classroom Conduct" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::

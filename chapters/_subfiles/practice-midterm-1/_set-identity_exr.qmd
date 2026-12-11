@@ -1,0 +1,7 @@
+::: {#exr-pm1-set-identity answer-space="4in"}
+#### A set identity (8 points)
+
+Prove that [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $A$, $B$ and $C$,
+$(A \cup B) \setminus C = (A \setminus C) \cup (B \setminus C)$.
+
+:::

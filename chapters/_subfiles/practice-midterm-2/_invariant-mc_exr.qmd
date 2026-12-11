@@ -1,0 +1,23 @@
+::: {#exr-pm2-invariant-mc answer-space="0.5in"}
+#### A loop invariant (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+```text
+procedure f(n)   // n >= 0 is an integer
+    i := 0
+    t := 5
+    while i < n
+        i := i + 1
+        t := t + 2i
+    return t
+```
+
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is a [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant) of `f`, true at every test of the [guard](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-guard)?
+
+a. $t = i(i + 1)$
+b. $t = i^2 + 5$
+c. $t = i(i + 1) + 5$
+d. $t = 2i + 5$
+
+:::

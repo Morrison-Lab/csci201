@@ -1,0 +1,7 @@
+::: {#exr-pm1-contrapositive-proof answer-space="3in"}
+#### A proof by contrapositive (6 points)
+
+Prove that for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n^3 + 5$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n$ is even,
+by proving its [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) from @exr-pm1-contrapositive-statement.
+
+:::
