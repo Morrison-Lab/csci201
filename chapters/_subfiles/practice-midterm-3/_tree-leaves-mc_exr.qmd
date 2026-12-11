@@ -1,0 +1,15 @@
+::: {#exr-pm3-tree-leaves-mc answer-space="0.75in"}
+#### Vertices of degree 1 in a tree (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) has $16$ vertices,
+and every vertex has [degree](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) $1$ or $3$.
+How many vertices of degree $1$ does it have?
+
+a. $6$
+b. $7$
+c. $8$
+d. $9$
+
+:::

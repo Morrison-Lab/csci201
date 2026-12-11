@@ -1,0 +1,8 @@
+::: {#exr-pm3-racket-tree answer-space="2.5in"}
+#### Counting vertices with one child in Racket (3 points)
+
+Store [binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) as in the [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) exercise above.
+Write a recursive Racket [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `(one-child t)` that returns the number of vertices of the binary tree `t`
+that have exactly one nonempty [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree).
+
+:::

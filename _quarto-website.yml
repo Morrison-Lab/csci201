@@ -88,6 +88,8 @@ website:
             href: chapters/practice-exams/midterm-1.qmd
           - text: "Practice Midterm 2"
             href: chapters/practice-exams/midterm-2.qmd
+          - text: "Practice Midterm 3"
+            href: chapters/practice-exams/midterm-3.qmd
           - text: "---"
           - text: "Exam Note Sheets"
           - text: "All note sheets"
@@ -157,6 +159,7 @@ website:
             contents:
               - chapters/practice-exams/midterm-1.qmd
               - chapters/practice-exams/midterm-2.qmd
+              - chapters/practice-exams/midterm-3.qmd
           - section: "Exam Note Sheets"
             href: chapters/note-sheets.qmd
             contents:

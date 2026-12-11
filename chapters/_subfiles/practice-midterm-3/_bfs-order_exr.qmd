@@ -1,0 +1,20 @@
+::: {#exr-pm3-bfs-order answer-space="1in"}
+#### Breadth-first search (2 points)
+
+The [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ has the [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) below.
+Each vertex's [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent) are listed in the order the search visits them.
+
+| vertex | neighbors |
+|:---:|:---|
+| $a$ | $d, c$ |
+| $b$ | $f, e$ |
+| $c$ | $a, e$ |
+| $d$ | $f, a$ |
+| $e$ | $b, c, g$ |
+| $f$ | $d, b, g$ |
+| $g$ | $f, e$ |
+
+Run [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs) on $G$ from $d$.
+List the vertices in the order they are marked. <!-- check-term-links: allow: the verb list, not a list data structure -->
+
+:::

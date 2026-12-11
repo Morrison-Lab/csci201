@@ -18,3 +18,6 @@ and then check your answers against the solutions on its page.
 - [Practice Midterm 2](practice-exams/midterm-2.qmd)
   ([PDF without solutions](practice-exams/midterm-2-exercises.pdf)):
   [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction), recursion, [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and growth rates.
+- [Practice Midterm 3](practice-exams/midterm-3.qmd)
+  ([PDF without solutions](practice-exams/midterm-3-exercises.pdf)):
+  [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree).

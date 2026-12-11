@@ -1,0 +1,6 @@
+::: {#exr-pm3-bfs-dist answer-space="1in"}
+#### Distances from the search (2 points)
+
+Give `dist` of each vertex of $G$ after the [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs) from $d$ in the exercise just before this one.
+
+:::

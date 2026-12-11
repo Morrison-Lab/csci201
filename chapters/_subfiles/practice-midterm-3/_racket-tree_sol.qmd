@@ -1,0 +1,21 @@
+::: {#sol-pm3-racket-tree}
+
+```racket
+(define (one-child t)
+  (if (empty? t)
+      0
+      (+ (if (equal? (empty? (second t)) (empty? (third t))) 0 1)
+         (one-child (second t))
+         (one-child (third t)))))
+```
+
+The root of `t` counts when exactly one of `(empty? (second t))` and `(empty? (third t))` is true,
+and the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) adds the counts of the two [subtrees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree).
+
+Full credit needs a base case for the empty [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), <!-- check-term-links: allow: the base case of a recursive function, not of a proof by induction -->
+a correct test for one nonempty subtree,
+and recursive calls on both subtrees whose results are added.
+
+[Tree Traversals](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#sec-racket-trees) stores [binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in Racket and writes recursive functions on them.
+
+:::

@@ -1,0 +1,13 @@
+::: {#sol-pm3-not-injective}
+
+$g(3, 0) = 6$ and $g(0, 2) = 6$,
+but $(3, 0) \ne (0, 2)$.
+So two different pairs have the same value,
+and $g$ is not [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective).
+
+Full credit needs two different pairs with the same value,
+and both values computed.
+
+[Functions as Relations](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html) defines [injective functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective).
+
+:::

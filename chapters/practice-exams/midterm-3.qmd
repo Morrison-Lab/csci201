@@ -1,0 +1,247 @@
+---
+title: "Practice Midterm 3"
+subtitle: "Relations and functions, graphs, finite automata and trees, with solutions"
+number-sections: false
+format:
+  html: default
+  pdf:
+    output-file: midterm-3-exercises.pdf
+    toc: false
+    # Room to work each exercise by hand on a printed copy.
+    filters:
+      - Morrison-Lab/callouty-theorem
+      # custom-callout is listed by path, not as an extension name: Quarto looks
+      # extensions up before a `pre-render` script runs, so the copy that
+      # tools/install-extensions.py fetches would not be found by name.
+      - ../../_extensions/coatless-quarto/custom-callout/customcallout.lua
+      - ../../_extensions/coatless-quarto/custom-callout/fa.lua
+      - Morrison-Lab/answer-space
+    # Number the exercises 1, 2, 3 rather than 0.1, 0.2:
+    # Quarto numbers them within sections, which this page leaves unnumbered.
+    include-before-body:
+      text: '\counterwithout{exercise}{section}'
+answer-space: 2in
+---
+
+{{< include ../../latex-macros/macros.qmd >}}
+
+This practice exam has the length and point total of Midterm 3:
+23 exercises worth 52 points,
+to finish in 50 minutes.
+It covers the same topics,
+and its exercises are new ones of the same kinds.
+It is not graded.
+
+::: {.content-visible when-format="html"}
+Take it on paper first,
+in 50 minutes,
+with only the [Midterm 3 note sheet](../note-sheets/midterm-3.qmd),
+as you will in the exam.
+Download the [exercises as a PDF](midterm-3-exercises.pdf),
+which has no solutions.
+Then check your answers against the solution after each exercise.
+:::
+
+::: {.content-visible when-format="pdf"}
+Take it in 50 minutes,
+with only the Midterm 3 note sheet.
+The solutions are on the course site,
+<https://morrison-lab.github.io/csci201/>,
+under Practice Exams.
+:::
+
+Each solution says what a full-credit answer includes
+and names the chapter of the notes to review if you missed the exercise.
+
+# Multiple choice
+
+Exercises 1 to 6 are worth 2 points each.
+Circle one answer for each.
+
+{{< include ../_subfiles/practice-midterm-3/_symmetric-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_symmetric-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_bijection-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_bijection-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_components-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_components-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_tree-leaves-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_tree-leaves-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_unreachable-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_unreachable-mc_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_full-tree-mc_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_full-tree-mc_sol.qmd >}}
+
+:::
+
+# Written exercises
+
+Show your work and give reasons for each answer.
+
+{{< include ../_subfiles/practice-midterm-3/_equivalence_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_equivalence_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_equivalence-classes_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_equivalence-classes_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_class-count_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_class-count_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_surjective_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_surjective_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_not-injective_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_not-injective_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_inverse_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_inverse_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_bfs-order_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_bfs-order_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_bfs-dist_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_bfs-dist_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_dfs_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_dfs_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_bipartite_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_bipartite_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_dfa-design_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_dfa-design_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_dfa-states_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_dfa-states_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_dfa-runs_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_dfa-runs_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_inorder_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_inorder_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_postorder_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_postorder_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_racket-tree_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_racket-tree_sol.qmd >}}
+
+:::
+
+{{< include ../_subfiles/practice-midterm-3/_racket-value_exr.qmd >}}
+
+::: {.content-visible when-format="html"}
+
+{{< include ../_subfiles/practice-midterm-3/_racket-value_sol.qmd >}}
+
+:::

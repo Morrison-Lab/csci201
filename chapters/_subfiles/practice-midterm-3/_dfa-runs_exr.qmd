@@ -1,0 +1,10 @@
+::: {#exr-pm3-dfa-runs answer-space="1.25in"}
+#### Two runs (2 points)
+
+<!-- multipart-ok: the same question on two input strings -->
+
+Give the [run](https://morrison-lab.github.io/dsc/chapters/automata.html#def-run) of your [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) for $L$,
+from the exercise two before this one,
+on $\mathtt{babaa}$ and on $\mathtt{bbab}$.
+
+:::

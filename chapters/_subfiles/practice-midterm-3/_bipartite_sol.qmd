@@ -1,0 +1,12 @@
+::: {#sol-pm3-bipartite}
+
+Yes: $V_1 = \set{b, c, d, g}$ and $V_2 = \set{a, e, f}$.
+Every edge, $df$, $da$, $fb$, $fg$, $ac$, $be$, $ce$ and $ge$, has one end in each [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set).
+These are the vertices at even and at [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) [distance](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-graph-distance) from $d$ in the [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs).
+
+Full credit needs the two sets,
+and a check of every edge or the reason they work.
+
+[Special Graphs and Representations](https://morrison-lab.github.io/dsc/chapters/special-graphs.html) defines [bipartite graphs](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-bipartite).
+
+:::

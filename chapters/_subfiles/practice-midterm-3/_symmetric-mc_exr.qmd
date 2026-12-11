@@ -1,0 +1,13 @@
+::: {#exr-pm3-symmetric-mc answer-space="0.5in"}
+#### Symmetric but not transitive (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Which [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) $R$ on the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\bbZ$ of [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation) but not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive)?
+
+a. $a \mathrel{R} b$ if $a \le b$
+b. $a \mathrel{R} b$ if $a + b$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd)
+c. $a \mathrel{R} b$ if $a - b$ is even
+d. $a \mathrel{R} b$ if $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $b$
+
+:::

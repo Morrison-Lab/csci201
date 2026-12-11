@@ -1,0 +1,13 @@
+::: {#exr-pm3-bijection-mc answer-space="0.5in"}
+#### A bijection (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Which [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $f : \bbZ \to \bbZ$ is [bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective)?
+
+a. $f(n) = 2 n$
+b. $f(n) = n^2$
+c. $f(n) = 7 - n$
+d. $f(n) = \abs{n} + 1$
+
+:::

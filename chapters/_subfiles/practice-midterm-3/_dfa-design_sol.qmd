@@ -1,0 +1,24 @@
+::: {#sol-pm3-dfa-design}
+
+| state | $\mathtt{a}$ | $\mathtt{b}$ |
+|:---|:---:|:---:|
+| $\to s_0$ | $s_0$ | $s_1$ |
+| $s_1$ | $s_1$ | $s_2$ |
+| $* \, s_2$ | $s_2$ | $s_3$ |
+| $s_3$ | $s_3$ | $s_3$ |
+
+The [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) counts the $\mathtt{b}$s up to $3$.
+Reading $\mathtt{a}$ never changes the state.
+The only accepting state is $s_2$.
+$s_3$ is a [dead state](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dead-state):
+once the DFA has read three $\mathtt{b}$s,
+no more input can bring the count back to two. <!-- check-term-links: allow: a DFA's input symbols, not a function's argument -->
+
+Full credit needs a correct DFA
+with a next state for every state and input, <!-- check-term-links: allow: a DFA's input symbol, not a function's argument -->
+and the initial state and the accepting state marked.
+Other correct DFAs are fine.
+
+[Deterministic Finite Automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) designs DFAs by deciding what each state must remember.
+
+:::

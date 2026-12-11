@@ -1,0 +1,15 @@
+::: {#sol-pm3-inorder}
+
+$b, d, e, g, k, p, r, s$.
+
+The root $k$ has left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) rooted at $d$ and right subtree rooted at $p$.
+$g$ has only a left [child](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-child), $e$;
+$p$ has only a right child, $s$;
+and $s$ has only a left child, $r$.
+[Inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) lists the left subtree, then the root, then the right subtree. <!-- check-term-links: allow: the verb list, not a list data structure -->
+
+Full credit needs the whole order.
+
+[Tree Traversals](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) defines the three orders.
+
+:::

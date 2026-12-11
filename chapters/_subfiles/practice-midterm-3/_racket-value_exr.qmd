@@ -1,0 +1,6 @@
+::: {#exr-pm3-racket-value answer-space="1in"}
+#### Its value on the tree (2 points)
+
+What does `(one-child T)` return for the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` of the [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) and [postorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-postorder) exercises above?
+
+:::

@@ -1,0 +1,24 @@
+::: {#sol-pm3-symmetric-mc}
+
+(b).
+It is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation),
+since $a + b = b + a$.
+It is not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive):
+$0 + 1$ and $1 + 2$ are [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd),
+but $0 + 2$ is even,
+so $0 \mathrel{R} 1$ and $1 \mathrel{R} 2$
+but not $0 \mathrel{R} 2$.
+The other options fail:
+
+- **(a)** It is transitive but not symmetric:
+  $1 \le 2$ but $2 \not\le 1$.
+- **(c)** It is symmetric and transitive
+  (it is an [equivalence relation](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-relation)).
+- **(d)** It is transitive but not symmetric:
+  $1$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $2$,
+  but $2$ does not divide $1$.
+
+[Properties of Relations](https://morrison-lab.github.io/dsc/chapters/relation-properties.html) defines each property,
+with examples of relations that have some and not others.
+
+:::

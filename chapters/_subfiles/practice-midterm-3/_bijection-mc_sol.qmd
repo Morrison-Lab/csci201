@@ -1,0 +1,24 @@
+::: {#sol-pm3-bijection-mc}
+
+(c).
+It is [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective):
+$7 - n = 7 - m$ gives $n = m$.
+It is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective):
+for any [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k$,
+$f(7 - k) = 7 - (7 - k) = k$.
+The other options fail:
+
+- **(a)** It is injective but not surjective:
+  no integer $n$ has $2 n = 1$.
+- **(b)** It is neither:
+  $f(1) = f(-1)$,
+  and no integer $n$ has $n^2 = -1$.
+- **(d)** It is neither:
+  $f(1) = f(-1)$,
+  and no integer $n$ has $\abs{n} + 1 = 0$.
+
+[Functions as Relations](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html) defines [injective functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective),
+[surjective functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective)
+and [bijective functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective).
+
+:::

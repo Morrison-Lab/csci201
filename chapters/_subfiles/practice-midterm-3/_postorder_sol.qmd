@@ -1,0 +1,13 @@
+::: {#sol-pm3-postorder}
+
+$b, e, g, d, r, s, p, k$.
+
+[Postorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-postorder) lists the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the right subtree, then the root. <!-- check-term-links: allow: the verb list, not a list data structure -->
+So the root $k$ comes last,
+and just before it comes $p$, the root of $k$'s right subtree, whose own postorder ends with $p$.
+
+Full credit needs the whole order.
+
+[Tree Traversals](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) defines the three orders.
+
+:::

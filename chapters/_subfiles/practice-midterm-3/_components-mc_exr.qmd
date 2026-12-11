@@ -1,0 +1,29 @@
+::: {#exr-pm3-components-mc answer-space="0.5in"}
+#### Components from an adjacency matrix (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+With its vertices in the order $1, 2, 3, 4, 5$, a [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) has the [adjacency matrix](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-matrix)
+
+$$
+\begin{bmatrix}
+0 & 0 & 1 & 0 & 0
+\\
+0 & 0 & 0 & 1 & 0
+\\
+1 & 0 & 0 & 0 & 1
+\\
+0 & 1 & 0 & 0 & 0
+\\
+0 & 0 & 1 & 0 & 0
+\end{bmatrix}.
+$$
+
+How many [connected components](https://morrison-lab.github.io/dsc/chapters/walks.html#def-connected-component) does it have?
+
+a. $1$
+b. $2$
+c. $3$
+d. $5$
+
+:::

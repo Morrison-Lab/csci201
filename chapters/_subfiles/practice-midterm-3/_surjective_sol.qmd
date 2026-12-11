@@ -1,0 +1,22 @@
+::: {#sol-pm3-surjective}
+
+Let $n \in \bbZ$.
+Then $(-n, n) \in \bbZ \times \bbZ$,
+and
+
+$$
+g(-n, n) = 2 (-n) + 3 n = n.
+$$
+
+So every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) is a value of $g$,
+and $g$ is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective).
+
+Full credit needs an arbitrary integer $n$,
+a pair of integers that $g$ sends to $n$,
+and the check.
+Any other pair $(a, b)$ of integers with $2 a + 3 b = n$ is fine,
+such as $(2 n, -n)$.
+
+[Functions as Relations](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html) defines [surjective functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective).
+
+:::

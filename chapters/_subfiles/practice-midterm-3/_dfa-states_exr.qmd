@@ -1,0 +1,7 @@
+::: {#exr-pm3-dfa-states answer-space="1.25in"}
+#### What each state means (2 points)
+
+For each state of your [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) from the exercise just before this one,
+say what the DFA has read when it is in that state.
+
+:::

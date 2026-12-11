@@ -1,0 +1,6 @@
+::: {#exr-pm3-class-count answer-space="1.25in"}
+#### How many classes (2 points)
+
+How many [equivalence classes](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-class) does the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of the two exercises just before this one have?
+
+:::

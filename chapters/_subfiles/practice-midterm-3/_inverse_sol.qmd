@@ -1,0 +1,22 @@
+::: {#sol-pm3-inverse}
+
+Solve $y = \dfrac{x^3 + 4}{2}$ for $x$:
+$x^3 = 2 y - 4$,
+so $x = \sqrt[3]{2 y - 4}$,
+and
+
+$$
+h^{-1}(y) = \sqrt[3]{2 y - 4}.
+$$
+
+Check:
+$h\paren{h^{-1}(y)} = \dfrac{(2 y - 4) + 4}{2} = y$.
+(Also $h^{-1}\paren{h(x)} = \sqrt[3]{x^3 + 4 - 4} = x$.)
+
+Full credit needs the formula for $h^{-1}$. <!-- check-term-links: allow: the formula for an inverse, not a closed form of a recurrence -->
+The check is the way to catch a mistake before you hand it in.
+
+[Inverse Functions and Composition](https://morrison-lab.github.io/dsc/chapters/inverse-functions.html) shows when a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) has an [inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function)
+and how to check one.
+
+:::

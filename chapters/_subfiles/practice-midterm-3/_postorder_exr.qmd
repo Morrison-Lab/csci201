@@ -1,0 +1,6 @@
+::: {#exr-pm3-postorder answer-space="1in"}
+#### Postorder (2 points)
+
+Write the [postorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-postorder) of the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) $T$ of the exercise just before this one.
+
+:::
