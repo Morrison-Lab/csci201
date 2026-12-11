@@ -2,6 +2,8 @@
 title: "How to Succeed in CSCI 201"
 subtitle: "Study habits that work for a proof-based course"
 number-sections: false
+format:
+  html: default
 ---
 
 {{< include ../latex-macros/macros.qmd >}}

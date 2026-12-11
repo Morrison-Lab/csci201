@@ -312,6 +312,10 @@ format:
     df-print: tibble
     prefer-html: true
   revealjs:
+    # Quarto does not expand {stem}: a page that inherits these project formats
+    # writes a literal "{stem}-slides.html", and every such page overwrites it
+    # (csci201#36). So every page sets `format:` in its front matter, and a page
+    # with slides sets its own `output-file` (as chapters/syllabus.qmd does).
     output-file: "{stem}-slides.html"
     theme: [simple, styles-reveal.scss]
     include-in-header: qwt-reveal-toggle.html
