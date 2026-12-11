@@ -67,9 +67,12 @@ so the topics listed for them are only those their catalog descriptions name.
 
 ### Into CSCI 201
 
+How the topics of CSCI 201 build on each other
+is on [How the Topics Connect](topic-map.qmd).
+
 ```{mermaid}
 %%| label: fig-topics-before
-%%| fig-cap: "The prerequisites' topics that CSCI 201 builds on, and how its own topics build on each other."
+%%| fig-cap: "The prerequisites' topics that CSCI 201 builds on."
 %%| file: _subfiles/course-connections/_topics-before.mmd
 ```
 
