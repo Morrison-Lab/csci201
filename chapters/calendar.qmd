@@ -76,3 +76,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 - Lectures starting between 8:30 and 9:29am (our 9:00 section)
   take their final on {{< var dates.final-13748.long >}}.
 - A class's lab does not change its exam slot.
+
+## Registration deadlines {#sec-registration-deadlines}
+
+{{< include _subfiles/calendar/_registration-deadlines.qmd >}}
