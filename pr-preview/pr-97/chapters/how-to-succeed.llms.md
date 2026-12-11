@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-09 15:20:52 (PST)
+Last modified: 2026-12-11 00:21:00 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -32,25 +32,25 @@ Everyone gets stuck in this course, on a homework problem, a step in a proof, or
 
 You can ask for help too early. If you ask before trying anything, you miss the practice of choosing a technique and finding out where it fails, and the exams will ask you to do that alone. Listening to someone else’s solution in office hours is not the same as finding one.
 
-You can also ask for help too late. Hours of staring at the same problem with no new ideas is exhausting and teaches little. Once you have made a real attempt and run out of things to try, come ask: in class, in office hours, or in a Canvas message. That is what they are for. The same goes for an AI tool: ask it for a hint only after a real attempt, never for the whole solution (see [Collaboration and AI Tools](../chapters/syllabus.llms.md#collaboration-and-ai-tools)).
+You can also ask for help too late. Hours of staring at the same problem with no new ideas is exhausting and teaches little. Once you have made a real attempt and run out of things to try, come ask: in class, in office hours, or in a Canvas message. That is what they are for. The same goes for an AI tool: ask it for a hint only after a real attempt, not for the whole solution (see [Collaboration and AI Tools](../chapters/syllabus.llms.md#collaboration-and-ai-tools)).
 
 Starting assignments early gives you room for both. A problem that seems impossible tonight often makes sense after a night’s sleep, but only if you left yourself that night.
 
 ## Treat Proof Writing as a Skill You Practice
 
-You did not become a programmer by reading about programming; you wrote programs that failed, and fixed them. Proof writing is learned the same way. A proof has its own building blocks, such as direct proof, proof by contradiction and induction, and set phrases, such as “let $x$ be arbitrary”, each with a precise meaning. Knowing them is necessary but not enough: the skill is choosing which to use on a new problem, and that comes only from writing many proofs and getting feedback on them.
+You did not become a programmer by reading about programming; you wrote programs that failed, and fixed them. Proof writing is learned the same way. A proof has its own building blocks, such as [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-direct-proof), [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), and set phrases, such as “let $x$ be arbitrary”, each with a precise meaning. Knowing them is necessary but not enough: the skill is choosing which to use on a new problem, and that comes only from writing many [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) and getting feedback on them.
 
 ## Play with Every Definition
 
 When you meet a new definition, try it on examples before you try to prove anything with it.
 
-For example, the notes say that an integer $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$ if $b = ac$ for some integer $c$. Try it: does $3$ divide $12$? Does $3$ divide $0$? Does $0$ divide $3$? Does $0$ divide $0$? Some of the answers may surprise you, and the definition, not your intuition, decides each one.
+For example, the notes say that an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$ if $b = ac$ for some integer $c$. Try it: does $3$ divide $12$? Does $3$ divide $0$? Does $0$ divide $3$? Does $0$ divide $0$? Some of the answers may surprise you, and the definition, not your intuition, decides each one.
 
 ## Ask Why It Isn’t Some Other Way
 
 A good question to ask of any definition or rule is: why is it this way, and not some other way?
 
-- Why does the definition of [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) require $c$ to be an integer? (What would divide what if $c$ could be any real number?)
+- Why does the definition of [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)? (What would divide what if $c$ could be any [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers)?)
 - Why does the definition of [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime) leave out $1$?
 - Why is the [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) “if $p$, then $q$” true whenever $p$ is false?
 
@@ -58,7 +58,7 @@ Sometimes the answer is that the other way would break something important. Some
 
 ## Check Your Proofs Before You Hand Them In
 
-A program has a compiler and tests to catch mistakes. A proof written on paper has only its readers. (The two [Lean labs](../chapters/syllabus.llms.md#software) show you a computer proof checker, but it checks only proofs written in its own language.)
+A program has a compiler and tests to catch mistakes. A proof written on paper has only its readers. (The two [Lean labs](../chapters/syllabus.llms.md#software) show you a computer proof checker, but it checks only [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) written in its own language.)
 
 So before you submit a proof, read it again, slowly, and check that every step follows from the ones before it. Better still, ask a classmate to read it and tell you where they got lost, or set it aside and read it fresh the next day, as if someone else had written it.
 
@@ -67,7 +67,7 @@ So before you submit a proof, read it again, slowly, and check that every step f
 Rereading notes feels productive but builds little. Instead:
 
 - Redo worksheet problems without looking at your old answers.
-- Pick a theorem from class, hide its proof, and prove it again.
+- Pick a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) from class, hide its proof, and prove it again.
 - Study with the [exam note sheet](../chapters/note-sheets.llms.md) you will have in the exam, so you know where everything on it is.
 - After each midterm comes back, fill in the reflection honestly: which mistakes came from the material, and which from how you studied?
 
