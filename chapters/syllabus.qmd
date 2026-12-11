@@ -67,3 +67,5 @@ I will announce in class any change made after the first day of class.
 {{< include _subfiles/syllabus/_student-conduct.qmd >}}
 
 {{< include _subfiles/syllabus/_services-policies.qmd >}}
+
+{{< include _subfiles/syllabus/_if-you-are-struggling.qmd >}}
