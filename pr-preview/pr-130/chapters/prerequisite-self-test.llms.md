@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-10 01:30:41 (PST)
+Last modified: 2026-12-10 18:57:43 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -38,7 +38,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > *Solution 1*. The [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) is `True`. Here `x % 3` is 2, so `not (x % 3 == 0)` is `True`. Also `x == 2` is `True`, so `x > 4 or x == 2` is `True`. Then `True and True` is `True`.
 >
-> The [Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) chapter treats `and`, `or` and `not` as [operations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation) on truth values, called [logical connectives](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-logical-connective).
+> The [Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) chapter treats [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation") and [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation") as [operations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation) on truth values, called [logical connectives](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-logical-connective).
 
 > **NOTE:**
 >
@@ -75,13 +75,13 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >         count = count + 1
 > ```
 >
-> What is the value of `count` after the code runs?
+> What is the value of [`count`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._count%29%29 "count in the Racket documentation") after the code runs?
 
 > **NOTE:**
 >
 > *Solution 4*. The value is 15. `range(5)` gives `i` the values 0, 1, 2, 3 and 4. For each `i`, `range(i, 5)` has $5 - i$ values, so the inner loop runs 5, 4, 3, 2 and 1 times. The total is $5 + 4 + 3 + 2 + 1 = 15$.
 >
-> An answer of 10 or 20 points to the ends of `range`: `range(a, b)` includes `a` and excludes `b`. Counting loop iterations with a sum like this one starts the chapter [Recurrences and Growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html).
+> An answer of 10 or 20 points to the ends of [`range`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._range%29%29 "range in the Racket documentation"): `range(a, b)` includes `a` and excludes `b`. Counting loop iterations with a sum like this one starts the chapter [Recurrences and Growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html).
 
 > **NOTE:**
 >
@@ -147,7 +147,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > To score yourself, count the exercise as correct if both parts are there and the recursive call is on a shorter list. If the base case is missing, or the [function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) calls itself on the whole list, the function never stops, so count the exercise as missed. If only a detail is wrong, such as `xs[1]` where `xs[1:]` was meant, count it as correct and fix the detail.
 >
-> Pseudocode or another language is fine, as long as the base case and the recursive call are clear. In Racket, `first` and `rest` play the parts of `xs[0]` and `xs[1:]` (see [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)).
+> Pseudocode or another language is fine, as long as the base case and the recursive call are clear. In Racket, [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation") play the parts of `xs[0]` and `xs[1:]` (see [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html)).
 
 > **NOTE:**
 >
