@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 11:24:58 (PST)
+Last modified: 2026-12-11 11:28:58 (PST)
 
 > **NOTE:**
 >
@@ -213,6 +213,14 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
+WWU’s Registrar sets these Winter 2027 deadlines in its [registration deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293):
+
+- Monday, January 11: the last day to add a class without an override.
+- Sunday, January 17: the last day to drop a class without a W on your transcript.
+- Sunday, February 21: the last day to withdraw from a class, which leaves a W on your transcript.
+
+The Registrar’s calendar lists the other deadlines, such as for refunds and for switching to Pass/No Pass.
+
 ### Communication
 
 **Outbound.** I will send official class announcements through Canvas Announcements. Please set Canvas to notify you of them right away, so you do not miss important information: in the course’s Canvas notification settings, set the **Announcement** row’s **Email** column to **Notify immediately**.
@@ -398,10 +406,15 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 The course has three in-class midterm exams, tentatively on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+
 - Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates).
+
 - Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
+
 - The final exam covers the whole course.
+
 - Each midterm lasts 50 minutes. Each midterm is worth 15% of the course grade, unless your final exam grade replaces them.
+
 - The final exam lasts 120 minutes.
 
 The final exam is optional. If your grade on the final is higher than the average of your three midterm grades, I will use your final grade to replace all three of your midterm grades. The final can only improve your grade. If you are satisfied with your grade before the final, you are welcome to skip it; doing so will not affect your course grade.
