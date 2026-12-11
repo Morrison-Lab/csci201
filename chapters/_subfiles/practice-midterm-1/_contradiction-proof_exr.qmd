@@ -1,0 +1,6 @@
+::: {#exr-pm1-contradiction-proof answer-space="3in"}
+#### A proof by contradiction (6 points)
+
+Prove by [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction) that there are no [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$ and $y$ such that $6x + 9y = 1$.
+
+:::

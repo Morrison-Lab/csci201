@@ -1,0 +1,15 @@
+::: {#exr-pm2-stops answer-space="1.5in"}
+#### When does a recursion stop? (2 points)
+
+```racket
+(define (evens-down n)
+  (if (= n 0)
+      '()
+      (cons n (evens-down (- n 2)))))
+```
+
+For example, `(evens-down 6)` returns `'(6 4 2)`.
+For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 0$ does the call `(evens-down n)` stop?
+Explain why.
+
+:::

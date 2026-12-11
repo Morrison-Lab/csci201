@@ -82,7 +82,7 @@ in class, in office hours, or in a Canvas message.
 That is what they are for.
 The same goes for an AI tool:
 ask it for a hint only after a real attempt,
-never for the whole solution
+not for the whole solution
 (see [Collaboration and AI Tools](syllabus.qmd#collaboration-and-ai-tools)).
 
 Starting assignments early gives you room for both.
@@ -96,12 +96,12 @@ You did not become a programmer by reading about programming;
 you wrote programs that failed, and fixed them.
 Proof writing is learned the same way.
 A proof has its own building blocks,
-such as direct proof, proof by contradiction and induction,
+such as [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-direct-proof), [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction),
 and set phrases, such as "let $x$ be arbitrary",
 each with a precise meaning.
 Knowing them is necessary but not enough:
 the skill is choosing which to use on a new problem,
-and that comes only from writing many proofs and getting feedback on them.
+and that comes only from writing many [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) and getting feedback on them.
 
 ## Play with Every Definition
 
@@ -109,7 +109,7 @@ When you meet a new definition,
 try it on examples before you try to prove anything with it.
 
 For example,
-the notes say that an integer $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$
+the notes say that an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$
 if $b = ac$ for some integer $c$.
 Try it:
 does $3$ divide $12$?
@@ -126,8 +126,8 @@ why is it this way, and not some other way?
 
 - Why does the definition of
   [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides)
-  require $c$ to be an integer?
-  (What would divide what if $c$ could be any real number?)
+  require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)?
+  (What would divide what if $c$ could be any [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers)?)
 - Why does the definition of
   [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime)
   leave out $1$?
@@ -146,7 +146,7 @@ you learn how the ideas fit together.
 A program has a compiler and tests to catch mistakes.
 A proof written on paper has only its readers.
 (The two [Lean labs](syllabus.qmd#software) show you a computer proof checker,
-but it checks only proofs written in its own language.)
+but it checks only [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) written in its own language.)
 
 So before you submit a proof,
 read it again, slowly,
@@ -156,13 +156,22 @@ ask a classmate to read it and tell you where they got lost,
 or set it aside and read it fresh the next day,
 as if someone else had written it.
 
+Stanford's CS103 staff list what to look for on that reread <!-- check-term-links: allow: "list" is the verb here, not the Racket data structure -->
+in their [Proofwriting Checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/proofwriting_checklist):
+state what you assume and what you will show,
+introduce every variable before you use it,
+and make every sentence do work in the argument,
+among other items, each with worked examples.
+They also post a [checklist for proofs about discrete structures](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/discrete_structures_checklist)
+and an [induction checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/induction_checklist).
+
 ## Study for Exams by Doing, Not Rereading
 
 Rereading notes feels productive but builds little.
 Instead:
 
 - Redo worksheet problems without looking at your old answers.
-- Pick a theorem from class, hide its proof, and prove it again.
+- Pick a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) from class, hide its proof, and prove it again.
 - Study with the [exam note sheet](note-sheets.qmd)
   you will have in the exam,
   so you know where everything on it is.

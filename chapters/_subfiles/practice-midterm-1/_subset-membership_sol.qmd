@@ -1,0 +1,16 @@
+::: {#sol-pm1-subset-membership}
+
+(d).
+The [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of $A$ are $3$, $\set{4, 5}$ and $\emptyset$.
+Both $\emptyset$ and $3$ are elements of $A$,
+so $\set{\emptyset, 3} \subseteq A$.
+Option (a) is false
+because $4$ is an element of the element $\set{4, 5}$, not of $A$.
+Option (b) is false
+because $\set{3}$ is not one of the three elements.
+Option (c) is false
+because $4 \notin A$.
+
+[Sets](https://morrison-lab.github.io/mcs/chapters/sets.html) separates membership from [subsets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset).
+
+:::

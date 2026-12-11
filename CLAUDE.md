@@ -12,6 +12,10 @@ logic, proofs, sets, functions, induction and recursion in [`Morrison-Lab/mcs`](
 functional programming in [`Morrison-Lab/ifp`](https://github.com/Morrison-Lab/ifp),
 and relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc)
 (split out of mcs on 2026-12-08).
+The course-connections diagrams also link to the notes of later courses:
+[`Morrison-Lab/ccds`](https://github.com/Morrison-Lab/ccds) (computability and complexity),
+[`Morrison-Lab/afl`](https://github.com/Morrison-Lab/afl) (automata and formal languages)
+and [`Morrison-Lab/dsa`](https://github.com/Morrison-Lab/dsa) (data structures and algorithms).
 Assessments are in the private `Morrison-Lab/mcsg`;
 link to the notes' chapters with absolute URLs.
 It was created from the [`qwt`](https://github.com/Morrison-Lab/qwt) website template on 2026-11-05
@@ -35,7 +39,13 @@ Authoritative style guides:
   vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels)),
   and `Morrison-Lab/rainbow-parens`, which colors matching brackets by nesting depth in HTML math and code
   (from [`Morrison-Lab/rainbow-parens`](https://github.com/Morrison-Lab/rainbow-parens);
-  update it with `quarto add Morrison-Lab/rainbow-parens`, not by hand)
+  update it with `quarto add Morrison-Lab/rainbow-parens`, not by hand),
+  and `Morrison-Lab/racket-doc-links`, which links Racket names to their definitions in the [Racket documentation](https://docs.racket-lang.org/), as `code-link` does for R:
+  names in inline code in every format, and names in racket code blocks in HTML and revealjs only;
+  a name the page binds with one of the forms listed in [its README](https://github.com/Morrison-Lab/racket-doc-links#readme) is not linked (it expands no macros)
+  (from [`Morrison-Lab/racket-doc-links`](https://github.com/Morrison-Lab/racket-doc-links);
+  update it with `quarto add Morrison-Lab/racket-doc-links`, not by hand).
+  Since v0.2.0 it also links Python library names in python code blocks to the [Python documentation](https://docs.python.org/3/) the same way
 - `tools/install-extensions.py` --- `pre-render` step that fetches `coatless-quarto/custom-callout`, which is under the AGPL 3.0, so it is not vendored
   ([csci201#32](https://github.com/Morrison-Lab/csci201/issues/32)); a copy of mcs's script.
   The filters list it by path, because Quarto resolves an extension by name before the `pre-render` step runs
@@ -49,7 +59,11 @@ Authoritative style guides:
 - `styles.css` --- website styling; `styles-reveal.scss`, `qwt-reveal-toggle.html` (the same four-theme dropdown for slides), and the `revealjs-*.lua` filters drive the reveal.js slide output
 - `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Where 201 Fits" page (`chapters/course-connections.qmd`);
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
-  so edit the YAML and rerun it (`check-course-connections.yml` fails on stale output)
+  so edit the YAML and rerun it (`check-generated-files.yml`, gha's `check-generated-files`, fails on stale output).
+  The script also writes the "Lecture Notes" navbar menu and sidebar section in `_quarto-website.yml`, after their `BEGIN lecture-notes-*` comments (each block runs to the next line indented less than its comment, so it stays last in its list),
+  with one link per notes site that CSCI 201's topics link to (`notes_sites` in the YAML titles them).
+  Each module's `number` (the order the course first teaches it) labels its box in the module diagram,
+  and the script writes the numbers to `chapters/_module-numbers.yml`, from which `module-tags.lua` turns the calendar's `[sets]{.module}` tags into linked "(Module 4)"s
 - `data/calendar.yml`, `tools/calendar.py` --- the one place the course's dates are written.
   The script writes the Calendar page's table (`chapters/_subfiles/calendar/_table.qmd`),
   `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools),
@@ -61,7 +75,12 @@ Authoritative style guides:
   and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`,
   and each week's optional book sections, used in the syllabus schedule as `{{< var readings.w4 >}}`).
   Never type a course date into a page: add a key in the YAML and use its variable.
-  `check-course-connections.yml` also fails when these outputs are stale
+  Each lecture topic's text ends with its module tag, such as `[sets]{.module}`.
+  `check-generated-files.yml` also fails when these outputs are stale
+- `chapters/practice-exams.qmd`, `chapters/practice-exams/`, `chapters/_subfiles/practice-midterm-*/` --- the ungraded practice midterms and their solutions
+  ([csci201#91](https://github.com/Morrison-Lab/csci201/issues/91)).
+  They are public, so their sources live here and not in the grading repository;
+  write each item new, and keep the graded exams' items out of them
 - `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
   Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
   Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here
