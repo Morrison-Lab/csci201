@@ -14,7 +14,7 @@
 | [Injective](https://morrison-lab.github.io/dsc/chapters/relations.html#def-injective) $f : A \to B$ | $\forall a_1, a_2 \in A, ((f(a_1) = f(a_2)) \Rightarrow (a_1 = a_2))$ |
 | [Surjective](https://morrison-lab.github.io/dsc/chapters/relations.html#def-surjective) | $\forall b \in B, \exists a \in A, f(a) = b$ |
 | [Bijective](https://morrison-lab.github.io/dsc/chapters/relations.html#def-bijective) | injective and surjective |
-| [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a bijection | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
+| [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [bijection](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
 | [Floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) | $\floor{x} = \max \set{n \in \bbZ : n \le x}$ |
 
-: Relations and functions. {#tbl-ns-relations-functions tbl-colwidths="[42,58]"}
+: Relations and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). {#tbl-ns-relations-functions tbl-colwidths="[42,58]"}

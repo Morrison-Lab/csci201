@@ -1,0 +1,13 @@
+::: {#exr-pm2-big-o-mc answer-space="0.5in"}
+#### A true big-O statement (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is true?
+
+a. $n^3 = \bigO{n^2 \log_2 n}$
+b. $3^n = \bigO{2^n}$
+c. $n! = \bigO{2^n}$
+d. $\log_2 (n^5) = \bigO{\log_2 n}$
+
+:::

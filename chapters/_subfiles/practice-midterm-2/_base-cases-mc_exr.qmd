@@ -1,0 +1,17 @@
+::: {#exr-pm2-base-cases-mc answer-space="0.5in"}
+#### Base cases for a strong induction (2 points)
+
+<!-- multipart-ok: the lettered lines are the options of one single-choice question -->
+
+A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $u_0 = 1$, $u_1 = 1$, $u_2 = 2$,
+and $u_n = u_{n-1} + u_{n-3}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$.
+A [proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) shows that $u_n \le 2^n$ for every integer $n \ge 0$.
+Its inductive step proves the bound for $u_n$ from the bounds for $u_{n-1}$ and $u_{n-3}$.
+Which [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) does the proof need?
+
+a. $n = 0$ only
+b. $n = 0$ and $n = 1$
+c. $n = 0$, $n = 1$ and $n = 2$
+d. $n = 0$, $n = 1$, $n = 2$ and $n = 3$
+
+:::

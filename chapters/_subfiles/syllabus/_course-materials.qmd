@@ -4,3 +4,11 @@ Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 or other course materials given out on Canvas.
 The lecture notes on this site are open,
 under the license on the [home page](../index.qmd).
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The rule against selling or distributing course materials is adapted from the "In-class Behavior, Norms, and University Policies" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
+[Western Washington University](https://www.wwu.edu/).
+:::

@@ -1,7 +1,7 @@
 :::{#exr-prereq-queue}
 #### A queue
 
-Start with an empty queue and perform these operations in order,
+Start with an empty [queue](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) and perform these operations in order, <!-- check-term-links: allow: enqueue and dequeue are data-structure operations, not the math sense -->
 where "add" puts a value at the back
 and "remove" takes the value at the front:
 
