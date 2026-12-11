@@ -8,7 +8,8 @@ For the [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) of t
 - $s_3$: a string with three or more $\mathtt{b}$s.
 
 Full credit needs a meaning for every state that matches its transitions:
-reading $\mathtt{a}$ keeps the count, and reading $\mathtt{b}$ adds one to it.
+reading $\mathtt{a}$ keeps the count,
+and reading $\mathtt{b}$ adds one to it.
 
 [Deterministic Finite Automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) designs DFAs by deciding what each state must remember.
 

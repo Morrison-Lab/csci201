@@ -3,7 +3,10 @@
 $d, f, b, e, c, a, g$.
 
 From $d$ the search goes to $f$,
-then $b$, then $e$, then $c$, then $a$,
+then $b$,
+then $e$,
+then $c$,
+then $a$,
 whose [neighbors](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent) $d$ and $c$ are already marked.
 It returns to $e$,
 whose last neighbor $g$ is not yet marked.

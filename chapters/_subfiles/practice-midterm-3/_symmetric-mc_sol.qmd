@@ -1,7 +1,8 @@
 ::: {#sol-pm3-symmetric-mc}
 
 (b).
-It is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation), since $a + b = b + a$.
+It is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation),
+since $a + b = b + a$.
 It is not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive):
 $0 + 1$ and $1 + 2$ are [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd),
 but $0 + 2$ is even,
