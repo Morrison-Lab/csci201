@@ -6,7 +6,7 @@ How the topics of CSCI 201 build on each other
 
 Published
 
-Last modified: 2026-12-11 12:00:49 (PST)
+Last modified: 2026-12-11 12:05:09 (PST)
 
 This page shows how the topics of CSCI 201 build on each other. Its topics fall into a few threads, each drawn below: logic and proof, the discrete structures ([sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata), and recursion, which runs from [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) to [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) in Racket. The diagrams show where the threads meet. [Where 201 Fits](../chapters/course-connections.llms.md) shows how the same topics build on earlier courses and feed later ones. For the finest detail, the [dependency tree](https://morrison-lab.github.io/mcs/dependency-tree.html) of the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes draws every definition and [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in those notes and the results each one uses.
 

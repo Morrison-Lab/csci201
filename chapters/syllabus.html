@@ -203,6 +203,16 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-exr.callout {
   border-left-color: #FFA500;
 }
@@ -213,15 +223,25 @@ div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
+div.callout-proof.callout {
+  border-left-color: #37474F;
 }
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
 }
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cor.callout {
+  border-left-color: #00838F;
+}
+div.callout-cor.callout-style-default .callout-header {
+  background-color: rgba(0, 131, 143, 0.13);
+}
+div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-prp.callout {
   border-left-color: #827717;
@@ -243,36 +263,6 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-lem.callout {
-  border-left-color: #1565C0;
-}
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
-}
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-cor.callout {
-  border-left-color: #00838F;
-}
-div.callout-cor.callout-style-default .callout-header {
-  background-color: rgba(0, 131, 143, 0.13);
-}
-div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-solution.callout {
-  border-left-color: #4E342E;
-}
-div.callout-solution.callout-style-default .callout-header {
-  background-color: rgba(78, 52, 46, 0.13);
-}
-div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-exm.callout {
   border-left-color: #6A1B9A;
 }
@@ -283,15 +273,15 @@ div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-lem.callout {
+  border-left-color: #1565C0;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-remark.callout {
   border-left-color: #AD1457;
@@ -302,6 +292,16 @@ div.callout-remark.callout-style-default .callout-header {
 div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-solution.callout {
+  border-left-color: #4E342E;
+}
+div.callout-solution.callout-style-default .callout-header {
+  background-color: rgba(78, 52, 46, 0.13);
+}
+div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -944,7 +944,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-11 12:00:49 (PST)</p>
+      <p class="date">Last modified: 2026-12-11 12:05:09 (PST)</p>
     </div>
   </div>
   
@@ -1106,7 +1106,12 @@ Communication Facility 463
 <h3 class="unnumbered anchored" data-anchor-id="textbooks-and-readings">Textbooks and Readings</h3>
 <p>The course notes are this site, <a href="https://morrison-lab.github.io/mcs/"><em>Math for Computer Science</em> (mcs)</a>. Its definitions come from the lab’s <a href="https://morrison-lab.github.io/mds/"><em>Math for Data Science</em> (mds)</a> notes, which also cover background mathematics this course builds on.</p>
 <p>These notes are the required text; you do not need to buy a textbook.</p>
-<p>The readings in the <a href="#schedule">schedule</a> are sections of <a href="https://condor.depaul.edu/sepp/DM5e.htm"><em>Discrete Mathematics with Applications</em></a> (5th ed.), by Susanna Epp. This book is recommended, not required: its readings and exercises give more practice, but nothing graded depends on it.</p>
+<p>The <a href="#schedule">schedule</a> and each homework also list optional readings in three books. <!-- check-term-links: allow: the verb, not a Racket list --> They are recommended, not required: their readings and exercises give more practice, but nothing graded depends on them.</p>
+<ul>
+<li><a href="https://condor.depaul.edu/sepp/DM5e.htm"><em>Discrete Mathematics with Applications</em></a> (5th ed.), by Susanna Epp (Cengage); the readings give its sections.</li>
+<li><a href="https://mfleck.cs.illinois.edu/building-blocks/version-1.4/building-blocks.html"><em>Building Blocks for Theoretical Computer Science</em></a> (version 1.4), by Margaret Fleck, which can be read at no cost on the author’s webpage; the readings give its chapters.</li>
+<li><a href="https://highered.mheducation.com/sites/125967651x/information_center_view0/"><em>Discrete Mathematics and Its Applications</em></a> (8th ed.), by Kenneth Rosen (McGraw Hill, 2019); the readings give its sections.</li>
+</ul>
 <p>For the <a href="https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming">functional programming</a> half of the course:</p>
 <ul>
 <li><a href="https://docs.racket-lang.org/guide/"><em>The Racket Guide</em></a>, free on the <a href="https://racket-lang.org/">Racket</a> website, is the reference for the language the labs use (<code>#lang racket</code>).</li>
@@ -1124,8 +1129,6 @@ Communication Facility 463
 </ul>
 <p>Other useful references for discrete mathematics:</p>
 <ul>
-<li><a href="https://highered.mheducation.com/sites/125967651x/information_center_view0/"><em>Discrete Mathematics and Its Applications</em></a>, by Kenneth Rosen (8th ed., McGraw Hill, 2019); any recent edition will do.</li>
-<li><a href="https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html"><em>Building Blocks for Theoretical Computer Science</em></a>, by Margaret Fleck, which can be read at no cost on <a href="https://mfleck.cs.illinois.edu/building-blocks/index-sp2020.html">the author’s webpage</a>.</li>
 <li><a href="https://web.stanford.edu/class/cs103x/cs103x-notes.pdf"><em>Discrete Structures: Lecture Notes</em></a>, by Vladlen Koltun (Stanford University, 2008), free notes on <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">sets</a>, <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">induction</a>, number theory, <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relations</a>, functions and logic.</li>
 <li><a href="https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735"><em>Discrete Mathematics for Data Science</em></a>, by Jack Pope (Chapman &amp; Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.</li>
 <li><em>Practical Discrete Mathematics</em>, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges">graphs</a> and <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">trees</a> in <a href="https://www.python.org/">Python</a>; its code is <a href="https://github.com/PacktPublishing/Practical-Discrete-Mathematics">on GitHub</a>.</li>
@@ -1215,7 +1218,7 @@ Communication Facility 463
 <h2 class="unnumbered anchored" data-anchor-id="how-the-class-runs">How the Class Runs</h2>
 <section id="schedule" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="schedule">Schedule</h3>
-<p>The topics and dates of future lectures may change. The <a href="../chapters/calendar.html">course calendar</a> gives the day-by-day agenda, including every deadline; the table below gives the topics and readings week by week. Readings are sections of Epp’s <a href="https://condor.depaul.edu/sepp/DM5e.htm"><em>Discrete Mathematics with Applications</em></a> (5th ed.), which is recommended, not required. Classes begin on Tuesday, January 5, <!-- check-term-links: allow: class meetings or courses, not equivalence classes --> so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr.&nbsp;Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.</p>
+<p>The topics and dates of future lectures may change. The <a href="../chapters/calendar.html">course calendar</a> gives the day-by-day agenda, including every deadline; the table below gives the topics and readings week by week. The required reading is the notes chapters each topic links. The Reading column lists the matching parts of three optional books, <!-- check-term-links: allow: the verb, not a Racket list --> described under <a href="#textbooks-and-readings">Textbooks and Readings</a>: sections of Epp and Rosen, and chapters of Fleck. Each homework lists its own reading too. <!-- check-term-links: allow: the verb, not a Racket list --> Classes begin on Tuesday, January 5, <!-- check-term-links: allow: class meetings or courses, not equivalence classes --> so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr.&nbsp;Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -1232,70 +1235,70 @@ Communication Facility 463
 <td style="text-align: left;"><p>Jan 5–8</p></td>
 <td style="text-align: left;">Introduction to <a href="https://morrison-lab.github.io/ifp/chapters/functional-programming.html">functional programming</a>; <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html">propositional logic</a>, <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html">predicates and quantifiers</a>, <a href="https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html">logical equivalence and negation</a></td>
 <td style="text-align: left;"><a href="#quiz-0">Quiz 0</a>; <a href="#syllabus-quiz">syllabus quiz</a>; Lab 1</td>
-<td style="text-align: left;">1.1, 2.1–2.3, 3.1</td>
+<td style="text-align: left;"><p>Epp sections 1.1, 2.1–2.2 and 3.1–3.3; Fleck chapter 2; Rosen sections 1.1–1.2 and 1.4–1.5</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">2</td>
 <td style="text-align: left;"><p>Jan 11–15</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">Proofs</a>: <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html">inference and direct proof</a>, <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html">contrapositive, and contradiction</a></td>
 <td style="text-align: left;">Lab 2; Homework 1</td>
-<td style="text-align: left;">4.1–4.2, 4.4</td>
+<td style="text-align: left;"><p>Epp sections 2.3, 3.4, 4.1–4.2, 4.4–4.5 and 4.7–4.8; Fleck chapters 3 and 18; Rosen sections 1.3 and 1.6–1.8</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">3</td>
 <td style="text-align: left;"><p>Jan 18–22</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html">Proofs, continued</a>; <a href="https://morrison-lab.github.io/mcs/chapters/sets.html">sets</a> and <a href="https://morrison-lab.github.io/mcs/chapters/functions.html">functions</a></td>
 <td style="text-align: left;">Lab 3; Homework 2</td>
-<td style="text-align: left;">1.2–1.3, 4.7–4.8</td>
+<td style="text-align: left;"><p>Epp sections 1.2 and 6.1–6.3; Fleck chapter 5; Rosen sections 2.1–2.2</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">4</td>
 <td style="text-align: left;"><p>Jan 25–29</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/induction.html">Mathematical induction</a>, including <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction">strong induction</a></td>
 <td style="text-align: left;"><strong>Midterm 1</strong>, Friday, Jan 29<!-- check-term-links: allow: bold marks an exam on the schedule, not a defined term -->; Lab 4 (the Natural Number Game, in <a href="https://lean-lang.org/">Lean</a>)</td>
-<td style="text-align: left;">5.1–5.2</td>
+<td style="text-align: left;"><p>Epp sections 5.1–5.4; Fleck chapter 12; Rosen sections 5.1–5.2</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">5</td>
 <td style="text-align: left;"><p>Feb 1–5</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/loop-invariants.html">Loop invariants</a>; <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html">recursive functions</a>; <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations">recurrence relations</a></td>
 <td style="text-align: left;">Lab 5; Homework 3</td>
-<td style="text-align: left;">5.4–5.6</td>
+<td style="text-align: left;"><p>Epp sections 5.5–5.9; Fleck chapter 13; Rosen sections 5.3–5.5 and 8.1–8.2</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">6</td>
 <td style="text-align: left;"><p>Feb 8–12</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates">Growth rates of functions</a> (<a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o">big-O</a> and <a href="https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation">asymptotic notation</a>)</td>
 <td style="text-align: left;">Lab 6; Homework 4</td>
-<td style="text-align: left;">11.2–11.3</td>
+<td style="text-align: left;"><p>Epp sections 11.1–11.4; Fleck chapter 15; Rosen sections 3.2–3.3</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">7</td>
 <td style="text-align: left;"><p>Feb 15–19</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/relations.html">Relations</a>; <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">graphs</a>: <a href="https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path">paths</a>, <a href="https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle">cycles</a>, and <a href="https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected">connectivity</a></td>
 <td style="text-align: left;"><strong>Midterm 2</strong>, Wednesday, Feb 17<!-- check-term-links: allow: bold marks an exam on the schedule, not a defined term -->; Lab 7 (the Natural Number Game, in <a href="https://lean-lang.org/">Lean</a>)</td>
-<td style="text-align: left;">1.4, 8.1–8.3, 10.1</td>
+<td style="text-align: left;"><p>Epp sections 1.3 and 8.1–8.3; Fleck chapter 6; Rosen sections 9.1, 9.3 and 9.5</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">8</td>
 <td style="text-align: left;"><p>Feb 22–26</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/graphs.html">Graphs</a>: <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs">breadth-first</a> and <a href="https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs">depth-first traversal</a></td>
 <td style="text-align: left;">Lab 8; Homework 5</td>
-<td style="text-align: left;">10.1, 10.3, class notes</td>
+<td style="text-align: left;"><p>Epp sections 1.4, 4.9, 7.1–7.3 and 10.1–10.3; Fleck chapters 7–9; Rosen sections 2.3 and 10.1–10.4</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">9</td>
 <td style="text-align: left;"><p>Mar 1–5</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/automata.html">State machines</a> and <a href="https://morrison-lab.github.io/dsc/chapters/dfa.html">finite automata</a></td>
 <td style="text-align: left;">Lab 9; Homework 6</td>
-<td style="text-align: left;">12.2</td>
+<td style="text-align: left;"><p>Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3</p></td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">10</td>
 <td style="text-align: left;"><p>Mar 8–12</p></td>
 <td style="text-align: left;"><a href="https://morrison-lab.github.io/dsc/chapters/trees.html">Trees</a> and <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html">their traversal</a></td>
 <td style="text-align: left;">Lab 10; <strong>Midterm 3</strong>, Friday, Mar 12<!-- check-term-links: allow: bold marks an exam on the schedule, not a defined term --></td>
-<td style="text-align: left;">10.4–10.6</td>
+<td style="text-align: left;"><p>Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3</p></td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;">Finals</td>
@@ -1307,6 +1310,22 @@ Communication Facility 463
 </tbody>
 </table>
 <p>The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.</p>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Note</span>Source
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>The Reading column’s section numbers come from each book’s table of contents: Epp’s 5th edition as listed on <a href="https://www.webassign.net/features/textbooks/eppdiscmath5/details.html">WebAssign’s page for the book</a>, the <a href="https://mfleck.cs.illinois.edu/building-blocks/version-1.4/building-blocks.html">contents of version 1.4</a> of Fleck’s book, and the contents pages of Rosen’s 8th edition.</p>
+</div>
+</div>
+</div>
 <p>WWU’s Registrar sets these Winter 2027 deadlines in its <a href="https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293">registration deadline calendar</a>:</p>
 <ul>
 <li>Monday, January 11: the last day to add a class without an override.</li>
@@ -1350,7 +1369,7 @@ Communication Facility 463
 <p>You are all on your way to becoming professional computer scientists, and I want every one of you to succeed.</p>
 <p>Class time is for working on problems, not only for listening. You will be asked to think about questions on your own, write down answers, discuss them in small groups, and share your answers with the class. Sometimes you may be asked to write on the board. I will give you time to think things through before you are put on the spot. Please give me feedback about the structure of the class, the activities, or group dynamics.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1359,7 +1378,7 @@ Communication Facility 463
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The two paragraphs above are adapted from the “Culture and Environment” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>, <a href="https://www.wwu.edu/">Western Washington University</a>.</p>
 </div>
@@ -1393,7 +1412,7 @@ Communication Facility 463
 <h4 class="unnumbered anchored" data-anchor-id="worksheets">Worksheets</h4>
 <p>Most classes include a worksheet: guided practice that reinforces the day’s concepts and prepares you for the exams. Please keep your worksheets organized and bring them to later classes. You are encouraged to work on worksheet problems with classmates, but each student submits their own work and should be able to explain it. I will post selected worksheet solutions after the submission deadline, and review common mistakes at the start of the next class. Most midterm and final exam questions will be adapted from worksheet problems.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1402,7 +1421,7 @@ Communication Facility 463
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>This description of the worksheets is adapted from the “Weekly Worksheets” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>.</p>
 </div>
@@ -1428,7 +1447,7 @@ Communication Facility 463
 <h3 class="unnumbered anchored" data-anchor-id="mid-quarter-survey">Mid-Quarter Survey</h3>
 <p>In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. It opens on Wednesday, February 3 and closes on Wednesday, February 10; Canvas gives the closing time. Every question is optional, and it is not graded. In the class after it closes, I will summarize the responses, with what I will change, and what I will keep and why.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1437,7 +1456,7 @@ Communication Facility 463
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The mid-quarter survey, and summarizing it in class with what will change, is adapted from the Assessment for Learning indicators of the <a href="https://sites.google.com/view/betterstem/home">BETTER in STEM</a> instructional framework (Building Educational Theory Through Enacting Reforms in STEM, <a href="https://smate.wwu.edu/better-stem-nsf-2111613">NSF award 2111613</a>).</p>
 </div>
@@ -1548,7 +1567,7 @@ hours and any time my door is open you are welcome to drop in."
 </table>
 <p>Thresholds for plus and minus grades are at my discretion. The overall grade Canvas displays may be inaccurate; the weights above are the ones that count.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1557,7 +1576,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The letter-grade scale is adapted from the “Assessment and Grading” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>, <a href="https://www.wwu.edu/">Western Washington University</a>.</p>
 </div>
@@ -1587,7 +1606,7 @@ hours and any time my door is open you are welcome to drop in."
 <li>Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.</li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1596,7 +1615,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The completion scale and the write-up guidelines are adapted from the “Assignments” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>.</p>
 </div>
@@ -1612,7 +1631,7 @@ hours and any time my door is open you are welcome to drop in."
 <li>Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.</li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1621,7 +1640,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The attendance and deadline rules for labs are adapted from the “Labs” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>.</p>
 </div>
@@ -1645,7 +1664,7 @@ hours and any time my door is open you are welcome to drop in."
 <p>This rule borrows the main idea of standards-based grading <span class="citation" data-cites="buckmiller2017questioning elsinger2020standards">(<a href="#ref-buckmiller2017questioning" role="doc-biblioref">Buckmiller et al. 2017</a>; <a href="#ref-elsinger2020standards" role="doc-biblioref">Elsinger and Lewis 2020</a>)</span>: your exam grade should measure how well you have mastered the course’s skills by the end of the course, not how quickly you mastered them. Each midterm checks one part of the course soon after we cover it, so that you and I find out early what needs more work. The final exam is a second chance to show your mastery of the whole course, after you have had time to learn from your midterms. Unlike full standards-based grading, the final replaces your midterm grades together, not one topic at a time.</p>
 <p>When Midterms 1 and 2 come back, you will fill in a short, ungraded reflection in class, on how you prepared, what kind of mistake cost each point, and what you will do differently before the next exam. I read every one to decide what to review. Before the final, an optional review sheet asks you to sort worksheet problems into ones that feel easy and ones that feel hard, and to write new problems like the hard ones.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1654,7 +1673,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The midterm reflections and the review sheet are adapted from the Assessment for Learning indicators of the <a href="https://sites.google.com/view/betterstem/home">BETTER in STEM</a> instructional framework (Building Educational Theory Through Enacting Reforms in STEM, <a href="https://smate.wwu.edu/better-stem-nsf-2111613">NSF award 2111613</a>).</p>
 </div>
@@ -1679,7 +1698,7 @@ hours and any time my door is open you are welcome to drop in."
 <h4 class="unnumbered anchored" data-anchor-id="grading-questions">Grading Questions</h4>
 <p>If you have a question about a grade, send it to me in writing, as a Canvas message (see <a href="#communication">Communication</a>), within 48 hours of the graded work being returned. You will never lose points for asking.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1688,7 +1707,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The 48-hour window for grading questions is adapted from the “Revisions and grade disputes” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>.</p>
 </div>
@@ -1706,7 +1725,7 @@ hours and any time my door is open you are welcome to drop in."
 </ul>
 <p>Please talk to me <em>in advance</em> if you need an accommodation or an extension; the day an assignment is due is too late. If you miss a deadline or an exam because of a medical emergency, contact me as soon as possible to discuss arrangements.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1715,7 +1734,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The homework deadline, its automatic extension and the advance-notice rule are adapted from the “Assignments” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>, <a href="https://www.wwu.edu/">Western Washington University</a>.</p>
 </div>
@@ -1737,7 +1756,7 @@ hours and any time my door is open you are welcome to drop in."
 <p>Where AI tools are allowed, you may use them however you like, including for writing answers and code: the collaboration rule above is about people and other sources, not AI tools. Still, students who rely heavily on AI tools often struggle on exams, where the tools are not available. My advice is to use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” <strong>Please say whether you used an AI tool, and name it,</strong> on each homework, worksheet and lab. This is a request, not a graded rule: it tells me how students use these tools. I disclose my own use too: I used AI tools extensively to write and check the course materials, and I am responsible for their content.</p>
 <p>Exams and in-class quizzes are solo: work alone, without help from anyone else and without AI tools. On an exam, the only aid allowed is the note sheet handed out with the exam, as described under <a href="#exams">Exams</a>.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1746,7 +1765,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>The collaboration rules and parts of the AI policy are adapted from the “Group Work” and “Artificial Intelligence Policy” sections of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>.</p>
 </div>
@@ -1764,7 +1783,7 @@ hours and any time my door is open you are welcome to drop in."
 <h3 class="unnumbered anchored" data-anchor-id="student-conduct">Student Conduct</h3>
 <p>I am committed to maintaining an inclusive, supportive, and professional environment in all academic settings, including lectures, labs, and course-related online spaces. I expect students to live up to the <a href="https://www.acm.org/code-of-ethics">Association for Computing Machinery (ACM) Code of Ethics and Professional Conduct</a>, the ethical code adopted by nearly every software professional. A pattern of failing to follow the ACM Code of Ethics and Professional Conduct can negatively affect course grades, up to and including a failing grade for the course. Conduct is also considered when determining admission to the major.</p>
 <div class="callout callout-style-default callout-note callout-titled">
-<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-header d-flex align-content-center collapsed" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
@@ -1773,7 +1792,7 @@ hours and any time my door is open you are welcome to drop in."
 </div>
 <div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
 </div>
-<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <p>This section is adapted from the “Disruptive Behavior Clause and Classroom Conduct” section of the Fall 2026 CSCI 201 syllabus by <a href="https://cs.wwu.edu/harri267">Kameron Decker Harris</a>, <a href="https://www.wwu.edu/">Western Washington University</a>.</p>
 </div>
