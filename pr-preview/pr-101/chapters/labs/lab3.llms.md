@@ -6,31 +6,35 @@ Power sets
 
 Published
 
-Last modified: 2026-12-10 18:51:22 (PST)
+Last modified: 2026-12-10 19:40:51 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
-## The big idea
+## Before you start
+
+### The big idea
 
 The [power set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set) of a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) has a recursive description, and a recursive description of a set turns directly into a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). In this lab you write a function that [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) every [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of a list, then sort the result into a sensible order.
 
-## What you submit
+### What you submit
 
 Submit one file, `lab3.rkt`, on Canvas by the deadline. Start from [`lab3.rkt`](lab3/lab3.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
-The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
-You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, please name each AI tool that you used, or write `none`.
 
-## Checking your work
+### Checking your work
 
 Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
-## Rules for this lab
+### Rules for this lab
 
 Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), and do not use loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"): write out the recursion yourself. You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation"), though you need it in only one place, and [`length`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._length%29%29 "length in the Racket documentation") and [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation"), which the section on sorting introduces.
 
-## Splitting the subsets
+## Tasks
+
+### Splitting the subsets
 
 The [**power set**](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set) ${\mathcal{P}\mathopen{}\left(A\right)\mathclose{}}$ of a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $A$ is the set of all [subsets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of $A$. To [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) the subsets of $A = {\mathopen{}\left\{1, 2, 3\right\}\mathclose{}}$, pick one element, say $1$, and split the subsets into those without $1$ and those with it: $$\begin{aligned}
 A_0 &= {\mathopen{}\left\{\emptyset, {\mathopen{}\left\{2\right\}\mathclose{}}, {\mathopen{}\left\{3\right\}\mathclose{}}, {\mathopen{}\left\{2, 3\right\}\mathclose{}}\right\}\mathclose{}}, \\
@@ -43,25 +47,25 @@ The sets in $A_0$ are the subsets of ${\mathopen{}\left\{2, 3\right\}\mathclose{
 A_0 \cup A_1 & \text{otherwise,}
 \end{cases}$$ where $A_0$ is the power set of $A$ with one element removed, and $A_1$ is $A_0$ with that element added to each set.
 
-### Task 1
+#### Task 1
 
 In comments, work this out by hand for $A = {\mathopen{}\left\{a, b, c\right\}\mathclose{}}$, splitting on $a$: write $A_0$ and $A_1$.
 
-### Task 2
+#### Task 2
 
 In comments, explain why $A_1$ has exactly as many [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as $A_0$.
 
-### Task 3
+#### Task 3
 
 In comments, use your answer to Task 2 to say how many [subsets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) with $n$ elements has.
 
-### Task 4
+#### Task 4
 
 In comments, say how many [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `(sublists '(1 2 3 4 5 6 7 8 9 10))` should return.
 
-## Distributing an element
+### Building the sublists
 
-### Task 5
+#### Task 5
 
 Define `distribute`, which takes a value `x` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of lists, and returns the list of lists with `x` added to the front of each:
 
@@ -72,9 +76,7 @@ Define `distribute`, which takes a value `x` and a [list](https://morrison-lab.g
 
 The tests accept the lists in any order.
 
-## Listing the sublists
-
-### Task 6
+#### Task 6
 
 Define `sublists`, which takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and returns the list of all its sublists, one for each [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset):
 
@@ -95,7 +97,7 @@ Compute $A_0$ once and use it twice: calling `sublists` on the [`rest`](https://
 
 evaluates `expression` once and lets `body` use `name` for its value. The tests accept the sublists in any order.
 
-## Sorting the result
+### Sorting the result
 
 The order `sublists` gives is not the order a person would write. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `subsets` should give the same [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), shortest first, and in order within each length:
 
@@ -112,7 +114,7 @@ Racket’s [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%2
 (sort '(3 5 2 9 1) >)  ; returns '(9 5 3 2 1)
 ```
 
-### Task 7
+#### Task 7
 
 Define `element-ordered?`, which takes two [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers of the same length, and returns `#t` if they are equal or the first element where they differ is smaller in the first list, and `#f` otherwise:
 
@@ -122,7 +124,7 @@ Define `element-ordered?`, which takes two [lists](https://morrison-lab.github.i
 (element-ordered? '(1 3 5 8) '(1 3 6 7))  ; returns #t
 ```
 
-### Task 8
+#### Task 8
 
 Racket’s [`length`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._length%29%29 "length in the Racket documentation") gives the number of elements of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list).
 
@@ -132,13 +134,15 @@ Define `length-ordered?`, which takes two lists of numbers, and returns `#t` if 
 (length-ordered? '(3 4) '(1 2 3))  ; returns #t
 ```
 
-### Task 9
+#### Task 9
 
 You may use Racket’s [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation"), which only reorders the [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): it removes nothing.
 
 Define `subsets`, which sorts the result of `sublists` with `length-ordered?`.
 
-## Before you submit
+## Wrapping up
+
+### Before you submit
 
 Check that your `lab3.rkt`:
 
@@ -148,7 +152,7 @@ Check that your `lab3.rkt`:
 - passes `lab3-test.rkt`;
 - has your answers to Tasks 1 to 4 as comments.
 
-## Resources
+### Resources
 
 - [Racket documentation](https://docs.racket-lang.org)
 - [The power set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-power-set), in the course notes

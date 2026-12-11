@@ -6,7 +6,7 @@ Counting the work recursion does
 
 Published
 
-Last modified: 2026-12-10 18:51:22 (PST)
+Last modified: 2026-12-10 19:40:51 (PST)
 
 CSCI 201, Winter 2027. Week 6 lab.
 
@@ -18,9 +18,9 @@ Two recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.
 
 Submit one file, `lab5.rkt`, on Canvas by the deadline. Start from [`lab5.rkt`](lab5/lab5.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
-The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
-You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, please name each AI tool that you used, or write `none`.
 
 ## Checking your work
 

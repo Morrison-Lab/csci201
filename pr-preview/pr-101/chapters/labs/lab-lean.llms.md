@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-10 18:51:22 (PST)
+Last modified: 2026-12-10 19:40:51 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
@@ -23,11 +23,11 @@ Submit two files on Canvas by the deadline:
 
 The game checks Tasks 1 and 2 itself, so the PDF needs no answers for them.
 
-The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
 In this lab, your answers and code are your Lean [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) in the game and your written proofs in `lean-lab.pdf`.
 
-At the top of `lean-lab.pdf`, write “AI tools used:” followed by the name of each AI tool you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
+At the top of `lean-lab.pdf`, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
 
 ## Playing the game
 
@@ -96,7 +96,8 @@ Check that:
 
 - the game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lean-lab.pdf` has your name, your “AI tools used:” line and your answers to Tasks 3 to 6;
+- `lean-lab.pdf` has your name and your answers to Tasks 3 to 6;
+- `lean-lab.pdf` starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
 - each step of Tasks 3 to 5 gives its reason.
 
 ## Resources

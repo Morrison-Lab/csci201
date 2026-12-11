@@ -6,27 +6,31 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-10 18:51:22 (PST)
+Last modified: 2026-12-10 19:40:51 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
-## The big idea
+## Before you start
+
+### The big idea
 
 A [loop](https://en.wikipedia.org/wiki/Control_flow#Loops) that adds up terms until they are small enough can be written as a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), whose [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) carry everything the loop would have kept in variables.
 
-## What you submit
+### What you submit
 
 Submit one file, `lab2.rkt`, on Canvas by the deadline. Start from [`lab2.rkt`](lab2/lab2.rkt), and write your answers that are not code as comments under its label for each task, such as `;; Task 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what the function takes and what it returns.
 
-The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use an AI tool as a tutor, for hints but not for answers. Write your own answers and code.
+The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
-You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, name each AI tool you used, or write `none`.
+You may copy into your file any code that the lab page gives you or tells you to copy from the course notes. On the `AI tools used` line at the top of your file, after the colon, please name each AI tool that you used, or write `none`.
 
-## Checking your work
+### Checking your work
 
 Download [`lab2-test.rkt`](lab2/lab2-test.rkt), put it in the same folder as your `lab2.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
-## The series
+## Tasks
+
+### The series
 
 The number $\pi$ is the sum of this series: $$\pi = 4 - \frac{4}{3} + \frac{4}{5} - \frac{4}{7} + \frac{4}{9} - \cdots$$ Each term has numerator $4$ or $-4$, alternating in sign, and the denominators are the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) numbers $1, 3, 5, 7, \dots$. Adding up more terms gets closer to $\pi$, but slowly.
 
@@ -38,19 +42,19 @@ To add up the terms, keep track of three numbers: the numerator of the next term
 |      -4.0 |         3.0 |                     4.0 |
 |       4.0 |         5.0 |                   2.667 |
 
-### Task 1
+#### Task 1
 
 In comments, write the next three rows of the table, with each sum to three decimal places.
 
-### Task 2
+#### Task 2
 
 In comments, say in words how each row of the table is made from the row before it.
 
-## Writing the recursion
+### Writing the recursion
 
 DrRacket indents your code for you if you select it and press Tab. Do this before you submit.
 
-### Task 3
+#### Task 3
 
 The recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
 
@@ -62,7 +66,7 @@ takes one row of the table as its first three [arguments](https://morrison-lab.g
 
 Define `pi-sum`.
 
-### Task 4
+#### Task 4
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
 
@@ -79,29 +83,31 @@ Define `make-pi`. It should return, for example:
 (make-pi 0.001)  ; returns 3.1410926536210413
 ```
 
-## How fast it converges
+### How fast it converges
 
-### Task 5
+#### Task 5
 
 You can find out how many terms `make-pi` adds up by reasoning about when $4/d$ becomes smaller than the tolerance, or by writing a second [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as `pi-count`, that recurses the same way with one more [argument](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) that counts the terms. Keep `pi-sum` as it is, with the four arguments above, since the tests call it.
 
 In comments, say how many terms `(make-pi 0.1)` and `(make-pi 0.001)` each add up before they stop, not counting the first term that is too small.
 
-### Task 6
+#### Task 6
 
 In comments, explain how the number of terms grows as the tolerance gets smaller: what happens to the work when you ask for one more correct decimal place?
 
-### Task 7
+#### Task 7
 
 The table starts from `4.0` and `1.0`, not `4` and `1`. Try `(pi-sum 4 1 0 0.1)` in the interactions window.
 
 In comments, write what `(pi-sum 4 1 0 0.1)` returns, as DrRacket prints it.
 
-### Task 8
+#### Task 8
 
 In comments, explain why the value you found in Task 7 looks different from the value `(make-pi 0.1)` returns.
 
-## Before you submit
+## Wrapping up
+
+### Before you submit
 
 Check that your `lab2.rkt`:
 
@@ -111,7 +117,7 @@ Check that your `lab2.rkt`:
 - has your answers to Tasks 1, 2, 5, 6, 7 and 8 as comments;
 - is indented the way DrRacket indents it.
 
-## Resources
+### Resources
 
 - [Racket documentation](https://docs.racket-lang.org)
 - [Conditionals, in the Racket Guide](https://docs.racket-lang.org/guide/conditionals.html)
