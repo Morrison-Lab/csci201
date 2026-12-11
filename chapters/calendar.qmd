@@ -58,7 +58,9 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 |                          | 5*                           |                              | quantifiers][pq]             |                              |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              |                              |
 |                          |                              |                              | **Syllabus quiz due**        |                              |
-|                          |                              | [Propositional logic][prop]  | **[Quiz 0][q0]** in class    |                              |
+|                          |                              | [Propositional logic][prop]  |                              |                              |
+|                          |                              |                              |                              |                              |
+|                          |                              |                              | **[Quiz 0][q0]** in class    |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 2**               | [Logical equivalence and     | [Inference and direct        | [Contrapositive and          | Lab 2                        |
 |                          | negation][eqv]               | proof][dp]                   | contradiction][cc]           |                              |
