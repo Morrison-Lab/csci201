@@ -11,8 +11,13 @@ answer them in a Canvas message to me instead.
 In week 5, after Midterm 1 comes back,
 I will post a short, anonymous mid-quarter survey on Canvas
 about the pace of the class and which activities help you learn.
-Every question is optional.
-The next week, I will summarize the responses in class,
+It opens on {{< var dates.mid-quarter-survey-open.long >}}
+and closes on {{< var dates.mid-quarter-survey-close.long >}};
+Canvas gives the closing time.
+Every question is optional,
+and it is not graded.
+In the class after it closes,
+I will summarize the responses,
 with what I will change, and what I will keep and why.
 
 ::: {.callout-note collapse="true"}
