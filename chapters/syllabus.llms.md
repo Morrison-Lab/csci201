@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-10 17:39:32 (PST)
+Last modified: 2026-12-10 18:36:13 (PST)
 
 > **NOTE:**
 >
@@ -199,7 +199,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
-| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | Quiz 0; [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
+| 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | 1.1, 2.1–2.3, 3.1 |
 | 2 | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | 4.1–4.2, 4.4 |
 | 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | 1.2–1.3, 4.7–4.8 |
 | 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html); [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | **Midterm 1**, Wednesday, Jan 27; Lab 4 ([Lean](https://lean-lang.org/)) | 5.1–5.2 |
@@ -367,7 +367,7 @@ Homework assignments combine written work and programming. Homework and workshee
 
 The lowest worksheet score is dropped.
 
-Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools.
+Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools. To prepare for it, take the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md), which is ungraded and covers the same background.
 
 When writing up your work:
 
@@ -456,9 +456,9 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 ### Collaboration and AI Tools
 
-**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet or a forum. The one exception is code a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
+**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet or a forum. The one exception is code that a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
-**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or Quiz 0**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
+**AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or in-class quizzes, such as [Quiz 0](#quiz-0)**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 
 - a [chatbot](https://en.wikipedia.org/wiki/Chatbot);
 - an AI code assistant, such as [GitHub Copilot](https://docs.github.com/en/copilot)’s code completion;
@@ -466,11 +466,11 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 - an AI answer in a search engine;
 - an app that writes out worked solutions to math problems.
 
-Spell checkers, grammar checkers that do not rewrite your sentences, and [DrRacket](https://docs.racket-lang.org/drracket/)’s ordinary completion of names you have defined are not AI tools here.
+Spell checkers, grammar checkers that do not rewrite your sentences, and [DrRacket](https://docs.racket-lang.org/drracket/)’s ordinary completion of names that you have defined are not AI tools here.
 
-Where AI tools are allowed, you may use them however you like, including for writing answers and code: the collaboration rule above is about people and other sources, not AI tools. Still, students who rely heavily on AI tools often struggle on exams, where the tools are not available. So my advice is to use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab. This is a request, not a graded rule: it tells me how students use these tools. I have used AI tools to help prepare some of the course materials.
+Where AI tools are allowed, you may use them however you like, including for writing answers and code: the collaboration rule above is about people and other sources, not AI tools. Still, students who rely heavily on AI tools often struggle on exams, where the tools are not available. My advice is to use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab. This is a request, not a graded rule: it tells me how students use these tools. I disclose my own use too: I used AI tools extensively to write and check the course materials, and I am responsible for their content.
 
-Exams are solo: work alone, without help from anyone else and without AI tools; the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
+Exams and in-class quizzes are solo: work alone, without help from anyone else and without AI tools. On an exam, the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
 > **NOTE:**
 >
@@ -478,7 +478,7 @@ Exams are solo: work alone, without help from anyone else and without AI tools; 
 
 ### Academic Honesty
 
-As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the [Western Washington University](https://www.wwu.edu/) Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Credit every source you use in your work, such as open-source code or a website. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
+As a future professional, your integrity is crucial. It is your responsibility to read and be familiar with the university’s academic honesty policy, found in [Appendix D](https://catalog.wwu.edu/content.php?catoid=19&navoid=5073) of the [Western Washington University](https://www.wwu.edu/) Course Catalog; [Academic Honesty Resources for Students](https://academichonesty.wwu.edu/) explains the procedures and the appeal process. Credit every source that you use in your work, such as open-source code or a website. Cheating on an exam will result in failing the course (grade of F), and I will file documentation of the incident with the university. All cases of academic dishonesty will be reported. When in doubt, ask me.
 
 ## University Policies and Services
 
