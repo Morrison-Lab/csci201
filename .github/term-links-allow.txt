@@ -31,3 +31,5 @@ accept
 result
 # A loop in a program; not a loop edge in a graph.
 loop
+# A class meeting or a course; not an equivalence class.
+class
