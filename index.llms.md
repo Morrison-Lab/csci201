@@ -4,16 +4,17 @@ Code
 
 Published
 
-Last modified: 2026-12-11 13:47:24 (PST)
+Last modified: 2026-12-11 15:02:11 (PST)
 
 # Welcome
 
-This website holds the course logistics for [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201), “[Discrete Math](https://en.wikipedia.org/wiki/Discrete_mathematics) and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists”, as taught in Winter Quarter 2027 at [Western Washington University](https://www.wwu.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
+This website holds the course logistics for [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201), “[Discrete Math](https://morrison-lab.github.io/mcs/#def-discrete-mathematics) and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists”, as taught in Winter Quarter 2027 at [Western Washington University](https://www.wwu.edu/) by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 
 - The [syllabus](chapters/syllabus.llms.md) gives the course policies, grading and the week-by-week schedule.
 - The [prerequisite self-test](chapters/prerequisite-self-test.llms.md) checks the background the course assumes, before it starts.
 - The [calendar](chapters/calendar.llms.md) gives the day-by-day plan of lectures, labs and due dates.
-- The lecture notes are on separate sites, which the Lecture Notes menu links; [Where CSCI 201 Fits](chapters/course-connections.llms.md) shows which topics each site covers.
+- The Lecture Notes menu links the lecture notes, which are on separate sites.
+- The [Where CSCI 201 Fits](chapters/course-connections.llms.md) page shows which topics each lecture notes site covers.
 
 [Canvas](https://wwu.instructure.com/) lists every due date and is the place to submit work.
 
