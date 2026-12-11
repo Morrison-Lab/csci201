@@ -53,61 +53,61 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 - A class's lab does not change its exam slot.
 
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-|                          | Monday                       | Wednesday                    | Friday                       | Lab (Thursday or Friday)     |
+|                          | Monday                       | Wednesday                    | Lab (Thursday or Friday)     | Friday                       |
 +:=========================+:=============================+:=============================+:=============================+:=============================+
-| **Week 1**               | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | [Predicates and              | Lab 1                        |
-|                          | 5*                           |                              | quantifiers][pq]             |                              |
+| **Week 1**               | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1                        | [Predicates and              |
+|                          | 5*                           |                              |                              | quantifiers][pq]             |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              |                              |
-|                          |                              |                              | **Syllabus quiz due**        |                              |
+|                          |                              |                              |                              | **Syllabus quiz due**        |
 |                          |                              | [Propositional logic][prop]  |                              |                              |
 |                          |                              |                              |                              |                              |
-|                          |                              |                              | **[Quiz 0][q0]** in class    |                              |
+|                          |                              |                              |                              | **[Quiz 0][q0]** in class    |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 2**               | [Logical equivalence and     | [Inference and direct        | [Contrapositive and          | Lab 2                        |
-|                          | negation][eqv]               | proof][dp]                   | contradiction][cc]           |                              |
+| **Week 2**               | [Logical equivalence and     | [Inference and direct        | Lab 2                        | [Contrapositive and          |
+|                          | negation][eqv]               | proof][dp]                   |                              | contradiction][cc]           |
 | Jan 10 -- Jan 16         |                              |                              |                              |                              |
-|                          | **Lab 1 due**                |                              | [Proving non-conditional     |                              |
-|                          |                              |                              | statements][ncs]             |                              |
+|                          | **Lab 1 due**                |                              |                              | [Proving non-conditional     |
+|                          |                              |                              |                              | statements][ncs]             |
 |                          |                              |                              |                              |                              |
-|                          |                              |                              | **Homework 1 due**           |                              |
+|                          |                              |                              |                              | **Homework 1 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 3**               | **No class: Martin Luther    | [Sets][sets]                 | [Sets][sets]: subsets, power | Lab 3                        |
-|                          | King Jr. Day**               |                              | sets, Cartesian products;    |                              |
-| Jan 17 -- Jan 23         |                              | **Lab 2 due**                | [proofs with sets][setp]     |                              |
+| **Week 3**               | **No class: Martin Luther    | [Sets][sets]                 | Lab 3                        | [Sets][sets]: subsets, power |
+|                          | King Jr. Day**               |                              |                              | sets, Cartesian products;    |
+| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
 |                          |                              |                              |                              |                              |
-|                          |                              |                              | **Homework 2 due**           |                              |
+|                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 4**               | [Mathematical                | **Midterm 1**                | [Loop invariants][li]        | Lab 4: the Natural Number    |
-|                          | induction][ind]              |                              |                              | Game                         |
+| **Week 4**               | [Mathematical                | **Midterm 1**                | Lab 4: the Natural Number    | [Loop invariants][li]        |
+|                          | induction][ind]              |                              | Game                         |                              |
 | Jan 24 -- Jan 30         |                              |                              |                              |                              |
 |                          | **Lab 3 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 5**               | [Mathematical                | [Recursive functions][rec]   | [Recurrence relations][rg]   | Lab 5                        |
+| **Week 5**               | [Mathematical                | [Recursive functions][rec]   | Lab 5                        | [Recurrence relations][rg]   |
 |                          | induction][ind], continued   |                              |                              |                              |
-| Jan 31 -- Feb 6          |                              |                              | **Homework 3 due**           |                              |
+| Jan 31 -- Feb 6          |                              |                              |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
 |                          | **Lab 4 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | [Asymptotic notation][rg]    | Lab 6                        |
+| **Week 6**               | [Recurrence relations][rg],  | [Growth rates of             | Lab 6                        | [Asymptotic notation][rg]    |
 |                          | continued                    | functions][rg]: big-O        |                              |                              |
-| Feb 7 -- Feb 13          |                              |                              | **Homework 4 due**           |                              |
+| Feb 7 -- Feb 13          |                              |                              |                              | **Homework 4 due**           |
 |                          | **Lab 5 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 7**               | **No class: Presidents'      | **Midterm 2**                | [Relations][rel]             | Lab 7: multiplication in     |
-|                          | Day**                        |                              |                              | the Natural Number Game      |
+| **Week 7**               | **No class: Presidents'      | **Midterm 2**                | Lab 7: multiplication in     | [Relations][rel]             |
+|                          | Day**                        |                              | the Natural Number Game      |                              |
 | Feb 14 -- Feb 20         |                              | **Lab 6 due**                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 8**               | [Equivalence relations;      | [Graphs][gr]: paths, cycles, | [Graphs][gr]: breadth-first  | Lab 8                        |
-|                          | functions][rel]              | connectivity                 | and depth-first traversal    |                              |
+| **Week 8**               | [Equivalence relations;      | [Graphs][gr]: paths, cycles, | Lab 8                        | [Graphs][gr]: breadth-first  |
+|                          | functions][rel]              | connectivity                 |                              | and depth-first traversal    |
 | Feb 21 -- Feb 27         |                              |                              |                              |                              |
-|                          | **Lab 7 due**                |                              | **Homework 5 due**           |                              |
+|                          | **Lab 7 due**                |                              |                              | **Homework 5 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | [Finite automata][aut]       | Lab 9                        |
+| **Week 9**               | [Graph traversal][gr],       | [State machines][aut]        | Lab 9                        | [Finite automata][aut]       |
 |                          | continued                    |                              |                              |                              |
-| Feb 28 -- Mar 6          |                              |                              | **Homework 6 due** (no       |                              |
-|                          | **Lab 8 due**                |                              | extension)                   |                              |
+| Feb 28 -- Mar 6          |                              |                              |                              | **Homework 6 due** (no       |
+|                          | **Lab 8 due**                |                              |                              | extension)                   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [Trees][tr]                  | [Tree traversal][tr]         | **Midterm 3**                | Lab 10                       |
+| **Week 10**              | [Trees][tr]                  | [Tree traversal][tr]         | Lab 10                       | **Midterm 3**                |
 |                          |                              |                              |                              |                              |
 | Mar 7 -- Mar 13          | **Lab 9 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -131,7 +131,7 @@ sets the slot for classes that meet on neither Tuesday nor Thursday:
 [cc]: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
 [ncs]: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
 [sets]: https://morrison-lab.github.io/mcs/chapters/sets.html
-[setp]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
+[setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
 [li]: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
 [rec]: https://morrison-lab.github.io/mcs/chapters/recursion.html
