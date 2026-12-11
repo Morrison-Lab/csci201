@@ -17,7 +17,7 @@ so where the two differ, this calendar is the more recent plan.
 [How the Topics Connect](topic-map.qmd) shows how each topic builds on earlier ones.
 Each topic below names its module,
 numbered in the order the course first teaches it;
-the module's link opens the [module diagram](topic-map.qmd#fig-modules),
+the module's link opens the [module diagram](topic-map.qmd#module-by-module),
 which shows the same numbers.
 
 Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027,

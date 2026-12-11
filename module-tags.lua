@@ -31,7 +31,9 @@ local function tag(span)
   return {
     pandoc.Str("("),
     pandoc.Link({ pandoc.Str("Module"), pandoc.Space(), pandoc.Str(n) },
-      "topic-map.qmd#fig-modules"),
+      -- The section, not #fig-modules: the link checker does not see a
+      -- Mermaid figure's label, and the section opens on the diagram.
+      "topic-map.qmd#module-by-module"),
     pandoc.Str(")"),
   }
 end
