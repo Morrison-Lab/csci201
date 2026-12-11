@@ -6,7 +6,7 @@ Recursion on lists
 
 Published
 
-Last modified: 2026-12-11 10:56:14 (PST)
+Last modified: 2026-12-11 11:18:02 (PST)
 
 CSCI 201, Winter 2027. Week 5 lab.
 
