@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-10 19:40:51 (PST)
+Last modified: 2026-12-10 20:38:06 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
@@ -62,7 +62,7 @@ The recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.h
 (pi-sum numerator denominator sum tolerance)
 ```
 
-takes one row of the table as its first three [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument). If the next term, [`numerator`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._numerator%29%29 "numerator in the Racket documentation") divided by [`denominator`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._denominator%29%29 "denominator in the Racket documentation"), is smaller in [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) than `tolerance`, `pi-sum` returns `sum`. Otherwise it calls itself with the next row of the table and the same `tolerance`. Racket’s [`abs`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._abs%29%29 "abs in the Racket documentation") gives the absolute value of a number. Write the step to the next denominator as adding `2`, not `2.0`. Use [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation") to choose between the two cases, and write no loops and no assignments ([`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation")): the recursion does the repeating.
+takes one row of the table as its first three [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument). If the next term, [`numerator`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._numerator%29%29 "numerator in the Racket documentation") divided by [`denominator`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._denominator%29%29 "denominator in the Racket documentation"), is smaller in [absolute value](https://morrison-lab.github.io/mds/algebra-basics.html#def-absolute-value) than `tolerance`, `pi-sum` returns [`sum`](https://docs.python.org/3.14/builtins/functions.html#sum "sum in the Python documentation"). Otherwise it calls itself with the next row of the table and the same `tolerance`. Racket’s [`abs`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._abs%29%29 "abs in the Racket documentation") gives the absolute value of a number. Write the step to the next denominator as adding `2`, not `2.0`. Use [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation") to choose between the two cases, and write no loops and no assignments ([`set!`](https://docs.racket-lang.org/reference/set_.html#%28form._%28%28quote._~23~25kernel%29._set%21%29%29 "set! in the Racket documentation")): the recursion does the repeating.
 
 Define `pi-sum`.
 
