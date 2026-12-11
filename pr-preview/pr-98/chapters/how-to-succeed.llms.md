@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-11 00:21:04 (PST)
+Last modified: 2026-12-11 04:06:51 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -61,6 +61,8 @@ Sometimes the answer is that the other way would break something important. Some
 A program has a compiler and tests to catch mistakes. A proof written on paper has only its readers. (The two [Lean labs](../chapters/syllabus.llms.md#software) show you a computer proof checker, but it checks only [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) written in its own language.)
 
 So before you submit a proof, read it again, slowly, and check that every step follows from the ones before it. Better still, ask a classmate to read it and tell you where they got lost, or set it aside and read it fresh the next day, as if someone else had written it.
+
+Stanford’s CS103 staff list what to look for on that reread in their [Proofwriting Checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/proofwriting_checklist): state what you assume and what you will show, introduce every variable before you use it, and make every sentence do work in the argument, among other items, each with worked examples. They also post a [checklist for proofs about discrete structures](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/discrete_structures_checklist) and an [induction checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/induction_checklist).
 
 ## Study for Exams by Doing, Not Rereading
 
