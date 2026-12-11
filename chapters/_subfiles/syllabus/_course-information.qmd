@@ -10,7 +10,7 @@ Website
 : [*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/)
 
 Term
-: Winter 2027 (January 5 to March 19, 2027)
+: Winter 2027 ({{< var dates.term-start.long >}} to {{< var dates.term-end.long >}}, 2027)
 
 Credits
 : 4 (three hours of lecture and two hours of lab each week)
