@@ -1,0 +1,9 @@
+::: {#sol-pm1-quantifier-negation}
+
+$\forall x \in \bbR, \exists y \in \bbR, x^2 \le y$.
+Each [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) flips,
+and $\neg (x^2 > y)$ is $x^2 \le y$.
+
+[Equivalence and Negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) works through negating quantified [statements](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition).
+
+:::

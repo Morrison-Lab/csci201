@@ -1,7 +1,7 @@
 :::{#exr-prereq-integer-division}
 #### Integer division
 
-In Python, `//` is integer division.
+In Python, `//` is [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division.
 
 What is the value of `2027 // 10`?
 

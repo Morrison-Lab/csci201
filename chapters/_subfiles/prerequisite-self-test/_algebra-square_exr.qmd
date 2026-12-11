@@ -1,7 +1,7 @@
 :::{#exr-prereq-algebra-square}
 #### Expanding a square
 
-Let $n$ be an integer.
+Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
 
 Simplify $(n + 1)^2 - n^2$.
 

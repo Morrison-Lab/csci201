@@ -8,7 +8,7 @@
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              |                              |
 |                          |                              |                              |                              | **Syllabus quiz due**        |
 |                          |                              | [Propositional logic][prop]  |                              |                              |
-|                          |                              |                              |                              | **Quiz 0** in class          |
+|                          |                              |                              |                              | **[Quiz 0][q0]** in class    |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 1 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -77,6 +77,7 @@
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
+[q0]: syllabus.qmd#quiz-0
 [fp]: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
 [prop]: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
 [pq]: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
