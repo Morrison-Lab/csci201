@@ -69,7 +69,8 @@ for example "I'm a student; give me a hint, not the answer."
 This is a request, not a graded rule:
 it tells me how students use these tools.
 I disclose my own use too:
-I have used AI tools to help prepare some of the course materials.
+I used AI tools extensively to write and check the course materials,
+and I am responsible for their content.
 
 Exams and in-class quizzes are solo:
 work alone, without help from anyone else and without AI tools.
