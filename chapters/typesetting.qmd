@@ -155,7 +155,7 @@ without its first five lines (the `---` block).
 - [Zettlr](https://zettlr.com/) is free and open source.
   Its Simple PDF export needs no LaTeX installation
   ([the Zettlr help on installing LaTeX](https://docs.zettlr.com/en/getting-started/installing-latex/)).
-- [HackMD](https://hackmd.io/) runs in a web browser,
+- [HackMD](https://hackmd.io/) works in a web browser,
   with nothing to install.
   Its own PDF export needs a paid plan,
   so instead switch the note to View mode,
