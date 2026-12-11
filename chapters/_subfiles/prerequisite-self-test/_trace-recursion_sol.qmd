@@ -9,8 +9,8 @@ The calls are
 and `p(3, 0) = 1`.
 So `p(3, 4)` is $3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
 
-The course writes functions like this one in Racket,
-starting in [Functional Programming](https://morrison-lab.github.io/fp/chapters/functional-programming.html)
+The course writes [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) like this one in Racket,
+starting in [Functional Programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html)
 and continuing in [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
 
 :::

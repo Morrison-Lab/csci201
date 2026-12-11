@@ -1,0 +1,11 @@
+::: {#sol-pm1-equivalent}
+
+They are not [logically equivalent](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#def-logically-equivalent).
+In the row where $P$, $Q$ and $R$ are all false,
+$P \Rightarrow (Q \land R)$ is true
+and $(P \Rightarrow Q) \land R$ is false.
+One row where the two columns differ is enough.
+
+[Equivalence and Negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) defines [logical equivalence](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html#def-logically-equivalent).
+
+:::
