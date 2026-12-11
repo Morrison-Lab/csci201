@@ -1,7 +1,7 @@
 :::{#sol-prereq-inequality-negate}
 
-The statement is false.
-Multiplying both sides of an inequality by a negative number reverses it,
+The [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is false.
+Multiplying both sides of an [inequality](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) by a negative number reverses it,
 so $a < b$ gives $-a > -b$.
 For example,
 $1 < 2$,

@@ -1,0 +1,12 @@
+::: {#sol-pm1-divides}
+
+(c).
+$-4 \mid 12$
+because $12 = (-4)(-3)$
+and $-3$ is an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
+No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$,
+so the other three are false.
+
+[Direct Proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) defines [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides).
+
+:::

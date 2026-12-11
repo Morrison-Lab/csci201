@@ -7,7 +7,7 @@
 #   - _variables.yml, the same dates spelled out for prose,
 #     used in pages as {{< var dates.midterm-1.long >}} ("Friday, January 29").
 # Edit this file, then run `python3 tools/calendar.py`;
-# check-course-connections.yml fails when the generated files are stale.
+# check-generated-files.yml fails when the generated files are stale.
 #
 # Each week gives its Sunday (`start`) and the items of each day:
 # mon, wed and fri are the lecture days, and lab is the week's lab,
@@ -40,6 +40,7 @@ dates:
 
 links:
   syl: syllabus.qmd
+  q0: syllabus.qmd#quiz-0
   fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   prop: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
   pq: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
@@ -98,7 +99,7 @@ weeks:
     fri:
       - "[Predicates and quantifiers][pq]"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
-      - {text: "**Quiz 0** in class", key: quiz-0}
+      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
       - {text: "**Homework 1 released**", key: homework-1-release}
       - {key: worksheet-2, show: false}
       - {key: survey-due, show: false}
