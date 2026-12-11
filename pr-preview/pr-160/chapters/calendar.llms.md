@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-11 10:41:49 (PST)
+Last modified: 2026-12-11 11:40:08 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week; this calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [How the Topics Connect](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each topic below names its module, numbered in the order the course first teaches it; the module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
@@ -37,5 +37,15 @@ The final exam is optional (see [Exams](../chapters/syllabus.llms.md#exams) in t
 - Lectures starting between 10:30 and 11:29am (our 11:00 section) take their final on Tuesday, March 16.
 - Lectures starting between 8:30 and 9:29am (our 9:00 section) take their final on Thursday, March 18.
 - A class’s lab does not change its exam slot.
+
+## Registration deadlines
+
+WWU’s Registrar sets these Winter 2027 deadlines in its [registration deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293):
+
+- Monday, January 11: the last day to add a class without an override.
+- Sunday, January 17: the last day to drop a class without a W on your transcript.
+- Sunday, February 21: the last day to withdraw from a class, which leaves a W on your transcript.
+
+The Registrar’s calendar lists the other deadlines, such as for refunds and for switching to Pass/No Pass.
 
 Back to top
