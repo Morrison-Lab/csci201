@@ -13,7 +13,7 @@ functional programming in [`Morrison-Lab/ifp`](https://github.com/Morrison-Lab/i
 and relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc)
 (split out of mcs on 2026-12-08).
 The course-connections diagrams also link to the notes of later courses:
-[`Morrison-Lab/ccds`](https://github.com/Morrison-Lab/ccds) (computability and complexity),
+[`Morrison-Lab/acc`](https://github.com/Morrison-Lab/acc) (algorithmic computability and complexity),
 [`Morrison-Lab/afl`](https://github.com/Morrison-Lab/afl) (automata and formal languages)
 and [`Morrison-Lab/dsa`](https://github.com/Morrison-Lab/dsa) (data structures and algorithms).
 Assessments are in the private `Morrison-Lab/mcsg`;
