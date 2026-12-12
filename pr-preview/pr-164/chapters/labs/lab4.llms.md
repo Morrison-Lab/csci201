@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-11 15:16:59 (PST)
+Last modified: 2026-12-11 16:29:50 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
@@ -37,7 +37,7 @@ The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.gith
 
 In this lab, your answers and code are your Lean [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) in the game and your written proofs in `lab4.pdf`.
 
-At the top of `lab4.pdf`, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
+At the top of `lab4.pdf`, write your name. Under it, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
 
 ## Tasks
 
@@ -94,7 +94,7 @@ In Tasks 3 to 5, prove the [statement](https://morrison-lab.github.io/mcs/chapte
 - a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which proves $P(0)$;
 - an inductive step, which supposes $P(k)$ and proves $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$.
 
-Since ${\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}} = k + 1$, this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
+Ordinary [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) starting at 0 proves $P(k + 1)$ in its inductive step, and ${\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}} = k + 1$: with $1 = {\operatorname{succ}\mathopen{}\left(0\right)\mathclose{}}$, (A2) gives $k + {\operatorname{succ}\mathopen{}\left(0\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(k + 0\right)\mathclose{}}$, and (A1) gives ${\operatorname{succ}\mathopen{}\left(k + 0\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}}$. So this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
 
 #### Task 3
 
@@ -120,8 +120,8 @@ Check that:
 
 - the game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lab4.pdf` has your name and your answers to Tasks 3 to 6;
-- `lab4.pdf` starts with your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
+- `lab4.pdf` has your answers to Tasks 3 to 6;
+- `lab4.pdf` starts with your name and then your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
 - each step of Tasks 3 to 5 gives its reason.
 
 ### Resources
