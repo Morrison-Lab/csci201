@@ -68,6 +68,18 @@ Each item says how the later topic uses the earlier one.
 
 {{< include _subfiles/course-connections/_topics-within.qmd >}}
 
+## Optional Reading
+
+The notes' [Counting](https://morrison-lab.github.io/mcs/chapters/counting.html) page is optional reading for now.
+It covers how many ways a choice can be made:
+
+- the [addition principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-addition-principle) and the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-product-principle);
+- [permutations](https://morrison-lab.github.io/mcs/chapters/counting.html#def-permutation) and the [binomial formula](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-binomial-formula);
+- the [inclusion-exclusion principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-inclusion-exclusion) and the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole).
+
+It uses [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
+The calendar gives it no class time, so the diagrams above leave it out.
+
 ## Updating This Page
 
 The modules, topics and links are data, in
