@@ -356,7 +356,7 @@ topics:
   - {id: t305-runtime, course: csci305, label: runtime analysis,
      url: "https://morrison-lab.github.io/dsa/"}
   - {id: t401-machines, course: csci401, label: Turing machines,
-     url: "https://morrison-lab.github.io/ccds/models-of-computation.html"}
+     url: "https://morrison-lab.github.io/acc/models-of-computation.html"}
   - {id: t401-languages, course: csci401, label: formal languages,
      url: "https://morrison-lab.github.io/afl/chapters/regular-languages.html"}
   - {id: t401-grammars, course: csci401, label: grammars,
@@ -366,12 +366,12 @@ topics:
   - {id: t510-stack, course: csci510, label: stack machines,
      url: "https://morrison-lab.github.io/afl/chapters/pushdown-automata.html"}
   - {id: t510-turing, course: csci510, label: Turing machines,
-     url: "https://morrison-lab.github.io/ccds/models-of-computation.html"}
+     url: "https://morrison-lab.github.io/acc/models-of-computation.html"}
   - {id: t510-chomsky, course: csci510, label: the Chomsky hierarchy,
      url: "https://morrison-lab.github.io/afl/chapters/chomsky-hierarchy.html"}
   # Courses that require CSCI 305
   - {id: t405-time, course: csci405, label: time complexity,
-     url: "https://morrison-lab.github.io/ccds/p-and-np.html"}
+     url: "https://morrison-lab.github.io/acc/p-and-np.html"}
   - {id: t405-space, course: csci405, label: space complexity}
   - {id: t405-paths, course: csci405, label: shortest paths,
      url: "https://morrison-lab.github.io/dsa/"}
@@ -387,7 +387,7 @@ topics:
      url: "https://morrison-lab.github.io/dsa/"}
   - {id: t405-proofs, course: csci405, label: formal proofs of correctness}
   - {id: t405-np, course: csci405, label: NP-completeness,
-     url: "https://morrison-lab.github.io/ccds/reductions.html"}
+     url: "https://morrison-lab.github.io/acc/reductions.html"}
   - {id: t330, course: csci330, label: relational databases}
   - {id: t402-search, course: csci402, label: search}
   - {id: t402-logic, course: csci402, label: logic}
