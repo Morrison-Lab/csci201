@@ -58,7 +58,7 @@ the TA also reads your file.
 
 Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with recursion, using `first`, `second`, `third`, `rest`, `cons`, `list` and `empty?`.
 You may use `append` and `equal?`,
-and as always `define`, `cond`, `if`, `and`, `or`, `not`, arithmetic, `max` and comparisons such as `<`.
+and as always `define`, `cond`, `if`, `and`, `or`, `not`, arithmetic, `max` and comparisons such as `<`, `>` and `=`.
 Do not use `map`, `filter`, `foldl`, `foldr`, `sort` or loops such as `for`:
 write out the recursion yourself.
 You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own,
@@ -135,12 +135,15 @@ So Tasks 2 and 3 write two helpers that compare a number with every label of a t
 #### Task 2 {.unnumbered}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-less?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is less than `x`.
+The empty tree has no labels,
+so for it `all-less?` returns `#t`.
 
 Define `all-less?`.
 
 #### Task 3 {.unnumbered}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-greater?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is greater than `x`.
+For the empty tree it returns `#t`, as `all-less?` does.
 
 Define `all-greater?`.
 
@@ -187,7 +190,7 @@ Count each [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-lab
 including `x` itself when the search finds it.
 
 In a comment, say at most how many labels `bst-member?` compares with `x`,
-in terms of the [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) of `T`.
+in terms of $\treeheight$.
 
 ### Building a tree
 
@@ -221,7 +224,8 @@ Define `list->bst`.
 
 The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): 
 first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree.
-Copy `inorder` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals).
+Copy `inorder` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals),
+or write your own.
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `tree-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers
 and returns the same numbers in increasing order, each once,
 by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:
@@ -242,20 +246,20 @@ In two or three sentences, in a comment, explain why the [inorder](https://morri
 
 A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with one vertex has [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) 0,
 and the empty tree has height -1.
-Copy `height` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height).
+Copy `height` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height),
+or write your own.
 Let `balanced` be `(list->bst '(40 20 60 10 30 50 70))`
 and `chain` be `(list->bst '(10 20 30 40 50 60 70))`,
 and put both definitions in your `lab10.rkt`.
 
 In a comment, draw both trees by hand,
-as best you can,
-and give the height of each.
+as best you can.
 
 #### Task 12 {.unnumbered}
 
-Check your [heights](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) from Task 11 with `height`.
-
-In a comment, write what `(height balanced)` and `(height chain)` return.
+In a comment, give the [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) of each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) as you read it off your drawing from Task 11.
+Then write what `(height balanced)` and `(height chain)` return,
+and say whether they match your heights.
 
 #### Task 13 {.unnumbered}
 
@@ -264,13 +268,16 @@ Count each label the search looks at once, including 70 itself.
 
 #### Task 14 {.unnumbered}
 
-A [binary search tree](#def-binary-search-tree) built from the numbers 1 to $\treesize$ in increasing order looks like `chain`.
+Let $\treesize$ be a whole number at least 1.
+A [binary search tree](#def-binary-search-tree) built with `list->bst` from the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the numbers $1, 2, \ldots, \treesize$, in that order, looks like `chain`.
 
-In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height).
+In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height),
+and say in one sentence why.
 
 #### Task 15 {.unnumbered}
 
-In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `bst-member?` compares with $\treesize$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14.
+In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `bst-member?` compares with $\treesize$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14,
+and say in one sentence why.
 
 ## Wrapping up
 
