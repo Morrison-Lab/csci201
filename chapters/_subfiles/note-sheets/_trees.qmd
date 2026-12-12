@@ -12,7 +12,7 @@
 | [Inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) | inorder of $L$, root, inorder of $R$ |
 | [Postorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-postorder) | postorder of $L$, postorder of $R$, root |
 | [Level](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level), [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) | the root is at level 0, a [child](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-child) one below its [parent](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-parent); height is the largest level |
-| [Leaf](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) | a vertex with no children |
+| [Leaf](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) | a vertex with no [children](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-child) |
 | Leaf of a tree with no root | a vertex of [degree](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-degree) 1 |
 
 : Trees. {#tbl-ns-trees tbl-colwidths="[42,58]"}
