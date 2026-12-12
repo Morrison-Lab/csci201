@@ -57,7 +57,7 @@ Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#
 Do not use `map`, and do not use loops such as `for`:
 write out the recursion yourself.
 You may use `append`, though you need it in only one place,
-and `length` and `sort`, which the section on sorting introduces.
+and `length` and `sort`, which the section "Sorting the result" introduces.
 
 ## Tasks
 
@@ -212,6 +212,7 @@ which sorts the result of `sublists` with `length-ordered?`.
 Check that your `lab3.rkt`:
 
 - starts with `#lang racket`;
+- has your name on its `Name:` line;
 - defines `distribute`, `sublists`, `element-ordered?`, `length-ordered?` and `subsets`, each with a comment saying what it does;
 - uses no `map` and no loops;
 - passes `lab3-test.rkt`;

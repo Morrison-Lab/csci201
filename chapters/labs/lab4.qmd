@@ -62,7 +62,8 @@ Naming the AI tools that you used is a request, not a graded rule.
 
 In this lab, your answers and code are your Lean [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) in the game and your written proofs in `lab4.pdf`.
 
-At the top of `lab4.pdf`, please write "AI tools used:" followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or "none".
+At the top of `lab4.pdf`, write your name.
+Under it, please write "AI tools used:" followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or "none".
 
 ## Tasks
 
@@ -158,8 +159,12 @@ Write the proof in the shape the course notes give for a [proof by induction](ht
 - an inductive step,
   which supposes $P(k)$ and proves $P(\successorf{k})$.
 
-Since $\successorf{k} = k + 1$,
-this is ordinary induction starting at 0.
+Ordinary [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) starting at 0 proves $P(k + 1)$ in its inductive step,
+and $\successorf{k} = k + 1$:
+with $1 = \successorf{0}$,
+(A2) gives $k + \successorf{0} = \successorf{k + 0}$,
+and (A1) gives $\successorf{k + 0} = \successorf{k}$.
+So this is ordinary induction starting at 0.
 Write each equation on its own line,
 and give the reason for each step in parentheses after it,
 such as (A2), (induction hypothesis) or (Task 3).
@@ -198,8 +203,8 @@ Check that:
 
 - the game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lab4.pdf` has your name and your answers to Tasks 3 to 6;
-- `lab4.pdf` starts with your "AI tools used:" line,
+- `lab4.pdf` has your answers to Tasks 3 to 6;
+- `lab4.pdf` starts with your name and then your "AI tools used:" line,
   naming each tool or "none"
   (a request: no points depend on it);
 - each step of Tasks 3 to 5 gives its reason.
