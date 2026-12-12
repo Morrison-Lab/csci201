@@ -70,7 +70,8 @@ Each item says how the later topic uses the earlier one.
 
 ## Optional Reading
 
-The notes' [Counting](https://morrison-lab.github.io/mcs/chapters/counting.html) page is optional reading until the calendar schedules it.
+The notes' [Counting](https://morrison-lab.github.io/mcs/chapters/counting.html) page is optional reading,
+until the calendar schedules it.
 It covers how many ways a choice can be made:
 
 - the [addition principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-addition-principle) and the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-product-principle);
