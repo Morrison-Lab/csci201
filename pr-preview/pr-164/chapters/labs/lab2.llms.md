@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-11 16:29:50 (PST)
+Last modified: 2026-12-11 22:56:24 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
@@ -51,8 +51,6 @@ In comments, write the next three rows of the table, with each sum to three deci
 In comments, say in words how each row of the table is made from the row before it.
 
 ### Writing the recursion
-
-DrRacket indents your code for you if you select all of it (Ctrl+A, or Cmd+A on a Mac) and press Tab. Do this before you submit.
 
 #### Task 3
 
@@ -115,7 +113,7 @@ Check that your `lab2.rkt`:
 - defines `pi-sum` and `make-pi`, each with a comment saying what it does;
 - passes `lab2-test.rkt`;
 - has your answers to Tasks 1, 2, 5, 6, 7 and 8 as comments;
-- is indented the way DrRacket indents it.
+- is indented the way DrRacket indents it: select all of it (Ctrl+A, or Cmd+A on a Mac) and press Tab.
 
 ### Resources
 

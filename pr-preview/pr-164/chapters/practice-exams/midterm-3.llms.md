@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees, with solutions
 
 Published
 
-Last modified: 2026-12-11 16:29:50 (PST)
+Last modified: 2026-12-11 22:56:24 (PST)
 
 This practice exam has the length and point total of Midterm 3: 23 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
