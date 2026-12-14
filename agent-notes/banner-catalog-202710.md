@@ -1,6 +1,6 @@
 # WWU Banner catalog entries used for the "Where 201 Fits" diagram
 
-Read 2026-12-08 (Pacific) from WWU's Banner catalog, term 202710 (Winter 2027), https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=SUBJ&crse_numb_in=NUM catalog.wwu.edu answers automated requests with an AWS WAF challenge, so its text was not read.
+Read 2026-12-08 (Pacific) from WWU's Banner catalog, term 202710 (Winter 2027), <https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=SUBJ&crse_numb_in=NUM> catalog.wwu.edu answers automated requests with an AWS WAF challenge, so its text was not read.
 Descriptions and prerequisites verbatim (prerequisite text condensed where marked).
 
 ## Prerequisite chain

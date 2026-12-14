@@ -48,7 +48,7 @@ Numbers such as "mcs PR 262" are pull requests in the named Morrison-Lab reposit
 - Morrison-Lab/fp (now ifp): Functional Programming, retitled "Introduction to Functional Programming (IFP)".
   Multilingual: Racket and R, in tabsets with `group="language"`.
 - Morrison-Lab/dsc: Relations, Graphs, State Machines and Finite Automata, Trees.
-- Plan doc: https://claude.ai/artifact/KShnisqR5dmNGCHyowGqWP
+- Plan doc: <https://claude.ai/artifact/KShnisqR5dmNGCHyowGqWP>
 - Filtered mcs history was pushed straight to fp and dsc main (2026-12-08), because gha check-merge-drops and diff-scoped checks fail on imported history.
 - Function, expression and algorithm definitions stay in mcs (chapters/functions.qmd);
   fp/ifp cite them.
@@ -93,7 +93,7 @@ Numbers such as "mcs PR 262" are pull requests in the named Morrison-Lab reposit
   Data: data/course-connections.yml;
   tools/course_connections.py writes the Mermaid files and table;
   CI fails on stale output.
-- Shareable copy: https://claude.ai/artifact/LLt2L6sN3Dnvfg87Q3S1dY (static; rebuild by hand if the YAML changes).
+- Shareable copy: <https://claude.ai/artifact/LLt2L6sN3Dnvfg87Q3S1dY> (static; rebuild by hand if the YAML changes).
 - Catalog facts (Banner, term 202710): 201 needs 145 + calculus;
   305, 401 and 510 name 201 (or 301);
   25 courses name 305, including 405;
