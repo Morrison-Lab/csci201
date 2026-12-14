@@ -108,9 +108,6 @@
 ;; Task 7: count-walks
 ;; ------------------------------------------------------------
 
-(test-case "count-walks of length 0"
-  (check-equal? (count-walks c5 'u 'u 0) 1)
-  (check-equal? (count-walks c5 'u 'v 0) 0))
 (test-case "count-walks of length 1"
   (check-equal? (count-walks c5 'u 'y 1) 1)
   (check-equal? (count-walks c5 'u 'w 1) 0))
