@@ -55,8 +55,8 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      # Grouped like Stanford CS103's site: Course, Resources, the calendar,
-      # the labs and the exams.
+      # Syllabus is a direct link (a Course menu would hold only it), then
+      # Resources, the calendar, the labs and the exams.
       - text: "Syllabus"
         href: chapters/syllabus.qmd
       - text: "Resources"
