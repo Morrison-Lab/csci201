@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-13 18:57:29 (PST)
+Last modified: 2026-12-15 10:58:52 (PST)
 
 > **NOTE:**
 >
@@ -149,7 +149,7 @@ Mathematics departments usually call the subject *discrete mathematics*, and com
 - Western Washington University’s [MATH 309 *Introduction to Proof in Discrete Mathematics*](https://morrison-lab.github.io/swc/course/MATH-309.html) covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), counting and [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) theory. Branko Ćurgus’s [Winter 2019 course site](https://faculty.curgus.wwu.edu/Courses/309_201910/309.html) posts its daily topics, exercise lists and final exam topics.
 - Western Washington University’s [CISS 301 *Discrete Structures for Cybersecurity*](https://morrison-lab.github.io/swc/course/CISS-301.html) covers much the same discrete mathematics and automata, with [modular arithmetic](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) in place of [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming).
 - MIT’s [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets. Its [Fall 2010 run](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/) posts 25 full lectures by Tom Leighton and Marten van Dijk, on proofs, [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), graphs, relations, recurrences, counting and probability.
-- Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets.
+- Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets. Its [Fall 2019 run](https://web.stanford.edu/class/archive/cs/cs103/cs103.1202/) posts the slides of all its lectures, its proof-writing guides and checklists, and practice midterms and finals as PDFs.
 - The University of Washington’s [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/), with lecture slides and homework from past quarters.
 - Stanford’s [Math 61DM *Modern Mathematics: Discrete Methods*](https://stanford.edu/~jacobfox/61DM) (Fall 2018), a rigorous first-year introduction to [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra) and discrete mathematics. Many of its lectures follow Jiří Matoušek’s [*Thirty-three Miniatures*](https://kam.mff.cuni.cz/~matousek/stml-53-matousek-1.pdf), which applies linear algebra to problems about counting, codes and [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges). Jacob Fox’s [syllabus](https://stanford.edu/~jacobfox/61DMfiles/Math61DMSyllabusFall2018.pdf) schedules each lecture, and the [course files](https://stanford.edu/~jacobfox/61DMfiles/) hold its homework, some solutions, practice exams and handouts on counting, inclusion-exclusion and generating functions. It goes well past CSCI 201, so read it after this course.
 
@@ -213,7 +213,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | 10 | Mar 8–12 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 10; **Midterm 3**, Friday, Mar 12 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
-The midterm dates are tentative. If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
+If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
 > **NOTE:**
 >
@@ -231,7 +231,7 @@ The Registrar’s calendar lists the other deadlines, such as for refunds and fo
 
 **Outbound.** I will send official class announcements through Canvas Announcements. Please set Canvas to notify you of them right away, so you do not miss important information: in the course’s Canvas notification settings, set the **Announcement** row’s **Email** column to **Notify immediately**.
 
-**Inbound.** All course-related correspondence goes through Canvas. Post nearly all questions and comments for me or the TAs on the class discussion forum, Canvas Discussions (link **TBD**). Anything that should not be posted there, such as a grading question or objection, goes in a Canvas message to me.
+**Inbound.** All course-related correspondence goes through Canvas. Post nearly all questions and comments for me or the TAs on the class discussion forum, Discussions in our Canvas course, which both sections share. Anything that should not be posted there, such as a grading question or objection, goes in a Canvas message to me.
 
 Confidential matters, such as information about your health, also go in a Canvas message to me, not to my email.
 
@@ -409,7 +409,7 @@ Weekly labs give hands-on programming practice, with a TA available to answer qu
 
 #### Exams
 
-The course has three in-class midterm exams, tentatively on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
+The course has three in-class midterm exams, on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 
