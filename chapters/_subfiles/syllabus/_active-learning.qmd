@@ -27,6 +27,16 @@ so please plan to attend every session.
 [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc),
 University of Cincinnati, Fall 2011.)
 
+Class is also
+where you meet the people you will learn [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) with.
+With AI tools, you can study alone for a whole quarter,
+but explaining an argument to a classmate,
+and hearing where they got stuck,
+is a good way to learn to write proofs.
+(The point about AI and studying alone comes from the "Recitations" section of
+the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus),
+Stanford University.)
+
 #### Accountability Partners {.unnumbered}
 
 You and I are accountability partners in this course:
