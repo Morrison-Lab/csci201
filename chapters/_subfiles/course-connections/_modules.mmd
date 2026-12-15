@@ -19,12 +19,11 @@ flowchart TB
   m_sets --> m_relations
   m_functions --> m_induction
   m_functions --> m_growth
-  m_functions --> m_fp
   m_functions --> m_relations
   m_functions --> m_automata
   m_induction --> m_growth
-  m_induction --> m_fp
   m_induction --> m_trees
+  m_fp --> m_induction
   m_fp --> m_trees
   m_relations --> m_graphs
   m_graphs --> m_trees

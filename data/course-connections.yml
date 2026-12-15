@@ -404,6 +404,10 @@ topics:
   - {id: t511-np, course: csci511, label: NP-completeness}
 
 # Links run from the earlier topic to the later one.
+# A link means the later topic needs the earlier one; the module numbers carry
+# the teaching order, and the script fails on a link from a later module back
+# to an earlier one. A programming function and a math function are different
+# things, so a link between them needs a reason other than the shared word.
 # basis:
 #   sequence --- two topics of CSCI 201, in the order its notes teach them
 #   named --- both ends name the same concept (in the notes or syllabus for
@@ -469,8 +473,8 @@ links:
      why: "a spanning tree of a connected graph is a tree inside it that reaches every vertex"}
   - {from: state-machines, to: automata, basis: sequence,
      why: "a finite automaton is a state machine that accepts or rejects each input string"}
-  - {from: recursion, to: fp, basis: sequence,
-     why: "a Racket function repeats by calling itself, so recursion takes the place of loops"}
+  - {from: fp, to: recursion, basis: inferred,
+     why: "students write recursive Racket functions in the first labs, and the recursion chapter's examples are Racket programs"}
   # Inside CSCI 201, across the notes' order
   - {from: logic, to: [proof-direct, proof-contrapositive, proof-contradiction], basis: inferred,
      why: "a proof is a chain of inference rules and logical equivalences applied to propositions"}
@@ -491,8 +495,6 @@ links:
      why: "a recurrence relation defines a sequence, a function on the natural numbers"}
   - {from: functions, to: [growth, asymptotic], basis: inferred,
      why: "a growth rate, and big-O, compare two functions as their input grows"}
-  - {from: functions, to: fp, basis: inferred,
-     why: "a Racket function, like a math function, gives each input one output"}
   - {from: recursion, to: trees, basis: inferred,
      why: "a rooted tree is a root together with a list of smaller rooted trees, a recursive definition"}
   - {from: recursion, to: traversals, basis: inferred,

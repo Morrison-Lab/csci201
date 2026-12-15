@@ -542,6 +542,19 @@ def check_data(d):
             errors.append(f"link {link}: basis must be one of {sorted(ARROW)}")
         if link["basis"] == "inferred" and not link.get("why"):
             errors.append(f"link {link}: an inferred link needs a `why`")
+    if errors:
+        return errors
+    # An arrow means "needs", and a module's number is when the course first
+    # teaches it, so an arrow into an earlier module means either the arrow is
+    # wrong or the course teaches a topic before what it needs.
+    module_of = {t["id"]: t.get("module") for t in d["topics"]}
+    number = {m["id"]: m["number"] for m in d["modules"]}
+    for link in expand_links(d):
+        a, b = link["from"], link["to"]
+        ma, mb = module_of[a], module_of[b]
+        if ma and mb and ma != mb and number[ma] > number[mb]:
+            errors.append(f"link {a} -> {b}: runs from module {number[ma]} ({ma}) back to "
+                          f"module {number[mb]} ({mb}); fix the link or the teaching order")
     named = notes_sites(d)
     titled = d.get("notes_sites") or {}
     errors += [f"a CSCI 201 topic links notes site {k}, which notes_sites does not title"
