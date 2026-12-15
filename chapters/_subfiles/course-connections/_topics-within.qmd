@@ -27,7 +27,8 @@
 - [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [relations](https://morrison-lab.github.io/dsc/chapters/relations.html): A function is a relation in which each input has exactly one output.
 - [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html): A recursive definition gives a function's value at an input from its values at smaller inputs.
 - [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations): A recurrence relation defines a sequence, a function on the natural numbers.
-- [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation): A growth rate, and big-O, compare two functions as their input grows.
+- [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates): A growth rate describes how a function's value changes as its input grows.
+- [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation): Big-O compares two functions as their inputs grow.
 - [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) to [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html): A deterministic automaton's transitions are a function from a state and a symbol to a state.
 
 #### From Relations

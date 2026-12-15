@@ -493,8 +493,10 @@ links:
      why: "a recursive definition gives a function's value at an input from its values at smaller inputs"}
   - {from: functions, to: recurrences, basis: inferred,
      why: "a recurrence relation defines a sequence, a function on the natural numbers"}
-  - {from: functions, to: [growth, asymptotic], basis: inferred,
-     why: "a growth rate, and big-O, compare two functions as their input grows"}
+  - {from: functions, to: growth, basis: inferred,
+     why: "a growth rate describes how a function's value changes as its input grows"}
+  - {from: functions, to: asymptotic, basis: inferred,
+     why: "big-O compares two functions as their inputs grow"}
   - {from: recursion, to: trees, basis: inferred,
      why: "a rooted tree is a root together with a list of smaller rooted trees, a recursive definition"}
   - {from: recursion, to: traversals, basis: inferred,
