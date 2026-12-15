@@ -41,8 +41,8 @@ On the `AI tools used` line at the top of your file, after the colon, please nam
 ### Checking your work
 
 Download [`lab5-test.rkt`](lab5/lab5-test.rkt), put it in the same folder as your `lab5.rkt`, open it in DrRacket and click **Run**.
-If every test passes, it prints nothing;
-otherwise it names each test that failed,
+If every test passes, it prints nothing.
+Otherwise, it names each test that failed,
 including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet.
 Passing the tests does not by itself mean your answers are right:
 the TA also reads your file.
@@ -156,8 +156,8 @@ and returns the sorted list with `x` added in its place:
 (insert 4 '(2 4 6))  ; returns '(2 4 4 6)
 ```
 
-Ask whether `x` belongs before the first element of the list;
-if not, it goes somewhere in the `rest`.
+Ask whether `x` belongs before the first element of the list.
+If not, it goes somewhere in the `rest`.
 
 Define `insert`.
 

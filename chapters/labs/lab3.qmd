@@ -45,8 +45,8 @@ On the `AI tools used` line at the top of your file, after the colon, please nam
 ### Checking your work
 
 Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**.
-If every test passes, it prints nothing;
-otherwise it names each test that failed,
+If every test passes, it prints nothing.
+Otherwise, it names each test that failed,
 including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet.
 Passing the tests does not by itself mean your answers are right:
 the TA also reads your file.
@@ -57,7 +57,7 @@ Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#
 Do not use `map`, and do not use loops such as `for`:
 write out the recursion yourself.
 You may use `append`, though you need it in only one place,
-and `length` and `sort`, which the section on sorting introduces.
+and `length` and `sort`, which the section "Sorting the result" introduces.
 
 ## Tasks
 
@@ -134,7 +134,8 @@ one for each [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-
 
 Follow the recursive description.
 If the list is empty, the answer is simple.
-Otherwise, find the sublists of its `rest`; these play the part of $A_0$.
+Otherwise, find the sublists of its `rest`.
+These play the part of $A_0$.
 Then add its `first` to each of them with `distribute`, which gives $A_1$,
 and `append` the two.
 
@@ -212,6 +213,7 @@ which sorts the result of `sublists` with `length-ordered?`.
 Check that your `lab3.rkt`:
 
 - starts with `#lang racket`;
+- has your name on its `Name:` line;
 - defines `distribute`, `sublists`, `element-ordered?`, `length-ordered?` and `subsets`, each with a comment saying what it does;
 - uses no `map` and no loops;
 - passes `lab3-test.rkt`;

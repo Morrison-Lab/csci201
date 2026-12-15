@@ -45,17 +45,19 @@ On the `AI tools used` line at the top of your file, after the colon, please nam
 ### Checking your work
 
 Download [`lab9-test.rkt`](lab9/lab9-test.rkt), put it in the same folder as your `lab9.rkt`, open it in DrRacket and click **Run**. 
-If every test passes, it prints nothing;
-otherwise it names each test that failed,
+If every test passes, it prints nothing.
+Otherwise, it names each test that failed,
 including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet.
 Passing the tests does not by itself mean your answers are right:
 the TA also reads your file.
 
 ### Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `second`, `rest`, `cons`, `list` and `empty?`.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with recursion, using `first`, `second`, `rest`, `cons`, `list`, `empty` and `empty?`.
 You may use `append`, `equal?`, `member` and `assoc`,
-and as always `define`, `cond`, `if`, `and`, `or`, `not`, arithmetic and comparisons.
+and as always `define`, `cond` with `else`, `if`, `and`, `or`, `not`, arithmetic and comparisons.
+When `member` finds its element, it returns the rest of the list from that element on, not `#t`,
+so use it as a test in `cond` or `if` rather than as the value a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) returns.
 Do not use `map`, `filter`, `foldl`, `foldr`, `remove-duplicates` or [loops](https://en.wikipedia.org/wiki/Control_flow#Loops) such as `for` and `for/sum`:
 write out the recursion yourself.
 You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own,
@@ -191,7 +193,8 @@ The **house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-
 $\set{1, 2}$, $\set{2, 3}$, $\set{3, 4}$, $\set{4, 1}$, $\set{1, 5}$ and $\set{2, 5}$:
 a square $1, 2, 3, 4$ with a roof $5$ on the edge $\set{1, 2}$.
 
-In your `lab9.rkt`, define `house` as its [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list), using `adjacency` with the vertices in the order 1, 2, 3, 4, 5.
+In your `lab9.rkt`, define `house` as its [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list), using `adjacency` with the vertices in the order 1, 2, 3, 4, 5
+and the edges in the order listed above.
 
 #### Task 9 {.unnumbered}
 
@@ -203,7 +206,7 @@ In a comment, say whether `'(1 5 2 3 4)` is not a [walk](https://morrison-lab.gi
 
 #### Task 11 {.unnumbered}
 
-In a comment, say whether `'(1 2 5 1)` is not a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk), a walk that is not a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), or a path in the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
+In a comment, say whether `'(1 2 5 4)` is not a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk), a walk that is not a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), or a path in the house [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
 
 #### Task 12 {.unnumbered}
 
