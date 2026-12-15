@@ -12,17 +12,20 @@ Week 1 lab.
 
 ### The big idea
 
+Racket is the programming language of this course's labs. 
 A mathematical [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can be written as a Racket function.
-This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to express four ideas in a way that matches the mathematics:
+This course uses [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) to write four mathematical ideas as Racket code,
+so that the code has the same form as the mathematical definition:
 
 - computation;
 - functions;
 - [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate);
 - recursion.
 
-### First, Worksheet 0
+### Start with Worksheet 0
 
-The lab starts with Worksheet 0, on paper, for about 20 minutes.
+Worksheet 0 is this week's worksheet, handed out on paper in the lab.
+The lab session starts with it, for about 20 minutes.
 Work it with your classmates before you open DrRacket,
 and then use DrRacket to check your answers.
 
@@ -38,8 +41,8 @@ Start from [`lab1.rkt`](lab1/lab1.rkt), which begins with the line
 Put your name on its `Name:` line.
 Write your written answers and reflections as comments in that file,
 under its label for each task, such as `;; Task 1`.
-The examples on this page that are not tasks, such as `above-zero?`, are for trying out;
-you need not copy them into your file.
+The examples on this page that are not tasks, such as `above-zero?`, are for trying out.
+You need not copy them into your file.
 A comment in Racket starts with a semicolon and runs to the end of the line.
 
 The syllabus's rules on
@@ -60,8 +63,8 @@ On the `AI tools used` line at the top of your file, after the colon, please nam
 
 Download [`lab1-test.rkt`](lab1/lab1-test.rkt), put it in the same folder as your `lab1.rkt`, open it in DrRacket and click **Run**.
 It runs your [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on the examples below and more.
-If every test passes, it prints nothing;
-otherwise it names each test that failed,
+If every test passes, it prints nothing.
+Otherwise, it names each test that failed,
 including one for each function you have not defined yet.
 Passing the tests does not by itself mean your answers are right:
 the TA also reads your file.
@@ -289,8 +292,8 @@ Try these [expressions](https://morrison-lab.github.io/mcs/chapters/expressions-
 
 The quote in `'(1 2 3)` tells Racket that this is a list of data,
 not an expression to evaluate.
-Older Racket and Scheme code writes `car` for `first` and `cdr` for `rest`;
-on lists they do the same thing.
+Older Racket and Scheme code writes `car` for `first` and `cdr` for `rest`.
+On lists, they do the same thing.
 
 #### Task 10
 
@@ -337,8 +340,8 @@ For example:
 
 #### Task 13
 
-Racket has built-in [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) called `second` and `third`;
-do not use them here, since the point is to build `third-item` from `first` and `rest`.
+Racket has built-in [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) called `second` and `third`.
+Do not use them here, since the point is to build `third-item` from `first` and `rest`.
 
 Define a function `third-item`,
 which returns the third element of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with at least three elements.
@@ -394,7 +397,8 @@ Answer Tasks 17 and 18 as comments at the end of your `lab1.rkt`.
 #### Task 17
 
 Which Racket feature are you most comfortable with so far?
-There is no wrong answer; one or two sentences is enough.
+There is no wrong answer.
+One or two sentences is enough.
 
 #### Task 18
 

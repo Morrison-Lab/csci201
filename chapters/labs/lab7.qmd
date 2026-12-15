@@ -108,8 +108,8 @@ and an inductive step that supposes $P(k)$ and proves $P(\successorf{k})$.
 Write each equation on its own line,
 and give the reason for each step in parentheses after it,
 such as (M2), (induction hypothesis) or (Task 2).
-Using a rule left to right replaces its left side by its right side, as written above;
-when you use a rule from right to left,
+Using a rule left to right replaces its left side by its right side, as written above.
+When you use a rule from right to left,
 say so, as in (M1, used right to left).
 You may prove an equation as one chain from its left side to its right side,
 or as two chains, one from each side, that reach the same expression.
