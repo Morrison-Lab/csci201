@@ -21,6 +21,6 @@ Full credit needs the pattern after a few substitutions,
 the general term $2^n T(0)$ plus the geometric sum,
 and the sum $2^{n - 1} + \cdots + 1 = 2^n - 1$.
 
-[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) solves recurrences by [iteration](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-iteration).
+[Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) solves recurrences by [iteration](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-iteration).
 
 :::

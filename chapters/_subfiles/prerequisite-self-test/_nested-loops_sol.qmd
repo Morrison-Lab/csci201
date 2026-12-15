@@ -10,6 +10,6 @@ The total is $5 + 4 + 3 + 2 + 1 = 15$.
 An answer of 10 or 20 points to the ends of `range`:
 `range(a, b)` includes `a` and excludes `b`.
 Counting loop iterations with a sum like this one
-starts the chapter [Recurrences and Growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html).
+starts the chapter [Growth Rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html).
 
 :::
