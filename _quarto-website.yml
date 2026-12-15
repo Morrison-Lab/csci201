@@ -57,14 +57,12 @@ website:
         href: index.qmd
       # Grouped like Stanford CS103's site: Course, Resources, the calendar,
       # the labs and the exams.
-      - text: "Course"
-        menu:
-          - text: "Syllabus"
-            href: chapters/syllabus.qmd
-          - text: "How to Succeed"
-            href: chapters/how-to-succeed.qmd
+      - text: "Syllabus"
+        href: chapters/syllabus.qmd
       - text: "Resources"
         menu:
+          - text: "How to Succeed"
+            href: chapters/how-to-succeed.qmd
           - text: "Prerequisite Self-Test"
             href: chapters/prerequisite-self-test.qmd
           - text: "Typesetting Homework"
@@ -134,12 +132,10 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - section: "Course"
-        contents:
-          - chapters/syllabus.qmd
-          - chapters/how-to-succeed.qmd
+      - chapters/syllabus.qmd
       - section: "Resources"
         contents:
+          - chapters/how-to-succeed.qmd
           - chapters/prerequisite-self-test.qmd
           - text: "Typesetting Homework"
             href: chapters/typesetting.qmd
