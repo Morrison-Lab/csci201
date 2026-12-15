@@ -6,7 +6,7 @@ Binary search trees
 
 Published
 
-Last modified: 2026-12-15 10:38:59 (PST)
+Last modified: 2026-12-15 11:41:01 (PST)
 
 CSCI 201, Winter 2027. Week 10 lab.
 
@@ -26,11 +26,11 @@ You may copy into your file any code that the lab page gives you or tells you to
 
 ### Checking your work
 
-Download [`lab10-test.rkt`](lab10/lab10-test.rkt), put it in the same folder as your `lab10.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab10-test.rkt`](lab10/lab10-test.rkt), put it in the same folder as your `lab10.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing. Otherwise, it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ### Rules for this lab
 
-Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`third`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") and [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation"), [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation"), arithmetic, [`max`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._max%29%29 "max in the Racket documentation") and comparisons such as [`<`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c%29%29 "< in the Racket documentation"). Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation"), [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation") or loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"): write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own, and you may copy `inorder` and `height` from the notes, as below.
+Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with recursion, using [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation"), [`third`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") and [`empty?`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation"). You may use [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") and [`equal?`](https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29 "equal? in the Racket documentation"), and as always [`define`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation"), [`cond`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation"), [`if`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation"), [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation"), [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation"), arithmetic, [`max`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._max%29%29 "max in the Racket documentation") and comparisons such as [`<`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c%29%29 "< in the Racket documentation"), [`>`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3e%29%29 "> in the Racket documentation") and [`=`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29 "= in the Racket documentation"). Do not use [`map`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29 "map in the Racket documentation"), [`filter`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29 "filter in the Racket documentation"), [`foldl`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29 "foldl in the Racket documentation"), [`foldr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29 "foldr in the Racket documentation"), [`sort`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29 "sort in the Racket documentation") or loops such as [`for`](https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29 "for in the Racket documentation"): write out the recursion yourself. You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own, and you may copy `inorder` and `height` from the notes, as below.
 
 ## Tasks
 
@@ -71,13 +71,13 @@ To check that a tree is a binary search tree, it is not enough to compare each v
 
 #### Task 2
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-less?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is less than `x`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-less?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is less than `x`. The empty tree has no labels, so for it `all-less?` returns `#t`.
 
 Define `all-less?`.
 
 #### Task 3
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-greater?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is greater than `x`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-greater?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is greater than `x`. For the empty tree it returns `#t`, as `all-less?` does.
 
 Define `all-greater?`.
 
@@ -109,7 +109,7 @@ Define `bst-member?`.
 
 Let the root of `T` be at [level](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level) 0, as in the notes, and let `T` have [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) $h$. Count each [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) the search looks at once, including `x` itself when the search finds it.
 
-In a comment, say at most how many labels `bst-member?` compares with `x`, in terms of the [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) of `T`.
+In a comment, say at most how many labels `bst-member?` compares with `x`, in terms of $h$.
 
 ### Building a tree
 
@@ -137,7 +137,7 @@ Define `list->bst`.
 
 #### Task 9
 
-The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree. Copy `inorder` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals). The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `tree-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns the same numbers in increasing order, each once, by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:
+The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree. Copy `inorder` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals), or write your own. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `tree-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns the same numbers in increasing order, each once, by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:
 
 ``` racket
 (tree-sort '(5 9 2 7 2))  ; returns '(2 5 7 9)
@@ -153,15 +153,13 @@ In two or three sentences, in a comment, explain why the [inorder](https://morri
 
 #### Task 11
 
-A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with one vertex has [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) 0, and the empty tree has height -1. Copy `height` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height). Let `balanced` be `(list->bst '(40 20 60 10 30 50 70))` and `chain` be `(list->bst '(10 20 30 40 50 60 70))`, and put both definitions in your `lab10.rkt`.
+A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with one vertex has [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) 0, and the empty tree has height -1. Copy `height` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height), or write your own. Let `balanced` be `(list->bst '(40 20 60 10 30 50 70))` and `chain` be `(list->bst '(10 20 30 40 50 60 70))`, and put both definitions in your `lab10.rkt`.
 
-In a comment, draw both trees by hand, as best you can, and give the height of each.
+In a comment, draw both trees by hand, as best you can.
 
 #### Task 12
 
-Check your [heights](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) from Task 11 with `height`.
-
-In a comment, write what `(height balanced)` and `(height chain)` return.
+In a comment, give the [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) of each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) as you read it off your drawing from Task 11. Then write what `(height balanced)` and `(height chain)` return, and say whether they match your heights.
 
 #### Task 13
 
@@ -169,13 +167,13 @@ In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/
 
 #### Task 14
 
-A [binary search tree](#def-binary-search-tree) built from the numbers 1 to $n$ in increasing order looks like `chain`.
+Let $n$ be a whole number at least 1. A [binary search tree](#def-binary-search-tree) built with `list->bst` from the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the numbers $1, 2, \ldots, n$, in that order, looks like `chain`.
 
-In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height).
+In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height), and say in one sentence why.
 
 #### Task 15
 
-In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `bst-member?` compares with $n$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14.
+In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `bst-member?` compares with $n$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14, and say in one sentence why.
 
 ## Wrapping up
 

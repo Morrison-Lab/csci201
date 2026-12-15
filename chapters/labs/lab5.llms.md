@@ -6,7 +6,7 @@ Recursion on lists
 
 Published
 
-Last modified: 2026-12-15 10:38:59 (PST)
+Last modified: 2026-12-15 11:41:01 (PST)
 
 CSCI 201, Winter 2027. Week 5 lab.
 
@@ -26,7 +26,7 @@ You may copy into your file any code that the lab page gives you or tells you to
 
 ### Checking your work
 
-Download [`lab5-test.rkt`](lab5/lab5-test.rkt), put it in the same folder as your `lab5.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab5-test.rkt`](lab5/lab5-test.rkt), put it in the same folder as your `lab5.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing. Otherwise, it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ### Rules for this lab
 
@@ -107,7 +107,7 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 (insert 4 '(2 4 6))  ; returns '(2 4 4 6)
 ```
 
-Ask whether `x` belongs before the first element of the list; if not, it goes somewhere in the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
+Ask whether `x` belongs before the first element of the list. If not, it goes somewhere in the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
 
 Define `insert`.
 

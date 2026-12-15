@@ -182,6 +182,26 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-lem.callout {
+  border-left-color: #1565C0;
+}
+div.callout-lem.callout-style-default .callout-header {
+  background-color: rgba(21, 101, 192, 0.13);
+}
+div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-cor.callout {
   border-left-color: #00838F;
 }
@@ -192,15 +212,15 @@ div.callout-cor .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-cor.callout-style-default .callout-icon::before, div.callout-cor.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2300838F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
+div.callout-proof.callout {
+  border-left-color: #37474F;
 }
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
+div.callout-proof.callout-style-default .callout-header {
+  background-color: rgba(55, 71, 79, 0.13);
 }
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-solution.callout {
   border-left-color: #4E342E;
@@ -222,15 +242,15 @@ div.callout-def .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-lem.callout {
-  border-left-color: #1565C0;
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
 }
-div.callout-lem.callout-style-default .callout-header {
-  background-color: rgba(21, 101, 192, 0.13);
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
 }
-div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-exr.callout {
   border-left-color: #FFA500;
@@ -242,15 +262,15 @@ div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-proof.callout {
-  border-left-color: #37474F;
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
 }
-div.callout-proof.callout-style-default .callout-header {
-  background-color: rgba(55, 71, 79, 0.13);
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
 }
-div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-remark.callout {
   border-left-color: #AD1457;
@@ -261,26 +281,6 @@ div.callout-remark.callout-style-default .callout-header {
 div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-prp.callout {
-  border-left-color: #827717;
-}
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
-}
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -883,7 +883,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-15 10:38:59 (PST)</p>
+      <p class="date">Last modified: 2026-12-15 11:41:01 (PST)</p>
     </div>
   </div>
   
@@ -910,11 +910,11 @@ window.Quarto = {
 </section>
 <section id="checking-your-work" class="level3">
 <h3 class="anchored" data-anchor-id="checking-your-work">Checking your work</h3>
-<p>Download <a href="lab10/lab10-test.rkt"><code>lab10-test.rkt</code></a>, put it in the same folder as your <code>lab10.rkt</code>, open it in DrRacket and click <strong>Run</strong>. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.</p>
+<p>Download <a href="lab10/lab10-test.rkt"><code>lab10-test.rkt</code></a>, put it in the same folder as your <code>lab10.rkt</code>, open it in DrRacket and click <strong>Run</strong>. If every test passes, it prints nothing. Otherwise, it names each test that failed, including one for each <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.</p>
 </section>
 <section id="rules-for-this-lab" class="level3">
 <h3 class="anchored" data-anchor-id="rules-for-this-lab">Rules for this lab</h3>
-<p>Work through <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">lists</a> and <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">trees</a> with recursion, using <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29" class="racket-doc-link" title="first in the Racket documentation"><code>first</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29" class="racket-doc-link" title="second in the Racket documentation"><code>second</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29" class="racket-doc-link" title="third in the Racket documentation"><code>third</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29" class="racket-doc-link" title="rest in the Racket documentation"><code>rest</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29" class="racket-doc-link" title="cons in the Racket documentation"><code>cons</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29" class="racket-doc-link" title="list in the Racket documentation"><code>list</code></a> and <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29" class="racket-doc-link" title="empty? in the Racket documentation"><code>empty?</code></a>. You may use <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29" class="racket-doc-link" title="append in the Racket documentation"><code>append</code></a> and <a href="https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29" class="racket-doc-link" title="equal? in the Racket documentation"><code>equal?</code></a>, and as always <a href="https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29" class="racket-doc-link" title="define in the Racket documentation"><code>define</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29" class="racket-doc-link" title="cond in the Racket documentation"><code>cond</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29" class="racket-doc-link" title="if in the Racket documentation"><code>if</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29" class="racket-doc-link" title="and in the Racket documentation"><code>and</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29" class="racket-doc-link" title="or in the Racket documentation"><code>or</code></a>, <a href="https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29" class="racket-doc-link" title="not in the Racket documentation"><code>not</code></a>, arithmetic, <a href="https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._max%29%29" class="racket-doc-link" title="max in the Racket documentation"><code>max</code></a> and comparisons such as <a href="https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c%29%29" class="racket-doc-link" title="< in the Racket documentation"><code>&lt;</code></a>. Do not use <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29" class="racket-doc-link" title="map in the Racket documentation"><code>map</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29" class="racket-doc-link" title="filter in the Racket documentation"><code>filter</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29" class="racket-doc-link" title="foldl in the Racket documentation"><code>foldl</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29" class="racket-doc-link" title="foldr in the Racket documentation"><code>foldr</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29" class="racket-doc-link" title="sort in the Racket documentation"><code>sort</code></a> or loops such as <a href="https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29" class="racket-doc-link" title="for in the Racket documentation"><code>for</code></a>: write out the recursion yourself. You may define helper <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">functions</a> of your own, and you may copy <code>inorder</code> and <code>height</code> from the notes, as below.</p>
+<p>Work through <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">lists</a> and <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">trees</a> with recursion, using <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29" class="racket-doc-link" title="first in the Racket documentation"><code>first</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29" class="racket-doc-link" title="second in the Racket documentation"><code>second</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29" class="racket-doc-link" title="third in the Racket documentation"><code>third</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29" class="racket-doc-link" title="rest in the Racket documentation"><code>rest</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29" class="racket-doc-link" title="cons in the Racket documentation"><code>cons</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29" class="racket-doc-link" title="list in the Racket documentation"><code>list</code></a> and <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29" class="racket-doc-link" title="empty? in the Racket documentation"><code>empty?</code></a>. You may use <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29" class="racket-doc-link" title="append in the Racket documentation"><code>append</code></a> and <a href="https://docs.racket-lang.org/reference/Equality.html#%28def._%28%28quote._~23~25kernel%29._equal~3f%29%29" class="racket-doc-link" title="equal? in the Racket documentation"><code>equal?</code></a>, and as always <a href="https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29" class="racket-doc-link" title="define in the Racket documentation"><code>define</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29" class="racket-doc-link" title="cond in the Racket documentation"><code>cond</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29" class="racket-doc-link" title="if in the Racket documentation"><code>if</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29" class="racket-doc-link" title="and in the Racket documentation"><code>and</code></a>, <a href="https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29" class="racket-doc-link" title="or in the Racket documentation"><code>or</code></a>, <a href="https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29" class="racket-doc-link" title="not in the Racket documentation"><code>not</code></a>, arithmetic, <a href="https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._max%29%29" class="racket-doc-link" title="max in the Racket documentation"><code>max</code></a> and comparisons such as <a href="https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c%29%29" class="racket-doc-link" title="< in the Racket documentation"><code>&lt;</code></a>, <a href="https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3e%29%29" class="racket-doc-link" title="> in the Racket documentation"><code>&gt;</code></a> and <a href="https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29" class="racket-doc-link" title="= in the Racket documentation"><code>=</code></a>. Do not use <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Fmap..rkt%29._map%29%29" class="racket-doc-link" title="map in the Racket documentation"><code>map</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._filter%29%29" class="racket-doc-link" title="filter in the Racket documentation"><code>filter</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldl%29%29" class="racket-doc-link" title="foldl in the Racket documentation"><code>foldl</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._foldr%29%29" class="racket-doc-link" title="foldr in the Racket documentation"><code>foldr</code></a>, <a href="https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29" class="racket-doc-link" title="sort in the Racket documentation"><code>sort</code></a> or loops such as <a href="https://docs.racket-lang.org/reference/for.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._for%29%29" class="racket-doc-link" title="for in the Racket documentation"><code>for</code></a>: write out the recursion yourself. You may define helper <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">functions</a> of your own, and you may copy <code>inorder</code> and <code>height</code> from the notes, as below.</p>
 </section>
 </section>
 <section id="tasks" class="level2">
@@ -983,12 +983,12 @@ window.Quarto = {
 <p>To check that a tree is a binary search tree, it is not enough to compare each vertex with its two children. For example, in <code>'(5 (2 () ()) (9 (3 () ()) ()))</code>, 3 is in the left <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree">subtree</a> of 9, as it should be, but it is also in the right subtree of 5, where it should not be. So Tasks 2 and 3 write two helpers that compare a number with every label of a tree.</p>
 <section id="task-2" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-2">Task 2</h4>
-<p>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <code>all-less?</code> takes a <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> <code>T</code> and a number <code>x</code> and returns whether every <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">label</a> of <code>T</code> is less than <code>x</code>.</p>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <code>all-less?</code> takes a <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> <code>T</code> and a number <code>x</code> and returns whether every <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">label</a> of <code>T</code> is less than <code>x</code>. The empty tree has no labels, so for it <code>all-less?</code> returns <code>#t</code>.</p>
 <p>Define <code>all-less?</code>.</p>
 </section>
 <section id="task-3" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-3">Task 3</h4>
-<p>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <code>all-greater?</code> takes a <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> <code>T</code> and a number <code>x</code> and returns whether every <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">label</a> of <code>T</code> is greater than <code>x</code>.</p>
+<p>The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <code>all-greater?</code> takes a <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> <code>T</code> and a number <code>x</code> and returns whether every <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">label</a> of <code>T</code> is greater than <code>x</code>. For the empty tree it returns <code>#t</code>, as <code>all-less?</code> does.</p>
 <p>Define <code>all-greater?</code>.</p>
 </section>
 <section id="task-4" class="level4 unnumbered">
@@ -1009,7 +1009,7 @@ window.Quarto = {
 <section id="task-6" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-6">Task 6</h4>
 <p>Let the root of <code>T</code> be at <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level">level</a> 0, as in the notes, and let <code>T</code> have <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a> <span class="math inline">\(h\)</span>. Count each <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">label</a> the search looks at once, including <code>x</code> itself when the search finds it.</p>
-<p>In a comment, say at most how many labels <code>bst-member?</code> compares with <code>x</code>, in terms of the <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a> of <code>T</code>.</p>
+<p>In a comment, say at most how many labels <code>bst-member?</code> compares with <code>x</code>, in terms of <span class="math inline">\(h\)</span>.</p>
 </section>
 </section>
 <section id="building-a-tree" class="level3">
@@ -1029,7 +1029,7 @@ window.Quarto = {
 </section>
 <section id="task-9" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-9">Task 9</h4>
-<p>The notes list the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">labels</a> of a <a href="https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree">binary tree</a> in <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder">inorder</a>: first the left <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree">subtree</a>, then the root, then the right subtree. Copy <code>inorder</code> into your <code>lab10.rkt</code> from <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals">the notes</a>. The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <code>tree-sort</code> takes a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of numbers and returns the same numbers in increasing order, each once, by building a binary search <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> from the list and listing its labels in inorder:</p>
+<p>The notes list the <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">labels</a> of a <a href="https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree">binary tree</a> in <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder">inorder</a>: first the left <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree">subtree</a>, then the root, then the right subtree. Copy <code>inorder</code> into your <code>lab10.rkt</code> from <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals">the notes</a>, or write your own. The <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-function">function</a> <code>tree-sort</code> takes a <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of numbers and returns the same numbers in increasing order, each once, by building a binary search <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> from the list and listing its labels in inorder:</p>
 <div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode racket code-with-copy"><code class="sourceCode racket"><span id="cb6-1"><a href="#cb6-1" aria-hidden="true" tabindex="-1"></a><span class="op">(</span>tree-sort '<span class="op">(</span><span class="dv">5</span> <span class="dv">9</span> <span class="dv">2</span> <span class="dv">7</span> <span class="dv">2</span><span class="op">))</span>  <span class="co">; returns '(2 5 7 9)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Define <code>tree-sort</code>.</p>
 </section>
@@ -1042,13 +1042,12 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="order-matters">Order matters</h3>
 <section id="task-11" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-11">Task 11</h4>
-<p>A <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> with one vertex has <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a> 0, and the empty tree has height -1. Copy <code>height</code> into your <code>lab10.rkt</code> from <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height">the notes</a>. Let <code>balanced</code> be <code>(list-&gt;bst '(40 20 60 10 30 50 70))</code> and <code>chain</code> be <code>(list-&gt;bst '(10 20 30 40 50 60 70))</code>, and put both definitions in your <code>lab10.rkt</code>.</p>
-<p>In a comment, draw both trees by hand, as best you can, and give the height of each.</p>
+<p>A <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> with one vertex has <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a> 0, and the empty tree has height -1. Copy <code>height</code> into your <code>lab10.rkt</code> from <a href="https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height">the notes</a>, or write your own. Let <code>balanced</code> be <code>(list-&gt;bst '(40 20 60 10 30 50 70))</code> and <code>chain</code> be <code>(list-&gt;bst '(10 20 30 40 50 60 70))</code>, and put both definitions in your <code>lab10.rkt</code>.</p>
+<p>In a comment, draw both trees by hand, as best you can.</p>
 </section>
 <section id="task-12" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-12">Task 12</h4>
-<p>Check your <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">heights</a> from Task 11 with <code>height</code>.</p>
-<p>In a comment, write what <code>(height balanced)</code> and <code>(height chain)</code> return.</p>
+<p>In a comment, give the <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a> of each <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> as you read it off your drawing from Task 11. Then write what <code>(height balanced)</code> and <code>(height chain)</code> return, and say whether they match your heights.</p>
 </section>
 <section id="task-13" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-13">Task 13</h4>
@@ -1056,12 +1055,12 @@ window.Quarto = {
 </section>
 <section id="task-14" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-14">Task 14</h4>
-<p>A <a href="#def-binary-search-tree">binary search tree</a> built from the numbers 1 to <span class="math inline">\(n\)</span> in increasing order looks like <code>chain</code>.</p>
-<p>In a comment, give its <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a>.</p>
+<p>Let <span class="math inline">\(n\)</span> be a whole number at least 1. A <a href="#def-binary-search-tree">binary search tree</a> built with <code>list-&gt;bst</code> from the <a href="https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list">list</a> of the numbers <span class="math inline">\(1, 2, \ldots, n\)</span>, in that order, looks like <code>chain</code>.</p>
+<p>In a comment, give its <a href="https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height">height</a>, and say in one sentence why.</p>
 </section>
 <section id="task-15" class="level4 unnumbered">
 <h4 class="unnumbered anchored" data-anchor-id="task-15">Task 15</h4>
-<p>In a comment, say how many <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">labels</a> <code>bst-member?</code> compares with <span class="math inline">\(n\)</span> in the <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> of Task 14.</p>
+<p>In a comment, say how many <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-label">labels</a> <code>bst-member?</code> compares with <span class="math inline">\(n\)</span> in the <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">tree</a> of Task 14, and say in one sentence why.</p>
 </section>
 </section>
 </section>
@@ -2235,8 +2234,8 @@ document.addEventListener("DOMContentLoaded", function () {
 <span id="cb7-48"><a href="#cb7-48" aria-hidden="true" tabindex="-1"></a>put it in the same folder as your <span class="in">`lab10.rkt`</span>,</span>
 <span id="cb7-49"><a href="#cb7-49" aria-hidden="true" tabindex="-1"></a>open it in DrRacket and click **Run**. </span>
 <span id="cb7-50"><a href="#cb7-50" aria-hidden="true" tabindex="-1"></a>If every test passes,</span>
-<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>it prints nothing;</span>
-<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>otherwise it names each test that failed,</span>
+<span id="cb7-51"><a href="#cb7-51" aria-hidden="true" tabindex="-1"></a>it prints nothing.</span>
+<span id="cb7-52"><a href="#cb7-52" aria-hidden="true" tabindex="-1"></a>Otherwise, it names each test that failed,</span>
 <span id="cb7-53"><a href="#cb7-53" aria-hidden="true" tabindex="-1"></a>including one for each <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> you have not defined yet.</span>
 <span id="cb7-54"><a href="#cb7-54" aria-hidden="true" tabindex="-1"></a>Passing the tests does not by itself mean your answers are right:</span>
 <span id="cb7-55"><a href="#cb7-55" aria-hidden="true" tabindex="-1"></a>the TA also reads your file.</span>
@@ -2245,7 +2244,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <span id="cb7-58"><a href="#cb7-58" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-59"><a href="#cb7-59" aria-hidden="true" tabindex="-1"></a>Work through <span class="co">[</span><span class="ot">lists</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list)</span> and <span class="co">[</span><span class="ot">trees</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> with recursion, using <span class="in">`first`</span>, <span class="in">`second`</span>, <span class="in">`third`</span>, <span class="in">`rest`</span>, <span class="in">`cons`</span>, <span class="in">`list`</span> and <span class="in">`empty?`</span>.</span>
 <span id="cb7-60"><a href="#cb7-60" aria-hidden="true" tabindex="-1"></a>You may use <span class="in">`append`</span> and <span class="in">`equal?`</span>,</span>
-<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>and as always <span class="in">`define`</span>, <span class="in">`cond`</span>, <span class="in">`if`</span>, <span class="in">`and`</span>, <span class="in">`or`</span>, <span class="in">`not`</span>, arithmetic, <span class="in">`max`</span> and comparisons such as <span class="in">`&lt;`</span>.</span>
+<span id="cb7-61"><a href="#cb7-61" aria-hidden="true" tabindex="-1"></a>and as always <span class="in">`define`</span>, <span class="in">`cond`</span>, <span class="in">`if`</span>, <span class="in">`and`</span>, <span class="in">`or`</span>, <span class="in">`not`</span>, arithmetic, <span class="in">`max`</span> and comparisons such as <span class="in">`&lt;`</span>, <span class="in">`&gt;`</span> and <span class="in">`=`</span>.</span>
 <span id="cb7-62"><a href="#cb7-62" aria-hidden="true" tabindex="-1"></a>Do not use <span class="in">`map`</span>, <span class="in">`filter`</span>, <span class="in">`foldl`</span>, <span class="in">`foldr`</span>, <span class="in">`sort`</span> or loops such as <span class="in">`for`</span>:</span>
 <span id="cb7-63"><a href="#cb7-63" aria-hidden="true" tabindex="-1"></a>write out the recursion yourself.</span>
 <span id="cb7-64"><a href="#cb7-64" aria-hidden="true" tabindex="-1"></a>You may define helper <span class="co">[</span><span class="ot">functions</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> of your own,</span>
@@ -2322,160 +2321,167 @@ document.addEventListener("DOMContentLoaded", function () {
 <span id="cb7-135"><a href="#cb7-135" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 2 {.unnumbered}</span></span>
 <span id="cb7-136"><a href="#cb7-136" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb7-137"><a href="#cb7-137" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`all-less?`</span> takes a <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span> and a number <span class="in">`x`</span> and returns whether every <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span> is less than <span class="in">`x`</span>.</span>
-<span id="cb7-138"><a href="#cb7-138" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-139"><a href="#cb7-139" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`all-less?`</span>.</span>
+<span id="cb7-138"><a href="#cb7-138" aria-hidden="true" tabindex="-1"></a>The empty tree has no labels,</span>
+<span id="cb7-139"><a href="#cb7-139" aria-hidden="true" tabindex="-1"></a>so for it <span class="in">`all-less?`</span> returns <span class="in">`#t`</span>.</span>
 <span id="cb7-140"><a href="#cb7-140" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-141"><a href="#cb7-141" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 3 {.unnumbered}</span></span>
+<span id="cb7-141"><a href="#cb7-141" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`all-less?`</span>.</span>
 <span id="cb7-142"><a href="#cb7-142" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-143"><a href="#cb7-143" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`all-greater?`</span> takes a <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span> and a number <span class="in">`x`</span> and returns whether every <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span> is greater than <span class="in">`x`</span>.</span>
+<span id="cb7-143"><a href="#cb7-143" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 3 {.unnumbered}</span></span>
 <span id="cb7-144"><a href="#cb7-144" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-145"><a href="#cb7-145" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`all-greater?`</span>.</span>
-<span id="cb7-146"><a href="#cb7-146" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-147"><a href="#cb7-147" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 4 {.unnumbered}</span></span>
-<span id="cb7-148"><a href="#cb7-148" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-149"><a href="#cb7-149" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`bst?`</span> takes a <span class="co">[</span><span class="ot">binary tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree)</span></span>
-<span id="cb7-150"><a href="#cb7-150" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span></span>
-<span id="cb7-151"><a href="#cb7-151" aria-hidden="true" tabindex="-1"></a>if it is a binary search <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span>,</span>
-<span id="cb7-152"><a href="#cb7-152" aria-hidden="true" tabindex="-1"></a>and <span class="in">`#f`</span> otherwise:</span>
-<span id="cb7-153"><a href="#cb7-153" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-154"><a href="#cb7-154" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb7-155"><a href="#cb7-155" aria-hidden="true" tabindex="-1"></a>(bst? <span class="st">'(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t</span></span>
-<span id="cb7-156"><a href="#cb7-156" aria-hidden="true" tabindex="-1"></a><span class="st">(bst? '</span>(<span class="dv">5</span> (<span class="dv">2</span> () ()) (<span class="dv">9</span> (<span class="dv">3</span> () ()) ())))  ; returns <span class="co">#f</span></span>
-<span id="cb7-157"><a href="#cb7-157" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb7-158"><a href="#cb7-158" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-159"><a href="#cb7-159" aria-hidden="true" tabindex="-1"></a>Use your <span class="in">`all-less?`</span> and <span class="in">`all-greater?`</span> from Tasks 2 and 3.</span>
-<span id="cb7-160"><a href="#cb7-160" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-161"><a href="#cb7-161" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`bst?`</span>.</span>
-<span id="cb7-162"><a href="#cb7-162" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-163"><a href="#cb7-163" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 5 {.unnumbered}</span></span>
-<span id="cb7-164"><a href="#cb7-164" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-165"><a href="#cb7-165" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`bst-member?`</span> takes a number <span class="in">`x`</span> and a binary search <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span>,</span>
-<span id="cb7-166"><a href="#cb7-166" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span></span>
-<span id="cb7-167"><a href="#cb7-167" aria-hidden="true" tabindex="-1"></a>if <span class="in">`x`</span> is a <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span>,</span>
-<span id="cb7-168"><a href="#cb7-168" aria-hidden="true" tabindex="-1"></a>and <span class="in">`#f`</span> otherwise.</span>
-<span id="cb7-169"><a href="#cb7-169" aria-hidden="true" tabindex="-1"></a>Use the order:</span>
-<span id="cb7-170"><a href="#cb7-170" aria-hidden="true" tabindex="-1"></a>when <span class="in">`x`</span> is less than the root's label,</span>
-<span id="cb7-171"><a href="#cb7-171" aria-hidden="true" tabindex="-1"></a>it can only be in the left <span class="co">[</span><span class="ot">subtree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree)</span>,</span>
-<span id="cb7-172"><a href="#cb7-172" aria-hidden="true" tabindex="-1"></a>so look only there,</span>
-<span id="cb7-173"><a href="#cb7-173" aria-hidden="true" tabindex="-1"></a>and similarly on the right.</span>
-<span id="cb7-174"><a href="#cb7-174" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-175"><a href="#cb7-175" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb7-176"><a href="#cb7-176" aria-hidden="true" tabindex="-1"></a>(bst<span class="sc">-</span>member? <span class="dv">7</span> <span class="st">'(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t</span></span>
-<span id="cb7-177"><a href="#cb7-177" aria-hidden="true" tabindex="-1"></a><span class="st">(bst-member? 6 '</span>(<span class="dv">5</span> (<span class="dv">2</span> () ()) (<span class="dv">9</span> (<span class="dv">7</span> () ()) ())))  ; returns <span class="co">#f</span></span>
-<span id="cb7-178"><a href="#cb7-178" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb7-179"><a href="#cb7-179" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-180"><a href="#cb7-180" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`bst-member?`</span>.</span>
-<span id="cb7-181"><a href="#cb7-181" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-182"><a href="#cb7-182" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 6 {.unnumbered}</span></span>
-<span id="cb7-183"><a href="#cb7-183" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-184"><a href="#cb7-184" aria-hidden="true" tabindex="-1"></a>Let the root of <span class="in">`T`</span> be at <span class="co">[</span><span class="ot">level</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level)</span> 0, as in the notes,</span>
-<span id="cb7-185"><a href="#cb7-185" aria-hidden="true" tabindex="-1"></a>and let <span class="in">`T`</span> have <span class="co">[</span><span class="ot">height</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height)</span> $\treeheight$.</span>
-<span id="cb7-186"><a href="#cb7-186" aria-hidden="true" tabindex="-1"></a>Count each <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> the search looks at once,</span>
-<span id="cb7-187"><a href="#cb7-187" aria-hidden="true" tabindex="-1"></a>including <span class="in">`x`</span> itself when the search finds it.</span>
-<span id="cb7-188"><a href="#cb7-188" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-189"><a href="#cb7-189" aria-hidden="true" tabindex="-1"></a>In a comment, say at most how many labels <span class="in">`bst-member?`</span> compares with <span class="in">`x`</span>,</span>
-<span id="cb7-190"><a href="#cb7-190" aria-hidden="true" tabindex="-1"></a>in terms of the <span class="co">[</span><span class="ot">height</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height)</span> of <span class="in">`T`</span>.</span>
+<span id="cb7-145"><a href="#cb7-145" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`all-greater?`</span> takes a <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span> and a number <span class="in">`x`</span> and returns whether every <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span> is greater than <span class="in">`x`</span>.</span>
+<span id="cb7-146"><a href="#cb7-146" aria-hidden="true" tabindex="-1"></a>For the empty tree it returns <span class="in">`#t`</span>, as <span class="in">`all-less?`</span> does.</span>
+<span id="cb7-147"><a href="#cb7-147" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-148"><a href="#cb7-148" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`all-greater?`</span>.</span>
+<span id="cb7-149"><a href="#cb7-149" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-150"><a href="#cb7-150" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 4 {.unnumbered}</span></span>
+<span id="cb7-151"><a href="#cb7-151" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-152"><a href="#cb7-152" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`bst?`</span> takes a <span class="co">[</span><span class="ot">binary tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree)</span></span>
+<span id="cb7-153"><a href="#cb7-153" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span></span>
+<span id="cb7-154"><a href="#cb7-154" aria-hidden="true" tabindex="-1"></a>if it is a binary search <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span>,</span>
+<span id="cb7-155"><a href="#cb7-155" aria-hidden="true" tabindex="-1"></a>and <span class="in">`#f`</span> otherwise:</span>
+<span id="cb7-156"><a href="#cb7-156" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-157"><a href="#cb7-157" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb7-158"><a href="#cb7-158" aria-hidden="true" tabindex="-1"></a>(bst? <span class="st">'(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t</span></span>
+<span id="cb7-159"><a href="#cb7-159" aria-hidden="true" tabindex="-1"></a><span class="st">(bst? '</span>(<span class="dv">5</span> (<span class="dv">2</span> () ()) (<span class="dv">9</span> (<span class="dv">3</span> () ()) ())))  ; returns <span class="co">#f</span></span>
+<span id="cb7-160"><a href="#cb7-160" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb7-161"><a href="#cb7-161" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-162"><a href="#cb7-162" aria-hidden="true" tabindex="-1"></a>Use your <span class="in">`all-less?`</span> and <span class="in">`all-greater?`</span> from Tasks 2 and 3.</span>
+<span id="cb7-163"><a href="#cb7-163" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-164"><a href="#cb7-164" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`bst?`</span>.</span>
+<span id="cb7-165"><a href="#cb7-165" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-166"><a href="#cb7-166" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 5 {.unnumbered}</span></span>
+<span id="cb7-167"><a href="#cb7-167" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-168"><a href="#cb7-168" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`bst-member?`</span> takes a number <span class="in">`x`</span> and a binary search <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span>,</span>
+<span id="cb7-169"><a href="#cb7-169" aria-hidden="true" tabindex="-1"></a>and returns <span class="in">`#t`</span></span>
+<span id="cb7-170"><a href="#cb7-170" aria-hidden="true" tabindex="-1"></a>if <span class="in">`x`</span> is a <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span>,</span>
+<span id="cb7-171"><a href="#cb7-171" aria-hidden="true" tabindex="-1"></a>and <span class="in">`#f`</span> otherwise.</span>
+<span id="cb7-172"><a href="#cb7-172" aria-hidden="true" tabindex="-1"></a>Use the order:</span>
+<span id="cb7-173"><a href="#cb7-173" aria-hidden="true" tabindex="-1"></a>when <span class="in">`x`</span> is less than the root's label,</span>
+<span id="cb7-174"><a href="#cb7-174" aria-hidden="true" tabindex="-1"></a>it can only be in the left <span class="co">[</span><span class="ot">subtree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree)</span>,</span>
+<span id="cb7-175"><a href="#cb7-175" aria-hidden="true" tabindex="-1"></a>so look only there,</span>
+<span id="cb7-176"><a href="#cb7-176" aria-hidden="true" tabindex="-1"></a>and similarly on the right.</span>
+<span id="cb7-177"><a href="#cb7-177" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-178"><a href="#cb7-178" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb7-179"><a href="#cb7-179" aria-hidden="true" tabindex="-1"></a>(bst<span class="sc">-</span>member? <span class="dv">7</span> <span class="st">'(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t</span></span>
+<span id="cb7-180"><a href="#cb7-180" aria-hidden="true" tabindex="-1"></a><span class="st">(bst-member? 6 '</span>(<span class="dv">5</span> (<span class="dv">2</span> () ()) (<span class="dv">9</span> (<span class="dv">7</span> () ()) ())))  ; returns <span class="co">#f</span></span>
+<span id="cb7-181"><a href="#cb7-181" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb7-182"><a href="#cb7-182" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-183"><a href="#cb7-183" aria-hidden="true" tabindex="-1"></a>Define <span class="in">`bst-member?`</span>.</span>
+<span id="cb7-184"><a href="#cb7-184" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-185"><a href="#cb7-185" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 6 {.unnumbered}</span></span>
+<span id="cb7-186"><a href="#cb7-186" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-187"><a href="#cb7-187" aria-hidden="true" tabindex="-1"></a>Let the root of <span class="in">`T`</span> be at <span class="co">[</span><span class="ot">level</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level)</span> 0, as in the notes,</span>
+<span id="cb7-188"><a href="#cb7-188" aria-hidden="true" tabindex="-1"></a>and let <span class="in">`T`</span> have <span class="co">[</span><span class="ot">height</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height)</span> $\treeheight$.</span>
+<span id="cb7-189"><a href="#cb7-189" aria-hidden="true" tabindex="-1"></a>Count each <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> the search looks at once,</span>
+<span id="cb7-190"><a href="#cb7-190" aria-hidden="true" tabindex="-1"></a>including <span class="in">`x`</span> itself when the search finds it.</span>
 <span id="cb7-191"><a href="#cb7-191" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-192"><a href="#cb7-192" aria-hidden="true" tabindex="-1"></a><span class="fu">### Building a tree</span></span>
-<span id="cb7-193"><a href="#cb7-193" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-194"><a href="#cb7-194" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 7 {.unnumbered}</span></span>
-<span id="cb7-195"><a href="#cb7-195" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-196"><a href="#cb7-196" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`bst-insert`</span> takes a number <span class="in">`x`</span> and a binary search <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span>,</span>
-<span id="cb7-197"><a href="#cb7-197" aria-hidden="true" tabindex="-1"></a>and returns the binary search tree with <span class="in">`x`</span> added as a new <span class="co">[</span><span class="ot">leaf</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf)</span> in the place the search for <span class="in">`x`</span> ends,</span>
-<span id="cb7-198"><a href="#cb7-198" aria-hidden="true" tabindex="-1"></a>or <span class="in">`T`</span> itself</span>
-<span id="cb7-199"><a href="#cb7-199" aria-hidden="true" tabindex="-1"></a>if <span class="in">`x`</span> is a <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span> already:</span>
-<span id="cb7-200"><a href="#cb7-200" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-201"><a href="#cb7-201" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
-<span id="cb7-202"><a href="#cb7-202" aria-hidden="true" tabindex="-1"></a>(bst<span class="sc">-</span>insert <span class="dv">4</span> <span class="st">'(5 (2 () ()) (9 () ())))  ; returns '</span>(<span class="dv">5</span> (<span class="dv">2</span> () (<span class="dv">4</span> () ())) (<span class="dv">9</span> () ()))</span>
-<span id="cb7-203"><a href="#cb7-203" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
-<span id="cb7-204"><a href="#cb7-204" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-205"><a href="#cb7-205" aria-hidden="true" tabindex="-1"></a><span class="at">Define </span><span class="st">`</span>bst<span class="sc">-</span>insert<span class="st">`</span><span class="at">.</span></span>
-<span id="cb7-206"><a href="#cb7-206" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-207"><a href="#cb7-207" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 8 {.unnumbered}</span></span>
-<span id="cb7-208"><a href="#cb7-208" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-209"><a href="#cb7-209" aria-hidden="true" tabindex="-1"></a><span class="at">The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) </span><span class="st">`</span>list<span class="ot">-&gt;</span>bst<span class="st">`</span><span class="at"> takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and inserts them, from first to last, into the empty [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree),</span></span>
-<span id="cb7-210"><a href="#cb7-210" aria-hidden="true" tabindex="-1"></a><span class="at">so that the first number of the list is the root:</span></span>
+<span id="cb7-192"><a href="#cb7-192" aria-hidden="true" tabindex="-1"></a>In a comment, say at most how many labels <span class="in">`bst-member?`</span> compares with <span class="in">`x`</span>,</span>
+<span id="cb7-193"><a href="#cb7-193" aria-hidden="true" tabindex="-1"></a>in terms of $\treeheight$.</span>
+<span id="cb7-194"><a href="#cb7-194" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-195"><a href="#cb7-195" aria-hidden="true" tabindex="-1"></a><span class="fu">### Building a tree</span></span>
+<span id="cb7-196"><a href="#cb7-196" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-197"><a href="#cb7-197" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Task 7 {.unnumbered}</span></span>
+<span id="cb7-198"><a href="#cb7-198" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-199"><a href="#cb7-199" aria-hidden="true" tabindex="-1"></a>The <span class="co">[</span><span class="ot">function</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)</span> <span class="in">`bst-insert`</span> takes a number <span class="in">`x`</span> and a binary search <span class="co">[</span><span class="ot">tree</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)</span> <span class="in">`T`</span>,</span>
+<span id="cb7-200"><a href="#cb7-200" aria-hidden="true" tabindex="-1"></a>and returns the binary search tree with <span class="in">`x`</span> added as a new <span class="co">[</span><span class="ot">leaf</span><span class="co">](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf)</span> in the place the search for <span class="in">`x`</span> ends,</span>
+<span id="cb7-201"><a href="#cb7-201" aria-hidden="true" tabindex="-1"></a>or <span class="in">`T`</span> itself</span>
+<span id="cb7-202"><a href="#cb7-202" aria-hidden="true" tabindex="-1"></a>if <span class="in">`x`</span> is a <span class="co">[</span><span class="ot">label</span><span class="co">](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label)</span> of <span class="in">`T`</span> already:</span>
+<span id="cb7-203"><a href="#cb7-203" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-204"><a href="#cb7-204" aria-hidden="true" tabindex="-1"></a><span class="in">```racket</span></span>
+<span id="cb7-205"><a href="#cb7-205" aria-hidden="true" tabindex="-1"></a>(bst<span class="sc">-</span>insert <span class="dv">4</span> <span class="st">'(5 (2 () ()) (9 () ())))  ; returns '</span>(<span class="dv">5</span> (<span class="dv">2</span> () (<span class="dv">4</span> () ())) (<span class="dv">9</span> () ()))</span>
+<span id="cb7-206"><a href="#cb7-206" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb7-207"><a href="#cb7-207" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-208"><a href="#cb7-208" aria-hidden="true" tabindex="-1"></a><span class="at">Define </span><span class="st">`</span>bst<span class="sc">-</span>insert<span class="st">`</span><span class="at">.</span></span>
+<span id="cb7-209"><a href="#cb7-209" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-210"><a href="#cb7-210" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 8 {.unnumbered}</span></span>
 <span id="cb7-211"><a href="#cb7-211" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-212"><a href="#cb7-212" aria-hidden="true" tabindex="-1"></a><span class="st">```</span>racket</span>
-<span id="cb7-213"><a href="#cb7-213" aria-hidden="true" tabindex="-1"></a>(list<span class="ot">-&gt;</span>bst <span class="st">'(5 9 2))  ; returns '</span>(<span class="dv">5</span> (<span class="dv">2</span> () ()) (<span class="dv">9</span> () ()))</span>
-<span id="cb7-214"><a href="#cb7-214" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
-<span id="cb7-215"><a href="#cb7-215" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-216"><a href="#cb7-216" aria-hidden="true" tabindex="-1"></a><span class="at">Write a helper that takes the list and the tree built so far.</span></span>
-<span id="cb7-217"><a href="#cb7-217" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-218"><a href="#cb7-218" aria-hidden="true" tabindex="-1"></a><span class="at">Define </span><span class="st">`</span>list<span class="ot">-&gt;</span>bst<span class="st">`</span><span class="at">.</span></span>
-<span id="cb7-219"><a href="#cb7-219" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-220"><a href="#cb7-220" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 9 {.unnumbered}</span></span>
-<span id="cb7-221"><a href="#cb7-221" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-222"><a href="#cb7-222" aria-hidden="true" tabindex="-1"></a><span class="at">The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): </span></span>
-<span id="cb7-223"><a href="#cb7-223" aria-hidden="true" tabindex="-1"></a><span class="at">first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree.</span></span>
-<span id="cb7-224"><a href="#cb7-224" aria-hidden="true" tabindex="-1"></a><span class="at">Copy </span><span class="st">`</span>inorder<span class="st">`</span><span class="at"> into your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at"> from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals).</span></span>
-<span id="cb7-225"><a href="#cb7-225" aria-hidden="true" tabindex="-1"></a><span class="at">The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) </span><span class="st">`</span>tree<span class="sc">-</span>sort<span class="st">`</span><span class="at"> takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers</span></span>
-<span id="cb7-226"><a href="#cb7-226" aria-hidden="true" tabindex="-1"></a><span class="at">and returns the same numbers in increasing order, each once,</span></span>
-<span id="cb7-227"><a href="#cb7-227" aria-hidden="true" tabindex="-1"></a><span class="at">by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:</span></span>
-<span id="cb7-228"><a href="#cb7-228" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-229"><a href="#cb7-229" aria-hidden="true" tabindex="-1"></a><span class="st">```</span>racket</span>
-<span id="cb7-230"><a href="#cb7-230" aria-hidden="true" tabindex="-1"></a>(tree<span class="sc">-</span>sort <span class="st">'(5 9 2 7 2))  ; returns '</span>(<span class="dv">2</span> <span class="dv">5</span> <span class="dv">7</span> <span class="dv">9</span>)</span>
-<span id="cb7-231"><a href="#cb7-231" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb7-212"><a href="#cb7-212" aria-hidden="true" tabindex="-1"></a><span class="at">The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) </span><span class="st">`</span>list<span class="ot">-&gt;</span>bst<span class="st">`</span><span class="at"> takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and inserts them, from first to last, into the empty [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree),</span></span>
+<span id="cb7-213"><a href="#cb7-213" aria-hidden="true" tabindex="-1"></a><span class="at">so that the first number of the list is the root:</span></span>
+<span id="cb7-214"><a href="#cb7-214" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-215"><a href="#cb7-215" aria-hidden="true" tabindex="-1"></a><span class="st">```</span>racket</span>
+<span id="cb7-216"><a href="#cb7-216" aria-hidden="true" tabindex="-1"></a>(list<span class="ot">-&gt;</span>bst <span class="st">'(5 9 2))  ; returns '</span>(<span class="dv">5</span> (<span class="dv">2</span> () ()) (<span class="dv">9</span> () ()))</span>
+<span id="cb7-217"><a href="#cb7-217" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
+<span id="cb7-218"><a href="#cb7-218" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-219"><a href="#cb7-219" aria-hidden="true" tabindex="-1"></a><span class="at">Write a helper that takes the list and the tree built so far.</span></span>
+<span id="cb7-220"><a href="#cb7-220" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-221"><a href="#cb7-221" aria-hidden="true" tabindex="-1"></a><span class="at">Define </span><span class="st">`</span>list<span class="ot">-&gt;</span>bst<span class="st">`</span><span class="at">.</span></span>
+<span id="cb7-222"><a href="#cb7-222" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-223"><a href="#cb7-223" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 9 {.unnumbered}</span></span>
+<span id="cb7-224"><a href="#cb7-224" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-225"><a href="#cb7-225" aria-hidden="true" tabindex="-1"></a><span class="at">The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): </span></span>
+<span id="cb7-226"><a href="#cb7-226" aria-hidden="true" tabindex="-1"></a><span class="at">first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree.</span></span>
+<span id="cb7-227"><a href="#cb7-227" aria-hidden="true" tabindex="-1"></a><span class="at">Copy </span><span class="st">`</span>inorder<span class="st">`</span><span class="at"> into your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at"> from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals),</span></span>
+<span id="cb7-228"><a href="#cb7-228" aria-hidden="true" tabindex="-1"></a><span class="at">or write your own.</span></span>
+<span id="cb7-229"><a href="#cb7-229" aria-hidden="true" tabindex="-1"></a><span class="at">The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) </span><span class="st">`</span>tree<span class="sc">-</span>sort<span class="st">`</span><span class="at"> takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers</span></span>
+<span id="cb7-230"><a href="#cb7-230" aria-hidden="true" tabindex="-1"></a><span class="at">and returns the same numbers in increasing order, each once,</span></span>
+<span id="cb7-231"><a href="#cb7-231" aria-hidden="true" tabindex="-1"></a><span class="at">by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:</span></span>
 <span id="cb7-232"><a href="#cb7-232" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-233"><a href="#cb7-233" aria-hidden="true" tabindex="-1"></a><span class="at">Define </span><span class="st">`</span>tree<span class="sc">-</span>sort<span class="st">`</span><span class="at">.</span></span>
-<span id="cb7-234"><a href="#cb7-234" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-235"><a href="#cb7-235" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 10 {.unnumbered}</span></span>
+<span id="cb7-233"><a href="#cb7-233" aria-hidden="true" tabindex="-1"></a><span class="st">```</span>racket</span>
+<span id="cb7-234"><a href="#cb7-234" aria-hidden="true" tabindex="-1"></a>(tree<span class="sc">-</span>sort <span class="st">'(5 9 2 7 2))  ; returns '</span>(<span class="dv">2</span> <span class="dv">5</span> <span class="dv">7</span> <span class="dv">9</span>)</span>
+<span id="cb7-235"><a href="#cb7-235" aria-hidden="true" tabindex="-1"></a><span class="st">```</span></span>
 <span id="cb7-236"><a href="#cb7-236" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-237"><a href="#cb7-237" aria-hidden="true" tabindex="-1"></a><span class="at">In two or three sentences, in a comment, explain why the [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) is in increasing order.</span></span>
+<span id="cb7-237"><a href="#cb7-237" aria-hidden="true" tabindex="-1"></a><span class="at">Define </span><span class="st">`</span>tree<span class="sc">-</span>sort<span class="st">`</span><span class="at">.</span></span>
 <span id="cb7-238"><a href="#cb7-238" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-239"><a href="#cb7-239" aria-hidden="true" tabindex="-1"></a><span class="at">### Order matters</span></span>
+<span id="cb7-239"><a href="#cb7-239" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 10 {.unnumbered}</span></span>
 <span id="cb7-240"><a href="#cb7-240" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-241"><a href="#cb7-241" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 11 {.unnumbered}</span></span>
+<span id="cb7-241"><a href="#cb7-241" aria-hidden="true" tabindex="-1"></a><span class="at">In two or three sentences, in a comment, explain why the [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) is in increasing order.</span></span>
 <span id="cb7-242"><a href="#cb7-242" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-243"><a href="#cb7-243" aria-hidden="true" tabindex="-1"></a><span class="at">A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with one vertex has [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) 0,</span></span>
-<span id="cb7-244"><a href="#cb7-244" aria-hidden="true" tabindex="-1"></a><span class="at">and the empty tree has height -1.</span></span>
-<span id="cb7-245"><a href="#cb7-245" aria-hidden="true" tabindex="-1"></a><span class="at">Copy </span><span class="st">`</span>height<span class="st">`</span><span class="at"> into your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at"> from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height).</span></span>
-<span id="cb7-246"><a href="#cb7-246" aria-hidden="true" tabindex="-1"></a><span class="at">Let </span><span class="st">`</span>balanced<span class="st">`</span><span class="at"> be </span><span class="st">`</span>(list<span class="ot">-&gt;</span>bst <span class="st">'(40 20 60 10 30 50 70))`</span></span>
-<span id="cb7-247"><a href="#cb7-247" aria-hidden="true" tabindex="-1"></a><span class="st">and `chain` be `(list-&gt;bst '</span>(<span class="dv">10</span> <span class="dv">20</span> <span class="dv">30</span> <span class="dv">40</span> <span class="dv">50</span> <span class="dv">60</span> <span class="dv">70</span>))<span class="st">`</span><span class="at">,</span></span>
-<span id="cb7-248"><a href="#cb7-248" aria-hidden="true" tabindex="-1"></a><span class="at">and put both definitions in your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at">.</span></span>
-<span id="cb7-249"><a href="#cb7-249" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-250"><a href="#cb7-250" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, draw both trees by hand,</span></span>
-<span id="cb7-251"><a href="#cb7-251" aria-hidden="true" tabindex="-1"></a><span class="at">as best you can,</span></span>
-<span id="cb7-252"><a href="#cb7-252" aria-hidden="true" tabindex="-1"></a><span class="at">and give the height of each.</span></span>
-<span id="cb7-253"><a href="#cb7-253" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-254"><a href="#cb7-254" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 12 {.unnumbered}</span></span>
-<span id="cb7-255"><a href="#cb7-255" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-256"><a href="#cb7-256" aria-hidden="true" tabindex="-1"></a><span class="at">Check your [heights](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) from Task 11 with </span><span class="st">`</span>height<span class="st">`</span><span class="at">.</span></span>
+<span id="cb7-243"><a href="#cb7-243" aria-hidden="true" tabindex="-1"></a><span class="at">### Order matters</span></span>
+<span id="cb7-244"><a href="#cb7-244" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-245"><a href="#cb7-245" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 11 {.unnumbered}</span></span>
+<span id="cb7-246"><a href="#cb7-246" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-247"><a href="#cb7-247" aria-hidden="true" tabindex="-1"></a><span class="at">A [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) with one vertex has [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) 0,</span></span>
+<span id="cb7-248"><a href="#cb7-248" aria-hidden="true" tabindex="-1"></a><span class="at">and the empty tree has height -1.</span></span>
+<span id="cb7-249"><a href="#cb7-249" aria-hidden="true" tabindex="-1"></a><span class="at">Copy </span><span class="st">`</span>height<span class="st">`</span><span class="at"> into your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at"> from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-height),</span></span>
+<span id="cb7-250"><a href="#cb7-250" aria-hidden="true" tabindex="-1"></a><span class="at">or write your own.</span></span>
+<span id="cb7-251"><a href="#cb7-251" aria-hidden="true" tabindex="-1"></a><span class="at">Let </span><span class="st">`</span>balanced<span class="st">`</span><span class="at"> be </span><span class="st">`</span>(list<span class="ot">-&gt;</span>bst <span class="st">'(40 20 60 10 30 50 70))`</span></span>
+<span id="cb7-252"><a href="#cb7-252" aria-hidden="true" tabindex="-1"></a><span class="st">and `chain` be `(list-&gt;bst '</span>(<span class="dv">10</span> <span class="dv">20</span> <span class="dv">30</span> <span class="dv">40</span> <span class="dv">50</span> <span class="dv">60</span> <span class="dv">70</span>))<span class="st">`</span><span class="at">,</span></span>
+<span id="cb7-253"><a href="#cb7-253" aria-hidden="true" tabindex="-1"></a><span class="at">and put both definitions in your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at">.</span></span>
+<span id="cb7-254"><a href="#cb7-254" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-255"><a href="#cb7-255" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, draw both trees by hand,</span></span>
+<span id="cb7-256"><a href="#cb7-256" aria-hidden="true" tabindex="-1"></a><span class="at">as best you can.</span></span>
 <span id="cb7-257"><a href="#cb7-257" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-258"><a href="#cb7-258" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, write what </span><span class="st">`</span>(height balanced)<span class="st">`</span><span class="at"> and </span><span class="st">`</span>(height chain)<span class="st">`</span><span class="at"> return.</span></span>
+<span id="cb7-258"><a href="#cb7-258" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 12 {.unnumbered}</span></span>
 <span id="cb7-259"><a href="#cb7-259" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-260"><a href="#cb7-260" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 13 {.unnumbered}</span></span>
-<span id="cb7-261"><a href="#cb7-261" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-262"><a href="#cb7-262" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) </span><span class="st">`</span>bst<span class="sc">-</span>member?<span class="st">`</span><span class="at"> compares with 70 in each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and why.</span></span>
-<span id="cb7-263"><a href="#cb7-263" aria-hidden="true" tabindex="-1"></a><span class="at">Count each label the search looks at once, including 70 itself.</span></span>
-<span id="cb7-264"><a href="#cb7-264" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-265"><a href="#cb7-265" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 14 {.unnumbered}</span></span>
-<span id="cb7-266"><a href="#cb7-266" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-267"><a href="#cb7-267" aria-hidden="true" tabindex="-1"></a><span class="at">A [binary search tree](#def-binary-search-tree) built from the numbers 1 to $</span><span class="sc">\t</span><span class="at">reesize$ in increasing order looks like </span><span class="st">`</span>chain<span class="st">`</span><span class="at">.</span></span>
+<span id="cb7-260"><a href="#cb7-260" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, give the [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) of each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) as you read it off your drawing from Task 11.</span></span>
+<span id="cb7-261"><a href="#cb7-261" aria-hidden="true" tabindex="-1"></a><span class="at">Then write what </span><span class="st">`</span>(height balanced)<span class="st">`</span><span class="at"> and </span><span class="st">`</span>(height chain)<span class="st">`</span><span class="at"> return,</span></span>
+<span id="cb7-262"><a href="#cb7-262" aria-hidden="true" tabindex="-1"></a><span class="at">and say whether they match your heights.</span></span>
+<span id="cb7-263"><a href="#cb7-263" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-264"><a href="#cb7-264" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 13 {.unnumbered}</span></span>
+<span id="cb7-265"><a href="#cb7-265" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-266"><a href="#cb7-266" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) </span><span class="st">`</span>bst<span class="sc">-</span>member?<span class="st">`</span><span class="at"> compares with 70 in each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and why.</span></span>
+<span id="cb7-267"><a href="#cb7-267" aria-hidden="true" tabindex="-1"></a><span class="at">Count each label the search looks at once, including 70 itself.</span></span>
 <span id="cb7-268"><a href="#cb7-268" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-269"><a href="#cb7-269" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height).</span></span>
+<span id="cb7-269"><a href="#cb7-269" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 14 {.unnumbered}</span></span>
 <span id="cb7-270"><a href="#cb7-270" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-271"><a href="#cb7-271" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 15 {.unnumbered}</span></span>
-<span id="cb7-272"><a href="#cb7-272" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-273"><a href="#cb7-273" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) </span><span class="st">`</span>bst<span class="sc">-</span>member?<span class="st">`</span><span class="at"> compares with $</span><span class="sc">\t</span><span class="at">reesize$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14.</span></span>
-<span id="cb7-274"><a href="#cb7-274" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-275"><a href="#cb7-275" aria-hidden="true" tabindex="-1"></a><span class="at">## Wrapping up</span></span>
+<span id="cb7-271"><a href="#cb7-271" aria-hidden="true" tabindex="-1"></a><span class="at">Let $</span><span class="sc">\t</span><span class="at">reesize$ be a whole number at least 1.</span></span>
+<span id="cb7-272"><a href="#cb7-272" aria-hidden="true" tabindex="-1"></a><span class="at">A [binary search tree](#def-binary-search-tree) built with </span><span class="st">`</span>list<span class="ot">-&gt;</span>bst<span class="st">`</span><span class="at"> from the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of the numbers $1, 2, \ldots, </span><span class="sc">\t</span><span class="at">reesize$, in that order, looks like </span><span class="st">`</span>chain<span class="st">`</span><span class="at">.</span></span>
+<span id="cb7-273"><a href="#cb7-273" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-274"><a href="#cb7-274" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height),</span></span>
+<span id="cb7-275"><a href="#cb7-275" aria-hidden="true" tabindex="-1"></a><span class="at">and say in one sentence why.</span></span>
 <span id="cb7-276"><a href="#cb7-276" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-277"><a href="#cb7-277" aria-hidden="true" tabindex="-1"></a><span class="at">### Before you submit</span></span>
+<span id="cb7-277"><a href="#cb7-277" aria-hidden="true" tabindex="-1"></a><span class="at">#### Task 15 {.unnumbered}</span></span>
 <span id="cb7-278"><a href="#cb7-278" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-279"><a href="#cb7-279" aria-hidden="true" tabindex="-1"></a><span class="at">Check that your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at">:</span></span>
-<span id="cb7-280"><a href="#cb7-280" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-281"><a href="#cb7-281" aria-hidden="true" tabindex="-1"></a><span class="at">- starts with </span><span class="st">`</span><span class="co">#lang racket`;</span></span>
-<span id="cb7-282"><a href="#cb7-282" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> defines <span class="st">`</span><span class="at">leaves</span><span class="st">`</span>, <span class="st">`</span><span class="at">all-less?</span><span class="st">`</span>, <span class="st">`</span><span class="at">all-greater?</span><span class="st">`</span>, <span class="st">`</span><span class="at">bst?</span><span class="st">`</span>, <span class="st">`</span><span class="at">bst-member?</span><span class="st">`</span>, <span class="st">`</span><span class="at">bst-insert</span><span class="st">`</span>, <span class="st">`</span><span class="at">list-&gt;bst</span><span class="st">`</span>, <span class="st">`</span><span class="at">inorder</span><span class="st">`</span>, <span class="st">`</span><span class="at">tree-sort</span><span class="st">`</span> and <span class="st">`</span><span class="at">height</span><span class="st">`</span>, each with a comment saying what it does;</span>
-<span id="cb7-283"><a href="#cb7-283" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> defines <span class="st">`</span><span class="at">balanced</span><span class="st">`</span> and <span class="st">`</span><span class="at">chain</span><span class="st">`</span>;</span>
-<span id="cb7-284"><a href="#cb7-284" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> uses none of the [functions](https<span class="sc">:</span><span class="er">//</span>morrison<span class="sc">-</span>lab.github.io<span class="sc">/</span>mcs<span class="sc">/</span>chapters<span class="sc">/</span>functions.html<span class="co">#def-function) the rules forbid;</span></span>
-<span id="cb7-285"><a href="#cb7-285" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> passes <span class="st">`</span><span class="at">lab10-test.rkt</span><span class="st">`</span>;</span>
-<span id="cb7-286"><a href="#cb7-286" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> has your answers to Tasks <span class="dv">6</span> and <span class="dv">10</span> to <span class="dv">15</span> as comments.</span>
+<span id="cb7-279"><a href="#cb7-279" aria-hidden="true" tabindex="-1"></a><span class="at">In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) </span><span class="st">`</span>bst<span class="sc">-</span>member?<span class="st">`</span><span class="at"> compares with $</span><span class="sc">\t</span><span class="at">reesize$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14,</span></span>
+<span id="cb7-280"><a href="#cb7-280" aria-hidden="true" tabindex="-1"></a><span class="at">and say in one sentence why.</span></span>
+<span id="cb7-281"><a href="#cb7-281" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-282"><a href="#cb7-282" aria-hidden="true" tabindex="-1"></a><span class="at">## Wrapping up</span></span>
+<span id="cb7-283"><a href="#cb7-283" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-284"><a href="#cb7-284" aria-hidden="true" tabindex="-1"></a><span class="at">### Before you submit</span></span>
+<span id="cb7-285"><a href="#cb7-285" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-286"><a href="#cb7-286" aria-hidden="true" tabindex="-1"></a><span class="at">Check that your </span><span class="st">`</span>lab10.rkt<span class="st">`</span><span class="at">:</span></span>
 <span id="cb7-287"><a href="#cb7-287" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-288"><a href="#cb7-288" aria-hidden="true" tabindex="-1"></a><span class="do">### Resources</span></span>
-<span id="cb7-289"><a href="#cb7-289" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb7-290"><a href="#cb7-290" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> [Racket documentation](https<span class="sc">:</span><span class="er">//</span>docs.racket<span class="sc">-</span>lang.org)</span>
-<span id="cb7-291"><a href="#cb7-291" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> [Binary trees <span class="cf">in</span> Racket, <span class="cf">in</span> the course notes](https<span class="sc">:</span><span class="er">//</span>morrison<span class="sc">-</span>lab.github.io<span class="sc">/</span>dsc<span class="sc">/</span>chapters<span class="sc">/</span>tree<span class="sc">-</span>traversals.html<span class="co">#sec-racket-trees)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
+<span id="cb7-288"><a href="#cb7-288" aria-hidden="true" tabindex="-1"></a><span class="at">- starts with </span><span class="st">`</span><span class="co">#lang racket`;</span></span>
+<span id="cb7-289"><a href="#cb7-289" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> defines <span class="st">`</span><span class="at">leaves</span><span class="st">`</span>, <span class="st">`</span><span class="at">all-less?</span><span class="st">`</span>, <span class="st">`</span><span class="at">all-greater?</span><span class="st">`</span>, <span class="st">`</span><span class="at">bst?</span><span class="st">`</span>, <span class="st">`</span><span class="at">bst-member?</span><span class="st">`</span>, <span class="st">`</span><span class="at">bst-insert</span><span class="st">`</span>, <span class="st">`</span><span class="at">list-&gt;bst</span><span class="st">`</span>, <span class="st">`</span><span class="at">inorder</span><span class="st">`</span>, <span class="st">`</span><span class="at">tree-sort</span><span class="st">`</span> and <span class="st">`</span><span class="at">height</span><span class="st">`</span>, each with a comment saying what it does;</span>
+<span id="cb7-290"><a href="#cb7-290" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> defines <span class="st">`</span><span class="at">balanced</span><span class="st">`</span> and <span class="st">`</span><span class="at">chain</span><span class="st">`</span>;</span>
+<span id="cb7-291"><a href="#cb7-291" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> uses none of the [functions](https<span class="sc">:</span><span class="er">//</span>morrison<span class="sc">-</span>lab.github.io<span class="sc">/</span>mcs<span class="sc">/</span>chapters<span class="sc">/</span>functions.html<span class="co">#def-function) the rules forbid;</span></span>
+<span id="cb7-292"><a href="#cb7-292" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> passes <span class="st">`</span><span class="at">lab10-test.rkt</span><span class="st">`</span>;</span>
+<span id="cb7-293"><a href="#cb7-293" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> has your answers to Tasks <span class="dv">6</span> and <span class="dv">10</span> to <span class="dv">15</span> as comments.</span>
+<span id="cb7-294"><a href="#cb7-294" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-295"><a href="#cb7-295" aria-hidden="true" tabindex="-1"></a><span class="do">### Resources</span></span>
+<span id="cb7-296"><a href="#cb7-296" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb7-297"><a href="#cb7-297" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> [Racket documentation](https<span class="sc">:</span><span class="er">//</span>docs.racket<span class="sc">-</span>lang.org)</span>
+<span id="cb7-298"><a href="#cb7-298" aria-hidden="true" tabindex="-1"></a><span class="sc">-</span> [Binary trees <span class="cf">in</span> Racket, <span class="cf">in</span> the course notes](https<span class="sc">:</span><span class="er">//</span>morrison<span class="sc">-</span>lab.github.io<span class="sc">/</span>dsc<span class="sc">/</span>chapters<span class="sc">/</span>tree<span class="sc">-</span>traversals.html<span class="co">#sec-racket-trees)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
 <footer class="footer">
