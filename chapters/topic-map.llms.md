@@ -6,7 +6,7 @@ How the topics of CSCI 201 build on each other
 
 Published
 
-Last modified: 2026-12-15 12:51:48 (PST)
+Last modified: 2026-12-15 13:52:02 (PST)
 
 This page shows how the topics of CSCI 201 build on each other. Its topics fall into a few threads, each drawn below: logic and proof, the discrete structures ([sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata), and recursion, which runs from [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) to [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) in Racket. The diagrams show where the threads meet. [Where 201 Fits](../chapters/course-connections.llms.md) shows how the same topics build on earlier courses and feed later ones. For the finest detail, the [dependency tree](https://morrison-lab.github.io/mcs/dependency-tree.html) of the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes draws every definition and [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in those notes and the results each one uses.
 
@@ -218,8 +218,8 @@ flowchart TB
   click t_loop_invariants "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html" "Open the notes" _blank
   click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
   click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
-  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
-  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation" "Open the notes" _blank
   click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
 ```
 
@@ -293,8 +293,8 @@ Each item says how the later topic uses the earlier one.
 
 #### From Recurrences and Growth
 
-- [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) to [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates): Solving a recurrence tells how fast its sequence grows.
-- [growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) to [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation): Asymptotic notation names classes of growth rates.
+- [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) to [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates): Solving a recurrence tells how fast its sequence grows.
+- [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) to [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation): Asymptotic notation names classes of growth rates.
 
 #### From Functional Programming
 

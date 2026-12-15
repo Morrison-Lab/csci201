@@ -6,7 +6,7 @@ Induction, loop invariants, recursion, recurrences and growth
 
 Published
 
-Last modified: 2026-12-15 12:51:48 (PST)
+Last modified: 2026-12-15 13:52:02 (PST)
 
 This sheet comes printed with Midterm 2. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-2.pdf) to print it.
 
@@ -81,7 +81,7 @@ Table 5: Racket.
 | [Iteration](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-iteration) | substitute repeatedly, write the result after $j$ steps, choose $j$ to reach an initial term |
 | Geometric sum ($r \ne 1$) | $1 + r + \cdots + r^k = \dfrac{r^{k + 1} - 1}{r - 1}$ |
 | Arithmetic sum | $1 + 2 + \cdots + n = \dfrac{n (n + 1)}{2}$ |
-| [Logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) | $2^{\log_2 n} = n$ |
+| [Logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) | $2^{\log_2 n} = n$ |
 |  | $\log_2 (x y) = \log_2 x + \log_2 y$ |
 |  | $\log_2 (x^k) = k \log_2 x$ |
 
@@ -91,10 +91,10 @@ Table 6: Recurrences.
 
 |  |  |
 |----|----|
-| [Big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) ($c \in \mathbb{R}$; $N, n \in \mathbb{Z}$) | $(f(n) = O(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \le c \mathopen{}\left|g(n)\right|\mathclose{})$ |
-| [Big-Omega](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-omega) | $(f(n) = \Omega(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \ge c \mathopen{}\left|g(n)\right|\mathclose{})$ |
-| [Big-Theta](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-theta) | $(f(n) = \Theta(g(n))) \Leftrightarrow ((f(n) = O(g(n))) \land (f(n) = \Omega(g(n))))$ |
-| [Witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness) | the numbers $c$ and $N$ |
+| [Big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) ($c \in \mathbb{R}$; $N, n \in \mathbb{Z}$) | $(f(n) = O(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \le c \mathopen{}\left|g(n)\right|\mathclose{})$ |
+| [Big-Omega](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-omega) | $(f(n) = \Omega(g(n))) \Leftrightarrow (\exists c > 0, \exists N, \forall n \ge N, \mathopen{}\left|f(n)\right|\mathclose{} \ge c \mathopen{}\left|g(n)\right|\mathclose{})$ |
+| [Big-Theta](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-theta) | $(f(n) = \Theta(g(n))) \Leftrightarrow ((f(n) = O(g(n))) \land (f(n) = \Omega(g(n))))$ |
+| [Witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness) | the numbers $c$ and $N$ |
 
 Table 7: Growth of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 

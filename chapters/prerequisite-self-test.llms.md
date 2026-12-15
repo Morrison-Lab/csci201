@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-15 12:51:48 (PST)
+Last modified: 2026-12-15 13:52:02 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -81,7 +81,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > *Solution 4*. The value is 15. [`range(5)`](https://docs.python.org/3.14/builtins/stdtypes.html#range "range in the Python documentation") gives `i` the values 0, 1, 2, 3 and 4. For each `i`, [`range(i, 5)`](https://docs.python.org/3.14/builtins/stdtypes.html#range "range in the Python documentation") has $5 - i$ values, so the inner loop runs 5, 4, 3, 2 and 1 times. The total is $5 + 4 + 3 + 2 + 1 = 15$.
 >
-> An answer of 10 or 20 points to the ends of [`range`](https://docs.python.org/3.14/builtins/stdtypes.html#range "range in the Python documentation"): [`range(a, b)`](https://docs.python.org/3.14/builtins/stdtypes.html#range "range in the Python documentation") includes `a` and excludes `b`. Counting loop iterations with a sum like this one starts the chapter [Recurrences and Growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html).
+> An answer of 10 or 20 points to the ends of [`range`](https://docs.python.org/3.14/builtins/stdtypes.html#range "range in the Python documentation"): [`range(a, b)`](https://docs.python.org/3.14/builtins/stdtypes.html#range "range in the Python documentation") includes `a` and excludes `b`. Counting loop iterations with a sum like this one starts the chapter [Growth Rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html).
 
 > **NOTE:**
 >
@@ -209,9 +209,9 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> *Solution 12*. The value is 15. Since $8 = 2^3$, $8^5 = \mathopen{}\left(2^3\right)\mathclose{}^5 = 2^{15}$, and the [logarithm](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) to the [base](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-base) 2 of $2^{15}$ is 15.
+> *Solution 12*. The value is 15. Since $8 = 2^3$, $8^5 = \mathopen{}\left(2^3\right)\mathclose{}^5 = 2^{15}$, and the [logarithm](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) to the [base](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-base) 2 of $2^{15}$ is 15.
 >
-> To review logarithms, read the definition of [a logarithm](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) and the rule for [a logarithm of a power](https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-log-exp).
+> To review logarithms, read the definition of [a logarithm](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) and the rule for [a logarithm of a power](https://morrison-lab.github.io/mds/algebra-exponentials.html#thm-log-exp).
 
 > **NOTE:**
 >
@@ -223,7 +223,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > *Solution 13*. The value is 6. Since $2^6 = 64 \le 100 < 128 = 2^7$, $\log_2 100$ is between 6 and 7.
 >
-> The value is also the number of times that 100 can be halved before reaching 1, rounding down each time: 100, 50, 25, 12, 6, 3, 1. That count is why [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) come up so often in computer science, for example as the number of steps of binary search. To review, read the definitions of [a logarithm](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) and [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor).
+> The value is also the number of times that 100 can be halved before reaching 1, rounding down each time: 100, 50, 25, 12, 6, 3, 1. That count is why [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) come up so often in [computer science](https://morrison-lab.github.io/mcs/#def-computer-science), for example as the number of steps of binary search. To review, read the definitions of [a logarithm](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) and [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor).
 
 > **NOTE:**
 >
@@ -324,10 +324,10 @@ The table groups the exercises by topic. If you missed most of a group, start wi
 | Group | Exercise numbers | Where to review |
 |:---|:---|:---|
 | Boolean [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression), [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator) |
-| Loops and counting | 4 | [Recurrences and growth](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) |
+| Loops and counting | 4 | [Growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html) |
 | Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) |
 | [Stacks](https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack) and [queues](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
-| [Exponents](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent) and [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-logarithm) |
+| [Exponents](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent) and [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) |
 | [Function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) | 16 and 17 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) |
 | Algebra and [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |

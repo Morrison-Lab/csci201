@@ -6,7 +6,7 @@ Loop invariants, strong induction, recursion, recurrences and growth rates, with
 
 Published
 
-Last modified: 2026-12-15 12:51:48 (PST)
+Last modified: 2026-12-15 13:52:02 (PST)
 
 This practice exam has the length and point total of Midterm 2: 15 exercises worth 48 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -114,7 +114,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > *Solution 4*. (b). A call with $n \ge 3$ makes exactly one recursive call, on $\mathopen{}\left\lfloor n / 3\right\rfloor\mathclose{}$, and the $1$ counts the call itself. Option (c) would need three recursive calls, and (a) and (d) shrink the [input](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) by subtracting rather than dividing.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines a [recurrence relation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and counts the calls of recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
+> [Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines a [recurrence relation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and counts the calls of recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
 > **NOTE:**
 >
@@ -129,13 +129,13 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 5*. (d). $\log_2 (n^5) = 5 \log_2 n$, so $c = 5$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness). The others are false:
+> *Solution 5*. (d). $\log_2 (n^5) = 5 \log_2 n$, so $c = 5$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness). The others are false:
 >
 > - **(a)** $\frac{n^3}{n^2 \log_2 n} = \frac{n}{\log_2 n}$ grows without bound.
 > - **(b)** $\frac{3^n}{2^n} = (3/2)^n$ grows without bound.
 > - **(c)** Going from $n - 1$ to $n$ multiplies $\frac{n!}{2^n}$ by $\frac{n}{2}$, which is at least $\frac{5}{2}$ once $n \ge 5$, so $\frac{n!}{2^n}$ grows without bound.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and compares these growth rates.
+> [Asymptotic Notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and compares these growth rates.
 
 # Written exercises
 
@@ -277,7 +277,7 @@ Show your work and give reasons for each answer.
 >
 > Full credit needs “odd $n$” and a reason that points to the two calls in the [`else`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._else%29%29 "else in the Racket documentation") clause.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) counts the calls of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that call themselves twice.
+> [Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) counts the calls of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that call themselves twice.
 
 > **NOTE:**
 >
@@ -298,7 +298,7 @@ Show your work and give reasons for each answer.
 >
 > Full credit needs the initial term $C(1) = 1$ and the recursive rule, 1 point each.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) writes [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for call counts.
+> [Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) writes [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for call counts.
 
 > **NOTE:**
 >
@@ -323,7 +323,7 @@ Show your work and give reasons for each answer.
 >
 > Full credit needs the pattern after a few substitutions, the general term $2^n T(0)$ plus the geometric sum, and the sum $2^{n - 1} + \cdots + 1 = 2^n - 1$.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) solves recurrences by [iteration](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-iteration).
+> [Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) solves recurrences by [iteration](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-iteration).
 
 > **NOTE:**
 >
@@ -335,11 +335,11 @@ Show your work and give reasons for each answer.
 >
 > Full credit needs both values and the comparison. One value that agrees is a check, not a proof: proving the formula for every $n$ needs [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) checks a guessed [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) against the recurrence.
+> [Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) checks a guessed [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) against the recurrence.
 
 > **NOTE:**
 >
-> **Exercise 14 (Witnesses for a big-O bound (4 points))** Find [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness) $c$ and $N$ for $4 n^3 - 5 n + 9 = {O\mathopen{}\left(n^3\right)\mathclose{}}$, and show that they are witnesses.
+> **Exercise 14 (Witnesses for a big-O bound (4 points))** Find [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness) $c$ and $N$ for $4 n^3 - 5 n + 9 = {O\mathopen{}\left(n^3\right)\mathclose{}}$, and show that they are witnesses.
 
 > **NOTE:**
 >
@@ -353,11 +353,11 @@ Show your work and give reasons for each answer.
 > \\&= 18 n^3.
 > \end{aligned}$$
 >
-> So $c = 18$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness). Other witnesses are fine with a correct argument, such as $c = 4$ and $N = 2$, since $-5 n + 9 < 0$ when $n \ge 2$.
+> So $c = 18$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness). Other witnesses are fine with a correct argument, such as $c = 4$ and $N = 2$, since $-5 n + 9 < 0$ when $n \ge 2$.
 >
 > Full credit needs a pair $c$ and $N$ and a chain of [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) that holds for every $n \ge N$.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) and its [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness).
+> [Asymptotic Notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and its [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness).
 
 > **NOTE:**
 >
@@ -365,10 +365,10 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 15*. Suppose, for a [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that $c > 0$ and $N$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-witness), so that $n \log_2 n \le c n$ for every $n \ge N$. Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) with $n \ge N$, $n \ge 2$ and $n > 2^c$. Then $\log_2 n > c$, and since $n > 0$, $n \log_2 n > c n$, which contradicts $n \log_2 n \le c n$. So no witnesses exist, and $n \log_2 n = {O\mathopen{}\left(n\right)\mathclose{}}$ is false.
+> *Solution 15*. Suppose, for a [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that $c > 0$ and $N$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness), so that $n \log_2 n \le c n$ for every $n \ge N$. Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) with $n \ge N$, $n \ge 2$ and $n > 2^c$. Then $\log_2 n > c$, and since $n > 0$, $n \log_2 n > c n$, which contradicts $n \log_2 n \le c n$. So no witnesses exist, and $n \log_2 n = {O\mathopen{}\left(n\right)\mathclose{}}$ is false.
 >
 > Full credit needs a [disproof](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html#def-disproof) that works for every $c$ and $N$: assuming witnesses, choosing $n$ in terms of both $c$ and $N$, the [inequality](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality), and the conclusion. Checking a few values of $c$ is not a disproof.
 >
-> [Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) shows how to disprove a [big-O](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-big-o) bound.
+> [Asymptotic Notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html) shows how to disprove a [big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) bound.
 
 Back to top

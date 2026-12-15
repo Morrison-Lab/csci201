@@ -6,7 +6,7 @@ How its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-15 12:51:48 (PST)
+Last modified: 2026-12-15 13:52:02 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 
@@ -170,8 +170,8 @@ flowchart LR
   click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click t_loop_invariants "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html" "Open the notes" _blank
   click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
-  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
-  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation" "Open the notes" _blank
   click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
   click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
   click t_dfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
@@ -253,8 +253,8 @@ flowchart LR
   click t_loop_invariants "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html" "Open the notes" _blank
   click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
   click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
-  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
-  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation" "Open the notes" _blank
   click t_state_machines "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
   click t_automata "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
   click t_trees "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
@@ -336,8 +336,8 @@ flowchart LR
   click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
   click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
   click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
-  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
-  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation" "Open the notes" _blank
   click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
   click t_bfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
   click t_spanning_trees "https://morrison-lab.github.io/dsc/chapters/spanning-trees.html" "Open the notes" _blank
@@ -434,8 +434,8 @@ flowchart LR
   t_graphs --> t_t511_graphs
   click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
   click t_predicates "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html" "Open the notes" _blank
-  click t_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates" "Open the notes" _blank
-  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation" "Open the notes" _blank
+  click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation" "Open the notes" _blank
   click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
   click t_relations "https://morrison-lab.github.io/dsc/chapters/relations.html" "Open the notes" _blank
   click t_graphs "https://morrison-lab.github.io/dsc/chapters/graphs.html" "Open the notes" _blank
@@ -471,8 +471,8 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 145: lists](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=145) | [CSCI 201: functional programming in Racket](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) | inferred | Racket programs are built on lists |
 | [CSCI 141: control structures](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=141) | [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | inferred | loop invariants reason about the loops students already write |
 | [CSCI 141: procedures and functions](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=141) | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | inferred | the math function is contrasted with the programming function |
-| [Calculus: growth and decay](https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay) | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | inferred | comparing growth rates uses the growth of exponentials and logarithms |
-| [Calculus: rates of change](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | inferred | asymptotic comparisons use limits, which calculus develops |
+| [Calculus: growth and decay](https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay) | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | inferred | comparing growth rates uses the growth of exponentials and logarithms |
+| [Calculus: rates of change](https://morrison-lab.github.io/mds/calculus-derivatives.html#def-derivative) | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation) | inferred | asymptotic comparisons use limits, which calculus develops |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | sequence | a predicate becomes a proposition once each of its variables is given a value or quantified |
 | [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | sequence | most theorems are quantified conditionals, and a direct proof assumes the hypothesis about an arbitrary element |
 | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | [CSCI 201: contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | sequence | a proof by contrapositive is a direct proof of the contrapositive |
@@ -482,8 +482,8 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction) | [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | sequence | a loop invariant is proved by induction on the number of passes through the loop |
 | [CSCI 201: induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction) | [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | sequence | a recursive definition has the shape of an induction proof: base cases, then each case built from smaller ones |
 | [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | sequence | the running time of a recursive algorithm satisfies a recurrence |
-| [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | sequence | solving a recurrence tells how fast its sequence grows |
-| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | sequence | asymptotic notation names classes of growth rates |
+| [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | sequence | solving a recurrence tells how fast its sequence grows |
+| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation) | sequence | asymptotic notation names classes of growth rates |
 | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | sequence | a function assigns to each element of one set, its domain, one element of another set, its codomain |
 | [CSCI 201: functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | [CSCI 201: relations](https://morrison-lab.github.io/dsc/chapters/relations.html) | sequence | a function is a relation in which each input has exactly one output |
 | [CSCI 201: relations](https://morrison-lab.github.io/dsc/chapters/relations.html) | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | sequence | a directed graph is a relation on its set of vertices |
@@ -517,8 +517,8 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 305: balanced trees](https://morrison-lab.github.io/dsa/) | named |  |
 | [CSCI 201: recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) | [CSCI 305: divide and conquer](https://morrison-lab.github.io/dsa/) | inferred | a divide-and-conquer algorithm calls itself on smaller parts |
 | [CSCI 201: recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | [CSCI 305: divide and conquer](https://morrison-lab.github.io/dsa/) | inferred | a divide-and-conquer algorithm’s running time is a recurrence |
-| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | inferred | running times are stated in asymptotic notation |
-| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | inferred | running times are stated in asymptotic notation |
+| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | inferred | running times are stated in asymptotic notation |
+| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation) | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | inferred | running times are stated in asymptotic notation |
 | [CSCI 201: induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction) | [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | inferred | correctness proofs of recursive algorithms are induction proofs |
 | [CSCI 201: strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | inferred | correctness proofs of recursive algorithms are induction proofs |
 | [CSCI 201: loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html) | [CSCI 305: correctness proofs](https://morrison-lab.github.io/dsa/) | inferred | correctness proofs of loops use loop invariants |
@@ -533,10 +533,10 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: Turing machines](https://morrison-lab.github.io/acc/models-of-computation.html) | inferred | a Turing machine extends a finite automaton with an unbounded tape |
 | [CSCI 201: finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | [CSCI 510: the Chomsky hierarchy](https://morrison-lab.github.io/afl/chapters/chomsky-hierarchy.html) | inferred | the hierarchy sorts languages by the machine that accepts them, and the finite automaton is the weakest |
 | [CSCI 305: runtime analysis](https://morrison-lab.github.io/dsa/) | [CSCI 405: time complexity](https://morrison-lab.github.io/acc/p-and-np.html) | named |  |
-| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 405: time complexity](https://morrison-lab.github.io/acc/p-and-np.html) | inferred | time and space bounds are stated in asymptotic notation |
-| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 405: space complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | time and space bounds are stated in asymptotic notation |
-| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 405: time complexity](https://morrison-lab.github.io/acc/p-and-np.html) | inferred | time and space bounds are stated in asymptotic notation |
-| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 405: space complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | time and space bounds are stated in asymptotic notation |
+| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | [CSCI 405: time complexity](https://morrison-lab.github.io/acc/p-and-np.html) | inferred | time and space bounds are stated in asymptotic notation |
+| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | [CSCI 405: space complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | time and space bounds are stated in asymptotic notation |
+| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation) | [CSCI 405: time complexity](https://morrison-lab.github.io/acc/p-and-np.html) | inferred | time and space bounds are stated in asymptotic notation |
+| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation) | [CSCI 405: space complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=405) | inferred | time and space bounds are stated in asymptotic notation |
 | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 405: shortest paths](https://morrison-lab.github.io/dsa/) | inferred | a network in these problems is a weighted graph |
 | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 405: flows](https://morrison-lab.github.io/dsa/) | inferred | a network in these problems is a weighted graph |
 | [CSCI 201: breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) | [CSCI 405: shortest paths](https://morrison-lab.github.io/dsa/) | inferred | shortest-path algorithms extend breadth-first search |
@@ -559,8 +559,8 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 424: relationships and flows between connected entities](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=424) | inferred | a network of relationships is a graph |
 | [CSCI 201: trees](https://morrison-lab.github.io/dsc/chapters/trees.html) | [CSCI 477: decision trees](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=477) | inferred | a decision tree is a rooted tree |
 | [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 477: inductive logic programming](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=477) | inferred | inductive logic programming learns rules written in predicate logic |
-| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates) | [CSCI 511: complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=511) | inferred | complexity bounds are stated in asymptotic notation |
-| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation) | [CSCI 511: complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=511) | inferred | complexity bounds are stated in asymptotic notation |
+| [CSCI 201: growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) | [CSCI 511: complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=511) | inferred | complexity bounds are stated in asymptotic notation |
+| [CSCI 201: asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation) | [CSCI 511: complexity](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=511) | inferred | complexity bounds are stated in asymptotic notation |
 | [CSCI 201: graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) | [CSCI 511: graph algorithms](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_course_detail?cat_term_in=202710&subj_code_in=CSCI&crse_numb_in=511) | named |  |
 
 ## Updating This Page
