@@ -485,6 +485,12 @@ links:
      why: "a relation is a set of ordered pairs, a subset of a Cartesian product"}
   - {from: induction, to: recurrences, basis: inferred,
      why: "induction proves that a guessed closed form solves a recurrence"}
+  - {from: functions, to: recursion, basis: inferred,
+     why: "a recursive definition gives a function's value at an input from its values at smaller inputs"}
+  - {from: functions, to: recurrences, basis: inferred,
+     why: "a recurrence relation defines a sequence, a function on the natural numbers"}
+  - {from: functions, to: [growth, asymptotic], basis: inferred,
+     why: "a growth rate, and big-O, compare two functions as their input grows"}
   - {from: functions, to: fp, basis: inferred,
      why: "a Racket function, like a math function, gives each input one output"}
   - {from: recursion, to: trees, basis: inferred,
