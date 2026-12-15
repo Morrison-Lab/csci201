@@ -30,6 +30,9 @@
 | Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
 |                          |                              |                              |                              | [sets]{.module}              |
 |                          |                              |                              |                              |                              |
+|                          |                              |                              |                              | [Functions][fun]             |
+|                          |                              |                              |                              | [functions]{.module}         |
+|                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Week 4**               | [Mathematical                | [Mathematical                | Lab 4: induction in the      | [**Midterm                   |
@@ -68,19 +71,20 @@
 |                          | **Lab 7 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 6 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph search][gsearch],     | [State machines][aut]        | Lab 9: walks in graphs       | [Finite automata][dfa] and   |
-|                          | continued [graphs]{.module}  | [automata]{.module}          |                              | [state-transition            |
-| Feb 28 -- Mar 6          |                              |                              |                              | tables][tt]                  |
-|                          | **Lab 8 due**                |                              |                              | [automata]{.module}          |
-|                          |                              |                              |                              |                              |
-|                          |                              |                              |                              | **Homework 6 due** (no       |
-|                          |                              |                              |                              | extension)                   |
+| **Week 9**               | [Graph search][gsearch],     | [Trees][tr] and [rooted      | Lab 9: walks in graphs       | [Tree traversal][ttrav]      |
+|                          | continued [graphs]{.module}  | trees][rtree]                |                              | [trees]{.module}             |
+| Feb 28 -- Mar 6          |                              | [trees]{.module}             |                              |                              |
+|                          | **Lab 8 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [Trees][tr] and [rooted      | [Tree traversal][ttrav]      | Lab 10: binary search trees  | [**Midterm                   |
-|                          | trees][rtree]                | [trees]{.module}             |                              | 3**][exam-midterm-3]         |
-| Mar 7 -- Mar 13          | [trees]{.module}             |                              |                              |                              |
+| **Week 10**              | [State machines][aut]        | [Finite automata][dfa] and   | Lab 10: binary search trees  | [**Midterm                   |
+|                          | [automata]{.module}          | [state-transition            |                              | 3**][exam-midterm-3]         |
+| Mar 7 -- Mar 13          |                              | tables][tt]                  |                              |                              |
+|                          | **Lab 9 due**                | [automata]{.module}          |                              |                              |
+|                          |                              |                              |                              |                              |
+|                          |                              | **Homework 6 due** (no       |                              |                              |
+|                          |                              | extension)                   |                              |                              |
+|                          |                              |                              |                              |                              |
 |                          |                              | **Review** (second half)     |                              |                              |
-|                          | **Lab 9 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
@@ -102,6 +106,7 @@
 [cc]: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
 [ncs]: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
 [sets]: https://morrison-lab.github.io/mcs/chapters/sets.html
+[fun]: https://morrison-lab.github.io/mcs/chapters/functions.html
 [setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
 [li]: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html

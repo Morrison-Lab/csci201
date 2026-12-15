@@ -9,5 +9,5 @@ module-numbers:
   growth: 7
   relations: 8
   graphs: 9
-  automata: 10
-  trees: 11
+  trees: 10
+  automata: 11
