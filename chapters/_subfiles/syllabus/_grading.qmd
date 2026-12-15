@@ -136,7 +136,7 @@ the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/ha
 #### Exams {.unnumbered #exams}
 
 The course has three in-class midterm exams,
-tentatively on {{< var dates.midterm-1.long >}} (week 4),
+on {{< var dates.midterm-1.long >}} (week 4),
 {{< var dates.midterm-2.long >}} (week 7)
 and {{< var dates.midterm-3.long >}} (week 10),
 and an optional final exam during finals week,

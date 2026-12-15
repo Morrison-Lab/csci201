@@ -51,7 +51,7 @@ Canvas lists every due date and is the place to submit work.
 ## Midterms {#sec-midterms}
 
 Midterms 1, 2 and 3 are in class,
-tentatively on {{< var dates.midterm-1.long >}}, {{< var dates.midterm-2.long >}}
+on {{< var dates.midterm-1.long >}}, {{< var dates.midterm-2.long >}}
 and {{< var dates.midterm-3.long >}}.
 If a midterm's date changes,
 I will announce the change at least two weeks before that exam.

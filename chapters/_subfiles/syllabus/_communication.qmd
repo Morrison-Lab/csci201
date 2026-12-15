@@ -10,7 +10,8 @@ set the **Announcement** row's **Email** column to **Notify immediately**.
 **Inbound.**
 All course-related correspondence goes through Canvas.
 Post nearly all questions and comments for me or the TAs
-on the class discussion forum, Canvas Discussions (link **TBD**).
+on the class discussion forum, Discussions in our Canvas course,
+which both sections share.
 Anything that should not be posted there, such as a grading question or objection,
 goes in a Canvas message to me.
 
