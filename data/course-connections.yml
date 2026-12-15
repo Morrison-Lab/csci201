@@ -175,8 +175,8 @@ modules:
   - {id: fp, number: 1, label: Functional Programming, thread: recursion}
   - {id: relations, number: 8, label: Relations, thread: sets-functions}
   - {id: graphs, number: 9, label: Graphs, thread: structures}
-  - {id: trees, number: 11, label: Trees, thread: structures}
-  - {id: automata, number: 10, label: State Machines and Automata, thread: structures}
+  - {id: trees, number: 10, label: Trees, thread: structures}
+  - {id: automata, number: 11, label: State Machines and Automata, thread: structures}
 
 # Topics, one concept per node.
 # `url` is the page a node links to.
