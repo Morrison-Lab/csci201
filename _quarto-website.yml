@@ -55,10 +55,12 @@ website:
     left:
       - text: "Home"
         href: index.qmd
-      # Syllabus is a direct link (a Course menu would hold only it), then
-      # Resources, the calendar, the labs and the exams.
+      # Syllabus and Calendar are direct links, then Resources, the labs and
+      # the exams.
       - text: "Syllabus"
         href: chapters/syllabus.qmd
+      - text: "Calendar"
+        href: chapters/calendar.qmd
       - text: "Resources"
         menu:
           - text: "How to Succeed"
@@ -73,8 +75,6 @@ website:
             href: chapters/course-connections.qmd
           - text: "How the Topics Connect"
             href: chapters/topic-map.qmd
-      - text: "Calendar"
-        href: chapters/calendar.qmd
       - text: "Labs"
         href: chapters/labs.qmd
       - text: "Exams"
@@ -133,6 +133,7 @@ website:
       - text: "Home"
         href: index.qmd
       - chapters/syllabus.qmd
+      - chapters/calendar.qmd
       - section: "Resources"
         contents:
           - chapters/how-to-succeed.qmd
@@ -143,7 +144,6 @@ website:
             contents:
               - chapters/course-connections.qmd
               - chapters/topic-map.qmd
-      - chapters/calendar.qmd
       # The sidebar lists the Labs page and not each lab: a glob over
       # chapters/labs/*.qmd stops the render while that folder holds no page,
       # and the lab pages arrive only by the automated sync.
