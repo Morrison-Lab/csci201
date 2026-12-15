@@ -6,7 +6,7 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-15 10:58:52 (PST)
+Last modified: 2026-12-15 11:26:00 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
@@ -33,7 +33,7 @@ Submit one file, `lab1.rkt`, on Canvas by the deadline. Start from [`lab1.rkt`](
 #lang racket
 ```
 
-Put your name on its `Name:` line. Write your written answers and reflections as comments in that file, under its label for each task, such as `;; Task 1`. The examples on this page that are not tasks, such as `above-zero?`, are for trying out; you need not copy them into your file. A comment in Racket starts with a semicolon and runs to the end of the line.
+Put your name on its `Name:` line. Write your written answers and reflections as comments in that file, under its label for each task, such as `;; Task 1`. The examples on this page that are not tasks, such as `above-zero?`, are for trying out. You need not copy them into your file. A comment in Racket starts with a semicolon and runs to the end of the line.
 
 The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
@@ -41,7 +41,7 @@ You may copy into your file any code that the lab page gives you or tells you to
 
 ### Checking your work
 
-Download [`lab1-test.rkt`](lab1/lab1-test.rkt), put it in the same folder as your `lab1.rkt`, open it in DrRacket and click **Run**. It runs your [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on the examples below and more. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab1-test.rkt`](lab1/lab1-test.rkt), put it in the same folder as your `lab1.rkt`, open it in DrRacket and click **Run**. It runs your [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on the examples below and more. If every test passes, it prints nothing. Otherwise, it names each test that failed, including one for each function you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ### Learning goals
 
@@ -239,7 +239,7 @@ For example:
 | [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") | makes a list of its [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) |
 | [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") | joins lists together |
 
-The quote in `'(1 2 3)` tells Racket that this is a list of data, not an expression to evaluate. Older Racket and Scheme code writes [`car`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._car%29%29 "car in the Racket documentation") for [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`cdr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cdr%29%29 "cdr in the Racket documentation") for [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"); on lists they do the same thing.
+The quote in `'(1 2 3)` tells Racket that this is a list of data, not an expression to evaluate. Older Racket and Scheme code writes [`car`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._car%29%29 "car in the Racket documentation") for [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`cdr`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cdr%29%29 "cdr in the Racket documentation") for [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"). On lists, they do the same thing.
 
 #### Task 10
 
@@ -285,7 +285,7 @@ For example:
 
 #### Task 13
 
-Racket has built-in [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) called [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation") and [`third`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation"); do not use them here, since the point is to build `third-item` from [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
+Racket has built-in [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) called [`second`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation") and [`third`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation"). Do not use them here, since the point is to build `third-item` from [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") and [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation").
 
 Define a function `third-item`, which returns the third element of a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) with at least three elements. You need not handle shorter lists.
 
@@ -332,7 +332,7 @@ Answer Tasks 17 and 18 as comments at the end of your `lab1.rkt`.
 
 #### Task 17
 
-Which Racket feature are you most comfortable with so far? There is no wrong answer; one or two sentences is enough.
+Which Racket feature are you most comfortable with so far? There is no wrong answer. One or two sentences is enough.
 
 #### Task 18
 

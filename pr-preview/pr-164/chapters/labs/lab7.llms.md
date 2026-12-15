@@ -6,7 +6,7 @@ Multiplication in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-15 10:58:52 (PST)
+Last modified: 2026-12-15 11:26:00 (PST)
 
 CSCI 201, Winter 2027. Week 7 lab.
 
@@ -61,7 +61,7 @@ In Tasks 2 to 4, prove the [statement](https://morrison-lab.github.io/mcs/chapte
 - the fact (R) $(a + b) + c = (a + c) + b$, which the game calls `add_right_comm` (Addition World, level 5);
 - the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving.
 
-Each rule and fact holds for all its variables in ${\mathbb{Z}_{\geq 0}}$, so you may apply it with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of a variable, and to any part of an expression, such as a term inside ${\operatorname{succ}\mathopen{}\left(\ldots\right)\mathclose{}}$. Write each proof in the shape you used in Lab 4: the statement $P$ and the variable you induct on, a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that proves $P(0)$, and an inductive step that supposes $P(k)$ and proves $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (M2), (induction hypothesis) or (Task 2). Using a rule left to right replaces its left side by its right side, as written above; when you use a rule from right to left, say so, as in (M1, used right to left). You may prove an equation as one chain from its left side to its right side, or as two chains, one from each side, that reach the same expression. Replacing a term by one equal to it needs no other reason.
+Each rule and fact holds for all its variables in ${\mathbb{Z}_{\geq 0}}$, so you may apply it with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of a variable, and to any part of an expression, such as a term inside ${\operatorname{succ}\mathopen{}\left(\ldots\right)\mathclose{}}$. Write each proof in the shape you used in Lab 4: the statement $P$ and the variable you induct on, a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that proves $P(0)$, and an inductive step that supposes $P(k)$ and proves $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (M2), (induction hypothesis) or (Task 2). Using a rule left to right replaces its left side by its right side, as written above. When you use a rule from right to left, say so, as in (M1, used right to left). You may prove an equation as one chain from its left side to its right side, or as two chains, one from each side, that reach the same expression. Replacing a term by one equal to it needs no other reason.
 
 #### Task 2
 

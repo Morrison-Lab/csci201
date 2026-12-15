@@ -6,7 +6,7 @@ Power sets
 
 Published
 
-Last modified: 2026-12-15 10:58:52 (PST)
+Last modified: 2026-12-15 11:26:00 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
@@ -26,7 +26,7 @@ You may copy into your file any code that the lab page gives you or tells you to
 
 ### Checking your work
 
-Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing; otherwise it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
+Download [`lab3-test.rkt`](lab3/lab3-test.rkt), put it in the same folder as your `lab3.rkt`, open it in DrRacket and click **Run**. If every test passes, it prints nothing. Otherwise, it names each test that failed, including one for each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you have not defined yet. Passing the tests does not by itself mean your answers are right: the TA also reads your file.
 
 ### Rules for this lab
 
@@ -86,7 +86,7 @@ Define `sublists`, which takes a [list](https://morrison-lab.github.io/mcs/chapt
 (sublists '(1 2 3))  ; returns '(() (3) (2) (2 3) (1) (1 3) (1 2) (1 2 3))
 ```
 
-Follow the recursive description. If the list is empty, the answer is simple. Otherwise, find the sublists of its [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"); these play the part of $A_0$. Then add its [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") to each of them with `distribute`, which gives $A_1$, and [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") the two.
+Follow the recursive description. If the list is empty, the answer is simple. Otherwise, find the sublists of its [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"). These play the part of $A_0$. Then add its [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") to each of them with `distribute`, which gives $A_1$, and [`append`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._append%29%29 "append in the Racket documentation") the two.
 
 Compute $A_0$ once and use it twice: calling `sublists` on the [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation") twice gives the same answer but does the work twice, and the work doubles again at every level. To name a value inside a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), use [`let`](https://docs.racket-lang.org/reference/let.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._let%29%29 "let in the Racket documentation"):
 

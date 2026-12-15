@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-15 10:58:52 (PST)
+Last modified: 2026-12-15 11:26:00 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
