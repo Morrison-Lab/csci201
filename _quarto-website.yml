@@ -132,7 +132,8 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - chapters/syllabus.qmd
+      - text: "Syllabus"
+        href: chapters/syllabus.qmd
       - chapters/calendar.qmd
       - section: "Resources"
         contents:
