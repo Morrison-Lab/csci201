@@ -55,7 +55,7 @@ meaning whether you made a solid effort to solve each problem:
 - Missing: 0%
 
 Your three lowest worksheet scores are dropped,
-so missing a few classes for illness or a conflict costs you nothing, <!-- check-term-links: allow: "classes" means class meetings, not equivalence classes -->
+so missing a few classes for illness or a conflict does not lower your grade, <!-- check-term-links: allow: "classes" means class meetings, not equivalence classes -->
 and you do not need to tell me why.
 The idea of a few free misses is adapted from the participation score in
 the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus),
