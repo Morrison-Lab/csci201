@@ -10,6 +10,6 @@ and the $1$ counts the call itself.
 
 Full credit needs the initial term $C(1) = 1$ and the recursive rule, 1 point each.
 
-[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) writes [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for call counts.
+[Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) writes [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) for call counts.
 
 :::

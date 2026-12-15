@@ -68,7 +68,7 @@ links:
   dfa: https://morrison-lab.github.io/dsc/chapters/dfa.html
   sind: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
   rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
-  gro: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+  gro: https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates
   # dsc splits each topic into several pages (2026-12-08).
   relprop: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
   eqrel: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html

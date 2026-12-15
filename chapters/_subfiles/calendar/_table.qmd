@@ -113,7 +113,7 @@
 [fr]: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
 [dfa]: https://morrison-lab.github.io/dsc/chapters/dfa.html
 [rr]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
-[gro]: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+[gro]: https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates
 [relprop]: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
 [eqrel]: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html
 [invf]: https://morrison-lab.github.io/dsc/chapters/inverse-functions.html

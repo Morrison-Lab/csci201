@@ -10,6 +10,6 @@ and adds the two values.
 
 Full credit needs "odd $n$" and a reason that points to the two calls in the `else` clause.
 
-[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) counts the calls of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that call themselves twice.
+[Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) counts the calls of [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that call themselves twice.
 
 :::

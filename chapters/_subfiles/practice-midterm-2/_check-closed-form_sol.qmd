@@ -8,6 +8,6 @@ Full credit needs both values and the comparison.
 One value that agrees is a check, not a proof:
 proving the formula for every $n$ needs [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
 
-[Recurrence Relations and Growth Rates](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) checks a guessed [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) against the recurrence.
+[Recurrence Relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html) checks a guessed [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) against the recurrence.
 
 :::

@@ -272,12 +272,12 @@ topics:
     course: csci201
     module: growth
     label: growth rates
-    url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-growth-rates
+    url: https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates
   - id: asymptotic
     course: csci201
     module: growth
     label: asymptotic notation
-    url: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-asymptotic-notation
+    url: https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation
   - id: fp
     course: csci201
     module: fp
