@@ -128,7 +128,7 @@ so that a bad week does not sink your grade:
 
 - Homework has an automatic, no-penalty extension to Sunday
   (see [Deadlines and Late Work](#deadlines-and-late-work)).
-- The lowest worksheet score is dropped,
+- Your three lowest worksheet scores are dropped,
   and the lab attendance penalty is waived for one lab
   (see [Grading](#grading)).
 - The optional final exam replaces all three midterm grades
