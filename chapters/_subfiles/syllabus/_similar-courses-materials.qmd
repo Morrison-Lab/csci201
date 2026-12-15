@@ -63,6 +63,10 @@ Each course's page linked here gives its catalog description.
   on proofs, [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), graphs, relations, recurrences, counting and probability.
 - Stanford's [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/),
   with lecture slides and problem sets.
+  Its [Fall 2019 run](https://web.stanford.edu/class/archive/cs/cs103/cs103.1202/)
+  posts the slides of all its lectures,
+  its proof-writing guides and checklists,
+  and practice midterms and finals as PDFs.
 - The University of Washington's [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/),
   with lecture slides and homework from past quarters.
 - Stanford's [Math 61DM *Modern Mathematics: Discrete Methods*](https://stanford.edu/~jacobfox/61DM) (Fall 2018),
