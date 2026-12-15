@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-15 15:43:42 (PST)
+Last modified: 2026-12-15 15:47:38 (PST)
 
 > **NOTE:**
 >
@@ -203,14 +203,14 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 |:---|:---|:---|:---|:---|
 | 1 | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | Epp sections 1.1, 2.1–2.2 and 3.1–3.3; Fleck chapter 2; Rosen sections 1.1–1.2 and 1.4–1.5 |
 | 2 | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | Epp sections 2.3, 3.4, 4.1–4.2, 4.4–4.5 and 4.7–4.8; Fleck chapters 3 and 18; Rosen sections 1.3 and 1.6–1.8 |
-| 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | Epp sections 1.2 and 6.1–6.3; Fleck chapter 5; Rosen sections 2.1–2.2 |
+| 3 | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | Epp sections 1.2, 6.1–6.3 and 7.1–7.3; Fleck chapters 5 and 7–8; Rosen sections 2.1–2.3 |
 | 4 | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html), including [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | **Midterm 1**, Friday, Jan 29; Lab 4 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 5.1–5.4; Fleck chapter 12; Rosen sections 5.1–5.2 |
 | 5 | Feb 1–5 | [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html); [recursive functions](https://morrison-lab.github.io/mcs/chapters/recursion.html); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | Epp sections 5.5–5.9; Fleck chapter 13; Rosen sections 5.3–5.5 and 8.1–8.2 |
 | 6 | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | Epp sections 11.1–11.4; Fleck chapter 15; Rosen sections 3.2–3.3 |
 | 7 | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 1.3 and 8.1–8.3; Fleck chapter 6; Rosen sections 9.1, 9.3 and 9.5 |
-| 8 | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | Epp sections 1.4, 4.9, 7.1–7.3 and 10.1–10.3; Fleck chapters 7–9; Rosen sections 2.3 and 10.1–10.4 |
-| 9 | Mar 1–5 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 9; Homework 6 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
-| 10 | Mar 8–12 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 10; **Midterm 3**, Friday, Mar 12 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
+| 8 | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | Epp sections 1.4, 4.9 and 10.1–10.3; Fleck chapter 9; Rosen sections 10.1–10.4 |
+| 9 | Mar 1–5 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 9 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
+| 10 | Mar 8–12 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 10; Homework 6; **Midterm 3**, Friday, Mar 12 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
@@ -274,6 +274,8 @@ Class time is for working on problems, not only for listening. You will be asked
 > The two paragraphs above are adapted from the “Culture and Environment” section of the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267), [Western Washington University](https://www.wwu.edu/).
 
 The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
+
+Class is also where you meet the people you will learn [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) with. With AI tools, you can study alone for a whole quarter, but explaining an argument to a classmate, and hearing where they got stuck, is a good way to learn to write proofs. (The point about AI and studying alone comes from the “Recitations” section of the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University.)
 
 #### Accountability Partners
 
@@ -379,7 +381,7 @@ Homework assignments combine written work and programming. Homework and workshee
 - Minimal effort: 40%
 - Missing: 0%
 
-The lowest worksheet score is dropped.
+Your three lowest worksheet scores are dropped, so missing a few lectures for illness or a conflict does not lower your worksheet grade, and you do not need to tell me why. A missed lab is graded by the lab rules instead. The idea of a few free misses is adapted from the participation score in the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University.
 
 Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools. To prepare for it, take the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md), which is ungraded and covers the same background.
 
@@ -415,7 +417,7 @@ The course has three in-class midterm exams, on Friday, January 29 (week 4), Wed
 
 - Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates).
 
-- Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html).
+- Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html).
 
 - The final exam covers the whole course.
 
@@ -581,7 +583,7 @@ If something outside the course affects your work, tell me in a Canvas message, 
 The course is built so that a bad week does not sink your grade:
 
 - Homework has an automatic, no-penalty extension to Sunday (see [Deadlines and Late Work](#deadlines-and-late-work)).
-- The lowest worksheet score is dropped, and the lab attendance penalty is waived for one lab (see [Grading](#grading)).
+- Your three lowest worksheet scores are dropped, and the lab attendance penalty is waived for one lab (see [Grading](#grading)).
 - The optional final exam replaces all three midterm grades if it is higher than their average (see [Exams](#exams)), so a weak midterm early on can still be made up by the end of the quarter.
 
 #### Change How You Take the Course
