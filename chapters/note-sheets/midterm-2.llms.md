@@ -6,7 +6,7 @@ Induction, loop invariants, recursion, recurrences and growth
 
 Published
 
-Last modified: 2026-12-15 18:47:14 (PST)
+Last modified: 2026-12-15 18:51:40 (PST)
 
 This sheet comes printed with Midterm 2. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-2.pdf) to print it.
 
@@ -60,8 +60,8 @@ Table 4: Loop invariants.
 
 |  |  |
 |----|----|
-| [Define a function](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-racket-define) | [`(define (f x y) body)`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation") |
-| [Conditionals](https://morrison-lab.github.io/ifp/chapters/functional-programming.html#def-if-cond) | [`(if test then-expr else-expr)`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") |
+| [Define a function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-define) | [`(define (f x y) body)`](https://docs.racket-lang.org/reference/define.html#%28form._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._define%29%29 "define in the Racket documentation") |
+| [Conditionals](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-if-cond) | [`(if test then-expr else-expr)`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28quote._~23~25kernel%29._if%29%29 "if in the Racket documentation") |
 |  | [`(cond [test1 expr1] [test2 expr2] [else expr3])`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._cond%29%29 "cond in the Racket documentation") |
 | [Lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) | `'()` empty, [`(list 1 2 3)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") gives `'(1 2 3)` |
 |  | [`(cons x lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation") puts `x` in front, [`(empty? lst)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._empty~3f%29%29 "empty? in the Racket documentation") is `#t` if `lst` is `'()` |

@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-15 18:47:14 (PST)
+Last modified: 2026-12-15 18:51:40 (PST)
 
 > **NOTE:**
 >
@@ -477,7 +477,7 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 ### Collaboration and AI Tools
 
-**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/functions.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet or a forum. The one exception is code that a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
+**Collaboration.** You may work together on homework and worksheets unless an assignment or problem says it is individual. A group of about three works best, since it is hard for everyone to contribute in a large group. You may discuss the steps of an [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm) or proof on a whiteboard, but write your own math and code, and submit your own answers. Do not copy from classmates, the internet or a forum. The one exception is code that a lab gives you: you may copy into your lab file any code that the lab page gives you or tells you to copy from the course notes.
 
 **AI tools.** AI tools such as large language model chatbots are **allowed on homework, worksheets, labs and the syllabus quiz, but not on exams or in-class quizzes, such as [Quiz 0](#quiz-0)**. Here an *AI tool* means a [generative AI](https://en.wikipedia.org/wiki/Generative_artificial_intelligence) tool that writes text, code or solutions for you, such as:
 

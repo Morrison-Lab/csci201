@@ -778,7 +778,7 @@
     "href": "chapters/how-to-succeed.html#play-with-every-definition",
     "title": "How to Succeed in CSCI 201",
     "section": "Play with Every Definition",
-    "text": "Play with Every Definition\nWhen you meet a new definition, try it on examples before you try to prove anything with it.\nFor example, the notes say that an integer \\(a\\) divides an integer \\(b\\) if \\(b = ac\\) for some integer \\(c\\). Try it: does \\(3\\) divide \\(12\\)? Does \\(3\\) divide \\(0\\)? Does \\(0\\) divide \\(3\\)? Does \\(0\\) divide \\(0\\)? Some of the answers may surprise you, and the definition, not your intuition, decides each one.",
+    "text": "Play with Every Definition\nWhen you meet a new definition, try it on examples before you try to prove anything with it.\nFor example, the notes say that an integer \\(a\\) divides an integer \\(b\\) if \\(b = ac\\) for some integer \\(c\\). Try it: does \\(3\\) divide \\(12\\)? Does \\(3\\) divide \\(0\\)? Does \\(0\\) divide \\(3\\)? Does \\(0\\) divide \\(0\\)? Some of the answers may surprise you, and the definition, not your intuition, decides each one. Answer them yourself first, then check your answers against the example in the notes, which works through all four.",
     "crumbs": [
       "Home",
       "Resources",
@@ -790,7 +790,7 @@
     "href": "chapters/how-to-succeed.html#ask-why-it-isnt-some-other-way",
     "title": "How to Succeed in CSCI 201",
     "section": "Ask Why It Isn’t Some Other Way",
-    "text": "Ask Why It Isn’t Some Other Way\nA good question to ask of any definition or rule is: why is it this way, and not some other way?\n\nWhy does the definition of divides require \\(c\\) to be an integer? (What would divide what if \\(c\\) could be any real number?)\nWhy does the definition of prime leave out \\(1\\)?\nWhy is the implication “if \\(p\\), then \\(q\\)” true whenever \\(p\\) is false?\n\nSometimes the answer is that the other way would break something important. Sometimes there were several equally good choices, and mathematicians picked one. Either way, you learn how the ideas fit together.",
+    "text": "Ask Why It Isn’t Some Other Way\nA good question to ask of any definition or rule is: why is it this way, and not some other way?\n\nWhy does the definition of divides require \\(c\\) to be an integer? (What would divide what if \\(c\\) could be any fraction? Try the exercise.)\nWhy does the definition of prime leave out \\(1\\)? (Try the exercise.)\nWhy is the implication “if \\(p\\), then \\(q\\)” true whenever \\(p\\) is false? (Try the exercise.)\n\nSometimes the answer is that the other way would break something important, as in each of these three exercises. Sometimes there were several equally good choices, and mathematicians picked one, as with whether the natural numbers include \\(0\\). Either way, you learn how the ideas fit together.",
     "crumbs": [
       "Home",
       "Resources",

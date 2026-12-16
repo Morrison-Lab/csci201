@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-15 18:47:14 (PST)
+Last modified: 2026-12-15 18:51:40 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -28,7 +28,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > **Exercise 1 (A Boolean expression)** Let `x` hold the value 2.
 >
-> Is this Python [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation") or [`False`](https://docs.python.org/3.14/builtins/constants.html#False "False in the Python documentation")?
+> Is this Python [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation") or [`False`](https://docs.python.org/3.14/builtins/constants.html#False "False in the Python documentation")?
 >
 > ``` python
 > not (x % 3 == 0) and (x > 4 or x == 2)
@@ -36,7 +36,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> *Solution 1*. The [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"). Here `x % 3` is 2, so `not (x % 3 == 0)` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"). Also `x == 2` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"), so `x > 4 or x == 2` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"). Then `True and True` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation").
+> *Solution 1*. The [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"). Here `x % 3` is 2, so `not (x % 3 == 0)` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"). Also `x == 2` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"), so `x > 4 or x == 2` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation"). Then `True and True` is [`True`](https://docs.python.org/3.14/builtins/constants.html#True "True in the Python documentation").
 >
 > The [Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) chapter treats [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), [`or`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._or%29%29 "or in the Racket documentation") and [`not`](https://docs.racket-lang.org/reference/booleans.html#%28def._%28%28quote._~23~25kernel%29._not%29%29 "not in the Racket documentation") as [operations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operation) on truth values, called [logical connectives](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-logical-connective).
 
@@ -279,7 +279,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> *Solution 18*. The [expression](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression) simplifies to $2n + 1$, because $(n + 1)^2 = n^2 + 2n + 1$.
+> *Solution 18*. The [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) simplifies to $2n + 1$, because $(n + 1)^2 = n^2 + 2n + 1$.
 >
 > Steps like this one make up most of the algebra in [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof). To review algebra, see the free textbook Abramson et al. ([2021](#ref-abramson2021algebra)).
 
