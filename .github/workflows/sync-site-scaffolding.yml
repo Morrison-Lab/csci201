@@ -24,6 +24,8 @@ jobs:
         .gitattributes=.gitattributes
         .github/ISSUE_TEMPLATE/report-an-error.yml=.github/ISSUE_TEMPLATE/report-an-error.yml
         .github/ISSUE_TEMPLATE/request-a-change.yml=.github/ISSUE_TEMPLATE/request-a-change.yml
+        anchor-index.py=anchor-index.py
+        cross-site-xrefs.lua=cross-site-xrefs.lua
       manifest-path: .github/site-scaffolding.json
       pr-branch: automated/sync-site-scaffolding
     secrets:
