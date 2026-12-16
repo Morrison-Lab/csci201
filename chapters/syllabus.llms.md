@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-15 18:51:40 (PST)
+Last modified: 2026-12-16 11:49:40 (PST)
 
 > **NOTE:**
 >
@@ -201,9 +201,9 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
-| [1](../chapters/calendar.llms.md#week-1) | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | Epp sections 1.1, 2.1–2.2 and 3.1–3.3; Fleck chapter 2; Rosen sections 1.1–1.2 and 1.4–1.5 |
+| [1](../chapters/calendar.llms.md#week-1) | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | Epp sections 1.1–1.2, 2.1–2.2 and 3.1–3.3; Fleck chapter 2; Rosen sections 1.1–1.2 and 1.4–1.5 |
 | [2](../chapters/calendar.llms.md#week-2) | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | Epp sections 2.3, 3.4, 4.1–4.2, 4.4–4.5 and 4.7–4.8; Fleck chapters 3 and 18; Rosen sections 1.3 and 1.6–1.8 |
-| [3](../chapters/calendar.llms.md#week-3) | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | Epp sections 1.2, 6.1–6.3 and 7.1–7.3; Fleck chapters 5 and 7–8; Rosen sections 2.1–2.3 |
+| [3](../chapters/calendar.llms.md#week-3) | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | Epp sections 6.1–6.3 and 7.1–7.3; Fleck chapters 5 and 7–8; Rosen sections 2.1–2.3 |
 | [4](../chapters/calendar.llms.md#week-4) | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html), including [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | **Midterm 1**, Friday, Jan 29; Lab 4 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 5.1–5.4; Fleck chapter 12; Rosen sections 5.1–5.2 |
 | [5](../chapters/calendar.llms.md#week-5) | Feb 1–5 | [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html); [recursive functions](https://morrison-lab.github.io/mcs/chapters/recursion.html); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | Epp sections 5.5–5.9; Fleck chapter 13; Rosen sections 5.3–5.5 and 8.1–8.2 |
 | [6](../chapters/calendar.llms.md#week-6) | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | Epp sections 11.1–11.4; Fleck chapter 15; Rosen sections 3.2–3.3 |
