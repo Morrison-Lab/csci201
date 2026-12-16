@@ -59,7 +59,7 @@ Authoritative style guides:
 - `anchor-landing.html` --- HTML include (`format.html.include-after-body`) that keeps the reader's place while equations and images change the page height
   (the same file as in `Morrison-Lab/lds`)
 - `styles.css` --- website styling; `styles-reveal.scss`, `qwt-reveal-toggle.html` (the same four-theme dropdown for slides), and the `revealjs-*.lua` filters drive the reveal.js slide output
-- `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Where 201 Fits" page (`chapters/course-connections.qmd`);
+- `data/course-connections.yml`, `tools/course_connections.py` --- the courses, topics and topic links of the "Connecting CSCI 201 to Other Courses" page (`chapters/course-connections.qmd`);
   the script writes the Mermaid diagrams and tables under `chapters/_subfiles/course-connections/` from the YAML,
   so edit the YAML and rerun it (`check-generated-files.yml`, gha's `check-generated-files`, fails on stale output).
   The script also writes the "Lecture Notes" navbar menu and sidebar section in `_quarto-website.yml`, after their `BEGIN lecture-notes-*` comments (each block runs to the next line indented less than its comment, so it stays last in its list),

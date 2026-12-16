@@ -138,7 +138,7 @@ notes_sites:
   ifp: Introduction to Functional Programming
   dsc: Discrete Structures for Computing
 
-# The color of each notes site's modules on the "How the Topics Connect" page.
+# The color of each notes site's modules on the "Mapping the Topics" page.
 # Light fills keep the dark label text readable; `name` is the color's name
 # in the page's key.
 site_colors:
@@ -147,7 +147,7 @@ site_colors:
   dsc: {name: Orange, fill: "#FCE6CF", stroke: "#E65100"}
 
 # The modules of CSCI 201, in the order the notes teach them.
-# Each CSCI 201 topic names its module, and the "How the Topics Connect"
+# Each CSCI 201 topic names its module, and the "Mapping the Topics"
 # page draws one box per module.
 # A module links to the page of its first topic.
 # Each module belongs to one of the course's threads, which group the
@@ -434,7 +434,7 @@ links:
      why: "asymptotic comparisons use limits, which calculus develops"}
   # Inside CSCI 201 (the notes' own order).
   # A `why` here says how the later topic uses the earlier one;
-  # the "How the Topics Connect" page lists every link inside CSCI 201 that has one.
+  # the "Mapping the Topics" page lists every link inside CSCI 201 that has one.
   - {from: logic, to: predicates, basis: sequence,
      why: "a predicate becomes a proposition once each of its variables is given a value or quantified"}
   - {from: predicates, to: proof-direct, basis: sequence,
