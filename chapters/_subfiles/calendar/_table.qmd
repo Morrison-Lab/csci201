@@ -3,7 +3,7 @@
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 |                          | Monday                       | Wednesday                    | Lab (Thursday or Friday)     | Friday                       |
 +:=========================+:=============================+:=============================+:=============================+:=============================+
-| **Week 1**               | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1: Racket basics and     | [Predicates and              |
+| [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1: Racket basics and     | [Predicates and              |
 |                          | 5*                           |                              | functions                    | quantifiers][pq]             |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              | [logic]{.module}             |
 |                          |                              | [fp]{.module}                |                              |                              |
@@ -13,7 +13,7 @@
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 1 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 2**               | [Logical equivalence and     | [Inference and direct        | Lab 2: approximating pi with | [Contrapositive and          |
+| [**Week 2**](#week-2)    | [Logical equivalence and     | [Inference and direct        | Lab 2: approximating pi with | [Contrapositive and          |
 |                          | negation][eqv]               | proof][dp] [proofs]{.module} | recursion                    | contradiction][cc]           |
 | Jan 10 -- Jan 16         | [logic]{.module}             |                              |                              | [proofs]{.module}            |
 |                          |                              |                              |                              |                              |
@@ -25,7 +25,7 @@
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 3**               | **No class: Martin Luther    | [Sets][sets] [sets]{.module} | Lab 3: power sets            | [Sets][sets]: subsets, power |
+| [**Week 3**](#week-3)    | **No class: Martin Luther    | [Sets][sets] [sets]{.module} | Lab 3: power sets            | [Sets][sets]: subsets, power |
 |                          | King Jr. Day**               |                              |                              | sets, Cartesian products;    |
 | Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
 |                          |                              |                              |                              | [sets]{.module}              |
@@ -35,34 +35,34 @@
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 4**               | [Mathematical                | [Mathematical                | Lab 4: induction in the      | [**Midterm                   |
+| [**Week 4**](#week-4)    | [Mathematical                | [Mathematical                | Lab 4: induction in the      | [**Midterm                   |
 |                          | induction][ind]              | induction][ind], continued   | Natural Number Game          | 1**][exam-midterm-1]         |
 | Jan 24 -- Jan 30         | [induction]{.module}         | [induction]{.module}         |                              |                              |
 |                          |                              |                              |                              | **Homework 3 released**      |
 |                          | **Lab 3 due**                | **Review** in the second     |                              |                              |
 |                          |                              | half of class                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 5**               | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5: recursion on lists    | [Recurrence relations][rr]   |
+| [**Week 5**](#week-5)    | [Loop invariants][li]        | [Recursive functions][rec]   | Lab 5: recursion on lists    | [Recurrence relations][rr]   |
 |                          | [induction]{.module}         | [induction]{.module}         |                              | [growth]{.module}            |
 | Jan 31 -- Feb 6          |                              |                              |                              |                              |
 |                          | **Lab 4 due**                | Mid-quarter survey opens     |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 4 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 6**               | [Recurrence relations][rr],  | [Growth rates of             | Lab 6: counting the work     | [Asymptotic notation][gro]   |
+| [**Week 6**](#week-6)    | [Recurrence relations][rr],  | [Growth rates of             | Lab 6: counting the work     | [Asymptotic notation][gro]   |
 |                          | continued [growth]{.module}  | functions][gro]: big-O       | recursion does               | [growth]{.module}            |
 | Feb 7 -- Feb 13          |                              | [growth]{.module}            |                              |                              |
 |                          | **Lab 5 due**                |                              |                              | **Homework 4 due**           |
 |                          |                              | Mid-quarter survey closes    |                              |                              |
 |                          |                              |                              |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 7**               | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel] and [their  |
+| [**Week 7**](#week-7)    | **No class: Presidents'      | [**Midterm                   | Lab 7: multiplication in the | [Relations][rel] and [their  |
 |                          | Day**                        | 2**][exam-midterm-2]         | Natural Number Game          | properties][relprop]         |
 | Feb 14 -- Feb 20         |                              |                              |                              | [relations]{.module}         |
 |                          |                              | **Lab 6 due**                |                              |                              |
 |                          |                              |                              |                              | **Homework 5 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 8**               | [Equivalence                 | [Graphs][gr] and [their      | Lab 8: relations as lists of | [Graph search][gsearch]:     |
+| [**Week 8**](#week-8)    | [Equivalence                 | [Graphs][gr] and [their      | Lab 8: relations as lists of | [Graph search][gsearch]:     |
 |                          | relations][eqrel];           | representations][sgr];       | pairs                        | breadth-first and            |
 | Feb 21 -- Feb 27         | [functions][fr] and [their   | [walks and                   |                              | depth-first                  |
 |                          | composition][invf]           | connectivity][walks]         |                              | [graphs]{.module}            |
@@ -71,12 +71,12 @@
 |                          | **Lab 7 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 6 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 9**               | [Graph search][gsearch],     | [Trees][tr] and [rooted      | Lab 9: walks in graphs       | [Tree traversal][ttrav]      |
+| [**Week 9**](#week-9)    | [Graph search][gsearch],     | [Trees][tr] and [rooted      | Lab 9: walks in graphs       | [Tree traversal][ttrav]      |
 |                          | continued [graphs]{.module}  | trees][rtree]                |                              | [trees]{.module}             |
 | Feb 28 -- Mar 6          |                              | [trees]{.module}             |                              |                              |
 |                          | **Lab 8 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| **Week 10**              | [State machines][aut]        | [Finite automata][dfa] and   | Lab 10: binary search trees  | [**Midterm                   |
+| [**Week 10**](#week-10)  | [State machines][aut]        | [Finite automata][dfa] and   | Lab 10: binary search trees  | [**Midterm                   |
 |                          | [automata]{.module}          | [state-transition            |                              | 3**][exam-midterm-3]         |
 | Mar 7 -- Mar 13          |                              | tables][tt]                  |                              |                              |
 |                          | **Lab 9 due**                | [automata]{.module}          |                              |                              |
