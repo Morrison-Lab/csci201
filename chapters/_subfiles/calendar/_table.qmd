@@ -3,13 +3,18 @@
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 |                          | Monday                       | Wednesday                    | Lab (Thursday or Friday)     | Friday                       |
 +:=========================+:=============================+:=============================+:=============================+:=============================+
-| [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1: Racket basics and     | [Predicates and              |
-|                          | 5*                           |                              | functions                    | quantifiers][pq]             |
-| Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              | [logic]{.module}             |
-|                          |                              | [fp]{.module}                |                              |                              |
+| [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1: Racket basics and     | [Sets and their              |
+|                          | 5*                           |                              | functions                    | elements][setel]: set        |
+| Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              | notation for the domains of  |
+|                          |                              | [fp]{.module}                |                              | predicates [sets]{.module}   |
+|                          |                              |                              |                              |                              |
+|                          |                              | [Propositional logic][prop]  |                              | [Predicates and              |
+|                          |                              | [logic]{.module}             |                              | quantifiers][pq]             |
+|                          |                              |                              |                              | [logic]{.module}             |
+|                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Syllabus quiz due**        |
-|                          |                              | [Propositional logic][prop]  |                              |                              |
-|                          |                              | [logic]{.module}             |                              | **[Quiz 0][q0]** in class    |
+|                          |                              |                              |                              |                              |
+|                          |                              |                              |                              | **[Quiz 0][q0]** in class    |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 1 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -106,6 +111,7 @@
 [cc]: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
 [ncs]: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
 [sets]: https://morrison-lab.github.io/mcs/chapters/sets.html
+[setel]: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets
 [fun]: https://morrison-lab.github.io/mcs/chapters/functions.html
 [setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html

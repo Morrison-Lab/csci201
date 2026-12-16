@@ -55,6 +55,8 @@ links:
   cc: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
   ncs: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
   sets: https://morrison-lab.github.io/mcs/chapters/sets.html
+  # Week 1 previews set notation (csci201#179), since a predicate's domain is a set.
+  setel: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets
   fun: https://morrison-lab.github.io/mcs/chapters/functions.html
   setproof: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
   ind: https://morrison-lab.github.io/mcs/chapters/induction.html
@@ -103,7 +105,9 @@ readings:
        fleck: [3], rosen: ["1.6", "1.7"]}
   cc: {title: Contrapositive and contradiction, epp: ["4.7", "4.8"], fleck: [3, 18], rosen: ["1.7"]}
   ncs: {title: Proving non-conditional statements, epp: ["4.1", "4.5"], fleck: [3], rosen: ["1.7", "1.8"]}
-  sets: {title: Sets, epp: ["1.2", "6.1"], fleck: [5], rosen: ["2.1"]}
+  # Epp's 1.2, the language of sets, comes before its logic chapters, as the week-1 preview does.
+  setel: {title: Sets and their elements, epp: ["1.2"]}
+  sets: {title: Sets, epp: ["6.1"], fleck: [5], rosen: ["2.1"]}
   setproof: {title: Proofs with sets, epp: ["6.1", "6.2", "6.3"], fleck: [5], rosen: ["2.2"]}
   ind: {title: Mathematical induction, epp: ["5.1", "5.2", "5.3", "5.4"], fleck: [12],
         rosen: ["5.1", "5.2"]}
@@ -141,7 +145,7 @@ readings:
 homework:
   - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv]}
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [dp, cc, ncs]}
-  - {name: Homework 3, id: homework-3, due: homework-3-due, covers: [sets, setproof, ind, li]}
+  - {name: Homework 3, id: homework-3, due: homework-3-due, covers: [setel, sets, setproof, ind, li]}
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rg]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, gr, sgr, walks, gsearch]}
@@ -180,6 +184,7 @@ weeks:
     lab:
       - "Lab 1: Racket basics and functions"
     fri:
+      - "[Sets and their elements][setel]: set notation for the domains of predicates [sets]{.module}"
       - "[Predicates and quantifiers][pq] [logic]{.module}"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
       - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
