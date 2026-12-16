@@ -49,6 +49,10 @@
       "name": "Homework 3",
       "notes": [
         {
+          "title": "Sets and their elements",
+          "url": "https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets"
+        },
+        {
           "title": "Sets",
           "url": "https://morrison-lab.github.io/mcs/chapters/sets.html"
         },
