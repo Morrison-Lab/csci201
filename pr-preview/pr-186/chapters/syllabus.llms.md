@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-15 17:31:28 (PST)
+Last modified: 2026-12-15 17:40:19 (PST)
 
 > **NOTE:**
 >
@@ -197,7 +197,7 @@ See <https://library.wwu.edu/rws> for details.
 
 ### Schedule
 
-The topics and dates of future lectures may change. The [course calendar](../chapters/calendar.llms.md) gives the day-by-day agenda, including every deadline; the table below gives the topics and readings week by week. Each week’s number links to the calendar’s diagram of that week’s topics and the topics they build on. The required reading is the notes chapters each topic links. The Reading column lists the matching parts of three optional books, described under [Textbooks and Readings](#textbooks-and-readings): sections of Epp and Rosen, and chapters of Fleck. Each homework lists its own reading too. Classes begin on Tuesday, January 5, so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr. Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.
+The topics and dates of future lectures may change. The [course calendar](../chapters/calendar.llms.md) gives the day-by-day agenda, including every deadline. The schedule table gives the topics and readings week by week. Each week’s number links to the calendar’s diagram of that week’s topics and the topics they build on. The required reading is the notes chapters each topic links. The Reading column lists the matching parts of three optional books, described under [Textbooks and Readings](#textbooks-and-readings): sections of Epp and Rosen, and chapters of Fleck. Each homework lists its own reading too. Classes begin on Tuesday, January 5, so the first lecture is on Wednesday, January 6. Monday, January 18 (Martin Luther King Jr. Day) and Monday, February 15 (Presidents’ Day) are university holidays, with no class.
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
