@@ -5,6 +5,10 @@ project:
   # commit, so this public repository does not redistribute it (csci201#32).
   pre-render:
     - tools/install-extensions.py
+  # Writes _site/anchor-index.json, which page holds each id, so other lab
+  # sites can link here as @csci201:id (cross-site-xrefs.lua).
+  post-render:
+    - anchor-index.py
   render:
     - "*.qmd"
     - "chapters/*.qmd"
