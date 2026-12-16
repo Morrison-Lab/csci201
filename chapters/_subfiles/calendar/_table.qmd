@@ -7,9 +7,14 @@
 |                          | 5*                           |                              | functions                    | quantifiers][pq]             |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              | [logic]{.module}             |
 |                          |                              | [fp]{.module}                |                              |                              |
+|                          |                              |                              |                              | [Set notation][setnot]:      |
+|                          |                              | [Propositional logic][prop]  |                              | elements, roster notation    |
+|                          |                              | [logic]{.module}             |                              | and the number sets          |
+|                          |                              |                              |                              | [sets]{.module}              |
+|                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Syllabus quiz due**        |
-|                          |                              | [Propositional logic][prop]  |                              |                              |
-|                          |                              | [logic]{.module}             |                              | **[Quiz 0][q0]** in class    |
+|                          |                              |                              |                              |                              |
+|                          |                              |                              |                              | **[Quiz 0][q0]** in class    |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 1 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -106,6 +111,7 @@
 [cc]: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
 [ncs]: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
 [sets]: https://morrison-lab.github.io/mcs/chapters/sets.html
+[setnot]: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets
 [fun]: https://morrison-lab.github.io/mcs/chapters/functions.html
 [setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
