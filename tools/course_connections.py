@@ -281,18 +281,22 @@ def page_of(url):
     return url.split("#", 1)[0]
 
 
-def mermaid_neighborhood(d, page, side):
-    """The topics a notes page teaches, drawn bold, with CSCI 201 topics
-    next to them, each colored by its notes site.
+def mermaid_neighborhood(d, pages, side, link_bold=False):
+    """The topics that the notes pages in `pages` teach, drawn bold,
+    with CSCI 201 topics next to them, each colored by its notes site.
 
-    `side` picks the neighbors: "before" draws the topics the page builds on
-    (and the links among the page's own topics), "after" the topics that
-    build on it. Returns None when that side has no link.
+    `side` picks the neighbors: "before" draws the topics the pages build on
+    (and the links among the pages' own topics), "after" the topics that
+    build on them. Returns None when that side has no link.
     A notes page shows "before" under its title and "after" at its end
-    (see `neighborhoods`).
+    (see `neighborhoods`); the Calendar page shows each week's "before"
+    (tools/calendar.py).
+    The bold topics link to their notes only with `link_bold`,
+    since on a notes page they are the page itself.
     """
     module_site_of = {m["id"]: module_site(d, m) for m in d["modules"]}
-    here = {t["id"] for t in within_topics(d) if page_of(topic_url(d, t)) == page}
+    pages = set(pages)
+    here = {t["id"] for t in within_topics(d) if page_of(topic_url(d, t)) in pages}
     if side not in ("before", "after"):
         raise ValueError(f"side must be 'before' or 'after', not {side!r}")
     into = side == "before"
@@ -313,7 +317,7 @@ def mermaid_neighborhood(d, page, side):
         if t["id"] in here:
             style = style.replace("stroke-width:2px", "stroke-width:4px") + ",font-weight:bold"
         lines.append(f'  style {nid("t", t["id"])} {style}')
-    lines += click_lines(d, [t for t in topics if t["id"] not in here])
+    lines += click_lines(d, [t for t in topics if link_bold or t["id"] not in here])
     return "\n".join(lines) + "\n"
 
 
@@ -331,7 +335,7 @@ def neighborhoods(d):
         "map": "https://morrison-lab.github.io/csci201/chapters/topic-map.html",
     }
     for side in ("before", "after"):
-        diagrams = {p: mermaid_neighborhood(d, p, side) for p in pages}
+        diagrams = {p: mermaid_neighborhood(d, {p}, side) for p in pages}
         data[side] = {p: m for p, m in diagrams.items() if m}
     return json.dumps(data, indent=1, ensure_ascii=False) + "\n"
 
