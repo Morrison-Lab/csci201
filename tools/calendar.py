@@ -332,12 +332,19 @@ def week_topics(data, weekly):
     connections = yaml.safe_load(CONNECTIONS.read_text(encoding="utf-8"))
     links = data.get("links") or {}
     out = [f"<!-- {HEADER} -->"]
-    for week, names in weekly.items():
+    weeks = list(weekly.items())
+    # Group the weeks into halves of the term, so no heading level holds
+    # more than seven siblings (gha's check-heading-siblings).
+    half = -(-len(weeks) // 2)
+    for i, (week, names) in enumerate(weeks):
         n = week[1:]
+        if i % half == 0:
+            last = weeks[min(i + half, len(weeks)) - 1][0][1:]
+            out += ["", f"### Weeks {n} to {last} {{#weeks-{n}-{last}}}"]
         pages = {page(links[name]) for name in names if name in links}
         diagram = course_connections.mermaid_neighborhood(
             connections, pages, "before", link_bold=True)
-        out += ["", f"### Week {n} {{#week-{n}}}", ""]
+        out += ["", f"#### Week {n} {{#week-{n}}}", ""]
         if diagram is None:
             out.append(f"The classes of week {n} link no page with a CSCI 201 topic "
                        "that builds on another.")
