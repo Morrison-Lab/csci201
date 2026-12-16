@@ -231,15 +231,35 @@ def mermaid_modules(d):
     wherever a topic of one module links to a topic of another."""
     module_of = {t["id"]: t["module"] for t in within_topics(d)}
     pairs = {(module_of[l["from"]], module_of[l["to"]]) for l in within_links(d)}
-    lines = [f"%% {HEADER}", "flowchart TB"]
-    for m in d["modules"]:
+    # Straight edges: the default basis curve bends every arrow (2026-12-15).
+    lines = [f"%% {HEADER}", '%%{init: {"flowchart": {"curve": "linear"}}}%%',
+             "flowchart TB"]
+    by_number = sorted(d["modules"], key=lambda m: m["number"])
+    for m in by_number:
         lines.append(f'  {nid("m", m["id"])}{label(module_name(m))}')
     # In module order, so the drawing does not change with the order of the links.
-    order = [m["id"] for m in d["modules"]]
+    order = [m["id"] for m in by_number]
     for a in order:
         for b in order:
             if a != b and (a, b) in pairs:
                 lines.append(f'  {nid("m", a)} --> {nid("m", b)}')
+    # Mermaid's layout pulls a module that nothing points to down next to the
+    # modules it feeds, which drew Module 1 below Module 2 (2026-12-15).
+    # An invisible link from each such module to the children of the module
+    # with the longest chain below it keeps every starting module in the top row.
+    sources = [a for a in order if not any(b != a and (b, a) in pairs for b in order)]
+
+    def depth(a):
+        return 1 + max((depth(b) for b in order if b != a and (a, b) in pairs), default=0)
+
+    root = max(sources, key=depth)
+    root_children = [b for b in order if b != root and (root, b) in pairs]
+    for a in sources:
+        if a == root:
+            continue
+        for b in root_children:
+            if (a, b) not in pairs:
+                lines.append(f'  {nid("m", a)} ~~~ {nid("m", b)}')
     for m in d["modules"]:
         lines.append(f'  style {nid("m", m["id"])} {site_style(d, module_site(d, m))}')
     for m in d["modules"]:
@@ -546,6 +566,19 @@ def check_data(d):
             errors.append(f"link {link}: basis must be one of {sorted(ARROW)}")
         if link["basis"] == "inferred" and not link.get("why"):
             errors.append(f"link {link}: an inferred link needs a `why`")
+    if errors:
+        return errors
+    # An arrow means "needs", and a module's number is when the course first
+    # teaches it, so an arrow into an earlier module means either the arrow is
+    # wrong or the course teaches a topic before what it needs.
+    module_of = {t["id"]: t.get("module") for t in d["topics"]}
+    number = {m["id"]: m["number"] for m in d["modules"]}
+    for link in expand_links(d):
+        a, b = link["from"], link["to"]
+        ma, mb = module_of[a], module_of[b]
+        if ma and mb and ma != mb and number[ma] > number[mb]:
+            errors.append(f"link {a} -> {b}: runs from module {number[ma]} ({ma}) back to "
+                          f"module {number[mb]} ({mb}); fix the link or the teaching order")
     named = notes_sites(d)
     titled = d.get("notes_sites") or {}
     errors += [f"a CSCI 201 topic links notes site {k}, which notes_sites does not title"

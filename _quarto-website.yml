@@ -71,9 +71,9 @@ website:
             href: chapters/typesetting.qmd
           - text: "---"
           - text: "Course Maps"
-          - text: "Where 201 Fits"
+          - text: "Connecting to Other Courses"
             href: chapters/course-connections.qmd
-          - text: "How the Topics Connect"
+          - text: "Mapping the Topics"
             href: chapters/topic-map.qmd
       - text: "Labs"
         href: chapters/labs.qmd

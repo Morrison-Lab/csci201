@@ -1,6 +1,6 @@
 ---
-title: "Where CSCI 201 Fits"
-subtitle: "How its topics build on earlier courses and feed later ones"
+title: "Connecting CSCI 201 to Other Courses"
+subtitle: "Its topics build on earlier courses and feed later ones"
 number-sections: false
 format:
   html:
@@ -71,8 +71,8 @@ so the topics listed for them are only those that their catalog descriptions nam
 
 ### Into CSCI 201
 
-How the topics of CSCI 201 build on each other
-is on [How the Topics Connect](topic-map.qmd).
+[Mapping the Topics](topic-map.qmd) shows
+how the topics of CSCI 201 build on each other.
 
 ```{mermaid}
 %%| label: fig-topics-before

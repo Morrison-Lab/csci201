@@ -18,7 +18,7 @@ by [Douglas Ezra Morrison](https://d-morrison.github.io/).
 - The [prerequisite self-test](chapters/prerequisite-self-test.qmd) checks the background the course assumes, before it starts.
 - The [calendar](chapters/calendar.qmd) gives the day-by-day plan of lectures, labs and due dates.
 - The Lecture Notes menu links the lecture notes, which are on separate sites.
-- The [Where CSCI 201 Fits](chapters/course-connections.qmd) page shows which topics each lecture notes site covers.
+- The [Connecting CSCI 201 to Other Courses](chapters/course-connections.qmd) page shows which topics each lecture notes site covers. <!-- check-term-links: allow: "covers" means "teaches" here, not a matching that covers a vertex -->
 
 [Canvas](https://wwu.instructure.com/) lists every due date and is the place to submit work. <!-- check-term-links: allow: "lists" is the verb here, not the defined term list -->
 

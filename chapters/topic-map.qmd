@@ -1,6 +1,6 @@
 ---
-title: "How the Topics Connect"
-subtitle: "How the topics of CSCI 201 build on each other"
+title: "Mapping the Topics"
+subtitle: "The topics of CSCI 201 build on each other"
 number-sections: false
 format:
   html:
@@ -24,7 +24,7 @@ and automata),
 and recursion, which runs from [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction)
 to [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) in Racket.
 The diagrams show where the threads meet.
-[Where 201 Fits](course-connections.qmd) shows how the same topics
+[Connecting CSCI 201 to Other Courses](course-connections.qmd) shows how the same topics
 build on earlier courses and feed later ones.
 For the finest detail, the [dependency tree](https://morrison-lab.github.io/mcs/dependency-tree.html)
 of the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes
@@ -62,7 +62,7 @@ Click a topic to open its notes.
 
 {{< include _subfiles/course-connections/_topics-by-thread.qmd >}}
 
-## Why Each Link Holds
+## Justifying Each Link
 
 Each item says how the later topic uses the earlier one.
 
@@ -86,7 +86,7 @@ since the calendar gives it no class time.
 
 The modules, topics and links are data, in
 `data/course-connections.yml` in the [course repository](https://github.com/Morrison-Lab/csci201),
-the same file that [Where 201 Fits](course-connections.qmd) draws from.
+the same file that [Connecting CSCI 201 to Other Courses](course-connections.qmd) draws from.
 After editing it, run `python3 tools/course_connections.py`
 to rewrite the diagrams and the list this page includes, <!-- check-term-links: allow: "list" here means this page's bulleted list, not a Racket list -->
 and the module numbers that the calendar shows (`chapters/_module-numbers.yml`).

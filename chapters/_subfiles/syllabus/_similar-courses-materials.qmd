@@ -89,7 +89,7 @@ Each course's page linked here gives its catalog description.
   proof techniques
   and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) with a [functional](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language.
   CSCI 201, CSCI 305 and CSCI 401 took over its topics
-  ([Where CSCI 201 Fits](course-connections.qmd)).
+  ([Connecting CSCI 201 to Other Courses](course-connections.qmd)).
   Scott Wehrwein's [Spring 2025 course site](https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci301_25s/)
   posts lecture notes, [Racket](https://racket-lang.org/) code and labs.
 - Stanford's [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107)

@@ -1,6 +1,6 @@
 --[[
 module-tags.lua: turns `[sets]{.module}` into "(Module 4)", linked to the
-module diagram on the "How the Topics Connect" page.
+module diagram on the "Mapping the Topics" page.
 
 The numbers come from the page's `module-numbers` metadata, which
 tools/course_connections.py writes to chapters/_module-numbers.yml from
