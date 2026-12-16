@@ -120,6 +120,10 @@ Does $0$ divide $3$?
 Does $0$ divide $0$?
 Some of the answers may surprise you,
 and the definition, not your intuition, decides each one.
+Answer them yourself first,
+then check your answers against
+[the example in the notes](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#exm-divides),
+which works through all four.
 
 ## Ask Why It Isn't Some Other Way
 
@@ -129,17 +133,22 @@ why is it this way, and not some other way?
 - Why does the definition of
   [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides)
   require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)?
-  (What would divide what if $c$ could be any [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers)?)
+  (What would divide what if $c$ could be any fraction?
+  Try [the exercise](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#exr-divides-fraction).)
 - Why does the definition of
   [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime)
   leave out $1$?
+  (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/induction.html#exr-one-not-prime).)
 - Why is the
   [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies)
   "if $p$, then $q$" true whenever $p$ is false?
+  (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#exr-false-premise-for-all).)
 
-Sometimes the answer is that the other way would break something important.
+Sometimes the answer is that the other way would break something important,
+as in each of these three exercises.
 Sometimes there were several equally good choices,
-and mathematicians picked one.
+and mathematicians picked one,
+as with [whether the natural numbers include $0$](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers).
 Either way,
 you learn how the ideas fit together.
 
