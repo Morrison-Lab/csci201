@@ -58,9 +58,9 @@ Your three lowest worksheet scores are dropped,
 so missing a few lectures for illness or a conflict does not lower your worksheet grade,
 and you do not need to tell me why.
 A missed lab is graded by the lab rules instead.
-The idea of a few free misses is adapted from the participation score in
-the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus),
-Stanford University.
+The idea of a few free misses is adapted from
+the [participation score](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#grading)
+in the Fall 2026 CS 103 syllabus, Stanford University.
 
 []{#quiz-0}
 Quiz 0 is a short quiz in class on {{< var dates.quiz-0.long >}},
@@ -254,9 +254,9 @@ I read it as that reader and ask:
 
 The course notes treat these points in more depth,
 under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule).
-(The idea of listing these points is adapted from the
-[CS103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus),
-Stanford University, Fall 2026.)
+(The idea of listing these points is adapted from
+the ["How We Grade" section](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#how-we-grade)
+of the Fall 2026 CS 103 syllabus, Stanford University.)
 
 #### Grading Questions {.unnumbered}
 

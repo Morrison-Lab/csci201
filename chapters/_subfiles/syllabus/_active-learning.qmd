@@ -33,9 +33,9 @@ With AI tools, you can study alone for a whole quarter,
 but explaining an argument to a classmate,
 and hearing where they got stuck,
 is a good way to learn to write proofs.
-(The point about AI and studying alone comes from the "Recitations" section of
-the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus),
-Stanford University.)
+(The point about AI and studying alone comes from
+the ["Recitations" section](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#recitations)
+of the Fall 2026 CS 103 syllabus, Stanford University.)
 
 #### Accountability Partners {.unnumbered}
 
