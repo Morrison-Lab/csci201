@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-15 18:09:46 (PST)
+Last modified: 2026-12-15 18:13:41 (PST)
 
 # Welcome
 
@@ -14,7 +14,7 @@ This website holds the course logistics for [CSCI 201](https://catalog.wwu.edu/s
 - The [prerequisite self-test](chapters/prerequisite-self-test.llms.md) checks the background the course assumes, before it starts.
 - The [calendar](chapters/calendar.llms.md) gives the day-by-day plan of lectures, labs and due dates.
 - The Lecture Notes menu links the lecture notes, which are on separate sites.
-- The [Where CSCI 201 Fits](chapters/course-connections.llms.md) page shows which topics each lecture notes site covers.
+- The [Connecting CSCI 201 to Other Courses](chapters/course-connections.llms.md) page shows which topics each lecture notes site covers.
 
 [Canvas](https://wwu.instructure.com/) lists every due date and is the place to submit work.
 
