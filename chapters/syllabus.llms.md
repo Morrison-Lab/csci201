@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-15 15:47:38 (PST)
+Last modified: 2026-12-15 16:05:23 (PST)
 
 > **NOTE:**
 >
@@ -275,7 +275,7 @@ Class time is for working on problems, not only for listening. You will be asked
 
 The course notes are written so that you can read them on your own, but they are not a substitute for class: much of the learning happens in the activities and group work, so please plan to attend every session. (This advice is adapted from John Martin’s [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc), University of Cincinnati, Fall 2011.)
 
-Class is also where you meet the people you will learn [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) with. With AI tools, you can study alone for a whole quarter, but explaining an argument to a classmate, and hearing where they got stuck, is a good way to learn to write proofs. (The point about AI and studying alone comes from the “Recitations” section of the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University.)
+Class is also where you meet the people you will learn [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) with. With AI tools, you can study alone for a whole quarter, but explaining an argument to a classmate, and hearing where they got stuck, is a good way to learn to write proofs. (The point about AI and studying alone comes from the [“Recitations” section](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#recitations) of the Fall 2026 CS 103 syllabus, Stanford University.)
 
 #### Accountability Partners
 
@@ -381,7 +381,7 @@ Homework assignments combine written work and programming. Homework and workshee
 - Minimal effort: 40%
 - Missing: 0%
 
-Your three lowest worksheet scores are dropped, so missing a few lectures for illness or a conflict does not lower your worksheet grade, and you do not need to tell me why. A missed lab is graded by the lab rules instead. The idea of a few free misses is adapted from the participation score in the [Fall 2026 CS 103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University.
+Your three lowest worksheet scores are dropped, so missing a few lectures for illness or a conflict does not lower your worksheet grade, and you do not need to tell me why. A missed lab is graded by the lab rules instead. The idea of a few free misses is adapted from the [participation score](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#grading) in the Fall 2026 CS 103 syllabus, Stanford University.
 
 Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools. To prepare for it, take the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md), which is ungraded and covers the same background.
 
@@ -451,7 +451,7 @@ A proof is written for a reader, so when I grade a proof on an exam, or comment 
 - **Can I follow the plan?** Say at the start what you will show and how, for example “We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)” or “We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$”. Introduce each variable before you use it.
 - **Is it written in sentences?** Symbols are welcome inside sentences, but a proof made only of symbols and arrows, or of private shorthand, leaves the reader to guess how the lines connect. Extra material that the proof does not need makes it harder to follow, too.
 
-The course notes treat these points in more depth, under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule). (The idea of listing these points is adapted from the [CS103 syllabus](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus), Stanford University, Fall 2026.)
+The course notes treat these points in more depth, under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule). (The idea of listing these points is adapted from the [“How We Grade” section](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#how-we-grade) of the Fall 2026 CS 103 syllabus, Stanford University.)
 
 #### Grading Questions
 
