@@ -26,8 +26,6 @@ which shows the same numbers.
 
 Each week's diagram draws the topics its classes teach in bold,
 with the topics they build on.
-A topic it builds on may come in a later week:
-recursion, in week 5, is one of the ideas behind week 1's functional programming.
 The colors and arrows are those of [How the Topics Connect](topic-map.qmd).
 Each week's label in the table above links to its diagram.
 
