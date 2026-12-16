@@ -2,8 +2,8 @@
 
 The topics and dates of future lectures may change.
 The [course calendar](calendar.qmd) gives the day-by-day agenda,
-including every deadline;
-the table below gives the topics and readings week by week.
+including every deadline.
+The schedule table gives the topics and readings week by week.
 Each week's number links to the calendar's diagram of that week's topics
 and the topics they build on.
 The required reading is the notes chapters each topic links.
