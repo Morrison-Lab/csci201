@@ -77,6 +77,11 @@ Other useful references for discrete mathematics:
   its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.),
   by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
+- [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html),
+  compiled by Miller (2019),
+  a free textbook that remixes [*Applied Discrete Structures*](https://discretemath.org/) and other open texts.
+  It [covers](https://en.wiktionary.org/wiki/covers) logic, proofs, [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), counting, recursion, recurrences, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa),
+  with examples in [SageMath](https://www.sagemath.org/).
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf),
   by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018),
   a free and more advanced textbook, which also covers asymptotics and probability.
