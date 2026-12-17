@@ -4,7 +4,7 @@ Code
 
 Published
 
-Last modified: 2026-12-17 15:38:15 (PST)
+Last modified: 2026-12-17 15:42:53 (PST)
 
 # Welcome
 
@@ -20,6 +20,6 @@ This website holds the course logistics for [CSCI 201](https://catalog.wwu.edu/s
 
 ## License
 
-Except where noted, the course content on this site is released under the [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) license (CC BY 4.0), and its code under the [MIT License](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE). The [`LICENSE.md`](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE.md) file in the [repository](https://github.com/Morrison-Lab/csci201) says which covers what.
+Except where noted, the course content on this site is released under the [Creative Commons Attribution-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license (CC BY-SA 4.0), and its code under the [MIT License](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE). The [`LICENSE.md`](https://github.com/Morrison-Lab/csci201/blob/main/LICENSE.md) file in the [repository](https://github.com/Morrison-Lab/csci201) says which covers what.
 
 Back to top
