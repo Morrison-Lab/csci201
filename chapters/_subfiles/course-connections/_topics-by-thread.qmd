@@ -5,6 +5,7 @@
 ```{mermaid}
 %%| label: fig-topics-logic-proof
 %%| fig-cap: "The topics of the logic and proof thread, with an arrow from each topic to the topics that build on it."
+%%| fig-alt: "A flowchart of the topics of the logic and proof thread: propositional logic; predicates and quantifiers; direct proofs; contrapositive proofs; proofs by contradiction. The section Justifying Each Link lists each link in words."
 %%| file: _subfiles/course-connections/_topics-logic-proof.mmd
 ```
 
@@ -13,6 +14,7 @@
 ```{mermaid}
 %%| label: fig-topics-sets-functions
 %%| fig-cap: "The topics of the sets, functions and relations thread, with an arrow from each topic to the topics that build on it."
+%%| fig-alt: "A flowchart of the topics of the sets, functions and relations thread: sets; proofs with sets; functions; relations. The section Justifying Each Link lists each link in words."
 %%| file: _subfiles/course-connections/_topics-sets-functions.mmd
 ```
 
@@ -21,6 +23,7 @@
 ```{mermaid}
 %%| label: fig-topics-structures
 %%| fig-cap: "The topics of the graphs, trees and automata thread, with an arrow from each topic to the topics that build on it."
+%%| fig-alt: "A flowchart of the topics of the graphs, trees and automata thread: graphs; paths; connectivity; breadth-first search; depth-first search; state machines; finite automata; trees; tree traversals; spanning trees. The section Justifying Each Link lists each link in words."
 %%| file: _subfiles/course-connections/_topics-structures.mmd
 ```
 
@@ -29,5 +32,6 @@
 ```{mermaid}
 %%| label: fig-topics-recursion
 %%| fig-cap: "The topics of the recursion thread, with an arrow from each topic to the topics that build on it."
+%%| fig-alt: "A flowchart of the topics of the recursion thread: induction; strong induction; loop invariants; recursion; recurrence relations; growth rates; asymptotic notation; functional programming in Racket. The section Justifying Each Link lists each link in words."
 %%| file: _subfiles/course-connections/_topics-recursion.mmd
 ```
