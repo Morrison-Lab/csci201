@@ -1,7 +1,8 @@
 :::{#sol-prereq-trace-recursion}
 
 `p(3, 4)` returns 81.
-Each call multiplies by 3 until `p(3, 0)` returns 1:
+Each call multiplies by 3
+until `p(3, 0)` returns 1:
 
 $$
 \begin{aligned}
