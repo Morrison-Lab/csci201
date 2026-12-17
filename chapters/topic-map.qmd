@@ -46,8 +46,8 @@ Click a module to open its notes.
 
 ```{mermaid}
 %%| label: fig-modules
-%%| fig-alt: "A flowchart of the modules of CSCI 201, numbered in teaching order, with an arrow from each module to the modules that build on it. The section Justifying Each Link lists each topic link in words."
 %%| fig-cap: "The modules of CSCI 201, numbered in the order the course teaches them and colored by notes site, with an arrow from each module to the modules that build on it."
+%%| fig-alt: "A flowchart of the modules of CSCI 201, numbered in teaching order, with an arrow from each module to the modules that build on it. The section Justifying Each Link lists each topic link in words."
 %%| file: _subfiles/course-connections/_modules.mmd
 ```
 
