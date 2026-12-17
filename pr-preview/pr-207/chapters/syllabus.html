@@ -104,9 +104,9 @@ div.csl-indent {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b87b067b7519e5664e914eb4d8cd6cd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b1a595a0ac4692ea109a3a0a88fe4c55.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-b87b067b7519e5664e914eb4d8cd6cd4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-945790fbee74b2190a3a110e90abeebf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-e3d608924d8f07ebdc6daf50948dfd29.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-945790fbee74b2190a3a110e90abeebf.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/code-language-labels-1.0.2/code-language-labels.css" rel="stylesheet">
 <script src="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.js"></script>
 <link href="../site_libs/quarto-contrib/rainbow-parens-0.1.0/rainbow-parens.css" rel="stylesheet">
@@ -203,6 +203,16 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
+}
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
+}
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-proof.callout {
   border-left-color: #37474F;
 }
@@ -212,6 +222,16 @@ div.callout-proof.callout-style-default .callout-header {
 div.callout-proof .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-proof.callout-style-default .callout-icon::before, div.callout-proof.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%2337474F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
+div.callout-cnj.callout {
+  border-left-color: #558B2F;
+}
+div.callout-cnj.callout-style-default .callout-header {
+  background-color: rgba(85, 139, 47, 0.13);
+}
+div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-cor.callout {
   border-left-color: #00838F;
@@ -243,25 +263,15 @@ div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-cnj.callout {
-  border-left-color: #558B2F;
+div.callout-def.callout {
+  border-left-color: #1B5E20;
 }
-div.callout-cnj.callout-style-default .callout-header {
-  background-color: rgba(85, 139, 47, 0.13);
+div.callout-def.callout-style-default .callout-header {
+  background-color: rgba(27, 94, 32, 0.13);
 }
-div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-lem.callout {
   border-left-color: #1565C0;
@@ -273,16 +283,6 @@ div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-remark.callout {
-  border-left-color: #AD1457;
-}
-div.callout-remark.callout-style-default .callout-header {
-  background-color: rgba(173, 20, 87, 0.13);
-}
-div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
 div.callout-solution.callout {
   border-left-color: #4E342E;
 }
@@ -293,15 +293,15 @@ div.callout-solution .callout-toggle::before {  background-image: url('data:imag
 div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-def.callout {
-  border-left-color: #1B5E20;
+div.callout-remark.callout {
+  border-left-color: #AD1457;
 }
-div.callout-def.callout-style-default .callout-header {
-  background-color: rgba(27, 94, 32, 0.13);
+div.callout-remark.callout-style-default .callout-header {
+  background-color: rgba(173, 20, 87, 0.13);
 }
-div.callout-def .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-def.callout-style-default .callout-icon::before, div.callout-def.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231B5E20" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-remark .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-remark.callout-style-default .callout-icon::before, div.callout-remark.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23AD1457" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 </style>
 
@@ -967,7 +967,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-17 15:23:16 (PST)</p>
+      <p class="date">Last modified: 2026-12-17 15:30:10 (PST)</p>
     </div>
   </div>
   
@@ -1139,14 +1139,23 @@ Communication Facility 463
 <ul>
 <li><a href="https://docs.racket-lang.org/guide/"><em>The Racket Guide</em></a>, free on the <a href="https://racket-lang.org/">Racket</a> website, is the reference for the language the labs use (<code>#lang racket</code>).</li>
 <li><a href="https://htdp.org/"><em>How to Design Programs</em></a> (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing <a href="https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function">functions</a>. It uses its own teaching languages rather than <code>#lang racket</code>, so its code may need small changes to run in the labs.</li>
+</ul>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">More on Racket and Scheme:</mark></p>
+<ul>
 <li><a href="https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html"><em>Structure and Interpretation of Computer Programs</em></a> (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in <a href="https://www.scheme.org/">Scheme</a>, the language Racket grew from. The modules of the <a href="https://morrison-lab.github.io/ifp/">functional programming notes</a> follow its chapters 1 to 3.</li>
 <li><a href="https://ds26gte.github.io/tyscheme/"><em>Teach Yourself Scheme in Fixnum Days</em></a>, by Dorai Sitaram, free online, is a short, practical introduction to Scheme; its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course. <!-- check-term-links: allow: Scheme's if and cond forms, not a logical conditional --></li>
+</ul>
+<p><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Further reading on functional</mark> programming:</p>
+<ul>
 <li>The Racket website’s <a href="https://racket-lang.org/books.html">list of books</a> names more textbooks that teach Racket.</li>
 <li><a href="https://link.springer.com/book/10.1007/978-1-4842-9487-1"><em>Functional Programming in R 4</em></a>, by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language <a href="https://www.r-project.org/">R</a>, so its code will not run in the labs.</li>
 </ul>
 <p>Textbooks that teach discrete mathematics through a <a href="https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming">functional programming</a> language other than Racket, so their code will not run in the labs either:</p>
 <ul>
 <li><a href="https://cs.wheaton.edu/~tvandrun/dmfp/"><em>Discrete Mathematics and Functional Programming</em></a>, by Thomas VanDrunen (Franklin, Beedle and Associates, 2012), which teaches the two subjects together, in Standard ML.</li>
+</ul>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">More textbooks that teach discrete mathematics through a <a href="https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming">functional programming</a> language:</mark></p>
+<ul>
 <li><em>Discrete Mathematics Using a Computer</em>, by John O’Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006), which implements each topic in <a href="https://www.haskell.org/">Haskell</a>; its <a href="https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/">companion page</a> has the software.</li>
 <li><a href="https://www.collegepublications.co.uk/computing/?00004"><em>The Haskell Road to Logic, Maths and Programming</em></a>, by Kees Doets and Jan van Eijck (2nd edition, College Publications, 2012).</li>
 </ul>
@@ -1154,22 +1163,37 @@ Communication Facility 463
 <ul>
 <li><a href="https://web.stanford.edu/class/cs103x/cs103x-notes.pdf"><em>Discrete Structures: Lecture Notes</em></a>, by Vladlen Koltun (Stanford University, 2008), free notes on <a href="https://morrison-lab.github.io/mcs/chapters/sets.html#def-set">sets</a>, <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction">induction</a>, number theory, <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relations</a>, functions and logic.</li>
 <li><a href="https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735"><em>Discrete Mathematics for Data Science</em></a>, by Jack Pope (Chapman &amp; Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.</li>
+</ul>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">More references for discrete mathematics:</mark></p>
+<ul>
 <li><em>Practical Discrete Mathematics</em>, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges">graphs</a> and <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">trees</a> in <a href="https://www.python.org/">Python</a>; its code is <a href="https://github.com/PacktPublishing/Practical-Discrete-Mathematics">on GitHub</a>.</li>
 <li><a href="https://discrete.openmathbooks.org/dmoi4.html"><em>Discrete Mathematics: An Open Introduction</em></a> (4th ed.), by Oscar Levin, a free textbook covering logic, <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">proofs</a>, graphs, counting, <a href="https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence">sequences</a>, recurrences and induction.</li>
-<li><a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf"><em>Mathematics for Computer Science</em></a>, by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.</li>
 </ul>
-<p><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">Free</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">textbooks,</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">courses</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">and</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">proof checkers:</mark></p>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">Free textbooks:</mark></p>
 <ul>
+<li><a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf"><em>Mathematics for Computer Science</em></a>, by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.</li>
 <li><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;"><a href="https://www.appliedcombinatorics.org/"><em>Applied Combinatorics</em></a> is a free textbook by Mitchel Keller and William Trotter. It covers counting, recurrences, and graphs.</mark></li>
+</ul>
+<p><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">A</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">free</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">course,</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">proof</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">checkers,</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">and</mark> a free textbook on <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">proofs:</mark></p>
+<ul>
 <li><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;"><a href="https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/"><em>Mathematics for Computer Science</em></a> is the spring 2024 MIT course on MIT OpenCourseWare. It uses the Lehman, Leighton, and Meyer textbook. Its free materials include lecture notes, problem sets, and solutions.</mark></li>
 <li><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;"><a href="https://carnap.io/">Carnap</a> and the <a href="https://proofs.openlogicproject.org/">Open Logic proof checker</a>, free websites that check natural deduction proofs as you write them.</mark></li>
-<li><a href="https://richardhammack.github.io/BookOfProof/"><em>Book of Proof</em></a> (3rd ed.), by Richard Hammack, a free textbook on writing proofs.</li>
+<li><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;"><a href="https://richardhammack.github.io/BookOfProof/"><em>Book of Proof</em></a> (3rd ed.), by Richard Hammack, a free textbook on writing proofs.</mark></li>
 </ul>
-<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">References on proofs and on the theory of computation:</mark></p>
+<p>References<mark class="preview-text-added" style="background-color: #d1e7dd; color: inherit; padding: 1px 2px; border-radius: 2px;"> on proofs:</mark></p>
 <ul>
 <li><a href="https://faculty.weatherhead.case.edu/dxs8/htradp.html"><em>How to Read and Do Proofs</em></a> (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition">statement</a>, and how to work forward from the hypothesis and backward from the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion">conclusion</a>.</li>
+</ul>
+<p><mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">More</mark> <mark class="preview-text-changed" style="background-color: #fff3cd; color: inherit; padding: 1px 2px; border-radius: 2px;">references on</mark> proofs:</p>
+<ul>
 <li><a href="https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA"><em>How to Prove It: A Structured Approach</em></a> (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions. Its free companion, <a href="https://djvelleman.github.io/HTPIwL/"><em>How To Prove It with Lean</em></a>, checks the same proofs in the proof assistant <a href="https://lean-lang.org/">Lean</a>.</li>
+</ul>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">References on the theory of computation:</mark></p>
+<ul>
 <li><a href="https://math.mit.edu/~sipser/book.html"><em>Introduction to the Theory of Computation</em></a> (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers <a href="https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa">finite automata</a> and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.</li>
+</ul>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">More references on the theory of computation and on logic:</mark></p>
+<ul>
 <li><a href="https://cglab.ca/~michiel/TheoryOfComputation/"><em>Introduction to Theory of Computation</em></a>, by Anil Maheshwari and Michiel Smid (Carleton University, 2024), a free textbook whose Chapter 2 covers <a href="https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa">finite automata</a> and regular languages; the rest of the book is beyond CSCI 201.</li>
 <li><a href="https://www.gradegrinder.net/Products/lpl-index.html"><em>Language, Proof and Logic</em></a> (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table">truth tables</a> and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.</li>
 </ul>
@@ -1177,7 +1201,7 @@ Communication Facility 463
 <section id="similar-courses" class="level3 unnumbered">
 <h3 class="unnumbered anchored" data-anchor-id="similar-courses">Similar Courses</h3>
 <p>Other courses, at Western Washington University and elsewhere, are much like this one, and many post their materials at no cost. They are a good place to see a topic explained a second way.</p>
-<p>Logic and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">proofs</a>:</p>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">Logic and <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">proofs</a>:</mark></p>
 <ul>
 <li>Western Washington University’s <a href="https://morrison-lab.github.io/swc/course/MATH-302.html">MATH 302 <em>Introduction to Proofs Via Number Theory</em></a> teaches proof writing through the <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers">integers</a>, <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime">primes</a> and <a href="https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence">congruences</a>. Amites Sarkar’s <a href="https://faculty.sarkara.wwu.edu/302%28Winter2025%29syll.pdf">Winter 2025 syllabus</a> has students invent proofs of <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem">theorems</a> on problem sheets and present them in class.</li>
 <li>Western Washington University’s <a href="https://morrison-lab.github.io/swc/course/PHIL-201.html">PHIL 201 <em>Logic I</em></a> builds a symbolic language and a <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-formal-proof">formal proof</a> system, and <a href="https://morrison-lab.github.io/swc/course/PHIL-202.html">PHIL 202 <em>Logic II</em></a> extends it to natural deduction with <a href="https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier">quantifiers</a> and <a href="https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate">predicates</a>. Together they teach the logic of this course’s first weeks in more depth.</li>
@@ -1193,7 +1217,7 @@ Communication Facility 463
 <li>The University of Washington’s <a href="https://courses.cs.washington.edu/courses/cse311/">CSE 311 <em>Foundations of Computing I</em></a>, with lecture slides and homework from past quarters.</li>
 <li>Stanford’s <a href="https://stanford.edu/~jacobfox/61DM">Math 61DM <em>Modern Mathematics: Discrete Methods</em></a> (Fall 2018), a rigorous first-year introduction to <a href="https://en.wikipedia.org/wiki/Linear_algebra">linear algebra</a> and discrete mathematics. Many of its lectures follow Jiří Matoušek’s <a href="https://kam.mff.cuni.cz/~matousek/stml-53-matousek-1.pdf"><em>Thirty-three Miniatures</em></a>, which applies linear algebra to problems about counting, codes and <a href="https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges">graphs</a>. Jacob Fox’s <a href="https://stanford.edu/~jacobfox/61DMfiles/Math61DMSyllabusFall2018.pdf">syllabus</a> schedules each lecture, and the <a href="https://stanford.edu/~jacobfox/61DMfiles/">course files</a> hold its homework, some solutions, practice exams and handouts on counting, inclusion-exclusion and generating functions. It goes well past CSCI 201, so read it after this course.</li>
 </ul>
-<p><a href="https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming">Functional programming</a>:</p>
+<p><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;"><a href="https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming">Functional programming</a>:</mark></p>
 <ul>
 <li>Western Washington University’s <a href="https://morrison-lab.github.io/swc/course/CSCI-301.html">CSCI 301 <em>Formal Languages and Functional Programming</em></a>, last offered in Fall 2026, taught <a href="https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation">relations</a>, <a href="https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree">trees</a>, proof techniques and <a href="https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa">finite automata</a> with a <a href="https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming">functional</a> language. CSCI 201, CSCI 305 and CSCI 401 took over its topics (<a href="../chapters/course-connections.html">Connecting CSCI 201 to Other Courses</a>). Scott Wehrwein’s <a href="https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci301_25s/">Spring 2025 course site</a> posts lecture notes, <a href="https://racket-lang.org/">Racket</a> code and labs.</li>
 <li>Stanford’s <a href="https://see.stanford.edu/Course/CS107">CS 107 <em>Programming Paradigms</em></a> (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce <a href="https://www.scheme.org/">Scheme</a>, <a href="https://racket-lang.org/">Racket</a>’s parent language.</li>
@@ -1895,7 +1919,7 @@ hours and any time my door is open you are welcome to drop in."
 <p>If something outside the course affects your work, tell me in a Canvas message, in as much or as little detail as you like. I cannot help with what I do not know about.</p>
 </section>
 <section id="use-the-courses-second-chances" class="level4 unnumbered">
-<h4 class="unnumbered anchored" data-anchor-id="use-the-courses-second-chances"><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">Use the Course’s Second Chances</mark></h4>
+<h4 class="unnumbered anchored" data-anchor-id="use-the-courses-second-chances">Use the Course’s Second Chances</h4>
 <p>The course is built so that a bad week does not sink your grade:</p>
 <ul>
 <li>Homework has an automatic, no-penalty extension to Sunday (see <a href="#deadlines-and-late-work">Deadlines and Late Work</a>).</li>
@@ -2174,7 +2198,7 @@ window.addEventListener("load", alignEquationAnchorsWithDefault);
 </section>
 </section>
 
-<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a><div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading"><mark class="preview-element-added" style="background-color: #cff4fc; color: inherit; padding: 1px 2px; border-radius: 2px;">References</mark></h2><div id="refs" class="references csl-bib-body hanging-indent" role="list">
 <div id="ref-buckmiller2017questioning" class="csl-entry" role="listitem">
 Buckmiller, Tom, Randal Peters, and Jerrid Kruse. 2017. <span>“Questioning Points and Percentages: Standards-Based Grading (<span>SBG</span>) in Higher Education.”</span> <em>College Teaching</em> 65 (4): 151–57. <a href="https://doi.org/10.1080/87567555.2017.1302919">https://doi.org/10.1080/87567555.2017.1302919</a>.
 </div>
