@@ -15,7 +15,8 @@ Neither license covers the following, since they are not ours to license:
 
 - **Quotations and cited material** belong to their authors.
 - **Adapted items under another license**, such as an exercise adapted from a CC BY-NC-SA book,
-  carry that license in the Source note beside them, and that license, not this one, covers them.
+  carry that license in the collapsed Source callout at the end of each adapted item,
+  and that license, not this one, covers them.
 - **The `latex-macros/` submodule** carries its own license.
 - **Vendored extensions** in `_extensions/` carry their own licenses where they include one.
   `coatless-quarto/custom-callout` is not in this repository:
