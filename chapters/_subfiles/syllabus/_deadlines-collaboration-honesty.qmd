@@ -82,6 +82,8 @@ and any errors that remain are mine.
 If you find one,
 please [report it](https://github.com/Morrison-Lab/csci201/issues/new/choose).
 
+{{< slidebreak >}}
+
 Exams and in-class quizzes are solo:
 work alone, without help from anyone else and without AI tools.
 On an exam, the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
