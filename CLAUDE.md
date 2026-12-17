@@ -98,6 +98,12 @@ Authoritative style guides:
 - `CONTRIBUTING.md` --- contributor guide
 - `_site/`, `_freeze/`, `.quarto/` --- build artifacts (do not edit by hand)
 
+## Instructor AI disclosure
+
+The syllabus paragraph "My use of AI tools" (`chapters/_subfiles/syllabus/_deadlines-collaboration-honesty.qmd`) names each tool that wrote or reviewed the course materials, each linked to its official page.
+When a new model or tool writes or reviews course materials, add it, named and linked, to that paragraph in the same PR.
+Do not write "AI tools" without naming them.
+
 ## Style conventions
 
 Mirrors [`.github/copilot-instructions.md`](.github/copilot-instructions.md). Key points:
