@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-16 18:41:24 (PST)
+Last modified: 2026-12-16 19:38:35 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
