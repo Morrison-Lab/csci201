@@ -69,6 +69,8 @@ for example "I'm a student; give me a hint, not the answer."
 This is a request, not a graded rule:
 it tells me how students use these tools.
 
+{{< slidebreak >}}
+
 **My use of AI tools.**
 I ask you to name your AI tools,
 so I name mine:
