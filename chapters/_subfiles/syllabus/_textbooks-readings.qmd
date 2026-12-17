@@ -25,6 +25,8 @@ but nothing graded depends on them.
   by Kenneth Rosen (McGraw Hill, 2019);
   the readings give its sections.
 
+{{< slidebreak >}}
+
 For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) half of the course:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/),
@@ -50,6 +52,8 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
   It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
   so its code will not run in the labs.
 
+{{< slidebreak >}}
+
 Textbooks that teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language other than Racket,
 so their code will not run in the labs either:
 
@@ -62,6 +66,8 @@ so their code will not run in the labs either:
   its [companion page](https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/) has the software.
 - [*The Haskell Road to Logic, Maths and Programming*](https://www.collegepublications.co.uk/computing/?00004),
   by Kees Doets and Jan van Eijck (2nd edition, College Publications, 2012).
+
+{{< slidebreak >}}
 
 Other useful references for discrete mathematics:
 
@@ -80,6 +86,11 @@ Other useful references for discrete mathematics:
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf),
   by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018),
   a free and more advanced textbook, which also covers asymptotics and probability.
+
+{{< slidebreak >}}
+
+More references for discrete mathematics and proofs:
+
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter.
   It covers counting, recurrences, and graphs.
 - [*Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) is the spring 2024 MIT course on MIT OpenCourseWare.
@@ -89,6 +100,11 @@ Other useful references for discrete mathematics:
   free websites that check natural deduction proofs as you write them.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.),
   by Richard Hammack, a free textbook on writing proofs.
+
+{{< slidebreak >}}
+
+References on proofs and on the theory of computation:
+
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.),
   by Daniel Solow (Wiley, 2014),
   which teaches how to start a proof you have not seen before:
