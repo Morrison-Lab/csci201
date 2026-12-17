@@ -19,8 +19,9 @@ On completion of CSCI 201, students will demonstrate:
   including [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation).
 - A basic understanding of [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and their traversals.
 - A basic understanding of the mathematical definition of [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
-- The ability to [count](https://morrison-lab.github.io/mcs/chapters/counting.html) arrangements and selections
-  using the [addition and product principles](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-addition-product), [permutations](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-permutations), [combinations](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-combinations), [inclusion-exclusion](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-inclusion-exclusion), and the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-pigeonhole).
+- The ability to [count](https://morrison-lab.github.io/mcs/chapters/counting.html) the functions between [finite sets](@mcs:def-finite-set)
+  with the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-addition-product),
+  and to prove claims with the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-pigeonhole).
 - A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation).
 - A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
 - The ability to prove basic [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) involving these concepts
