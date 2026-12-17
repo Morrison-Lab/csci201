@@ -80,6 +80,13 @@ Other useful references for discrete mathematics:
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf),
   by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018),
   a free and more advanced textbook, which also covers asymptotics and probability.
+- [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter.
+  It covers counting, recurrences, and graphs.
+- [*Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) is the spring 2024 MIT course on MIT OpenCourseWare.
+  It uses the Lehman, Leighton, and Meyer textbook.
+  Its free materials include lecture notes, problem sets, and solutions.
+- [Carnap](https://carnap.io/) and the [Open Logic proof checker](https://proofs.openlogicproject.org/),
+  free websites that check natural deduction proofs as you write them.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.),
   by Richard Hammack, a free textbook on writing proofs.
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.),
