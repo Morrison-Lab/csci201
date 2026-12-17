@@ -16,7 +16,8 @@ Keep publish rendering all configured formats and fix underlying failures instea
 
 ## Instructor AI Disclosure
 
-When a new tool writes or reviews course materials, add it, named and linked to its official page,
+When an AI tool that the paragraph does not yet name writes or reviews course materials for the instructor,
+add it, named and linked to its official product or documentation page,
 to the syllabus paragraph "My use of AI tools"
 (`chapters/_subfiles/syllabus/_deadlines-collaboration-honesty.qmd`) in the same PR.
 The rule's full text is the "Instructor AI disclosure" section of [`CLAUDE.md`](../CLAUDE.md).
