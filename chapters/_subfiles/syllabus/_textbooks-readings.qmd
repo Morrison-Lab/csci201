@@ -73,7 +73,7 @@ so their code will not run in the labs either:
 
 {{< slidebreak >}}
 
-More textbooks that teach discrete mathematics through a functional language:
+More textbooks that teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language:
 
 - *Discrete Mathematics Using a Computer*,
   by John O'Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006),
