@@ -1,13 +1,19 @@
 :::{#sol-prereq-trace-recursion}
 
 `p(3, 4)` returns 81.
-The calls are
-`p(3, 4) = 3 * p(3, 3)`,
-`p(3, 3) = 3 * p(3, 2)`,
-`p(3, 2) = 3 * p(3, 1)`,
-`p(3, 1) = 3 * p(3, 0)`
-and `p(3, 0) = 1`.
-So `p(3, 4)` is $3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
+Each call multiplies by 3 until `p(3, 0)` returns 1:
+
+$$
+\begin{aligned}
+\operatorname{p}(3, 4)
+&= 3 \cdot \operatorname{p}(3, 3) \\
+&= 3 \cdot 3 \cdot \operatorname{p}(3, 2) \\
+&= 3 \cdot 3 \cdot 3 \cdot \operatorname{p}(3, 1) \\
+&= 3 \cdot 3 \cdot 3 \cdot 3 \cdot \operatorname{p}(3, 0) \\
+&= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
+&= 81
+\end{aligned}
+$$ {#eq-prereq-trace-recursion}
 
 The course writes [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) like this one in Racket,
 starting in [Functional Programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html)
