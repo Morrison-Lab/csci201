@@ -89,7 +89,7 @@ Other useful references for discrete mathematics:
 
 {{< slidebreak >}}
 
-More references for discrete mathematics and proofs:
+Free textbooks, courses and proof checkers:
 
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter.
   It covers counting, recurrences, and graphs.
