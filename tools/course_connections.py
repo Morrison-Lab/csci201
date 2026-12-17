@@ -301,6 +301,42 @@ def page_of(url):
     return url.split("#", 1)[0]
 
 
+def neighborhood(d, pages, side):
+    """The topics that the notes pages in `pages` teach (`here`), the links
+    on `side` of them, and every topic those links touch, in the data's order.
+    Returns None when that side has no link."""
+    pages = set(pages)
+    here = {t["id"] for t in within_topics(d) if page_of(topic_url(d, t)) in pages}
+    if side not in ("before", "after"):
+        raise ValueError(f"side must be 'before' or 'after', not {side!r}")
+    into = side == "before"
+    out_of = side == "after"
+    links = [l for l in within_links(d)
+             if (into and l["to"] in here) or (out_of and l["from"] in here and l["to"] not in here)]
+    if not links:
+        return None
+    shown = here | {l["from"] for l in links} | {l["to"] for l in links}
+    topics = [t for t in within_topics(d) if t["id"] in shown]
+    return here, links, topics
+
+
+def neighborhood_alt(d, pages, side, what):
+    """Alt text for `mermaid_neighborhood(d, pages, side)`: the topics `what`
+    names, then their neighbors on `side`, so a screen reader hears the
+    diagram's content (WCAG 2.1 SC 1.1.1). None when there is no diagram."""
+    found = neighborhood(d, pages, side)
+    if found is None:
+        return None
+    here, _, topics = found
+    mine = [t["label"] for t in topics if t["id"] in here]
+    others = [t["label"] for t in topics if t["id"] not in here]
+    verb = "build on" if side == "before" else "are built on by"
+    text = f"A flowchart of {what}: {'; '.join(mine)}."
+    if others:
+        text += f" They {verb}: {'; '.join(others)}."
+    return text
+
+
 def mermaid_neighborhood(d, pages, side, link_bold=False):
     """The topics that the notes pages in `pages` teach, drawn bold,
     with CSCI 201 topics next to them, each colored by its notes site.
@@ -314,19 +350,11 @@ def mermaid_neighborhood(d, pages, side, link_bold=False):
     The bold topics link to their notes only with `link_bold`,
     since on a notes page they are the page itself.
     """
-    module_site_of = {m["id"]: module_site(d, m) for m in d["modules"]}
-    pages = set(pages)
-    here = {t["id"] for t in within_topics(d) if page_of(topic_url(d, t)) in pages}
-    if side not in ("before", "after"):
-        raise ValueError(f"side must be 'before' or 'after', not {side!r}")
-    into = side == "before"
-    out_of = side == "after"
-    links = [l for l in within_links(d)
-             if (into and l["to"] in here) or (out_of and l["from"] in here and l["to"] not in here)]
-    if not links:
+    found = neighborhood(d, pages, side)
+    if found is None:
         return None
-    shown = here | {l["from"] for l in links} | {l["to"] for l in links}
-    topics = [t for t in within_topics(d) if t["id"] in shown]
+    here, links, topics = found
+    module_site_of = {m["id"]: module_site(d, m) for m in d["modules"]}
     lines = [f"%% {HEADER}", "flowchart TB"]
     for t in topics:
         lines.append(f'  {nid("t", t["id"])}{label(t["label"])}')
@@ -365,6 +393,10 @@ def thread_figures(d):
     to include; the `file:` paths are relative to that page."""
     lines = [f"<!-- {HEADER} -->"]
     for th in d["threads"]:
+        mine = {m["id"] for m in d["modules"] if m["thread"] == th["id"]}
+        names = "; ".join(t["label"] for t in within_topics(d) if t["module"] in mine)
+        alt = (f'A flowchart of the topics of the {th["label"].lower()} thread: {names}. '
+               "The section Justifying Each Link lists each link in words.")
         lines += [
             "",
             f'### {th["label"]}',
@@ -373,6 +405,7 @@ def thread_figures(d):
             f'%%| label: fig-topics-{th["id"]}',
             f'%%| fig-cap: "The topics of the {th["label"].lower()} thread, '
             'with an arrow from each topic to the topics that build on it."',
+            f'%%| fig-alt: {json.dumps(alt, ensure_ascii=False)}',
             f'%%| file: _subfiles/course-connections/_topics-{th["id"]}.mmd',
             "```",
         ]

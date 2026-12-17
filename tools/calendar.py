@@ -354,6 +354,8 @@ def week_topics(data, weekly):
             f"%%| label: fig-week-{n}",
             f'%%| fig-cap: "The topics of week {n}, in bold, and the topics they build on. '
             'Click a topic to open its notes."',
+            "%%| fig-alt: " + yaml_str(course_connections.neighborhood_alt(
+                connections, pages, "before", f"the topics of week {n}")),
             diagram.rstrip("\n"),
             "```",
         ]

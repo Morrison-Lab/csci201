@@ -36,6 +36,7 @@ Courses at the 500 level are graduate courses.
 
 ```{mermaid}
 %%| label: fig-course-chain
+%%| fig-alt: "A flowchart of the courses before and after CSCI 201: CSCI 141 leads to CSCI 145, which with calculus leads to CSCI 201; CSCI 201 leads to CSCI 305, 401 and 510; CSCI 305 leads to CSCI 405 and the other courses that require it. Each box names a course and its title."
 %%| fig-cap: "The courses before and after CSCI 201, by their catalog prerequisites."
 %%| file: _subfiles/course-connections/_course-chain.mmd
 ```
@@ -76,6 +77,7 @@ how the topics of CSCI 201 build on each other.
 
 ```{mermaid}
 %%| label: fig-topics-before
+%%| fig-alt: "A flowchart of the topics of CSCI 201's prerequisites, with an arrow to each CSCI 201 topic that builds on them. The table under Every Link lists each link in words."
 %%| fig-cap: "The prerequisites' topics that CSCI 201 builds on."
 %%| file: _subfiles/course-connections/_topics-before.mmd
 ```
@@ -86,6 +88,7 @@ These three courses list CSCI 201 as a prerequisite.
 
 ```{mermaid}
 %%| label: fig-topics-into-201-successors
+%%| fig-alt: "A flowchart of the CSCI 201 topics that CSCI 305, 401 and 510 build on, with an arrow to each later topic. The table under Every Link lists each link in words."
 %%| fig-cap: "The topics of CSCI 201 that CSCI 305, 401 and 510 build on."
 %%| file: _subfiles/course-connections/_topics-into-201-successors.mmd
 ```
@@ -98,6 +101,7 @@ and others through what CSCI 305 builds on them.
 
 ```{mermaid}
 %%| label: fig-topics-into-405
+%%| fig-alt: "A flowchart of the CSCI 201 and CSCI 305 topics that CSCI 405 builds on, with an arrow to each CSCI 405 topic. The table under Every Link lists each link in words."
 %%| fig-cap: "The topics of CSCI 201 and CSCI 305 that CSCI 405 builds on."
 %%| file: _subfiles/course-connections/_topics-into-405.mmd
 ```
@@ -110,6 +114,7 @@ Most of these links are inferred.
 
 ```{mermaid}
 %%| label: fig-topics-into-others
+%%| fig-alt: "A flowchart of the CSCI 201 topics that courses after CSCI 305 name, with an arrow to each of those courses' topics. The table under Every Link lists each link in words."
 %%| fig-cap: "The topics of CSCI 201 that other courses after CSCI 305 name."
 %%| file: _subfiles/course-connections/_topics-into-others.mmd
 ```
