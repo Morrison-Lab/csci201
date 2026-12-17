@@ -59,7 +59,8 @@ Authoritative style guides:
 - `anchor-landing.html` --- HTML include (`format.html.include-after-body`) that keeps the reader's place while equations and images change the page height
   (the same file as in `Morrison-Lab/lds`)
 - `anchor-index.py` --- vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here).
-- `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here; fix them in qwx and run `quarto update Morrison-Lab/qwx`).
+- `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here;
+  fix them in qwx and run `quarto update Morrison-Lab/qwx`).
   This site lists only `cross-site-xrefs.lua`, which turns `@mcs:def-expression` or `[expression](@mcs:def-expression)` into a link to the page of mcs that holds the id now, read from mcs's published `anchor-index.json`,
   so a link to another lab site survives the id moving to another page.
   Write a link to another lab site that way, not as a `page.html#id` URL.
