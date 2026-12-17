@@ -101,8 +101,9 @@ Authoritative style guides:
 ## Instructor AI disclosure
 
 The syllabus paragraph "My use of AI tools" (`chapters/_subfiles/syllabus/_deadlines-collaboration-honesty.qmd`) names each tool that wrote or reviewed the course materials, each linked to its official page.
-When a new model or tool writes or reviews course materials, add it, named and linked, to that paragraph in the same PR.
-In that paragraph, name each tool rather than writing "AI tools".
+When a new tool writes or reviews course materials, add it, named and linked, to that paragraph in the same PR.
+A new model that runs inside a tool already listed needs no new entry.
+The paragraph's general sentence may say "AI tools", but the list must name every tool, so never let "AI tools" stand in for the list.
 
 ## Style conventions
 

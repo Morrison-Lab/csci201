@@ -14,6 +14,13 @@ For prose, also follow [*Principles of Scientific Writing*](https://morrison-lab
 For workflow fixes, do not restrict the publish workflow render target to HTML only.
 Keep publish rendering all configured formats and fix underlying failures instead.
 
+## Instructor AI Disclosure
+
+When a new tool writes or reviews course materials, add it, named and linked to its official page,
+to the syllabus paragraph "My use of AI tools"
+(`chapters/_subfiles/syllabus/_deadlines-collaboration-honesty.qmd`) in the same PR.
+The rule's full text is the "Instructor AI disclosure" section of [`CLAUDE.md`](../CLAUDE.md).
+
 ## Path-Scoped Rules
 
 Path-scoped rules live in [`.github/instructions/`](instructions/) and attach
