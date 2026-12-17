@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-17 15:01:29 (PST)
+Last modified: 2026-12-17 15:23:16 (PST)
 
 > **NOTE:**
 >
@@ -125,10 +125,16 @@ Other useful references for discrete mathematics:
 - *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/); its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
+
+Free textbooks, courses and proof checkers:
+
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter. It covers counting, recurrences, and graphs.
 - [*Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) is the spring 2024 MIT course on MIT OpenCourseWare. It uses the Lehman, Leighton, and Meyer textbook. Its free materials include lecture notes, problem sets, and solutions.
 - [Carnap](https://carnap.io/) and the [Open Logic proof checker](https://proofs.openlogicproject.org/), free websites that check natural deduction proofs as you write them.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
+
+References on proofs and on the theory of computation:
+
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions. Its free companion, [*How To Prove It with Lean*](https://djvelleman.github.io/HTPIwL/), checks the same proofs in the proof assistant [Lean](https://lean-lang.org/).
 - [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
