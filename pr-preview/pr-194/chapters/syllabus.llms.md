@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-16 21:19:28 (PST)
+Last modified: 2026-12-17 10:16:32 (PST)
 
 > **NOTE:**
 >
@@ -489,7 +489,9 @@ Please talk to me *in advance* if you need an accommodation or an extension; the
 
 Spell checkers, grammar checkers that do not rewrite your sentences, and [DrRacket](https://docs.racket-lang.org/drracket/)’s ordinary completion of names that you have defined are not AI tools here.
 
-Where AI tools are allowed, you may use them however you like, including for writing answers and code: the collaboration rule above is about people and other sources, not AI tools. Still, students who rely heavily on AI tools often struggle on exams, where the tools are not available. My advice is to use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab. This is a request, not a graded rule: it tells me how students use these tools. I disclose my own use too: I used AI tools extensively to write and check the course materials, and I am responsible for their content.
+Where AI tools are allowed, you may use them however you like, including for writing answers and code: the collaboration rule above is about people and other sources, not AI tools. Still, students who rely heavily on AI tools often struggle on exams, where the tools are not available. My advice is to use them like a tutor, not as a source of answers: ask for hints and general guidance, such as what an error message means or how a concept works, rather than for a complete solution. It helps to say so in your request, for example “I’m a student; give me a hint, not the answer.” **Please say whether you used an AI tool, and name it,** on each homework, worksheet and lab. This is a request, not a graded rule: it tells me how students use these tools.
+
+**My use of AI tools.** I ask you to name your AI tools, so I name mine: I used AI tools extensively to write and check the course materials. [Claude](https://www.anthropic.com/claude), through [Claude Code](https://www.anthropic.com/claude-code), wrote and revised them, and models run through [Google Antigravity](https://antigravity.google/) and [OpenCode](https://opencode.ai/) reviewed them. I review what these tools produce, and any errors that remain are mine. If you find one, please [report it](https://github.com/Morrison-Lab/csci201/issues/new/choose).
 
 Exams and in-class quizzes are solo: work alone, without help from anyone else and without AI tools. On an exam, the only aid allowed is the note sheet handed out with the exam, as described under [Exams](#exams).
 
