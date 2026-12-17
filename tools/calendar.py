@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# check-one-function-per-file: allow-multiple -- splitting this generator is csci201#208
 """Write the calendar table, the keyed dates and the date variables from data/calendar.yml.
 
 data/calendar.yml is the one place the course's dates are written.

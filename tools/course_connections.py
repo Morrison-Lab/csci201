@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# check-one-function-per-file: allow-multiple -- splitting this generator is csci201#208
 """Write the course-connections diagrams and tables from their YAML data.
 
 Reads data/course-connections.yml and writes, under
