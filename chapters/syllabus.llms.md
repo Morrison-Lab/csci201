@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-17 17:19:28 (PST)
+Last modified: 2026-12-17 17:35:53 (PST)
 
 > **NOTE:**
 >
@@ -148,6 +148,10 @@ Free textbooks:
 
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter. It covers counting, recurrences, and graphs.
+
+Another free textbook:
+
+- [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html), compiled by Miller (2019), a free textbook that remixes [*Applied Discrete Structures*](https://discretemath.org/) and other open texts. It [covers](https://en.wiktionary.org/wiki/covers) logic, proofs, [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), counting, recursion, recurrences, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa), with examples in [SageMath](https://www.sagemath.org/).
 
 A free course, proof checkers, and a free textbook on proofs:
 
