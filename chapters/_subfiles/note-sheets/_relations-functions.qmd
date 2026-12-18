@@ -16,5 +16,6 @@
 | [Bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | injective and surjective |
 | [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [bijection](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
 | [Floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) | $\floor{x} = \max \set{n \in \bbZ : n \le x}$ |
+| [Pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole) for $f : A \to B$ | $(\card{A} > \card{B}) \Rightarrow (\exists a, a' \in A, ((a \neq a') \land (f(a) = f(a'))))$ |
 
 : Relations and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). {#tbl-ns-relations-functions tbl-colwidths="[42,58]"}
