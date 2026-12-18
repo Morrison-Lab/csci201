@@ -95,6 +95,13 @@ Authoritative style guides:
 - `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
   Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
   Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here
+- `chapters/errata.qmd`, `data/errata.csv`, `tools/errata.py` --- the Corrections page, which lists the errors fixed in published pages of this site, mcs, ifp, and dsc
+  ([csci201#204](https://github.com/Morrison-Lab/csci201/issues/204)).
+  A PR that fixes an error readers may have seen takes the `errata` label (defined in all four repositories) and one line in its body:
+  `Errata: [Page title](https://morrison-lab.github.io/<site>/<page>.html): what changed.`
+  `.github/workflows/update-errata.yml` runs `python3 tools/errata.py --fetch` weekly, which rewrites the CSV from those PRs, and opens a PR with the change;
+  `python3 tools/errata.py` alone writes the table under `chapters/_subfiles/errata/` from the CSV, and `check-generated-files.yml` fails when it is stale.
+  A labeled PR with no well-formed `Errata:` line makes the fetch fail, so the list never silently drops a fix
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows
