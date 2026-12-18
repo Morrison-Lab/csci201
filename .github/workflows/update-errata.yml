@@ -1,0 +1,43 @@
+# Refresh the Corrections page (chapters/errata.qmd) from merged PRs labeled
+# `errata` in csci201, mcs, ifp and dsc (csci201#204).
+# Each such PR carries one line in its body:
+#   Errata: [Page title](https://morrison-lab.github.io/...): what changed.
+# The weekly run (or a manual dispatch) rewrites data/errata.csv and the
+# table it generates, and opens a PR only when something changed.
+name: Update errata
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 8 * * 1'  # Weekly on Monday at 08:00 UTC
+
+permissions: {}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          token: ${{ secrets.WORKFLOW_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Fetch merged errata PRs
+        env:
+          GITHUB_TOKEN: ${{ secrets.WORKFLOW_TOKEN || secrets.GITHUB_TOKEN }}
+        run: python3 tools/errata.py --fetch
+
+      - name: Open or update the errata PR
+        uses: Morrison-Lab/gha/open-sync-pr@v3
+        with:
+          branch: automated/update-errata
+          paths: data/errata.csv chapters/_subfiles/errata/_table.qmd
+          commit-message: Update the Corrections page from errata PRs
+          pr-body: >-
+            Weekly refresh of data/errata.csv and the Corrections table
+            from merged PRs labeled `errata` (tools/errata.py --fetch).
+          labels: P3
+          token: ${{ secrets.WORKFLOW_TOKEN || secrets.GITHUB_TOKEN }}
