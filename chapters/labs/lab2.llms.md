@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-17 18:42:00 (PST)
+Last modified: 2026-12-17 20:49:03 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 

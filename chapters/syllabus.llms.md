@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-17 18:42:00 (PST)
+Last modified: 2026-12-17 20:49:03 (PST)
 
 > **NOTE:**
 >
@@ -252,7 +252,7 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | [5](../chapters/calendar.llms.md#week-5) | Feb 1–5 | [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html); [recursive functions](https://morrison-lab.github.io/mcs/chapters/recursion.html); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | Epp sections 5.5–5.9; Fleck chapter 13; Rosen sections 5.3–5.5 and 8.1–8.2 |
 | [6](../chapters/calendar.llms.md#week-6) | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | Epp sections 11.1–11.4; Fleck chapter 15; Rosen sections 3.2–3.3 |
 | [7](../chapters/calendar.llms.md#week-7) | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 1.3 and 8.1–8.3; Fleck chapter 6; Rosen sections 9.1, 9.3 and 9.5 |
-| [8](../chapters/calendar.llms.md#week-8) | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | Epp sections 1.4, 4.9 and 10.1–10.3; Fleck chapter 9; Rosen sections 10.1–10.4 |
+| [8](../chapters/calendar.llms.md#week-8) | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | Epp sections 1.4, 4.9, 9.1–9.2, 9.4 and 10.1–10.3; Fleck chapter 9; Rosen sections 6.1–6.2 and 10.1–10.4 |
 | [9](../chapters/calendar.llms.md#week-9) | Mar 1–5 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 9 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
 | [10](../chapters/calendar.llms.md#week-10) | Mar 8–12 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 10; Homework 6; **Midterm 3**, Friday, Mar 12 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
