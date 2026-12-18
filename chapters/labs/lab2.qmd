@@ -56,7 +56,7 @@ $$
 \pi = 4 - \frac{4}{3} + \frac{4}{5} - \frac{4}{7} + \frac{4}{9} - \cdots
 $$
 Each term has numerator $4$ or $-4$, alternating in sign,
-and the denominators are the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) numbers $1, 3, 5, 7, \dots$.
+and the denominators are the [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) numbers $1, 3, 5, 7, \dots$.
 Adding up more terms gets closer to $\pi$, but slowly.
 
 To add up the terms, keep track of three numbers:

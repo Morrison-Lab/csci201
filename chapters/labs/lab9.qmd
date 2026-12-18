@@ -175,7 +175,7 @@ and justify it by saying how many walks of length 0 there are from `u` to `v`.
 
 #### Task 7 {.unnumbered}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) `k` $\ge 0$,
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) `k` $\ge 0$,
 and returns the number of [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length `k` from `u` to `v`.
 
 ```racket

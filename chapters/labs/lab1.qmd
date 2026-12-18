@@ -243,10 +243,10 @@ For example:
 
 #### Task 8
 
-Racket's `even?` tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) is even.
+Racket's `even?` tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) is even.
 
 Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`,
-which takes an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$
+which takes an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $x$
 and returns true
 when $x$ is both even and positive.
 
@@ -415,7 +415,7 @@ Check that your `lab1.rkt`:
 - defines every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) in Tasks 4 to 9 and 12 to 16;
 - passes `lab1-test.rkt`;
 - has your reflection answers to Tasks 17 and 18 as comments;
-- [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) each task clearly.
+- [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) each task clearly.
 
 ### Resources
 

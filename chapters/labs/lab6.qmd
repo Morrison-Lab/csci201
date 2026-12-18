@@ -59,13 +59,13 @@ and do not use mutation such as `set!`.
 ### The Fibonacci numbers
 
 The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-fibonacci-sequence) has $\fibf{1} = 1$, $\fibf{2} = 1$,
-and $\fibf{n} = \fibf{n-1} + \fibf{n-2}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$,
+and $\fibf{n} = \fibf{n-1} + \fibf{n-2}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 3$,
 so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
 
 #### Task 1 {.unnumbered}
 
 Define `fib`,
-which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns $\fibf{n}$,
+which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
 by following the definition directly:
 answer `n` of 1 or 2 with 1,
 and otherwise add `(fib (- n 1))` and `(fib (- n 2))`.
@@ -84,7 +84,7 @@ so `(fib n)` makes many calls of `fib` in all.
 
 #### Task 2 {.unnumbered}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n`
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n`
 and returns the number of calls of `fib` that evaluating `(fib n)` makes,
 counting the call `(fib n)` itself.
 For example, `(fib 3)` calls `(fib 2)` and `(fib 1)`,
@@ -121,7 +121,7 @@ from $\fibf{i}$ and $\fibf{i+1}$, the next pair is $\fibf{i+1}$ and $\fibf{i} + 
 
 #### Task 6 {.unnumbered}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `k`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `k`.
 If `k` is 1, it returns `a`.
 Otherwise it calls itself once, with the next pair, `b` and `(+ a b)`, and with `k` one less.
 
@@ -134,7 +134,7 @@ Define `fib-iter`.
 
 #### Task 7 {.unnumbered}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns $\fibf{n}$,
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
 by calling your `fib-iter` from Task 6 with `a` and `b` both 1,
 which are $\fibf{1}$ and $\fibf{2}$,
 and with `k` equal to `n`.
