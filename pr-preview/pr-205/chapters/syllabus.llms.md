@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-17 13:18:16 (PST)
+Last modified: 2026-12-17 17:20:07 (PST)
 
 > **NOTE:**
 >
@@ -71,7 +71,7 @@ All course-related correspondence goes through Canvas, including confidential ma
 
 ### Course Description
 
-This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework, and the course compares [what functional programming does well with what it does less well](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming). [Mapping the Topics](../chapters/topic-map.llms.md) diagrams how these topics build on each other.
+This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [counting](https://morrison-lab.github.io/mcs/chapters/counting.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework, and the course compares [what functional programming does well with what it does less well](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming). [Mapping the Topics](../chapters/topic-map.llms.md) diagrams how these topics build on each other.
 
 ### Course Outcomes
 
@@ -80,8 +80,15 @@ Homework, labs, and exams test and measure the outcomes below. On completion of 
 - A thorough understanding of the mathematical definitions of concepts important to computer science, including [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation).
 - A basic understanding of [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and their traversals.
 - A basic understanding of the mathematical definition of [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
+
+&nbsp;
+
+- The ability to [count](https://morrison-lab.github.io/mcs/chapters/counting.html) the functions between [finite sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) with the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-addition-product), and to prove claims with the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-pigeonhole).
 - A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation).
 - A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
+
+&nbsp;
+
 - The ability to prove basic [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) involving these concepts using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 - The ability to use [functional](https://morrison-lab.github.io/mcs/chapters/functions.html#def-functional) style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
 
@@ -107,14 +114,23 @@ For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pur
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/), free on the [Racket](https://racket-lang.org/) website, is the reference for the language the labs use (`#lang racket`).
 - [*How to Design Programs*](https://htdp.org/) (2nd ed.), by Matthias Felleisen, Robert Bruce Findler, Matthew Flatt and Shriram Krishnamurthi, free online, teaches a step-by-step recipe for designing [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function). It uses its own teaching languages rather than `#lang racket`, so its code may need small changes to run in the labs.
+
+More on Racket and Scheme:
+
 - [*Structure and Interpretation of Computer Programs*](https://mitp-content-server.mit.edu/books/content/sectbyfn/books_pres_0/6515/sicp.zip/full-text/book/book.html) (2nd ed.), by Harold Abelson and Gerald Jay Sussman with Julie Sussman, free online, is a classic introduction to programming in [Scheme](https://www.scheme.org/), the language Racket grew from. The modules of the [functional programming notes](https://morrison-lab.github.io/ifp/) follow its chapters 1 to 3.
 - [*Teach Yourself Scheme in Fixnum Days*](https://ds26gte.github.io/tyscheme/), by Dorai Sitaram, free online, is a short, practical introduction to Scheme; its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course.
+
+Further reading on functional programming:
+
 - The Racket website’s [list of books](https://racket-lang.org/books.html) names more textbooks that teach Racket.
 - [*Functional Programming in R 4*](https://link.springer.com/book/10.1007/978-1-4842-9487-1), by Thomas Mailund (Apress), is an optional reading. It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/), so its code will not run in the labs.
 
 Textbooks that teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language other than Racket, so their code will not run in the labs either:
 
 - [*Discrete Mathematics and Functional Programming*](https://cs.wheaton.edu/~tvandrun/dmfp/), by Thomas VanDrunen (Franklin, Beedle and Associates, 2012), which teaches the two subjects together, in Standard ML.
+
+More textbooks that teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language:
+
 - *Discrete Mathematics Using a Computer*, by John O’Donnell, Cordelia Hall and Rex Page (Springer, 2nd edition, 2006), which implements each topic in [Haskell](https://www.haskell.org/); its [companion page](https://www.dcs.gla.ac.uk/~jtod/discrete-mathematics/) has the software.
 - [*The Haskell Road to Logic, Maths and Programming*](https://www.collegepublications.co.uk/computing/?00004), by Kees Doets and Jan van Eijck (2nd edition, College Publications, 2012).
 
@@ -122,14 +138,38 @@ Other useful references for discrete mathematics:
 
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf), by Vladlen Koltun (Stanford University, 2008), free notes on [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), number theory, [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), functions and logic.
 - [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735), by Jack Pope (Chapman & Hall/CRC, 2026), which presents logic, sets, functions, counting and probability with data science applications.
+
+More references for discrete mathematics:
+
 - *Practical Discrete Mathematics*, by Ryan White and Archana Tikayat Ray (Packt, 2021), which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/); its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.), by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
-- [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html), compiled by Miller (2019), a free textbook that remixes [*Applied Discrete Structures*](https://discretemath.org/) and other open texts. It [covers](https://en.wiktionary.org/wiki/covers) logic, proofs, [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), counting, recursion, recurrences, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa), with examples in [SageMath](https://www.sagemath.org/).
+
+Free textbooks:
+
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf), by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018), a free and more advanced textbook, which also covers asymptotics and probability.
+- [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter. It covers counting, recurrences, and graphs.
+- [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html), compiled by Miller (2019), a free textbook that remixes [*Applied Discrete Structures*](https://discretemath.org/) and other open texts. It [covers](https://en.wiktionary.org/wiki/covers) logic, proofs, [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), counting, recursion, recurrences, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa), with examples in [SageMath](https://www.sagemath.org/).
+
+A free course, proof checkers, and a free textbook on proofs:
+
+- [*Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) is the spring 2024 MIT course on MIT OpenCourseWare. It uses the Lehman, Leighton, and Meyer textbook. Its free materials include lecture notes, problem sets, and solutions.
+- [Carnap](https://carnap.io/) and the [Open Logic proof checker](https://proofs.openlogicproject.org/), free websites that check natural deduction proofs as you write them.
 - [*Book of Proof*](https://richardhammack.github.io/BookOfProof/) (3rd ed.), by Richard Hammack, a free textbook on writing proofs.
+
+References on proofs:
+
 - [*How to Read and Do Proofs*](https://faculty.weatherhead.case.edu/dxs8/htradp.html) (6th ed.), by Daniel Solow (Wiley, 2014), which teaches how to start a proof you have not seen before: how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition), and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
+
+More references on proofs:
+
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.), by Daniel Velleman (Cambridge University Press, 2019), which starts from logic and sets and shows the scratch work behind each proof about numbers, sets, relations and functions. Its free companion, [*How To Prove It with Lean*](https://djvelleman.github.io/HTPIwL/), checks the same proofs in the proof assistant [Lean](https://lean-lang.org/).
+
+References on the theory of computation:
+
 - [*Introduction to the Theory of Computation*](https://math.mit.edu/~sipser/book.html) (3rd ed.), by Michael Sipser (Cengage, 2012), a standard upper-division textbook. Its Chapter 0 reviews proofs, and its Chapter 1 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages in more depth than this course; the rest of the book is beyond CSCI 201.
+
+More references on the theory of computation and on logic:
+
 - [*Introduction to Theory of Computation*](https://cglab.ca/~michiel/TheoryOfComputation/), by Anil Maheshwari and Michiel Smid (Carleton University, 2024), a free textbook whose Chapter 2 covers [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) and regular languages; the rest of the book is beyond CSCI 201.
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.), by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications), an optional reading for the logic weeks, with software for building [truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) and proofs. Its software and online grading need a paid registration for each student. Nothing in this course uses them.
 

@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-17 13:18:16 (PST)
+Last modified: 2026-12-17 17:20:07 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -98,7 +98,18 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> *Solution 5*. `p(3, 4)` returns 81. The calls are `p(3, 4) = 3 * p(3, 3)`, `p(3, 3) = 3 * p(3, 2)`, `p(3, 2) = 3 * p(3, 1)`, `p(3, 1) = 3 * p(3, 0)` and `p(3, 0) = 1`. So `p(3, 4)` is $3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 = 81$.
+> *Solution 5*. `p(3, 4)` returns 81. Each call multiplies by 3 until `p(3, 0)` returns 1:
+>
+> $$\begin{aligned}
+> \operatorname{p}(3, 4)
+> &= 3 \cdot \operatorname{p}(3, 3) \\
+> &= 3 \cdot 3 \cdot \operatorname{p}(3, 2) \\
+> &= 3 \cdot 3 \cdot 3 \cdot \operatorname{p}(3, 1) \\
+> &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot \operatorname{p}(3, 0) \\
+> &= 3 \cdot 3 \cdot 3 \cdot 3 \cdot 1 \\
+> &= 81
+> \end{aligned}
+> \tag{1}$$
 >
 > The course writes [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) like this one in Racket, starting in [Functional Programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) and continuing in [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html).
 
