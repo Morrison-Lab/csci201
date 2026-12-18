@@ -6,7 +6,7 @@ Walks in graphs
 
 Published
 
-Last modified: 2026-12-17 17:35:15 (PST)
+Last modified: 2026-12-17 20:49:23 (PST)
 
 CSCI 201, Winter 2027. Week 9 lab.
 
@@ -112,7 +112,7 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 
 #### Task 7
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) `k` $\ge 0$, and returns the number of [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length `k` from `u` to `v`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) `k` $\ge 0$, and returns the number of [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length `k` from `u` to `v`.
 
 ``` racket
 (count-walks '((p q) (q p r) (r q)) 'p 'r 2)  ; returns 1

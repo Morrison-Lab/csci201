@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-17 17:35:15 (PST)
+Last modified: 2026-12-17 20:49:23 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
@@ -32,7 +32,7 @@ Download [`lab2-test.rkt`](lab2/lab2-test.rkt), put it in the same folder as you
 
 ### The series
 
-The number $\pi$ is the sum of this series: $$\pi = 4 - \frac{4}{3} + \frac{4}{5} - \frac{4}{7} + \frac{4}{9} - \cdots$$ Each term has numerator $4$ or $-4$, alternating in sign, and the denominators are the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) numbers $1, 3, 5, 7, \dots$. Adding up more terms gets closer to $\pi$, but slowly.
+The number $\pi$ is the sum of this series: $$\pi = 4 - \frac{4}{3} + \frac{4}{5} - \frac{4}{7} + \frac{4}{9} - \cdots$$ Each term has numerator $4$ or $-4$, alternating in sign, and the denominators are the [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) numbers $1, 3, 5, 7, \dots$. Adding up more terms gets closer to $\pi$, but slowly.
 
 To add up the terms, keep track of three numbers: the numerator of the next term, its denominator, and the sum of the terms before it. At the start, the next term is $4/1$ and nothing has been added yet:
 
