@@ -76,6 +76,7 @@ links:
   relprop: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
   eqrel: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html
   invf: https://morrison-lab.github.io/dsc/chapters/inverse-functions.html
+  cnt: https://morrison-lab.github.io/mcs/chapters/counting.html
   sgr: https://morrison-lab.github.io/dsc/chapters/special-graphs.html
   walks: https://morrison-lab.github.io/dsc/chapters/walks.html
   gsearch: https://morrison-lab.github.io/dsc/chapters/graph-search.html
@@ -132,6 +133,8 @@ readings:
   relprop: {title: Properties of relations}
   eqrel: {title: Equivalence relations and partitions}
   invf: {title: Inverse functions and composition}
+  # The product principle and the pigeonhole principle, which count functions (csci201#211).
+  cnt: {title: Counting, epp: ["9.1", "9.2", "9.4"], rosen: ["6.1", "6.2"]}
   sgr: {title: Special graphs and representations}
   walks: {title: Walks and connected graphs}
   gsearch: {title: Graph search}
@@ -148,7 +151,7 @@ homework:
   - {name: Homework 3, id: homework-3, due: homework-3-due, covers: [setel, sets, setproof, ind, li]}
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rg]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
-     covers: [rel, relprop, eqrel, fr, invf, gr, sgr, walks, gsearch]}
+     covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
   - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt]}
 
 # What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
@@ -288,7 +291,7 @@ weeks:
 
   - start: 2027-02-21
     mon:
-      - "[Equivalence relations][eqrel]; [functions][fr] and [their composition][invf] [relations]{.module}"
+      - "[Equivalence relations][eqrel]; [functions][fr] and [their composition][invf]; [counting functions][cnt] [relations]{.module}"
       - {text: "**Lab 7 due**", key: lab-7-due}
       - {key: worksheet-17, show: false}
     wed:
