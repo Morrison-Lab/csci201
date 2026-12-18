@@ -8,6 +8,8 @@ format:
 
 <!-- check-sources-record: allow: lists the course's own corrections; no outside material applies -->
 
+# Pages covered
+
 Each error fixed in a published page of the course has a row in the table on this page,
 newest first,
 so that if you saved or printed a page earlier,
@@ -20,9 +22,13 @@ Changes that fix no error,
 such as new examples or reworded explanations,
 are not listed.
 
+# Report an error
+
 If you find an error,
 use the "Report an issue" link on the page that holds it,
 or open the [error report form](https://github.com/Morrison-Lab/csci201/issues/new?template=report-an-error.yml).
+
+# Corrections
 
 {{< include _subfiles/errata/_table.qmd >}}
 

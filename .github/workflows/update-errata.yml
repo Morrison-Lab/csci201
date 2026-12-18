@@ -21,9 +21,12 @@ jobs:
       contents: write
       pull-requests: write
     steps:
+      # open-sync-pr pushes with the credentials this checkout persists, so the
+      # token never appears in a remote URL. No step uploads an artifact, which
+      # is the leak artipacked guards against.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          token: ${{ secrets.WORKFLOW_TOKEN || secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.WORKFLOW_TOKEN || secrets.GITHUB_TOKEN }}  # zizmor: ignore[artipacked]
 
       - name: Fetch merged errata PRs
         env:
