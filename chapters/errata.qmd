@@ -12,7 +12,7 @@ Each error fixed in a published page of the course has a row in the table on thi
 newest first,
 so that if you saved or printed a page earlier,
 you can see what changed.
-It covers this site and the three lecture-notes sites:
+It covers this site and the three lecture-notes sites: <!-- check-term-links: allow: "covers" is the English verb here, not the order-theory covering relation -->
 [Math for Computer Science](https://morrison-lab.github.io/mcs/),
 [Introduction to Functional Programming](https://morrison-lab.github.io/ifp/),
 and [Discrete Structures for Computing](https://morrison-lab.github.io/dsc/).
