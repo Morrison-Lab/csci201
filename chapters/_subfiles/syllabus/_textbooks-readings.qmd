@@ -113,6 +113,11 @@ Free textbooks:
   a free and more advanced textbook, which also covers asymptotics and probability.
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter.
   It covers counting, recurrences, and graphs.
+
+{{< slidebreak >}}
+
+Another free textbook:
+
 - [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html),
   compiled by Miller (2019),
   a free textbook that remixes [*Applied Discrete Structures*](https://discretemath.org/) and other open texts.
