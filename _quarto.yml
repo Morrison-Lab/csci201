@@ -21,8 +21,12 @@ filters:
   # to the page of that site that holds it now (qwt#230), so a link survives
   # the id moving to another page; first, so later filters see links.
   # From the qwx extension (Morrison-Lab/qwx); listed by path because this site
-  # needs only this one of its filters.
+  # needs only two of its filters.
   - _extensions/Morrison-Lab/qwx/cross-site-xrefs.lua
+  # Adds the qwx accessibility fixes (a11y.css and a11y.js) to HTML pages:
+  # link and contrast fixes and keyboard-operable collapsible callouts,
+  # from the WCAG 2.1 AA audit (csci201#203).
+  - _extensions/Morrison-Lab/qwx/a11y.lua
   - div-anchors
   - slidebreak
   - equation-anchors
