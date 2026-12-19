@@ -5,9 +5,10 @@
 # Reference page:
 # https://morrison-lab.github.io/gha/reference/lint-changed-files.html
 #
-# csci201 is a small R package only to hold its tools, so the package is not
-# installed (`install-package: false`), as the r-lib workflow this replaces
-# did not install it either (csci201#201).
+# csci201 is a small R package only to hold its tools, so the package itself
+# is not built with `R CMD INSTALL` (`install-package: false`), as the r-lib
+# workflow this replaces did not build it either (csci201#201).
+# The composite still installs the DESCRIPTION dependencies, Suggests included.
 # `.lintr.R` uses rex, withr and knitr, which lintr itself imports.
 on:
   push:
