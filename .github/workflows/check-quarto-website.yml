@@ -11,7 +11,8 @@
 # (https://github.com/Morrison-Lab/gha/issues/2343):
 # - check-links.yml: weekly schedule and an issue on failure.
 # - check-quarto-links.yml: fragment checks and paths-ignore.
-# - check-new-line-breaks.yml: paths-ignore for _extensions/ and latex-macros/.
+# - check-new-line-breaks: paths-ignore and .qmd globs; it runs in the
+#   content-checks bundle (.github/content-checks.yml) since csci201#201.
 # - check-ai-tells.yml: diff scoping, paths-ignore, and warn-only.
 #
 # The replaced callers reported under their own status names (check-junk-files,

@@ -1,22 +1,22 @@
 # Settings for gha's content-checks.yml, which runs every bundled diff-scoped
 # content check in one job (gha#1848; reference page:
 # https://morrison-lab.github.io/gha/reference/content-checks.html).
-# The checks this repository already runs through its own caller workflows
-# are off here, so none runs twice; the bundle runs the rest, and any check
-# gha adds later, with no change to this repository (gha#2440).
+# The bundle runs every check not turned off here, and any check gha adds
+# later, with no change to this repository (gha#2440).
+# Two checks keep their own caller workflows, so they are off here and none
+# runs twice (csci201#201):
+# - check-merge-drops also runs on a push to main, which the bundle does not;
+# - check-term-links reads the terms of mcs, dsc, ifp, and dsa (`terms-from`),
+#   which needs a checkout of those repositories that the bundle does not make.
 defaults:
   # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
   paths-ignore: '_extensions/**,**/outtakes/**,latex-macros/**,chapters/labs/lab*/**,chapters/labs/lab*.qmd,chapters/_subfiles/course-connections/**,chapters/_subfiles/calendar/_table.qmd'
 checks:
-  check-heading-siblings: false
-  check-inline-examples: false
-  check-joined-clauses: false
   # Off, as in mcs (mcs#352): its fixes (\predvar, \outvar) name
   # statistical roles, while these notes write x and n as a function's argument.
   check-literal-math-letters: false
   check-merge-drops: false
-  check-multipart-exercises: false
-  check-new-line-breaks: false
-  check-precedence-parens: false
-  check-submodule-includes: false
+  check-new-line-breaks:
+    # The check's default is '*.md'; the pages here are .qmd.
+    globs: '*.md *.qmd'
   check-term-links: false
