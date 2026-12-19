@@ -73,6 +73,8 @@ website:
             href: chapters/prerequisite-self-test.qmd
           - text: "Typesetting Homework"
             href: chapters/typesetting.qmd
+          - text: "Corrections"
+            href: chapters/errata.qmd
           - text: "---"
           - text: "Course Maps"
           - text: "Connecting to Other Courses"
@@ -145,6 +147,7 @@ website:
           - chapters/prerequisite-self-test.qmd
           - text: "Typesetting Homework"
             href: chapters/typesetting.qmd
+          - chapters/errata.qmd
           - section: "Course Maps"
             contents:
               - chapters/course-connections.qmd

@@ -8,8 +8,11 @@
 # reuses a key or gives a lab item a key.
 # The script also exits non-zero when that file names an unknown course or
 # topic or leaves an inferred link without a reason, which fails this check too.
+# tools/errata.py writes the Corrections page's table from data/errata.csv,
+# which its weekly `--fetch` run (update-errata.yml) refreshes from merged PRs
+# labeled `errata`; its unit tests run here too.
 # Fix: edit the YAML, then run `python3 tools/course_connections.py`
-# or `python3 tools/calendar.py`.
+# or `python3 tools/calendar.py`; for the errata table, `python3 tools/errata.py`.
 # Replaces the one-off check-course-connections.yml (one home per fact:
 # https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/structured-data-in-structured-formats.md).
 name: Check generated files
@@ -30,4 +33,7 @@ jobs:
     uses: Morrison-Lab/gha/.github/workflows/check-generated-files.yml@v3
     with:
       setup: python3 -m pip install pyyaml
-      command: python3 tools/course_connections.py && python3 tools/calendar.py
+      command: >-
+        python3 tools/course_connections.py && python3 tools/calendar.py
+        && python3 tools/errata.py
+        && python3 -m unittest discover -s tools/tests -q
