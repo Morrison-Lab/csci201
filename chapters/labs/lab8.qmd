@@ -152,7 +152,7 @@ and returns $Q \compose R$, with each pair once, in any order:
 
 ### Testing for transitivity
 
-A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of a relation $Q$
+A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of a relation $Q$
 when every pair of $R$ is a pair of $Q$.
 The notes prove that
 [a relation $R$ on a set is transitive if and only if $R \compose R$ is a subset of $R$](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition).
@@ -213,7 +213,7 @@ Its pairs may come out in a different order.
 
 #### Task 14 {.unnumbered}
 
-In a comment, use `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive) [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \compose R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of $R$
+In a comment, use `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive) [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \compose R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of $R$
 to decide whether each of `lt` and `s5` is transitive.
 
 #### Task 15 {.unnumbered}
