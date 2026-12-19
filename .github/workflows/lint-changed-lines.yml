@@ -1,0 +1,35 @@
+# Lint only the lines a pull request adds or modifies, through gha's reusable
+# lint-changed-lines workflow, so new and edited R code must pass the
+# repository's .lintr.R while untouched code is left alone.
+# lint-project.yaml still lints the whole project.
+# Reference page:
+# https://morrison-lab.github.io/gha/reference/lint-changed-lines.html
+#
+# This replaces the r-lib copy, lint-changed-files.yaml, which linted every
+# changed file whole (csci201#201).
+# csci201 is a small R package only to hold its tools, so the package itself
+# is not built (`install-package: false`).
+# The composite installs the DESCRIPTION dependencies, Suggests included.
+# `.lintr.R` uses rex and knitr, which lintr imports, and withr, which lintr
+# only suggests, so withr is named in `extra-packages`.
+on:
+  pull_request:
+
+name: lint-changed-lines
+
+permissions: {}
+
+jobs:
+  lint:
+    permissions:
+      contents: read
+      pull-requests: read
+    uses: Morrison-Lab/gha/.github/workflows/lint-changed-lines.yml@v3
+    with:
+      # ubuntu-latest is ubuntu-26.04, where setup-r-dependencies fails to
+      # install pak (R_LIB_FOR_PAK is empty under sudo; gha#2357).
+      runs-on: ubuntu-24.04
+      install-package: false
+      extra-packages: withr
+      # Also lint the R chunks in .qmd and .Rmd pages, as the old workflow did.
+      file-pattern: '[.]([Rr]|[Rr]md|[Qq]md)$'
