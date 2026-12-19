@@ -9,7 +9,8 @@
 # is not built with `R CMD INSTALL` (`install-package: false`), as the r-lib
 # workflow this replaces did not build it either (csci201#201).
 # The composite still installs the DESCRIPTION dependencies, Suggests included.
-# `.lintr.R` uses rex, withr and knitr, which lintr itself imports.
+# `.lintr.R` uses rex and knitr, which lintr imports, and withr, which lintr
+# only suggests, so withr is named in `extra-packages`.
 on:
   push:
     branches: [main, master]
@@ -32,3 +33,4 @@ jobs:
       runs-on: ubuntu-24.04
       scope: project
       install-package: false
+      extra-packages: withr
