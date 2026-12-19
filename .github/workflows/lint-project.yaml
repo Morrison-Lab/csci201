@@ -23,7 +23,11 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    uses: Morrison-Lab/gha/.github/workflows/lint-changed-files.yml@v2
+    uses: Morrison-Lab/gha/.github/workflows/lint-changed-files.yml@v3
     with:
+      # ubuntu-latest is ubuntu-26.04, where setup-r-dependencies fails to
+      # install pak (R_LIB_FOR_PAK is empty under sudo; gha#2357).
+      # @v3 is the first tag with the runs-on input.
+      runs-on: ubuntu-24.04
       scope: project
       install-package: false
