@@ -6,7 +6,7 @@ Binary search trees
 
 Published
 
-Last modified: 2026-12-19 01:23:29 (PST)
+Last modified: 2026-12-19 01:28:27 (PST)
 
 CSCI 201, Winter 2027. Week 10 lab.
 
@@ -14,7 +14,7 @@ CSCI 201, Winter 2027. Week 10 lab.
 
 ### The big idea
 
-A binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) keeps its [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) in order, so a search can go down one side of the tree and skip the other. In this lab you search a binary search tree, insert labels into one, sort a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) by building a tree from it, and see how the order of the insertions [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) the tree’s [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height), and so how long a search takes.
+A [binary search tree](#def-binary-search-tree) keeps its [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) in order, so a search can go down one side of the tree and skip the other. In this lab you search a binary search tree, insert labels into one, sort a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) by building a tree from it, and see how the order of the insertions [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) the tree’s [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height), and so how long a search takes.
 
 ### What you submit
 
@@ -36,7 +36,7 @@ Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#
 
 ### Storing a binary tree
 
-As in [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exr-racket-tree), the empty [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) is `'()`, and a tree whose root has the [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `x`, with left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) `L` and right subtree `R`, is the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) [`(list x L R)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation"). So [`(first T)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") is the root’s label, [`(second T)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation") the left subtree and [`(third T)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation") the right subtree. In this lab every label is a number.
+As in [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exr-racket-tree), the empty [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) is `'()`, and a tree whose root has the [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) `x`, with left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) `L` and right subtree `R`, is the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) [`(list x L R)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation"). So [`(first T)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation") is the root’s label, [`(second T)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._second%29%29 "second in the Racket documentation") the left subtree and [`(third T)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._third%29%29 "third in the Racket documentation") the right subtree. In this lab every label is a number.
 
 #### Task 1
 
@@ -59,25 +59,25 @@ Define `leaves`, which takes a binary tree and returns its number of leaves:
 
 > **NOTE:**
 >
-> **Definition 2 (Binary search tree)** A [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) is a **binary search tree** when, at every vertex, each [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) in its left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) is less than the vertex’s label, and each label in its right subtree is greater than it.
+> **Definition 2 (Binary search tree)** A [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) is a **binary search tree** when, at every vertex, each [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) in its left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) is less than the vertex’s label, and each label in its right subtree is greater than it.
 
 > **NOTE:**
 >
 > **Example 2 (Binary search tree)** `'(5 (2 () ()) (9 (7 () ()) ()))` is a [binary search tree](#def-binary-search-tree): 2 is less than 5, 7 and 9 are greater than 5, and 7 is less than 9.
 
-So in a [binary search tree](#def-binary-search-tree) no [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) appears twice.
+So in a [binary search tree](#def-binary-search-tree) no [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) appears twice.
 
 To check that a tree is a binary search tree, it is not enough to compare each vertex with its two children. For example, in `'(5 (2 () ()) (9 (3 () ()) ()))`, 3 is in the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) of 9, as it should be, but it is also in the right subtree of 5, where it should not be. So Tasks 2 and 3 write two helpers that compare a number with every label of a tree.
 
 #### Task 2
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-less?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is less than `x`. The empty tree has no labels, so for it `all-less?` returns `#t`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-less?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) of `T` is less than `x`. The empty tree has no labels, so for it `all-less?` returns `#t`.
 
 Define `all-less?`.
 
 #### Task 3
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-greater?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` is greater than `x`. For the empty tree it returns `#t`, as `all-less?` does.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `all-greater?` takes a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T` and a number `x` and returns whether every [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) of `T` is greater than `x`. For the empty tree it returns `#t`, as `all-less?` does.
 
 Define `all-greater?`.
 
@@ -96,7 +96,7 @@ Define `bst?`.
 
 #### Task 5
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `bst-member?` takes a number `x` and a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T`, and returns `#t` if `x` is a [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T`, and `#f` otherwise. Use the order: when `x` is less than the root’s label, it can only be in the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), so look only there, and similarly on the right.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `bst-member?` takes a number `x` and a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T`, and returns `#t` if `x` is a [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) of `T`, and `#f` otherwise. Use the order: when `x` is less than the root’s label, it can only be in the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), so look only there, and similarly on the right.
 
 ``` racket
 (bst-member? 7 '(5 (2 () ()) (9 (7 () ()) ())))  ; returns #t
@@ -107,7 +107,7 @@ Define `bst-member?`.
 
 #### Task 6
 
-Let the root of `T` be at [level](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level) 0, as in the notes, and let `T` have [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) $h$. Count each [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) the search looks at once, including `x` itself when the search finds it.
+Let the root of `T` be at [level](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-level) 0, as in the notes, and let `T` have [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height) $h$. Count each [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) the search looks at once, including `x` itself when the search finds it.
 
 In a comment, say at most how many labels `bst-member?` compares with `x`, in terms of $h$.
 
@@ -115,7 +115,7 @@ In a comment, say at most how many labels `bst-member?` compares with `x`, in te
 
 #### Task 7
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `bst-insert` takes a number `x` and a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T`, and returns the binary search tree with `x` added as a new [leaf](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) in the place the search for `x` ends, or `T` itself if `x` is a [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of `T` already:
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `bst-insert` takes a number `x` and a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) `T`, and returns the binary search tree with `x` added as a new [leaf](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-leaf) in the place the search for `x` ends, or `T` itself if `x` is a [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) of `T` already:
 
 ``` racket
 (bst-insert 4 '(5 (2 () ()) (9 () ())))  ; returns '(5 (2 () (4 () ())) (9 () ()))
@@ -137,7 +137,7 @@ Define `list->bst`.
 
 #### Task 9
 
-The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree. Copy `inorder` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals), or write your own. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `tree-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns the same numbers in increasing order, each once, by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:
+The notes list the [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) of a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder): first the left [subtree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree), then the root, then the right subtree. Copy `inorder` into your `lab10.rkt` from [the notes](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#exm-racket-traversals), or write your own. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `tree-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns the same numbers in increasing order, each once, by building a binary search [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) from the list and listing its labels in inorder:
 
 ``` racket
 (tree-sort '(5 9 2 7 2))  ; returns '(2 5 7 9)
@@ -163,7 +163,7 @@ In a comment, give the [height](https://morrison-lab.github.io/dsc/chapters/root
 
 #### Task 13
 
-In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `bst-member?` compares with 70 in each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and why. Count each label the search looks at once, including 70 itself.
+In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) `bst-member?` compares with 70 in each [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and why. Count each label the search looks at once, including 70 itself.
 
 #### Task 14
 
@@ -173,7 +173,7 @@ In a comment, give its [height](https://morrison-lab.github.io/dsc/chapters/root
 
 #### Task 15
 
-In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) `bst-member?` compares with $n$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14, and say in one sentence why.
+In a comment, say how many [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) `bst-member?` compares with $n$ in the [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) of Task 14, and say in one sentence why.
 
 ## Wrapping up
 

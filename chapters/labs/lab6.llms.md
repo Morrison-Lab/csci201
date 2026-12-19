@@ -6,7 +6,7 @@ Counting the work recursion does
 
 Published
 
-Last modified: 2026-12-19 01:23:29 (PST)
+Last modified: 2026-12-19 01:28:27 (PST)
 
 CSCI 201, Winter 2027. Week 6 lab.
 
@@ -36,11 +36,11 @@ Write every [function](https://morrison-lab.github.io/mcs/chapters/functions.htm
 
 ### The Fibonacci numbers
 
-The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-fibonacci-sequence) has ${F_{1}} = 1$, ${F_{2}} = 1$, and ${F_{n}} = {F_{n-1}} + {F_{n-2}}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$, so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
+The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-fibonacci-sequence) has ${F_{1}} = 1$, ${F_{2}} = 1$, and ${F_{n}} = {F_{n-1}} + {F_{n-2}}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 3$, so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
 
 #### Task 1
 
-Define `fib`, which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns ${F_{n}}$, by following the definition directly: answer `n` of 1 or 2 with 1, and otherwise add `(fib (- n 1))` and `(fib (- n 2))`.
+Define `fib`, which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns ${F_{n}}$, by following the definition directly: answer `n` of 1 or 2 with 1, and otherwise add `(fib (- n 1))` and `(fib (- n 2))`.
 
 ``` racket
 (fib 1)  ; returns 1
@@ -53,7 +53,7 @@ The notes count the calls of a [function](https://morrison-lab.github.io/mcs/cha
 
 #### Task 2
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns the number of calls of `fib` that evaluating `(fib n)` makes, counting the call `(fib n)` itself. For example, `(fib 3)` calls `(fib 2)` and `(fib 1)`, which make no more calls, so `(fib-calls 3)` returns 3.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns the number of calls of `fib` that evaluating `(fib n)` makes, counting the call `(fib n)` itself. For example, `(fib 3)` calls `(fib 2)` and `(fib 1)`, which make no more calls, so `(fib-calls 3)` returns 3.
 
 `fib-calls` does not call `fib`: it follows the same two cases as `fib`, but adds up calls instead of Fibonacci numbers. Ask how many calls `(fib n)` makes when `n` is 1 or 2, and, when `n` is at least 3, how the calls of `(fib n)` are made up of the call itself and the calls that `(fib (- n 1))` and `(fib (- n 2))` make.
 
@@ -77,7 +77,7 @@ In comments, check your guess from Task 4 at $n = 8$, using your `fib` and `fib-
 
 #### Task 6
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `k`. If `k` is 1, it returns `a`. Otherwise it calls itself once, with the next pair, `b` and [`(+ a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation"), and with `k` one less.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `k`. If `k` is 1, it returns `a`. Otherwise it calls itself once, with the next pair, `b` and [`(+ a b)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._%2B%29%29 "+ in the Racket documentation"), and with `k` one less.
 
 ``` racket
 (fib-iter 5 8 1)  ; returns 5
@@ -88,7 +88,7 @@ Define `fib-iter`.
 
 #### Task 7
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-positive-integer) `n` and returns ${F_{n}}$, by calling your `fib-iter` from Task 6 with `a` and `b` both 1, which are ${F_{1}}$ and ${F_{2}}$, and with `k` equal to `n`.
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns ${F_{n}}$, by calling your `fib-iter` from Task 6 with `a` and `b` both 1, which are ${F_{1}}$ and ${F_{2}}$, and with `k` equal to `n`.
 
 ``` racket
 (fast-fib 7)  ; returns 13

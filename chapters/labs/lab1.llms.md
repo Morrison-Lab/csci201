@@ -6,7 +6,7 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-19 01:23:29 (PST)
+Last modified: 2026-12-19 01:28:27 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
@@ -197,9 +197,9 @@ For example:
 
 #### Task 8
 
-Racket’s [`even?`](https://docs.racket-lang.org/reference/number-types.html#%28def._%28%28quote._~23~25kernel%29._even~3f%29%29 "even? in the Racket documentation") tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) is even.
+Racket’s [`even?`](https://docs.racket-lang.org/reference/number-types.html#%28def._%28%28quote._~23~25kernel%29._even~3f%29%29 "even? in the Racket documentation") tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) is even.
 
-Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$ and returns true when $x$ is both even and positive.
+Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $x$ and returns true when $x$ is both even and positive.
 
 For example:
 
@@ -349,7 +349,7 @@ Check that your `lab1.rkt`:
 - defines every [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) in Tasks 4 to 9 and 12 to 16;
 - passes `lab1-test.rkt`;
 - has your reflection answers to Tasks 17 and 18 as comments;
-- [labels](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) each task clearly.
+- [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) each task clearly.
 
 ### Resources
 

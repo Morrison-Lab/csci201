@@ -6,7 +6,7 @@ Relations as lists of pairs
 
 Published
 
-Last modified: 2026-12-19 01:23:29 (PST)
+Last modified: 2026-12-19 01:28:27 (PST)
 
 CSCI 201, Winter 2027. Week 8 lab.
 
@@ -101,7 +101,7 @@ Define [`compose`](https://docs.racket-lang.org/reference/procedures.html#%28def
 
 ### Testing for transitivity
 
-A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of a relation $Q$ when every pair of $R$ is a pair of $Q$. The notes prove that [a relation](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition) $R$ on a set is transitive if and only if $R \circ R$ is a subset of $R$.
+A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of a relation $Q$ when every pair of $R$ is a pair of $Q$. The notes prove that [a relation](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition) $R$ on a set is transitive if and only if $R \circ R$ is a subset of $R$.
 
 #### Task 7
 
@@ -147,7 +147,7 @@ In a comment, state what [`compose`](https://docs.racket-lang.org/reference/proc
 
 #### Task 14
 
-In a comment, use `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive) [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \circ R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of $R$ to decide whether each of `lt` and `s5` is transitive.
+In a comment, use `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive) [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \circ R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of $R$ to decide whether each of `lt` and `s5` is transitive.
 
 #### Task 15
 
