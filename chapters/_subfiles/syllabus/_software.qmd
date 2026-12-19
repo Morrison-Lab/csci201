@@ -3,6 +3,9 @@
 The labs and the programming parts of homework use [Racket](https://racket-lang.org/),
 a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language.
 Racket is free, and it comes with the [DrRacket](https://docs.racket-lang.org/drracket/) editor.
+<!-- The version is the one the lab tests in the private grading repository ran on 2026-12-18 ("Welcome to Racket v8.16 [cs]"). -->
+The lab tests use Racket 8.16,
+so if you install Racket on your own computer, install version 8.16 or a later one.
 For any software that comes pre-installed in the department labs,
 please use the default installed version.
 
