@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees
 
 Published
 
-Last modified: 2026-12-16 08:57:05 (PST)
+Last modified: 2026-12-19 00:34:26 (PST)
 
 This sheet comes printed with Midterm 3. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-3.pdf) to print it.
 
@@ -26,6 +26,7 @@ This sheet comes printed with Midterm 3. You may not bring your own notes, so st
 | [Bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | injective and surjective |
 | [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [bijection](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
 | [Floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) | $\mathopen{}\left\lfloor x\right\rfloor\mathclose{} = \max {\mathopen{}\left\{n \in \mathbb{Z}: n \le x\right\}\mathclose{}}$ |
+| [Pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole) for $f : A \to B$ | $({\mathopen{}\left|A\right|\mathclose{}} > {\mathopen{}\left|B\right|\mathclose{}}) \Rightarrow (\exists a, a' \in A, ((a \neq a') \land (f(a) = f(a'))))$ |
 
 Table 1: Relations and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).
 
@@ -77,7 +78,7 @@ Table 3: [Finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html
 |----|----|
 | [Tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) | a [connected graph](https://morrison-lab.github.io/dsc/chapters/walks.html#def-connected) with no [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) |
 | [Edges of a tree](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#thm-tree-edges) | a tree with $n$ vertices has $n - 1$ edges |
-| [Binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) | $\mathtt{nil}$, or $\operatorname{node}(x, L, R)$: root [label](https://morrison-lab.github.io/mcs/chapters/sets.html#def-label) $x$, [subtrees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) $L$ and $R$ |
+| [Binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) | $\mathtt{nil}$, or $\operatorname{node}(x, L, R)$: root [label](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) $x$, [subtrees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-subtree) $L$ and $R$ |
 | In Racket | $\mathtt{nil}$ is `'()`, $\operatorname{node}(x, L, R)$ is [`(list x L R)`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation") |
 | [Preorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-preorder) | root, preorder of $L$, preorder of $R$ |
 | [Inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) | inorder of $L$, root, inorder of $R$ |

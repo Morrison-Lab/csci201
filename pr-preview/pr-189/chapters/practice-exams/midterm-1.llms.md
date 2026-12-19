@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-16 08:57:05 (PST)
+Last modified: 2026-12-19 00:34:26 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -67,7 +67,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > *Solution 3*. (d). The [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of $A$ are $3$, ${\mathopen{}\left\{4, 5\right\}\mathclose{}}$ and $\emptyset$. Both $\emptyset$ and $3$ are elements of $A$, so ${\mathopen{}\left\{\emptyset, 3\right\}\mathclose{}} \subseteq A$. Option (a) is false because $4$ is an element of the element ${\mathopen{}\left\{4, 5\right\}\mathclose{}}$, not of $A$. Option (b) is false because ${\mathopen{}\left\{3\right\}\mathclose{}}$ is not one of the three elements. Option (c) is false because $4 \notin A$.
 >
-> [Sets](https://morrison-lab.github.io/mcs/chapters/sets.html) separates membership from [subsets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset).
+> [Sets](https://morrison-lab.github.io/mcs/chapters/sets.html) separates membership from [subsets](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset).
 
 > **NOTE:**
 >
@@ -222,7 +222,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 14*. We show that each side is a [subset](https://morrison-lab.github.io/mcs/chapters/sets.html#def-subset) of the other.
+> *Solution 14*. We show that each side is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of the other.
 >
 > ($\subseteq$) Let $x \in (A \cup B) \setminus C$. Then $x \in A \cup B$ and $x \notin C$. If $x \in A$, then $x \in A \setminus C$, since $x \notin C$. If $x \in B$, then $x \in B \setminus C$, for the same reason. In either case $x \in (A \setminus C) \cup (B \setminus C)$.
 >
