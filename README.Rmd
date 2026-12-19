@@ -14,4 +14,6 @@ The topic notes are in three sites:
 - relations, graphs, automata and trees in [`Morrison-Lab/dsc`](https://github.com/Morrison-Lab/dsc).
 
 Due dates are on Canvas.
-No Canvas sync is in this repository yet; see [csci201#14](https://github.com/Morrison-Lab/csci201/issues/14).
+Every course date is written once, in `data/calendar.yml`.
+`tools/calendar.py` builds the Calendar page from it and writes `data/dates.yml`,
+which the Canvas setup in the course's private grading repository reads.
