@@ -6,7 +6,8 @@ Project guidance for Claude Code (CLI, IDE, and the GitHub Action). The same con
 
 `csci201` is the logistics shell for CSCI 201, Math for Computer Science:
 the syllabus and the calendar.
-No Canvas sync is here yet: Canvas holds the due dates, and moving the calendar into a data file that a sync could read is [csci201#14](https://github.com/Morrison-Lab/csci201/issues/14).
+Canvas holds the due dates.
+The Canvas setup in the private grading repository sets them from `data/dates.yml`, which `tools/calendar.py` writes from `data/calendar.yml`.
 The topic notes live in three sites:
 logic, proofs, sets, functions, induction and recursion in [`Morrison-Lab/mcs`](https://github.com/Morrison-Lab/mcs),
 functional programming in [`Morrison-Lab/ifp`](https://github.com/Morrison-Lab/ifp),
