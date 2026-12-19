@@ -58,8 +58,12 @@ Authoritative style guides:
 - `page-navigation.html` --- HTML include (`format.html.include-after-body`) that adds floating previous/next arrows in the page margins and fixes navbar highlighting now that Home is in the sidebar; vendored from `Morrison-Lab/lbt` (a private repo, so not linked)
 - `anchor-landing.html` --- HTML include (`format.html.include-after-body`) that keeps the reader's place while equations and images change the page height
   (the same file as in `Morrison-Lab/lds`)
-- `cross-site-xrefs.lua`, `anchor-index.py` --- vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit them here).
-  The filter turns `@mcs:def-expression` or `[expression](@mcs:def-expression)` into a link to the page of mcs that holds the id now, read from mcs's published `anchor-index.json`,
+- `anchor-index.py` --- vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here).
+- `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here;
+  fix them in qwx and run `quarto update Morrison-Lab/qwx`).
+  This site lists two of them by path in `_quarto.yml`.
+  `a11y.lua` adds the fixes of the [WCAG 2.1 AA audit](https://github.com/Morrison-Lab/csci201/issues/203) to HTML pages.
+  `cross-site-xrefs.lua` turns `@mcs:def-expression` or `[expression](@mcs:def-expression)` into a link to the page of mcs that holds the id now, read from mcs's published `anchor-index.json`,
   so a link to another lab site survives the id moving to another page.
   Write a link to another lab site that way, not as a `page.html#id` URL.
   The `post-render` step `anchor-index.py` writes this site's own `_site/anchor-index.json`, so other sites can link here as `@csci201:id`
@@ -91,12 +95,26 @@ Authoritative style guides:
 - `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
   Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
   Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here
+- `chapters/errata.qmd`, `data/errata.csv`, `tools/errata.py` --- the Corrections page, which lists the errors fixed in published pages of this site, mcs, ifp, and dsc
+  ([csci201#204](https://github.com/Morrison-Lab/csci201/issues/204)).
+  A PR that fixes an error readers may have seen takes the `errata` label (defined in all four repositories) and one line in its body:
+  `Errata: [Page title](https://morrison-lab.github.io/<site>/<page>.html): what changed.`
+  `.github/workflows/update-errata.yml` runs `python3 tools/errata.py --fetch` weekly, which rewrites the CSV from those PRs, and opens a PR with the change;
+  `python3 tools/errata.py` alone writes the table under `chapters/_subfiles/errata/` from the CSV, and `check-generated-files.yml` fails when it is stale.
+  A labeled PR with no well-formed `Errata:` line makes the fetch fail, so the list never silently drops a fix
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows
 - `.github/instructions/` --- path-scoped Copilot rules that attach by file glob (see `.github/copilot-instructions.md`)
 - `CONTRIBUTING.md` --- contributor guide
 - `_site/`, `_freeze/`, `.quarto/` --- build artifacts (do not edit by hand)
+
+## Instructor AI disclosure
+
+The syllabus paragraph "My use of AI tools" (`chapters/_subfiles/syllabus/_deadlines-collaboration-honesty.qmd`) names each tool that wrote or reviewed the course materials, each linked to its official page.
+When an AI tool that the paragraph does not yet name writes or reviews course materials for the instructor (the syllabus, pages, assessments and the code that builds them), add it, named and linked to its official product or documentation page, to that paragraph in the same PR.
+A new model that runs inside a tool already listed needs no new entry.
+The paragraph's general sentence may say "AI tools", but the list must name every tool, so never let "AI tools" stand in for the list.
 
 ## Style conventions
 
