@@ -1,0 +1,20 @@
+# Flags a Quarto site whose search opens on Ctrl/Cmd-F or Ctrl/Cmd-S: a
+# website: or book: with no keyboard-shortcut, or a keyboard-shortcut that
+# lists more than "/" (Morrison-Lab/csci201#201). Fix: under website: add
+#   search:
+#     keyboard-shortcut: ["/"]
+# Blocking by default.
+name: Check site search shortcut
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  check:
+    permissions:
+      contents: read
+    uses: Morrison-Lab/gha/.github/workflows/check-search-shortcut.yml@v3
