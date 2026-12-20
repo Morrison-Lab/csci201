@@ -1,5 +1,5 @@
 ::: {#exr-pm2-stops answer-space="1.5in"}
-#### When does a recursion stop? (2 points)
+#### The stopping condition of a recursion (2 points)
 
 ```racket
 (define (evens-down n)

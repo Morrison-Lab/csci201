@@ -1,5 +1,5 @@
 :::{#exr-prereq-recursion-meaning}
-#### What a recursive function computes
+#### The value a recursive function computes
 
 The Python [function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) `p` computes a familiar quantity:
 

@@ -1,6 +1,6 @@
 ---
 title: "Typesetting Your Homework"
-subtitle: "How to type math, proofs and code for CSCI 201, with Quarto or the tool you already use"
+subtitle: "Typing math, proofs and code for CSCI 201, with Quarto or the tool you already use"
 number-sections: false
 format:
   html: default

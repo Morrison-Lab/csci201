@@ -52,14 +52,14 @@ Both also help me grade.
 Message a TA through Canvas, like all course messages.
 The TAs' office hours are **TBD**.
 
-Office hours, mine and the TAs', add to lecture and lab;
-they do not replace them.
+My office hours and the TAs' office hours add to lecture and lab.
+They do not replace them.
 If you miss a lecture or lab,
 first work through its posted notes and materials,
 then bring your specific questions to office hours,
 rather than asking us to re-teach the session one-on-one.
 For when to ask for help, and how to study for a proof-based course,
-see [How to Succeed in CSCI 201](how-to-succeed.qmd).
+see the [Succeeding in CSCI 201](how-to-succeed.qmd) page.
 
 ### Contact Information {.unnumbered}
 

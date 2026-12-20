@@ -1,5 +1,5 @@
 ::: {#exr-pm2-two-calls answer-space="1.5in"}
-#### When a function calls itself twice (2 points)
+#### A function that calls itself twice (2 points)
 
 ```racket
 (define (q n)
