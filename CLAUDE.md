@@ -76,7 +76,8 @@ Authoritative style guides:
   with one link per notes site that CSCI 201's topics link to (`notes_sites` in the YAML titles them).
   Each module's `number` (the order the course first teaches it) labels its box in the module diagram,
   and the script writes the numbers to `chapters/_module-numbers.yml`, from which `module-tags.lua` turns the calendar's `[sets]{.module}` tags into linked "(Module 4)"s.
-  The script holds only `main()`; each of its other functions is a module of the `tools/connections/` package, one function per file,
+  The script holds only `main()`.
+  Each of its other functions is a module of the `tools/connections/` package, one function per file,
   with the paths and constants in `tools/connections/config.py`
 - `data/calendar.yml`, `tools/calendar.py` --- the one place the course's dates are written.
   The script writes the Calendar page's table (`chapters/_subfiles/calendar/_table.qmd`),
@@ -91,7 +92,8 @@ Authoritative style guides:
   Never type a course date into a page: add a key in the YAML and use its variable.
   Each lecture topic's text ends with its module tag, such as `[sets]{.module}`.
   `check-generated-files.yml` also fails when these outputs are stale.
-  The script holds only `main()`; each of its other functions is a module of the `tools/course_calendar/` package
+  The script holds only `main()`.
+  Each of its other functions is a module of the `tools/course_calendar/` package
   (not `calendar`, the name of a standard-library module), one function per file,
   with the paths and constants in `tools/course_calendar/config.py`
 - `chapters/practice-exams.qmd`, `chapters/practice-exams/`, `chapters/_subfiles/practice-midterm-*/` --- the ungraded practice midterms and their solutions
