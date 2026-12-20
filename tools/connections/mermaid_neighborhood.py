@@ -1,4 +1,4 @@
-"""The topics that the notes pages in `pages` teach, drawn bold,"""
+"""The diagram of the topics on one side of a notes page's own topics."""
 
 from .config import ARROW, HEADER
 from .click_lines import click_lines
@@ -18,7 +18,7 @@ def mermaid_neighborhood(d, pages, side, link_bold=False):
     build on them. Returns None when that side has no link.
     A notes page shows "before" under its title and "after" at its end
     (see `neighborhoods`); the Calendar page shows each week's "before"
-    (tools/calendar.py).
+    (tools/course_calendar/week_topics.py).
     The bold topics link to their notes only with `link_bold`,
     since on a notes page they are the page itself.
     """

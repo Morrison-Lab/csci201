@@ -1,4 +1,4 @@
-"""The fill() step of tools/calendar.py."""
+"""Fill the {day} and {day:<key>} placeholders in a calendar cell with dates."""
 
 import re
 

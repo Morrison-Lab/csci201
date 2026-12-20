@@ -1,4 +1,4 @@
-"""The topics of one thread's modules, grouped by module and colored by"""
+"""One thread's topic diagram, with the topics grouped by module."""
 
 from .config import ARROW, HEADER
 from .click_lines import click_lines

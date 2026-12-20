@@ -1,4 +1,4 @@
-"""The other_courses() step of tools/course_connections.py."""
+"""The list of the other courses that require CSCI 305, each linked to its catalog entry."""
 
 from .config import BANNER, HEADER
 

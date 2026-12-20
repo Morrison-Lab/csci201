@@ -1,4 +1,4 @@
-"""The as_date() step of tools/calendar.py."""
+"""Check that a calendar value is a date, not a datetime, and return it."""
 
 import datetime as dt
 

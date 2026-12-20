@@ -1,4 +1,4 @@
-"""Return (keyed dates in order, table rows, week spans, taught pages by day,"""
+"""Read the calendar data into its dates, rows, week spans, taught pages and link names."""
 
 import datetime as dt
 

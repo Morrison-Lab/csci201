@@ -1,4 +1,4 @@
-"""A Mermaid node id; the prefix keeps an id such as graph-search from"""
+"""A Mermaid node id that cannot start with a Mermaid keyword."""
 
 import re
 

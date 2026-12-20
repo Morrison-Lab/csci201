@@ -1,4 +1,4 @@
-"""Replace the lines after each `# BEGIN lecture-notes-<name>` marker comment"""
+"""Replace the generated lecture-notes blocks after their BEGIN marker comments."""
 
 import re
 import sys

@@ -1,4 +1,4 @@
-"""The links_table() step of tools/course_connections.py."""
+"""The table of every topic link: its two topics, its basis and its reason."""
 
 from .config import HEADER
 from .expand_links import expand_links

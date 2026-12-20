@@ -1,4 +1,4 @@
-"""The mermaid_course_chain() step of tools/course_connections.py."""
+"""The course diagram: CSCI 201's prerequisites and later courses, grouped by role."""
 
 from .config import COMPACT, HEADER, ROLES
 from .click import click

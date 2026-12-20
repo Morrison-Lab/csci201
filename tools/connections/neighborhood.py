@@ -1,4 +1,4 @@
-"""The topics that the notes pages in `pages` teach (`here`), the links"""
+"""The topics and links on one side of a notes page's own topics."""
 
 from .page_of import page_of
 from .topic_url import topic_url

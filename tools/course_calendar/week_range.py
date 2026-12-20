@@ -1,4 +1,4 @@
-"""The week_range() step of tools/calendar.py."""
+"""A week's date range, such as Jan 4 -- Jan 10."""
 
 import datetime as dt
 

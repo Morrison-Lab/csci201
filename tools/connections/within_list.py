@@ -1,4 +1,4 @@
-"""One bullet per link entry inside CSCI 201 that has a `why`, grouped by"""
+"""The reasons for the links inside CSCI 201, one bullet per link entry, grouped by module."""
 
 from .config import HEADER
 from .as_list import as_list

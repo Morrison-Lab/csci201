@@ -1,4 +1,4 @@
-"""The table() step of tools/calendar.py."""
+"""The Calendar page's grid table, with the link definitions its cells use."""
 
 import re
 

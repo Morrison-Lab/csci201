@@ -1,4 +1,4 @@
-"""One box per module of CSCI 201, colored by notes site, with an arrow"""
+"""The module diagram: one box per CSCI 201 module, with arrows between linked modules."""
 
 from .config import HEADER
 from .click import click

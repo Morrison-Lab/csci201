@@ -1,4 +1,4 @@
-"""The dates_yaml() step of tools/calendar.py."""
+"""The text of data/dates.yml: every keyed date in ISO form."""
 
 from .config import HEADER
 

@@ -1,4 +1,4 @@
-"""A heading and a Mermaid figure per thread, for chapters/topic-map.qmd"""
+"""The heading and figure for each thread that chapters/topic-map.qmd includes."""
 
 import json
 

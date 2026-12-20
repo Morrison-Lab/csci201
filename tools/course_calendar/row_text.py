@@ -1,4 +1,4 @@
-"""The row_text() step of tools/calendar.py."""
+"""The lines of one grid-table row, with each column padded to its width."""
 
 def row_text(columns, widths):
     height = max(len(c) for c in columns)

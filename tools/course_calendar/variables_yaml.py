@@ -1,4 +1,4 @@
-"""The variables_yaml() step of tools/calendar.py."""
+"""The text of _variables.yml: each date long and short, each week's days and readings."""
 
 from .config import HEADER
 from .long_day import long_day

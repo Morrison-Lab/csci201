@@ -1,4 +1,4 @@
-"""Alt text for `mermaid_neighborhood(d, pages, side)`: the topics `what`"""
+"""The alt text for a notes page's neighborhood diagram."""
 
 from .neighborhood import neighborhood
 

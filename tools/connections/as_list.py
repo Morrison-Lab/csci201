@@ -1,4 +1,4 @@
-"""The as_list() step of tools/course_connections.py."""
+"""Wrap a single value in a list, and return a list unchanged."""
 
 def as_list(x):
     return x if isinstance(x, list) else [x]
