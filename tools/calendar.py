@@ -206,7 +206,7 @@ def coverage(data, dates, taught):
                     raise ValueError(f"{where}: covers {links[name]}, "
                                      f"which no class before {first} links")
             parts.append(LINK_REF.sub(lambda m: f"]({links[m.group(1)]})", text))
-        listed = parts[0] if len(parts) == 1 else ", ".join(parts[:-1]) + " and " + parts[-1]
+        listed = join_and(parts)
         lines.append(f"- []{{#{exam['id']}}}{exam['name']} covers {listed}.")
     return "\n".join(lines) + "\n"
 
@@ -232,7 +232,7 @@ def merged_sections(names, data, skip=None):
 
 
 def compress(sections):
-    """Write sections such as {"2.1", "2.2", "2.3", "3.1", "4.2"} as "2.1--2.3, 3.1 and 4.2".
+    """Write sections such as {"2.1", "2.2", "2.3", "3.1", "4.2"} as "2.1--2.3, 3.1, and 4.2".
 
     A run of consecutive sections of one chapter, or of consecutive chapters, becomes a range.
     """
@@ -246,7 +246,14 @@ def compress(sections):
             runs.append([n])
     text = [".".join(map(str, r[0])) if len(r) == 1
             else ".".join(map(str, r[0])) + "--" + ".".join(map(str, r[-1])) for r in runs]
-    return text[0] if len(text) == 1 else ", ".join(text[:-1]) + " and " + text[-1]
+    return join_and(text)
+
+
+def join_and(items):
+    """Join items as "a", "a and b", or "a, b, and c", with psw's serial comma (csci201#215)."""
+    if len(items) <= 2:
+        return " and ".join(items)
+    return ", ".join(items[:-1]) + ", and " + items[-1]
 
 
 def check_readings(data):
