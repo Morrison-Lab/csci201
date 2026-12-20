@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 > **NOTE:**
 >
@@ -485,7 +485,7 @@ You do not bring your own notes to an exam. Instead, I hand out a printed note s
 
 If you know in advance that you will be unable to take an exam at the scheduled time, let me know at least one week before the exam, and we may be able to reschedule it.
 
-#### What I Look for in a Proof
+#### Standards for a Proof
 
 A proof is written for a reader, so when I grade a proof on an exam, or comment on one in your homework, I read it as that reader and ask:
 

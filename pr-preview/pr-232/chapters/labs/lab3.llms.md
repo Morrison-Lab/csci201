@@ -6,7 +6,7 @@ Power sets
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
@@ -25,7 +25,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 The [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) of a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) has a recursive description, and a recursive description of a set turns directly into a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function). In this lab you write a function that [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) every [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of a list, then sort the result into a sensible order.
 
-### What you submit
+### Submission
 
 Submit one file, `lab3.rkt`, on Canvas by the deadline. Start from [`lab3.rkt`](lab3/lab3.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 

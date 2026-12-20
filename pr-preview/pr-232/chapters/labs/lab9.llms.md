@@ -6,7 +6,7 @@ Walks in graphs
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 9 lab.
 
@@ -25,7 +25,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 A [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) can be stored as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of its edges or as an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list), and a program needs to turn one into the other. In this lab you build an adjacency list from a list of edges, check whether a list of vertices is a [walk](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) or a [path](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), and count walks with a recursion that matches the notes’ [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on [powers](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of the [adjacency matrix](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-matrix).
 
-### What you submit
+### Submission
 
 Submit one file, `lab9.rkt`, on Canvas by the deadline. Start from [`lab9.rkt`](lab9/lab9.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 

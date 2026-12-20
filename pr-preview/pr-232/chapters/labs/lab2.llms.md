@@ -6,7 +6,7 @@ Approximating pi with recursion
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 2 lab.
 
@@ -24,7 +24,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 A [loop](https://en.wikipedia.org/wiki/Control_flow#Loops) that adds up terms until they are small enough can be written as a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), whose [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) carry everything the loop would have kept in variables.
 
-### What you submit
+### Submission
 
 Submit one file, `lab2.rkt`, on Canvas by the deadline. Start from [`lab2.rkt`](lab2/lab2.rkt), and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what the function takes and what it returns.
 
@@ -84,7 +84,7 @@ To add up the terms, keep track of three numbers: the numerator of the next term
 >
 > Define `make-pi`, so that `(make-pi 0.1)` returns `3.09162380666784` and `(make-pi 0.001)` returns `3.1410926536210413`.
 
-### How fast it converges
+### Speed of convergence
 
 > **NOTE:**
 >

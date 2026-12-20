@@ -6,7 +6,7 @@ Multiplication in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 7 lab.
 
@@ -24,7 +24,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 In [Lab 4](../../chapters/labs/lab4.llms.md) you proved facts about addition in [Lean](https://lean-lang.org/) by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4). Multiplication is defined by recursion on its second [input](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument), just as addition is. In this lab you prove facts about multiplication in the game, then write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper, as proofs by induction in the style of the course notes.
 
-### What you submit
+### Submission
 
 Submit two files on Canvas by the deadline:
 

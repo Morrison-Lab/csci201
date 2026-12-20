@@ -6,7 +6,7 @@ Counting the work recursion does
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 6 lab.
 
@@ -25,7 +25,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 Two recursive [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) can return the same values and still do very different amounts of work. In this lab you write the Fibonacci numbers two ways, count the calls each way makes, and time both to see the counts show up as [running time](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-running-time).
 
-### What you submit
+### Submission
 
 Submit one file, `lab6.rkt`, on Canvas by the deadline. Start from [`lab6.rkt`](lab6/lab6.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 

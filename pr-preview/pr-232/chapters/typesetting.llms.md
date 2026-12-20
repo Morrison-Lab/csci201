@@ -6,13 +6,15 @@ Typing math, proofs and code for CSCI 201, with Quarto or the tool you already u
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 The syllabus asks you to [type all written work](../chapters/syllabus.llms.md#homework-and-worksheets). This page shows you how. The simplest route is a [Markdown editor](#markdown-editors) that exports to PDF by itself. I recommend [Quarto](https://quarto.org/), but any tool that produces a readable PDF is fine, including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
 
-## Why type your homework
+# Typed homework
 
-Typing takes longer than writing by hand at first. It pays off in a few ways:
+## Benefits of typing
+
+Typing takes longer than writing by hand at first. It helps you in a few ways:
 
 - You can revise a proof without recopying it, so you are more likely to fix the step that bothers you.
 - I can read every symbol, so my feedback is about your reasoning, not your handwriting.
@@ -20,11 +22,15 @@ Typing takes longer than writing by hand at first. It pays off in a few ways:
 
 You can still work problems out on paper first, then type the clean version.
 
-## What to submit
+## One PDF per assignment
 
 I suggest submitting one PDF per assignment on Canvas, with the problems in order and each one labeled with its number. You can draw diagrams by hand (see [Diagrams](#diagrams)). Put code in a fixed-width font, not in a screenshot.
 
-## Quarto (recommended)
+## If typing is a barrier
+
+The [syllabus](../chapters/syllabus.llms.md#homework-and-worksheets) says what to do if a disability makes typing hard or your tools break before a deadline. Typing applies to homework and worksheets. You write exams by hand, in class.
+
+# Quarto (recommended)
 
 A Quarto document is a plain-text Markdown file (`.qmd`) in which you write math with LaTeX notation between dollar signs. Quarto renders it to PDF. I recommend it because:
 
@@ -33,7 +39,7 @@ A Quarto document is a plain-text Markdown file (`.qmd`) in which you write math
 - it highlights Racket code in a fixed-width font;
 - the course notes and this site are written in it, so you can see how anything is typed through the “View source” link on each page.
 
-### Set it up
+## Set it up
 
 1.  Install Quarto from [quarto.org/docs/get-started](https://quarto.org/docs/get-started/).
 
@@ -45,7 +51,7 @@ A Quarto document is a plain-text Markdown file (`.qmd`) in which you write math
 
 3.  Pick an editor. [VS Code](https://code.visualstudio.com/) with the Quarto extension, [Positron](https://positron.posit.co/) and [RStudio](https://posit.co/download/rstudio-desktop/) all work. Each has a Render or Preview button. Any text editor also works. To make the PDF from a terminal, run `quarto render hw1.qmd`.
 
-### A homework template
+## A homework template
 
 Save this as `hw1.qmd`. Change the title and name, then render it:
 
@@ -86,11 +92,11 @@ A few things to notice:
 
 Quarto’s own [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html) page covers lists, tables, bold and italics, and images.
 
-## Other tools
+# Other tools
 
 Use whichever of these you already know. The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto, Jupyter and the Markdown editors in the next section. Word and Google Docs accept most of it.
 
-### A Markdown editor (simplest)
+## A Markdown editor (simplest)
 
 [Markdown](https://commonmark.org/) is plain text with a few marks for formatting, such as `##` for a heading. Several Markdown editors show the math as you type it and export the note to PDF with one command, with nothing else to install. Each one takes the same `$...$` and `$$...$$` math as Quarto, so the homework template above works in them too, without its first five lines (the `---` block).
 
@@ -101,15 +107,15 @@ Use whichever of these you already know. The math notation in [the cheat sheet b
 
 Before you submit, open the PDF and check that every equation shows as math, not as the dollar-sign source.
 
-### LaTeX
+## LaTeX
 
 If you already use LaTeX, keep using it. [Overleaf](https://www.overleaf.com/) runs LaTeX in a web browser, with nothing to install. Load the `amsmath`, `amssymb` and `amsthm` packages for the notation and the `proof` environment. Put code in a `verbatim` environment, or use the `listings` package.
 
-### Jupyter notebooks
+## Jupyter notebooks
 
 Markdown cells in a Jupyter notebook accept the same `$...$` and `$$...$$` math as Quarto. Put each problem in its own Markdown cell. Put code in code cells or fenced code blocks. To make a PDF, use File \> Save and Export Notebook As \> PDF (it needs a LaTeX installation), or export to HTML and print that to PDF from your browser. Quarto can also render a notebook directly: `quarto render hw1.ipynb --to pdf`.
 
-### Microsoft Word or Google Docs
+## Microsoft Word or Google Docs
 
 Both have an equation editor:
 
@@ -118,11 +124,11 @@ Both have an equation editor:
 
 Both editors know fewer commands than LaTeX does. If a command from the cheat sheet does nothing, look for the symbol in the editor’s symbol menu. Put code in a fixed-width font, such as Consolas or Courier New. Before you submit, export to PDF (File \> Save As or File \> Download).
 
-## Math cheat sheet
+# Math cheat sheet
 
 Each row shows what to type between dollar signs and what you get.
 
-### Logic
+## Logic
 
 | You type                         | You get                          |
 |----------------------------------|----------------------------------|
@@ -135,7 +141,7 @@ Each row shows what to type between dollar signs and what you get.
 | `\exists x \in S,\ P(x)`         | $\exists x \in S,\ P(x)$         |
 | `\top`, `\bot`                   | $\top$, $\bot$                   |
 
-### Sets
+## Sets
 
 | You type | You get |
 |----|----|
@@ -150,7 +156,7 @@ Each row shows what to type between dollar signs and what you get.
 
 Plain `{` and `}` are invisible in LaTeX math, so [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) braces need the backslash: `\{` and `\}`.
 
-### Numbers and functions
+## Numbers and functions
 
 | You type | You get |
 |----|----|
@@ -166,7 +172,7 @@ Plain `{` and `}` are invisible in LaTeX math, so [set](https://morrison-lab.git
 | `1, 2, \ldots, n` | $1, 2, \ldots, n$ |
 | `\text{if } n \text{ is even}` | $\text{if } n \text{ is even}$ |
 
-### Chains of equations
+## Chains of equations
 
 Line up a calculation on its equals signs with `aligned`, ending each line but the last with `\\` and putting `&` just before each sign:
 
@@ -186,7 +192,7 @@ $$\begin{aligned}
   &= \frac{(k+1)(k+2)}{2}.
 \end{aligned}$$
 
-### Truth tables
+## Truth tables
 
 In Quarto, Jupyter and other Markdown, write a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) as a Markdown table:
 
@@ -206,11 +212,11 @@ In Quarto, Jupyter and other Markdown, write a [truth table](https://morrison-la
 |  F  |  T  |     T     |
 |  F  |  F  |     T     |
 
-### Finding a symbol
+## Finding a symbol
 
 If a symbol is not here, draw it in [Detexify](https://detexify.kirelabs.org/classify.html), which tells you the LaTeX command for it.
 
-## Diagrams
+# Diagrams
 
 [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata are often quicker to draw by hand. Draw them neatly on paper or a tablet. Take a photo or scan, then put the image in your document:
 
@@ -220,18 +226,14 @@ If a symbol is not here, draw it in [Detexify](https://detexify.kirelabs.org/cla
 
 In Word or Google Docs, use Insert \> Image.
 
-## Common problems
+# Common problems
 
 - **Text runs together in math.** Math mode ignores spaces and sets letters in italics. Wrap words in `\text{...}`. Add a space with `\` or `\quad`.
 - **A superscript or subscript covers only one character.** `x^n+1` gives $x^n+1$. Use braces for more: `x^{n+1}` gives $x^{n+1}$.
 - **The render fails with a LaTeX error.** Look for a `$` without its partner, or a `{` without its `}`. Comment out half the document to find the line that breaks it.
 - **A symbol pasted from a web page does not render in the PDF.** Type the LaTeX command instead of pasting the Unicode character.
 
-## If typing is a barrier
-
-The [syllabus](../chapters/syllabus.llms.md#homework-and-worksheets) says what to do if a disability makes typing hard or your tools break before a deadline. Typing applies to homework and worksheets. You write exams by hand, in class.
-
-## Acknowledgments
+# Acknowledgments
 
 This page was inspired by the [Guide to LaTeX](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_latex) from Stanford’s CS103, *Mathematical Foundations of Computing*.
 

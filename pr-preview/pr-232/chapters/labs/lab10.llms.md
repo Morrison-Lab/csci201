@@ -6,7 +6,7 @@ Binary search trees
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 10 lab.
 
@@ -25,7 +25,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 A [binary search tree](#def-binary-search-tree) keeps its [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) in order, so a search can go down one side of the tree and skip the other. In this lab you search a binary search tree, insert labels into one, sort a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) by building a tree from it, and see how the order of the insertions [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) the tree’s [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height), and so how long a search takes.
 
-### What you submit
+### Submission
 
 Submit one file, `lab10.rkt`, on Canvas by the deadline. Start from [`lab10.rkt`](lab10/lab10.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 

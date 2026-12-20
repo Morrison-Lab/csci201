@@ -6,7 +6,7 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
@@ -33,7 +33,7 @@ Racket is the programming language of this course’s labs. A mathematical [func
 
 Worksheet 0 is this week’s worksheet, handed out on paper in the lab. The lab session starts with it, for about 20 minutes. Work it with your classmates before you open DrRacket, and then use DrRacket to check your answers.
 
-### What you submit
+### Submission
 
 Submit one file, `lab1.rkt`, on Canvas by the deadline. Start from [`lab1.rkt`](lab1/lab1.rkt), which begins with the line
 

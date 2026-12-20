@@ -6,7 +6,7 @@ Relations as lists of pairs
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 8 lab.
 
@@ -25,7 +25,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 A [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs, so the recursion you used on lists in [Lab 5](../../chapters/labs/lab5.llms.md) works on relations too. In this lab you write the [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) and the [composition of relations](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition), then use them to test a relation for transitivity, as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in the notes says you can.
 
-### What you submit
+### Submission
 
 Submit one file, `lab8.rkt`, on Canvas by the deadline. Start from [`lab8.rkt`](lab8/lab8.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 

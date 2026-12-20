@@ -6,7 +6,7 @@ Recursion on lists
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 5 lab.
 
@@ -24,7 +24,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) is either empty, or a first element followed by the rest of the list. A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on lists can follow the same two cases: answer the empty list directly, and otherwise combine the first element with the answer for the rest. In this lab you write five functions this way, ending with a sorting [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm).
 
-### What you submit
+### Submission
 
 Submit one file, `lab5.rkt`, on Canvas by the deadline. Start from [`lab5.rkt`](lab5/lab5.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 

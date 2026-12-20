@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-20 12:56:33 (PST)
+Last modified: 2026-12-20 15:38:14 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
@@ -32,7 +32,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 In this lab you prove facts about addition in [Lean](https://lean-lang.org/), a [proof assistant](#def-proof-assistant), by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4). Then you write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper, as proofs by induction in the style of the course notes.
 
-### What you submit
+### Submission
 
 Submit two files on Canvas by the deadline:
 
