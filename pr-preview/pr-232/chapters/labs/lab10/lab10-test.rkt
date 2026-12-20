@@ -56,7 +56,7 @@
 (define S '(8 (3 (1 () ()) (6 (4 () ()) ())) (12 () (15 () ()))))
 
 ;; ------------------------------------------------------------
-;; Task 1: leaves
+;; Exercise 1: leaves
 ;; ------------------------------------------------------------
 
 (test-case "leaves of one vertex"
@@ -67,7 +67,7 @@
   (check-equal? (leaves '(3 (2 (1 () ()) ()) ())) 1))
 
 ;; ------------------------------------------------------------
-;; Tasks 2 and 3: all-less?, all-greater?
+;; Exercises 2 and 3: all-less?, all-greater?
 ;; ------------------------------------------------------------
 
 (test-case "all-less? and all-greater? of the empty tree"
@@ -81,7 +81,7 @@
   (check-false (all-greater? S 4)))
 
 ;; ------------------------------------------------------------
-;; Task 4: bst?
+;; Exercise 4: bst?
 ;; ------------------------------------------------------------
 
 (test-case "the empty tree is a binary search tree"
@@ -96,7 +96,7 @@
   (check-false (bst? '(8 (8 () ()) ()))))
 
 ;; ------------------------------------------------------------
-;; Task 5: bst-member?
+;; Exercise 5: bst-member?
 ;; ------------------------------------------------------------
 
 (test-case "bst-member? in the empty tree"
@@ -112,7 +112,7 @@
   (check-false (bst-member? 13 S)))
 
 ;; ------------------------------------------------------------
-;; Task 7: bst-insert
+;; Exercise 7: bst-insert
 ;; ------------------------------------------------------------
 
 (test-case "bst-insert into the empty tree"
@@ -124,7 +124,7 @@
   (check-equal? (bst-insert 6 S) S))
 
 ;; ------------------------------------------------------------
-;; Task 8: list->bst
+;; Exercise 8: list->bst
 ;; ------------------------------------------------------------
 
 (test-case "list->bst of the empty list"
@@ -136,7 +136,7 @@
                 '(3 (1 () ()) (8 () ()))))
 
 ;; ------------------------------------------------------------
-;; Task 9: inorder, tree-sort
+;; Exercise 9: inorder, tree-sort
 ;; ------------------------------------------------------------
 
 (test-case "inorder of the empty tree"
@@ -152,7 +152,7 @@
   (check-equal? (tree-sort '(6 2 6 9 2 1)) '(1 2 6 9)))
 
 ;; ------------------------------------------------------------
-;; Task 11: height, balanced, chain
+;; Exercise 11: height, balanced, chain
 ;; ------------------------------------------------------------
 
 (test-case "height of the empty tree"
