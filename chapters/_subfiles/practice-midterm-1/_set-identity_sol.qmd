@@ -27,6 +27,6 @@ so the two [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set)
 Full credit needs both inclusions,
 each with the two cases.
 
-[Set Proofs](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) works proofs of set identities by [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) chasing.
+[Set Proofs](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) works proofs of set identities by [element](@mcs:def-element) chasing.
 
 :::
