@@ -11,8 +11,11 @@
 # tools/errata.py writes the Corrections page's table from data/errata.csv,
 # which its weekly `--fetch` run (update-errata.yml) refreshes from merged PRs
 # labeled `errata`; its unit tests run here too.
+# tools/outcomes.py writes the syllabus's course-outcomes list from
+# data/outcomes.yml, and exits non-zero on a repeated key or an unknown module.
 # Fix: edit the YAML, then run `python3 tools/course_connections.py`
-# or `python3 tools/calendar.py`; for the errata table, `python3 tools/errata.py`.
+# or `python3 tools/calendar.py`; for the errata table, `python3 tools/errata.py`;
+# for the outcomes list, `python3 tools/outcomes.py`.
 # Replaces the one-off check-course-connections.yml (one home per fact:
 # https://github.com/Morrison-Lab/ai-config/blob/main/shared/workflow/structured-data-in-structured-formats.md).
 name: Check generated files
@@ -35,5 +38,5 @@ jobs:
       setup: python3 -m pip install pyyaml
       command: >-
         python3 tools/course_connections.py && python3 tools/calendar.py
-        && python3 tools/errata.py
+        && python3 tools/errata.py && python3 tools/outcomes.py
         && python3 -m unittest discover -s tools/tests -q
