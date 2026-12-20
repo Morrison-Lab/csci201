@@ -1,19 +1,15 @@
 """Tests for tools/calendar.py: joining lists with the serial comma (csci201#215)."""
 
-import importlib.util
 import sys
 import unittest
 from pathlib import Path
 
-# Load by path under another name: "calendar" is also a standard-library module.
-# The tools directory goes last on the path, so it adds course_connections
-# without shadowing the standard library.
-_TOOLS = Path(__file__).resolve().parent.parent
-sys.path.append(str(_TOOLS))
-_PATH = _TOOLS / "calendar.py"
-_SPEC = importlib.util.spec_from_file_location("course_calendar", _PATH)
-course_calendar = importlib.util.module_from_spec(_SPEC)
-_SPEC.loader.exec_module(course_calendar)
+# The functions live in the tools/course_calendar package (csci201#208).
+# The tools directory goes last on the path, so its calendar.py script
+# does not shadow the standard library's calendar module.
+sys.path.append(str(Path(__file__).resolve().parent.parent))
+
+import course_calendar  # noqa: E402
 
 
 class TestJoinAnd(unittest.TestCase):
