@@ -8,31 +8,31 @@
 ;; AI tools used (name each one, or write none):
 ;;
 ;; Write your definitions and your answers below,
-;; under the label for each task.
+;; under the label for each exercise.
 ;; Give each function a comment starting with ;; that says
 ;; what it takes and what it returns.
 ;; Check your work by running lab2-test.rkt.
 ;; ------------------------------------------------------------
 
-;; Task 1
+;; Exercise 1
 
 
-;; Task 2
+;; Exercise 2
 
 
-;; Task 3
+;; Exercise 3
 
 
-;; Task 4
+;; Exercise 4
 
 
-;; Task 5
+;; Exercise 5
 
 
-;; Task 6
+;; Exercise 6
 
 
-;; Task 7
+;; Exercise 7
 
 
-;; Task 8
+;; Exercise 8
