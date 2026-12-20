@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-20 00:25:05 (PST)
+Last modified: 2026-12-20 01:05:28 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
@@ -37,17 +37,17 @@ In this lab you prove facts about addition in [Lean](https://lean-lang.org/), a 
 Submit two files on Canvas by the deadline:
 
 - `nng-progress.json`, your game progress, downloaded from the game (see [Saving your progress](#saving-your-progress));
-- `lab4.pdf`, your typed answers to Tasks 3 to 6, made with any tool you like.
+- `lab4.pdf`, your typed answers to Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), [5](#exr-lab4-5), and [6](#exr-lab4-6), made with any tool you like.
 
-The game checks Tasks 1 and 2 itself, so the PDF needs nothing for them.
+The game checks Exercises [1](#exr-lab4-1) and [2](#exr-lab4-2) itself, so the PDF needs nothing for them.
 
 The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
 In this lab, your answers and code are your Lean [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) in the game and your written proofs in `lab4.pdf`.
 
-At the top of `lab4.pdf`, write your name. Under it, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab, Tasks 1 and 2 included, or “none”.
+At the top of `lab4.pdf`, write your name. Under it, please write “AI tools used:” followed by the name of each AI tool that you used anywhere in this lab (Exercises [1](#exr-lab4-1) and [2](#exr-lab4-2) included). If you used none, write “AI tools used: none”.
 
-## Tasks
+## Exercises
 
 ### Playing the game
 
@@ -76,13 +76,13 @@ The game builds ${\mathbb{Z}_{\geq 0}}$ from `0` and one [function](https://morr
 
 Every element of ${\mathbb{Z}_{\geq 0}}$ is either 0 or ${\operatorname{succ}\mathopen{}\left(n\right)\mathclose{}}$ for some $n$ in ${\mathbb{Z}_{\geq 0}}$. This is the recursive description of ${\mathbb{Z}_{\geq 0}}$ in the course notes’ chapter on recursion.
 
-#### Task 1
+> **NOTE:**
+>
+> **Exercise 1** Solve all 8 levels of Tutorial World.
 
-Finish all 8 levels of Tutorial World.
-
-#### Task 2
-
-Finish all 5 levels of Addition World.
+> **NOTE:**
+>
+> **Exercise 2** Solve all 5 levels of Addition World.
 
 ### Writing the proofs on paper
 
@@ -96,29 +96,40 @@ $$a + {\operatorname{succ}\mathopen{}\left(b\right)\mathclose{}} = {\operatornam
 
 The game calls (A1) `add_zero` and (A2) `add_succ`.
 
-In Tasks 3 to 5, prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by induction, on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
+In Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), and [5](#exr-lab4-5), prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), and the exercises before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
 
 - the statement $P$ you prove, and the variable you induct on;
 - a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which proves $P(0)$;
 - an inductive step, which supposes $P(k)$ and proves $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$.
 
-Ordinary [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) starting at 0 proves $P(k + 1)$ in its inductive step, and ${\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}} = k + 1$: with $1 = {\operatorname{succ}\mathopen{}\left(0\right)\mathclose{}}$, (A2) gives $k + {\operatorname{succ}\mathopen{}\left(0\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(k + 0\right)\mathclose{}}$, and (A1) gives ${\operatorname{succ}\mathopen{}\left(k + 0\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}}$. So this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis) or (Task 3). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
+Ordinary [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) starting at 0 proves $P(k + 1)$ in its inductive step. The statement $P(k + 1)$ is the same as $P({\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}})$, because $k + 1$ and ${\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}}$ are equal:
 
-#### Task 3
+$$\begin{aligned}
+k + 1 &= k + {\operatorname{succ}\mathopen{}\left(0\right)\mathclose{}} && \text{(since } 1 = {\operatorname{succ}\mathopen{}\left(0\right)\mathclose{}}\text{)} \\
+&= {\operatorname{succ}\mathopen{}\left(k + 0\right)\mathclose{}} && \text{(A2)} \\
+&= {\operatorname{succ}\mathopen{}\left(k\right)\mathclose{}} && \text{(A1)}
+\end{aligned}
+\tag{1}$$
 
-Prove that $0 + n = n$ for every $n$ in ${\mathbb{Z}_{\geq 0}}$.
+So this is ordinary induction starting at 0. Write each equation on its own line, and give the reason for each step in parentheses after it, such as (A2), (induction hypothesis), or ([Exercise 3](#exr-lab4-3)). When you use a rule from right to left, say so, as in (A1, used right to left). Replacing a term by one equal to it needs no other reason.
 
-#### Task 4
+> **NOTE:**
+>
+> **Exercise 3** Prove that $0 + n = n$ for every $n$ in ${\mathbb{Z}_{\geq 0}}$.
 
-Prove that ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}} + b = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
+> **NOTE:**
+>
+> **Exercise 4** Prove that ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}} + b = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, by fixing $a$ and using [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $b$.
 
-#### Task 5
+> **NOTE:**
+>
+> **Exercise 5** Prove that $a + b = b + a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, by fixing $a$ and using [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $b$.
 
-Prove that $a + b = b + a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$. Fix $a$, and use induction on $b$.
-
-#### Task 6
-
-Compare your Lean proof of `add_comm` (Addition World, level 3) with your paper proof in Task 5. For each tactic in the Lean proof, and for each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`, name the line or part of the paper proof that does the same job.
+> **NOTE:**
+>
+> **Exercise 6** This exercise compares your Lean proof of `add_comm` from level 3 of Addition World with your paper proof in [Exercise 5](#exr-lab4-5).
+>
+> Name the line or part of the paper proof that does the same job as each tactic in the Lean proof and as each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`.
 
 ## Wrapping up
 
@@ -128,9 +139,9 @@ Check that:
 
 - the game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lab4.pdf` has your answers to Tasks 3 to 6;
+- `lab4.pdf` has your answers to Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), [5](#exr-lab4-5), and [6](#exr-lab4-6);
 - `lab4.pdf` starts with your name and then your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
-- each step of Tasks 3 to 5 gives its reason.
+- each step of Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), and [5](#exr-lab4-5) gives its reason.
 
 ### Resources
 

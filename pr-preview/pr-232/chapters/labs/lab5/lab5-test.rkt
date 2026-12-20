@@ -39,7 +39,7 @@
 (define insertion-sort (lookup 'insertion-sort))
 
 ;; ------------------------------------------------------------
-;; Task 2: sum-list
+;; Exercise 2: sum-list
 ;; ------------------------------------------------------------
 
 (test-case "sum-list of the empty list"
@@ -52,7 +52,7 @@
   (check-equal? (sum-list '(5 -2 -3 4)) 4))
 
 ;; ------------------------------------------------------------
-;; Task 3: remove-all
+;; Exercise 3: remove-all
 ;; ------------------------------------------------------------
 
 (test-case "remove-all from the empty list"
@@ -67,7 +67,7 @@
   (check-equal? (remove-all 0 '(0 0 0)) '()))
 
 ;; ------------------------------------------------------------
-;; Task 4: rev
+;; Exercise 4: rev
 ;; ------------------------------------------------------------
 
 (test-case "rev of the empty list"
@@ -82,7 +82,7 @@
   (check-equal? (rev (rev '(4 8 15 16 23 42))) '(4 8 15 16 23 42)))
 
 ;; ------------------------------------------------------------
-;; Task 7: insert
+;; Exercise 7: insert
 ;; ------------------------------------------------------------
 
 (test-case "insert into the empty list"
@@ -97,7 +97,7 @@
   (check-equal? (insert 4 '(2 4 6)) '(2 4 4 6)))
 
 ;; ------------------------------------------------------------
-;; Task 8: insertion-sort
+;; Exercise 8: insertion-sort
 ;; ------------------------------------------------------------
 
 (test-case "insertion-sort of the empty list"
