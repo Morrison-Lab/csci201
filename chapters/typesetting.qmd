@@ -14,7 +14,9 @@ I recommend [Quarto](https://quarto.org/),
 but any tool that produces a readable PDF is fine,
 including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or Google Docs.
 
-## Why type your homework
+# Typed homework {#typed-homework}
+
+## Typing pays off {#why-type-your-homework}
 
 Typing takes longer than writing by hand at first.
 It pays off in a few ways:
@@ -29,7 +31,7 @@ It pays off in a few ways:
 You can still work problems out on paper first,
 then type the clean version.
 
-## What to submit
+## One PDF per assignment {#what-to-submit}
 
 I suggest submitting one PDF per assignment on Canvas,
 with the problems in order and each one labeled with its number.
@@ -38,7 +40,15 @@ You can draw diagrams by hand
 Put code in a fixed-width font,
 not in a screenshot.
 
-## Quarto (recommended) {#quarto}
+## If typing is a barrier {#if-typing-is-a-barrier}
+
+The [syllabus](syllabus.qmd#homework-and-worksheets) says what to do
+if a disability makes typing hard
+or your tools break before a deadline.
+Typing applies to homework and worksheets.
+You write exams by hand, in class.
+
+# Quarto (recommended) {#quarto}
 
 A Quarto document is a plain-text Markdown file (`.qmd`)
 in which you write math with LaTeX notation between dollar signs.
@@ -53,7 +63,7 @@ I recommend it because:
   so you can see how anything is typed
   through the "View source" link on each page.
 
-### Set it up
+## Set it up
 
 1. Install Quarto from [quarto.org/docs/get-started](https://quarto.org/docs/get-started/).
 2. Install TinyTeX,
@@ -73,7 +83,7 @@ I recommend it because:
    To make the PDF from a terminal,
    run `quarto render hw1.qmd`.
 
-### A homework template
+## A homework template
 
 Save this as `hw1.qmd`.
 Change the title and name,
@@ -124,13 +134,13 @@ A few things to notice:
 Quarto's own [Markdown basics](https://quarto.org/docs/authoring/markdown-basics.html)
 page covers lists, tables, bold and italics, and images.
 
-## Other tools
+# Other tools
 
 Use whichever of these you already know.
 The math notation in [the cheat sheet below](#cheat-sheet) works in LaTeX, Quarto, Jupyter and the Markdown editors in the next section.
 Word and Google Docs accept most of it.
 
-### A Markdown editor (simplest) {#markdown-editors}
+## A Markdown editor (simplest) {#markdown-editors}
 
 [Markdown](https://commonmark.org/) is plain text with a few marks for formatting,
 such as `##` for a heading.
@@ -167,7 +177,7 @@ Before you submit,
 open the PDF and check that every equation shows as math,
 not as the dollar-sign source.
 
-### LaTeX
+## LaTeX
 
 If you already use LaTeX,
 keep using it.
@@ -178,7 +188,7 @@ for the notation and the `proof` environment.
 Put code in a `verbatim` environment,
 or use the `listings` package.
 
-### Jupyter notebooks
+## Jupyter notebooks
 
 Markdown cells in a Jupyter notebook accept the same `$...$` and `$$...$$` math as Quarto.
 Put each problem in its own Markdown cell.
@@ -189,7 +199,7 @@ or export to HTML
 and print that to PDF from your browser.
 Quarto can also render a notebook directly: `quarto render hw1.ipynb --to pdf`.
 
-### Microsoft Word or Google Docs
+## Microsoft Word or Google Docs
 
 Both have an equation editor:
 
@@ -209,11 +219,11 @@ such as Consolas or Courier New.
 Before you submit,
 export to PDF (File > Save As or File > Download).
 
-## Math cheat sheet {#cheat-sheet}
+# Math cheat sheet {#cheat-sheet}
 
 Each row shows what to type between dollar signs and what you get.
 
-### Logic
+## Logic
 
 | You type | You get |
 |---|---|
@@ -226,7 +236,7 @@ Each row shows what to type between dollar signs and what you get.
 | `\exists x \in S,\ P(x)` | $\exists x \in S,\ P(x)$ |
 | `\top`, `\bot` | $\top$, $\bot$ |
 
-### Sets
+## Sets
 
 | You type | You get |
 |---|---|
@@ -243,7 +253,7 @@ Plain `{` and `}` are invisible in LaTeX math,
 so [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) braces need the backslash:
 `\{` and `\}`.
 
-### Numbers and functions
+## Numbers and functions
 
 | You type | You get |
 |---|---|
@@ -259,7 +269,7 @@ so [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) braces n
 | `1, 2, \ldots, n` | $1, 2, \ldots, n$ |
 | `\text{if } n \text{ is even}` | $\text{if } n \text{ is even}$ |
 
-### Chains of equations
+## Chains of equations
 
 Line up a calculation on its equals signs with `aligned`,
 ending each line but the last with `\\`
@@ -283,7 +293,7 @@ $$
 \end{aligned}
 $$
 
-### Truth tables
+## Truth tables
 
 In Quarto, Jupyter and other Markdown, write a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) as a Markdown table:
 
@@ -303,13 +313,13 @@ In Quarto, Jupyter and other Markdown, write a [truth table](https://morrison-la
 |  F  |  T  |     T     |
 |  F  |  F  |     T     |
 
-### Finding a symbol
+## Finding a symbol
 
 If a symbol is not here,
 draw it in [Detexify](https://detexify.kirelabs.org/classify.html),
 which tells you the LaTeX command for it.
 
-## Diagrams {#diagrams}
+# Diagrams {#diagrams}
 
 [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata are often quicker to draw by hand.
 Draw them neatly on paper or a tablet.
@@ -322,7 +332,7 @@ then put the image in your document:
 
 In Word or Google Docs, use Insert > Image.
 
-## Common problems
+# Common problems
 
 - **Text runs together in math.**
   Math mode ignores spaces and sets letters in italics.
@@ -338,15 +348,7 @@ In Word or Google Docs, use Insert > Image.
 - **A symbol pasted from a web page does not render in the PDF.**
   Type the LaTeX command instead of pasting the Unicode character.
 
-## If typing is a barrier
-
-The [syllabus](syllabus.qmd#homework-and-worksheets) says what to do
-if a disability makes typing hard
-or your tools break before a deadline.
-Typing applies to homework and worksheets.
-You write exams by hand, in class.
-
-## Acknowledgments
+# Acknowledgments
 
 This page was inspired by the [Guide to LaTeX](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/guide_to_latex)
 from Stanford's CS103, *Mathematical Foundations of Computing*.

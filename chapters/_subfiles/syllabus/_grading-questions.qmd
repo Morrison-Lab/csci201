@@ -1,0 +1,13 @@
+#### Grading Questions {.unnumbered}
+
+If you have a question about a grade,
+send it to me in writing, as a Canvas message (see [Communication](#communication)),
+within 48 hours of the graded work being returned.
+You will never lose points for asking.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The 48-hour window for grading questions is adapted from the "Revisions and grade disputes" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
