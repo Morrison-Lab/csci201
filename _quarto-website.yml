@@ -67,7 +67,7 @@ website:
         href: chapters/calendar.qmd
       - text: "Resources"
         menu:
-          - text: "How to Succeed"
+          - text: "Succeeding in CSCI 201"
             href: chapters/how-to-succeed.qmd
           - text: "Prerequisite Self-Test"
             href: chapters/prerequisite-self-test.qmd

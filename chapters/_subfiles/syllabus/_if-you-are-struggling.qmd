@@ -47,7 +47,7 @@ Other places to get help with the material:
   and the Studio's staff can tell you
   where they lost the thread,
   though they will not check your math.
-- **[How to Succeed in CSCI 201](how-to-succeed.qmd)**,
+- The [Succeeding in CSCI 201](how-to-succeed.qmd) page,
   my advice on studying for a proof-based course,
   such as trying each problem
   before you compare answers,
