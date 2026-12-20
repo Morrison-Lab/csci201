@@ -28,8 +28,12 @@ project:
   # Each notes site's topic-neighborhoods.lua filter fetches this file to put
   # a "how this page connects" diagram on its pages;
   # tools/course_connections.py writes it.
+  # data/outcomes.yml is the course outcomes, published so the notes sites
+  # and the grading repository can key objectives and items to them
+  # (csci201#218).
   resources:
     - topic-neighborhoods.json
+    - data/outcomes.yml
 
 website:
   title: "CSCI 201 Course Logistics"

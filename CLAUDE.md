@@ -96,6 +96,13 @@ Authoritative style guides:
 - `chapters/labs.qmd`, `chapters/labs/` --- the Labs page lists the lab pages in `chapters/labs/`.
   Every `chapters/labs/lab*` file is machine-written: the grading repository's publish job writes the student copy after its checks and opens an `automated/sync-labs` PR here, and each sync replaces them.
   Edit a lab at its source, never here; only `chapters/labs/_metadata.yml` is edited here
+- `data/outcomes.yml`, `tools/outcomes.py` --- the course outcomes, one entry per outcome with a stable `key`,
+  its `modules` (ids from `data/course-connections.yml`) and its syllabus text
+  ([csci201#218](https://github.com/Morrison-Lab/csci201/issues/218)).
+  The script writes the syllabus list (`chapters/_subfiles/syllabus/_outcomes.qmd`) from the YAML, and `check-generated-files.yml` fails when it is stale.
+  The site publishes the YAML at `data/outcomes.yml`, so other repositories can key objectives and items to it.
+  Never rename a key.
+  The script's helpers sit beside it, one function per file (`tools/outcomes_*.py`)
 - `chapters/errata.qmd`, `data/errata.csv`, `tools/errata.py` --- the Corrections page, which lists the errors fixed in published pages of this site, mcs, ifp, and dsc
   ([csci201#204](https://github.com/Morrison-Lab/csci201/issues/204)).
   A PR that fixes an error readers may have seen takes the `errata` label (defined in all four repositories) and one line in its body:
