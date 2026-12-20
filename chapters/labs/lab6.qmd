@@ -9,6 +9,17 @@ subtitle: "Counting the work recursion does"
 CSCI 201, Winter 2027.
 Week 6 lab.
 
+## Purpose
+
+In this lab you write a recursive Racket [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) for the Fibonacci numbers and a second function that counts its calls by the same two cases.
+You guess a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) for that count in terms of the Fibonacci numbers, write a version that calls itself once instead of twice, and time the two versions.
+
+For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
+here is the part this lab practices:
+
+- [Recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant): counting the calls of a recursive function and guessing a formula for the count.
+- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): recursive Racket functions.
+
 ## Before you start
 
 ### The big idea
@@ -18,11 +29,11 @@ In this lab you write the Fibonacci numbers two ways,
 count the calls each way makes,
 and time both to see the counts show up as [running time](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-running-time).
 
-### What you submit
+### Submission
 
 Submit one file, `lab6.rkt`, on Canvas by the deadline.
 Start from [`lab6.rkt`](lab6/lab6.rkt), put your name on its `Name:` line,
-and write your answers that are not code as comments under its label for each task, such as `;; Task 1`.
+and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. 
 Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
 The syllabus's rules on
@@ -54,7 +65,7 @@ Write every [function](https://morrison-lab.github.io/mcs/chapters/functions.htm
 Do not use loops such as `for`,
 and do not use mutation such as `set!`.
 
-## Tasks
+## Exercises
 
 ### The Fibonacci numbers
 
@@ -62,18 +73,21 @@ The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.h
 and $\fibf{n} = \fibf{n-1} + \fibf{n-2}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 3$,
 so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
 
-#### Task 1 {.unnumbered}
+::: {#exr-lab6-1}
 
-Define `fib`,
-which takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
 by following the definition directly:
-answer `n` of 1 or 2 with 1,
-and otherwise add `(fib (- n 1))` and `(fib (- n 2))`.
+it answers `n` of 1 or 2 with 1,
+and otherwise adds `(fib (- n 1))` and `(fib (- n 2))`.
 
 ```racket
 (fib 1)  ; returns 1
 (fib 7)  ; returns 13
 ```
+
+Define `fib`.
+
+:::
 
 ### Counting the calls
 
@@ -82,7 +96,7 @@ in [an exercise on the double-minus-one sequence](https://morrison-lab.github.io
 Each call of `fib` with `n` at least 3 makes two more calls,
 so `(fib n)` makes many calls of `fib` in all.
 
-#### Task 2 {.unnumbered}
+::: {#exr-lab6-2}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n`
 and returns the number of calls of `fib` that evaluating `(fib n)` makes,
@@ -100,17 +114,25 @@ the call itself and the calls that `(fib (- n 1))` and `(fib (- n 2))` make.
 
 Define `fib-calls`.
 
-#### Task 3 {.unnumbered}
+:::
 
-In comments, make a table with a row for $\fibf{n}$ and a row for `(fib-calls n)`, for $n$ from 1 to 7, with $n$ written across the top.
+::: {#exr-lab6-3}
 
-#### Task 4 {.unnumbered}
+Give a table in comments, with a row for $\fibf{n}$ and a row for `(fib-calls n)`, for $n$ from 1 to 7, with $n$ written across the top.
 
-In comments, guess a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) for `(fib-calls n)` in terms of $\fibf{n}$.
+:::
 
-#### Task 5 {.unnumbered}
+::: {#exr-lab6-4}
 
-In comments, check your guess from Task 4 at $n = 8$, using your `fib` and `fib-calls`.
+Write in comments a guess at a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) for `(fib-calls n)` in terms of $\fibf{n}$.
+
+:::
+
+::: {#exr-lab6-5}
+
+Check your guess from @exr-lab6-4 at $n = 8$ in comments, using your `fib` and `fib-calls`.
+
+:::
 
 ### Calling once instead of twice
 
@@ -119,7 +141,7 @@ In comments, check your guess from Task 4 at $n = 8$, using your `fib` and `fib-
 A faster way keeps two consecutive Fibonacci numbers, and steps them along together:
 from $\fibf{i}$ and $\fibf{i+1}$, the next pair is $\fibf{i+1}$ and $\fibf{i} + \fibf{i+1}$.
 
-#### Task 6 {.unnumbered}
+::: {#exr-lab6-6}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `k`.
 If `k` is 1, it returns `a`.
@@ -132,10 +154,12 @@ Otherwise it calls itself once, with the next pair, `b` and `(+ a b)`, and with 
 
 Define `fib-iter`.
 
-#### Task 7 {.unnumbered}
+:::
+
+::: {#exr-lab6-7}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
-by calling your `fib-iter` from Task 6 with `a` and `b` both 1,
+by calling your `fib-iter` from @exr-lab6-6 with `a` and `b` both 1,
 which are $\fibf{1}$ and $\fibf{2}$,
 and with `k` equal to `n`.
 
@@ -145,10 +169,14 @@ and with `k` equal to `n`.
 
 Define `fast-fib`.
 
-#### Task 8 {.unnumbered}
+:::
 
-In comments, say how many calls of `fib-iter` evaluating `(fast-fib n)` makes,
+::: {#exr-lab6-8}
+
+Say in comments how many calls of `fib-iter` evaluating `(fast-fib n)` makes,
 counting the first one, and why.
+
+:::
 
 ### Timing the two
 
@@ -162,25 +190,32 @@ prints a line such as `cpu time: 0 real time: 0 gc time: 0`, then the value.
 Look at the `real time`.
 A time of 0 is not a mistake: it means less than one millisecond.
 
-#### Task 9 {.unnumbered}
+::: {#exr-lab6-9}
 
-In the interactions window, run `(time (fib 30))`, `(time (fib 35))`, `(time (fib 40))` and `(time (fast-fib 40))`.
+Four calls get timed: `(time (fib 30))`, `(time (fib 35))`, `(time (fib 40))`, and `(time (fast-fib 40))`.
+They go in the interactions window, not in your `lab6.rkt`, or the tests will evaluate them too.
 `(fib 40)` may take under a second to several seconds, depending on your computer.
-Do not put the `time` calls in your `lab6.rkt`, or the tests will run them too.
 
-In comments, write down the four times.
+Write down in comments the time each call takes in the interactions window.
 
-#### Task 10 {.unnumbered}
+:::
 
-In comments, say about how many times longer `(fib 40)` takes than `(fib 35)`.
+::: {#exr-lab6-10}
 
-#### Task 11 {.unnumbered}
+Say in comments about how many times longer `(fib 40)` takes than `(fib 35)`.
 
-In comments, use your formula from Task 4 and your answer to Task 8 to explain the difference between `(fib 40)` and `(fast-fib 40)`.
+:::
 
-#### Task 12 {.unnumbered}
+::: {#exr-lab6-11}
 
-In comments, use your [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) from Task 4 and $\fibf{40} / \fibf{35}$ to explain your answer to Task 10.
+Explain the difference between `(fib 40)` and `(fast-fib 40)` in comments by using your [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) from @exr-lab6-4 together with your answer to @exr-lab6-8. 
+:::
+
+::: {#exr-lab6-12}
+
+Explain your answer to @exr-lab6-10 in comments, using your [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) from @exr-lab6-4 and $\fibf{40} / \fibf{35}$.
+
+:::
 
 ## Wrapping up
 
@@ -192,7 +227,7 @@ Check that your `lab6.rkt`:
 - defines `fib`, `fib-calls`, `fib-iter` and `fast-fib`, each with a comment saying what it does;
 - uses no loops and no `set!`;
 - passes `lab6-test.rkt`;
-- has your answers to Tasks 3, 4, 5 and 8 to 12 as comments, and no `time` calls.
+- has your answers to Exercises [-@exr-lab6-3], [-@exr-lab6-4], [-@exr-lab6-5], and [-@exr-lab6-8] to [-@exr-lab6-12] as comments, and no `time` calls.
 
 ### Resources
 

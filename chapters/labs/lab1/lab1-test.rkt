@@ -51,7 +51,7 @@
 (define first-is-positive? (lookup 'first-is-positive?))
 
 ;; ------------------------------------------------------------
-;; Task 4: square
+;; Exercise 4: square
 ;; ------------------------------------------------------------
 
 (test-case "square 5" (check-equal? (square 5) 25))
@@ -59,7 +59,7 @@
 (test-case "square -4" (check-equal? (square -4) 16))
 
 ;; ------------------------------------------------------------
-;; Task 5: triple
+;; Exercise 5: triple
 ;; ------------------------------------------------------------
 
 (test-case "triple 4" (check-equal? (triple 4) 12))
@@ -67,7 +67,7 @@
 (test-case "triple -3" (check-equal? (triple -3) -9))
 
 ;; ------------------------------------------------------------
-;; Task 6: average
+;; Exercise 6: average
 ;; ------------------------------------------------------------
 
 (test-case "average 4 10" (check-equal? (average 4 10) 7))
@@ -76,7 +76,7 @@
 (test-case "average 1 2" (check-equal? (average 1 2) 3/2))
 
 ;; ------------------------------------------------------------
-;; Task 7: nonzero?
+;; Exercise 7: nonzero?
 ;; ------------------------------------------------------------
 
 (test-case "nonzero? 5" (check-true (nonzero? 5)))
@@ -84,7 +84,7 @@
 (test-case "nonzero? -5" (check-true (nonzero? -5)))
 
 ;; ------------------------------------------------------------
-;; Task 8: even-and-positive?
+;; Exercise 8: even-and-positive?
 ;; ------------------------------------------------------------
 
 (test-case "even-and-positive? 8" (check-true (even-and-positive? 8)))
@@ -93,7 +93,7 @@
 (test-case "even-and-positive? 0" (check-false (even-and-positive? 0)))
 
 ;; ------------------------------------------------------------
-;; Task 9: between-0-and-10?
+;; Exercise 9: between-0-and-10?
 ;; ------------------------------------------------------------
 
 (test-case "between-0-and-10? 7" (check-true (between-0-and-10? 7)))
@@ -103,21 +103,21 @@
 (test-case "between-0-and-10? -1" (check-false (between-0-and-10? -1)))
 
 ;; ------------------------------------------------------------
-;; Task 12: rest-items
+;; Exercise 12: rest-items
 ;; ------------------------------------------------------------
 
 (test-case "rest-items '(a b c)" (check-equal? (rest-items '(a b c)) '(b c)))
 (test-case "rest-items '(1)" (check-equal? (rest-items '(1)) '()))
 
 ;; ------------------------------------------------------------
-;; Task 13: third-item
+;; Exercise 13: third-item
 ;; ------------------------------------------------------------
 
 (test-case "third-item '(a b c d)" (check-equal? (third-item '(a b c d)) 'c))
 (test-case "third-item '(1 2 3)" (check-equal? (third-item '(1 2 3)) 3))
 
 ;; ------------------------------------------------------------
-;; Task 14: add-to-front
+;; Exercise 14: add-to-front
 ;; ------------------------------------------------------------
 
 (test-case "add-to-front 'x '(a b c)"
@@ -126,14 +126,14 @@
   (check-equal? (add-to-front 1 '()) '(1)))
 
 ;; ------------------------------------------------------------
-;; Task 15: make-pair
+;; Exercise 15: make-pair
 ;; ------------------------------------------------------------
 
 (test-case "make-pair 'a 'b" (check-equal? (make-pair 'a 'b) '(a b)))
 (test-case "make-pair 1 2" (check-equal? (make-pair 1 2) '(1 2)))
 
 ;; ------------------------------------------------------------
-;; Task 16: first-is-positive?
+;; Exercise 16: first-is-positive?
 ;; ------------------------------------------------------------
 
 (test-case "first-is-positive? '(3 4 5)"
