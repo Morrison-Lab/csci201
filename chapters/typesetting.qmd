@@ -16,10 +16,10 @@ including LaTeX, a Jupyter notebook and the equation editor in Microsoft Word or
 
 # Typed homework {#typed-homework}
 
-## Typing pays off {#why-type-your-homework}
+## Benefits of typing {#why-type-your-homework}
 
 Typing takes longer than writing by hand at first.
-It pays off in a few ways:
+It helps you in a few ways:
 
 - You can revise a proof without recopying it,
   so you are more likely to fix the step that bothers you.
