@@ -1,7 +1,7 @@
 ::: {#sol-pm1-subset-membership}
 
 (d).
-The [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of $A$ are $3$, $\set{4, 5}$ and $\emptyset$.
+The [elements](@mcs:def-element) of $A$ are $3$, $\set{4, 5}$ and $\emptyset$.
 Both $\emptyset$ and $3$ are elements of $A$,
 so $\set{\emptyset, 3} \subseteq A$.
 Option (a) is false
