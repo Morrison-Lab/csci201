@@ -6,7 +6,7 @@ Multiplication in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-19 20:57:20 (PST)
+Last modified: 2026-12-19 22:37:25 (PST)
 
 CSCI 201, Winter 2027. Week 7 lab.
 
@@ -43,7 +43,7 @@ At the top of `lab7.pdf`, please write “AI tools used:” followed by the name
 
 ### Playing the game
 
-Open the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4) in a web browser. Multiplication World opens once Addition World is finished, so start from your Lab 4 progress: open the game’s menu (the three lines at the top right), choose **Upload**, and pick the `nng-progress.json` you saved in Lab 4. The game keeps your progress only in the browser you play in, so download it again from the same menu before you leave the lab, as in [Lab 4](../../chapters/labs/lab4.llms.md#saving-your-progress).
+Open the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4) in a web browser. Multiplication World opens once Addition World is finished, so start from your [Lab 4](../../chapters/labs/lab4.llms.md) progress: open the game’s menu (the three lines at the top right), choose **Upload**, and pick the `nng-progress.json` you saved in Lab 4. The game keeps your progress only in the browser you play in, so download it again from the same menu before you leave the lab, as in [Lab 4](../../chapters/labs/lab4.llms.md#saving-your-progress).
 
 #### Task 1
 
@@ -64,7 +64,7 @@ The game calls (M1) `mul_zero` and (M2) `mul_succ`. Since ${\operatorname{succ}\
 In Tasks 2 to 4, prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by induction, on paper, typed. You may use:
 
 - (M1) and (M2);
-- the addition rules (A1) $a + 0 = a$ and (A2) $a + {\operatorname{succ}\mathopen{}\left(b\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ from Lab 4;
+- the addition rules (A1) $a + 0 = a$ and (A2) $a + {\operatorname{succ}\mathopen{}\left(b\right)\mathclose{}} = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ from [Lab 4](../../chapters/labs/lab4.llms.md#writing-the-proofs-on-paper);
 - the facts you proved in Lab 4’s Tasks 3 to 5: $0 + n = n$, ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}} + b = {\operatorname{succ}\mathopen{}\left(a + b\right)\mathclose{}}$ and $a + b = b + a$;
 - the fact (R) $(a + b) + c = (a + c) + b$, which the game calls `add_right_comm` (Addition World, level 5);
 - the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving.
