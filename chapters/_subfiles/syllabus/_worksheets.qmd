@@ -1,0 +1,17 @@
+#### Worksheets {.unnumbered}
+
+Most classes include a worksheet:
+guided practice that reinforces the day's concepts and prepares you for the exams.
+Please keep your worksheets organized and bring them to later classes.
+You are encouraged to work on worksheet problems with classmates,
+but each student submits their own work and should be able to explain it.
+I will post selected worksheet solutions after the submission deadline,
+and review common mistakes at the start of the next class.
+Most midterm and final exam questions will be adapted from worksheet problems.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+This description of the worksheets is adapted from the "Weekly Worksheets" section of
+the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267).
+:::
