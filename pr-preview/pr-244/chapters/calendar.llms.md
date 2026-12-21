@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-20 18:15:17 (PST)
+Last modified: 2026-12-20 18:21:08 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each topic below names its module, numbered in the order the course first teaches it. The module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
