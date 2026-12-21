@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-20 22:49:22 (PST)
+Last modified: 2026-12-21 03:56:12 (PST)
 
 > **NOTE:**
 >
@@ -83,7 +83,7 @@ Homework, labs, and exams test and measure the outcomes below. On completion of 
 
 &nbsp;
 
-- The ability to [count](https://morrison-lab.github.io/mcs/chapters/counting.html) the functions between [finite sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) with the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-addition-product), and to prove claims with the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-pigeonhole).
+- The ability to [count](https://morrison-lab.github.io/mcs/chapters/counting.html) the functions between [finite sets](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) with the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-addition-product), and to prove claims with the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-pigeonhole).
 - A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation).
 - A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
 

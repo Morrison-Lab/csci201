@@ -6,7 +6,7 @@ The topics of CSCI 201 build on each other
 
 Published
 
-Last modified: 2026-12-20 22:49:22 (PST)
+Last modified: 2026-12-21 03:56:12 (PST)
 
 This page shows how the topics of CSCI 201 build on each other. Its topics fall into a few threads, each drawn below: logic and proof, the discrete structures ([sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata), and recursion, which runs from [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) to [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) in Racket. The diagrams show where the threads meet. [Connecting CSCI 201 to Other Courses](../chapters/course-connections.llms.md) shows how the same topics build on earlier courses and feed later ones. For the finest detail, the [dependency tree](https://morrison-lab.github.io/mcs/dependency-tree.html) of the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes draws every definition and [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in those notes and the results each one uses.
 
@@ -82,7 +82,12 @@ Figure 1: The modules of CSCI 201, numbered in the order the course teaches the
 
 ## Topic by Topic
 
-There is one diagram per thread. Each box is a topic, colored by the notes site that teaches it, as in the module diagram. The module diagram above and the list below show the links between threads. A solid arrow follows the order the notes teach the topics in; a dashed arrow joins topics that the notes teach apart, where the later one uses the earlier one. Click a topic to open its notes.
+There is one diagram per thread. Each box is a topic, colored by the notes site that teaches it, as in the module diagram. The module diagram above and the list below show the links between threads. The arrows mean:
+
+- A solid arrow joins two CSCI 201 topics in the order the notes teach them.
+- A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them.
+
+Click a topic to open its notes.
 
 ### Logic and Proof
 

@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-20 22:49:22 (PST)
+Last modified: 2026-12-21 03:56:12 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each topic below names its module, numbered in the order the course first teaches it. The module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
@@ -14,7 +14,7 @@ The topics and dates of future lectures may change. The [syllabus](../chapters/s
 
 ## Topics week by week
 
-Each week’s diagram draws the topics its classes teach in bold, with the topics they build on. The colors and arrows are those of [How the Topics Connect](../chapters/topic-map.llms.md). Each week’s label in the table above links to its diagram.
+Each week’s diagram draws the topics its classes teach in bold, with the topics they build on. Each diagram’s caption says what that diagram’s arrow styles and box colors mean, and the [Mapping the Topics](../chapters/topic-map.llms.md) page shows all the topics at once. Each week’s label in the table above links to its diagram.
 
 ### Weeks 1 to 5
 
@@ -40,7 +40,7 @@ flowchart TB
   click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
 ```
 
-Figure 1: The topics of week 1, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 1: The topics of week 1, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box’s color names the notes site that teaches it: blue for Math for Computer Science and green for Introduction to Functional Programming. Click a topic to open its notes.
 
 #### Week 2
 
@@ -70,7 +70,7 @@ flowchart TB
   click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
 ```
 
-Figure 2: The topics of week 2, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 2: The topics of week 2, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Click a topic to open its notes.
 
 #### Week 3
 
@@ -103,7 +103,7 @@ flowchart TB
   click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
 ```
 
-Figure 3: The topics of week 3, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 3: The topics of week 3, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Click a topic to open its notes.
 
 #### Week 4
 
@@ -123,7 +123,7 @@ flowchart TB
   click t_strong_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction" "Open the notes" _blank
 ```
 
-Figure 4: The topics of week 4, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 4: The topics of week 4, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. Click a topic to open its notes.
 
 #### Week 5
 
@@ -157,7 +157,7 @@ flowchart TB
   click t_fp "https://morrison-lab.github.io/ifp/chapters/functional-programming.html" "Open the notes" _blank
 ```
 
-Figure 5: The topics of week 5, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 5: The topics of week 5, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box’s color names the notes site that teaches it: blue for Math for Computer Science and green for Introduction to Functional Programming. Click a topic to open its notes.
 
 ### Weeks 6 to 10
 
@@ -188,7 +188,7 @@ flowchart TB
   click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
 ```
 
-Figure 6: The topics of week 6, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 6: The topics of week 6, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Click a topic to open its notes.
 
 #### Week 7
 
@@ -208,7 +208,7 @@ flowchart TB
   click t_relations "https://morrison-lab.github.io/dsc/chapters/relations.html" "Open the notes" _blank
 ```
 
-Figure 7: The topics of week 7, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 7: The topics of week 7, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box’s color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. Click a topic to open its notes.
 
 #### Week 8
 
@@ -240,7 +240,7 @@ flowchart TB
   click t_dfs "https://morrison-lab.github.io/dsc/chapters/graph-search.html" "Open the notes" _blank
 ```
 
-Figure 8: The topics of week 8, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 8: The topics of week 8, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. Click a topic to open its notes.
 
 #### Week 9
 
@@ -280,7 +280,7 @@ flowchart TB
   click t_traversals "https://morrison-lab.github.io/dsc/chapters/trees.html" "Open the notes" _blank
 ```
 
-Figure 9: The topics of week 9, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 9: The topics of week 9, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box’s color names the notes site that teaches it: blue for Math for Computer Science, green for Introduction to Functional Programming, and orange for Discrete Structures for Computing. Click a topic to open its notes.
 
 #### Week 10
 
@@ -304,7 +304,7 @@ flowchart TB
   click t_automata "https://morrison-lab.github.io/dsc/chapters/dfa.html" "Open the notes" _blank
 ```
 
-Figure 10: The topics of week 10, in bold, and the topics they build on. Click a topic to open its notes.
+Figure 10: The topics of week 10, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Each box’s color names the notes site that teaches it: blue for Math for Computer Science and orange for Discrete Structures for Computing. Click a topic to open its notes.
 
 ## Term dates
 
