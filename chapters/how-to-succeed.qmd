@@ -75,10 +75,10 @@ in another course, a math club, or a contest.
 What you see is their experience,
 and experience is something you build:
 each problem you work through adds to yours.
-Over a ten-week quarter,
+Over the quarter,
 how steadily you improve matters more than where you start.
 Being good at mathematics does not mean solving every problem at once, either.
-People who are good at it got there by being stuck many times.
+Most people who are good at it got there by being stuck many times.
 
 ::: {.callout-note collapse="true"}
 #### Source
