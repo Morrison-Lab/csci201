@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-20 17:36:30 (PST)
+Last modified: 2026-12-20 19:21:58 (PST)
 
 > **NOTE:**
 >
@@ -192,14 +192,26 @@ Mathematics departments usually call the subject *discrete mathematics*, and com
 
 - Western Washington University’s [MATH 309 *Introduction to Proof in Discrete Mathematics*](https://morrison-lab.github.io/swc/course/MATH-309.html) covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), counting and [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) theory. Branko Ćurgus’s [Winter 2019 course site](https://faculty.curgus.wwu.edu/Courses/309_201910/309.html) posts its daily topics, exercise lists and final exam topics.
 - Western Washington University’s [CISS 301 *Discrete Structures for Cybersecurity*](https://morrison-lab.github.io/swc/course/CISS-301.html) covers much the same discrete mathematics and automata, with [modular arithmetic](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-congruence) in place of [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming).
+
+&nbsp;
+
 - MIT’s [6.042J *Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/) (Spring 2015, on MIT OpenCourseWare), with recorded lectures, readings and problem sets. Its [Fall 2010 run](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/) posts 25 full lectures by Tom Leighton and Marten van Dijk, on proofs, [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), graphs, relations, recurrences, counting and probability.
-- Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets. Its [Fall 2019 run](https://web.stanford.edu/class/archive/cs/cs103/cs103.1202/) posts the slides of all its lectures, its proof-writing guides and checklists, and practice midterms and finals as PDFs.
+
+&nbsp;
+
+- Stanford’s [CS 103 *Mathematical Foundations of Computing*](https://web.stanford.edu/class/cs103/), with lecture slides and problem sets. Its [Fall 2019 run](https://web.stanford.edu/class/archive/cs/cs103/cs103.1202/) posts the slides of all its lectures, its proof-writing guides and checklists, and practice midterms and finals as PDFs. Its one-unit companion workshop, [CS 103A *Math Problem-Solving Strategies*](https://web.stanford.edu/class/cs103a/) (Winter 2020), posts ten sets of small-group class problems with solutions, on proofs, logic, relations, functions, graphs, induction, and automata.
 - The University of Washington’s [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/), with lecture slides and homework from past quarters.
+
+&nbsp;
+
 - Stanford’s [Math 61DM *Modern Mathematics: Discrete Methods*](https://stanford.edu/~jacobfox/61DM) (Fall 2018), a rigorous first-year introduction to [linear algebra](https://en.wikipedia.org/wiki/Linear_algebra) and discrete mathematics. Many of its lectures follow Jiří Matoušek’s [*Thirty-three Miniatures*](https://kam.mff.cuni.cz/~matousek/stml-53-matousek-1.pdf), which applies linear algebra to problems about counting, codes and [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges). Jacob Fox’s [syllabus](https://stanford.edu/~jacobfox/61DMfiles/Math61DMSyllabusFall2018.pdf) schedules each lecture, and the [course files](https://stanford.edu/~jacobfox/61DMfiles/) hold its homework, some solutions, practice exams and handouts on counting, inclusion-exclusion and generating functions. It goes well past CSCI 201, so read it after this course.
 
 [Functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming):
 
 - Western Washington University’s [CSCI 301 *Formal Languages and Functional Programming*](https://morrison-lab.github.io/swc/course/CSCI-301.html), last offered in Fall 2026, taught [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), proof techniques and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) with a [functional](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language. CSCI 201, CSCI 305 and CSCI 401 took over its topics ([Connecting CSCI 201 to Other Courses](../chapters/course-connections.llms.md)). Scott Wehrwein’s [Spring 2025 course site](https://facultyweb.cs.wwu.edu/~wehrwes/courses/csci301_25s/) posts lecture notes, [Racket](https://racket-lang.org/) code and labs.
+
+&nbsp;
+
 - Stanford’s [CS 107 *Programming Paradigms*](https://see.stanford.edu/Course/CS107) (Spring 2008, on Stanford Engineering Everywhere), whose recorded lectures 19 to 23 and handouts introduce [Scheme](https://www.scheme.org/), [Racket](https://racket-lang.org/)’s parent language.
 - Stanford’s [CS 242 *Programming Languages*](https://stanford-cs242.github.io/f19/) (Fall 2019), with lecture notes on the lambda calculus and functional programming.
 - Stanford’s [CS 99 *Functional Programming and Theorem Proving in Lean 4*](https://web.stanford.edu/class/cs99/), which carries functional programming over to writing proofs.
@@ -331,6 +343,7 @@ I commit to:
 
 - giving you time to think before you are put on the spot;
 - posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- reading your answers to the last question on each worksheet, which topic you would like more practice with, and starting the next class with the most common ones;
 - reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
 - summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
 
