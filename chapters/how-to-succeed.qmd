@@ -67,6 +67,28 @@ on a homework problem, a step in a proof, or a definition that seems wrong.
 That is a normal part of learning mathematics,
 and how you respond to it matters.
 
+Being stuck does not mean you lack a talent for mathematics.
+In the first weeks,
+some classmates will seem to find [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) easy.
+Often they have written proofs before,
+in another course, a math club, or a contest.
+What you see is their experience,
+and experience is something you build:
+each problem you work through adds to yours.
+Over a ten-week quarter,
+how steadily you improve matters more than where you start.
+Being good at mathematics does not mean solving every problem at once, either.
+People who are good at it got there by being stuck many times.
+
+::: {.callout-note collapse="true"}
+#### Source
+
+The advice not to mistake experience for talent is adapted from
+the "Mental Traps to Avoid" slides of
+[Week 1 of Stanford's CS 103A](https://web.stanford.edu/class/cs103a/handouts/SlidesWeek1.pdf),
+which says, "Never Confuse Experience for Talent".
+:::
+
 You can ask for help too early.
 If you ask before trying anything,
 you miss the practice of choosing a technique and finding out where it fails,
