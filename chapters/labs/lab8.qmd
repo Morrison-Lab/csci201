@@ -12,21 +12,31 @@ subtitle: "Relations as lists of pairs"
 CSCI 201, Winter 2027.
 Week 8 lab.
 
+## Purpose
+
+In this lab you store a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) in Racket as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs ([tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple) of length two), and write [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that find its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation), compose two relations, and test whether a relation is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive).
+
+For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
+here is the part this lab practices:
+
+- Mathematical definitions: relations stored as lists of pairs.
+- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket functions on relations.
+
 ## Before you start
 
 ### The big idea
 
 A [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs,
-so the recursion you used on lists in Lab 5 works on relations too.
+so the recursion you used on lists in [Lab 5](lab5.qmd) works on relations too.
 In this lab you write the [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) and the [composition of relations](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition),
 then use them to test a relation for transitivity,
 as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in the notes says you can.
 
-### What you submit
+### Submission
 
 Submit one file, `lab8.rkt`, on Canvas by the deadline.
 Start from [`lab8.rkt`](lab8/lab8.rkt), put your name on its `Name:` line,
-and write your answers that are not code as comments under its label for each task, such as `;; Task 1`.
+and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. 
 Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
 The syllabus's rules on
@@ -61,7 +71,7 @@ Do not use `map`, `filter`, `foldl`, `foldr`, `remove-duplicates` or [loops](htt
 write out the recursion yourself.
 You may define helper [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) of your own.
 
-## Tasks
+## Exercises
 
 ### Storing a relation
 
@@ -78,10 +88,9 @@ For example, the relation "less than" on $\set{1, 2, 3, 4}$ is
 `(member x L)` returns `#f` when `x` is not an element of the list `L`,
 and something other than `#f` when it is.
 
-#### Task 1 {.unnumbered}
+::: {#exr-lab8-1}
 
-Define `targets`,
-which takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and a value `a`,
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `targets` takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and a value `a`,
 and returns the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of every `b` with `(a b)` in `R`,
 in the order the pairs appear in `R`:
 
@@ -90,24 +99,33 @@ in the order the pairs appear in `R`:
 (targets '((a x) (b x) (a y)) 'c)  ; returns '()
 ```
 
+Define `targets`.
+
+:::
+
 ### Inverses
 
 The [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) $\invn{R}$ of a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$
 reverses each pair of $R$.
 
-#### Task 2 {.unnumbered}
+::: {#exr-lab8-2}
 
-Define `inverse`,
-which takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) and returns its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation),
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `inverse` takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) and returns its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation),
 with the pairs in the same order:
 
 ```racket
 (inverse '((a x) (b y)))  ; returns '((x a) (y b))
 ```
 
-#### Task 3 {.unnumbered}
+Define `inverse`.
 
-In a comment, say what `(inverse (inverse R))` returns, and why.
+:::
+
+::: {#exr-lab8-3}
+
+Say in a comment what `(inverse (inverse R))` returns, and why.
+
+:::
 
 ### Composition
 
@@ -120,35 +138,44 @@ so a pair of $Q \compose R$ is added only when it is not there already.
 
 You write `compose` in three steps.
 
-#### Task 4 {.unnumbered}
+::: {#exr-lab8-4}
 
-Define `add-all`,
-which takes two [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L` and `M`,
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `add-all` takes two [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L` and `M`,
 and returns `M` with each element of `L` that is not already in `M` added, in any order:
 
 ```racket
 (add-all '(1 2) '(2 3))  ; returns '(1 2 3), in some order
 ```
 
-#### Task 5 {.unnumbered}
+Define `add-all`.
 
-Define `pair-with`,
-which takes a value `a` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L`,
+:::
+
+::: {#exr-lab8-5}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `pair-with` takes a value `a` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) `L`,
 and returns the list of the pairs `(a e)`, one for each element `e` of `L`, in order:
 
 ```racket
 (pair-with 'a '(x y))  ; returns '((a x) (a y))
 ```
 
-#### Task 6 {.unnumbered}
+Define `pair-with`.
 
-Define `compose`,
-which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `Q` and `R`,
+:::
+
+::: {#exr-lab8-6}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `compose` takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `Q` and `R`,
 and returns $Q \compose R$, with each pair once, in any order:
 
 ```racket
 (compose '((x p) (y p)) '((a x) (a y)))  ; returns '((a p))
 ```
+
+Define `compose`.
+
+:::
 
 ### Testing for transitivity
 
@@ -157,10 +184,9 @@ when every pair of $R$ is a pair of $Q$.
 The notes prove that
 [a relation $R$ on a set is transitive if and only if $R \compose R$ is a subset of $R$](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#thm-transitive-composition).
 
-#### Task 7 {.unnumbered}
+::: {#exr-lab8-7}
 
-Define `subrelation?`,
-which takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and `Q`,
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `subrelation?` takes two [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R` and `Q`,
 and returns `#t` if every pair of `R` is a pair of `Q`, and `#f` otherwise:
 
 ```racket
@@ -168,7 +194,9 @@ and returns `#t` if every pair of `R` is a pair of `Q`, and `#f` otherwise:
 (subrelation? '((a x) (a y)) '((a x)))  ; returns #f
 ```
 
-#### Task 8 {.unnumbered}
+Define `subrelation?`.
+
+:::
 
 A [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $R$ on a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) is
 [antisymmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric)
@@ -176,50 +204,70 @@ if $\relates{R}{a}{b}$ and $\relates{R}{b}{a}$ together imply $a = b$.
 To test it, go through the pairs $(a, b)$ of `R`, and ask, for each one,
 whether $a = b$ or $(b, a)$ is not in `R`.
 
-Define `antisymmetric?`,
-which takes a relation `R`
-and returns `#t` if it is antisymmetric, and `#f` otherwise:
+::: {#exr-lab8-8}
+
+The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `antisymmetric?` takes a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) `R`
+and returns `#t` if it is [antisymmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric), and `#f` otherwise:
 
 ```racket
 (antisymmetric? '((a a) (a b)))  ; returns #t
 (antisymmetric? '((a b) (b a)))  ; returns #f
 ```
 
-#### Task 9 {.unnumbered}
+Define `antisymmetric?`.
+
+:::
+
+::: {#exr-lab8-9}
 
 Let `lt` be the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) "less than" on $\set{1, 2, 3, 4}$, as in [Storing a relation](#storing-a-relation),
 and let `s5` be the relation on $\set{1, 2, 3, 4}$ that relates $a$ to $b$ when $a + b = 5$.
 
 Write `s5` as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs, in any order, and put the definitions of `lt` and `s5` in your `lab8.rkt`.
 
-#### Task 10 {.unnumbered}
+:::
 
-In a comment, find $\text{lt} \compose \text{lt}$ by hand.
+::: {#exr-lab8-10}
 
-#### Task 11 {.unnumbered}
+Find $\text{lt} \compose \text{lt}$ by hand, in a comment.
 
-In a comment, say in words when $\text{lt} \compose \text{lt}$ relates $a$ to $b$.
+:::
 
-#### Task 12 {.unnumbered}
+::: {#exr-lab8-11}
 
-In a comment, find $\text{s5} \compose \text{s5}$ by hand.
+Say in words, in a comment, when $\text{lt} \compose \text{lt}$ relates $a$ to $b$.
 
-#### Task 13 {.unnumbered}
+:::
 
-In a comment, state what `compose` returns for `lt` and `lt`, and for `s5` and `s5`,
-and whether each matches your hand answer.
-There is no need to paste the output.
-Its pairs may come out in a different order.
+::: {#exr-lab8-12}
 
-#### Task 14 {.unnumbered}
+Find $\text{s5} \compose \text{s5}$ by hand, in a comment.
 
-In a comment, use `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive) [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \compose R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of $R$
-to decide whether each of `lt` and `s5` is transitive.
+:::
 
-#### Task 15 {.unnumbered}
+::: {#exr-lab8-13}
 
-In a comment, use `antisymmetric?` to decide whether each of `lt` and `s5` is [antisymmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric),
+There is no need to paste the output of `compose`, 
+and its pairs may come out in a different order.
+
+State in a comment what `compose` returns for `lt` and `lt`, and for `s5` and `s5`,
+and whether each matches your answer to @exr-lab8-10 or @exr-lab8-12.
+
+:::
+
+::: {#exr-lab8-14}
+
+Decide in a comment whether each of `lt` and `s5` is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive),
+using `subrelation?` and the [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) that $R$ is transitive [if and only if](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-iff) $R \compose R$ is a [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset) of $R$.
+
+:::
+
+::: {#exr-lab8-15}
+
+Decide in a comment whether each of `lt` and `s5` is [antisymmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-antisymmetric), using `antisymmetric?`,
 and for each one that is not, name two pairs that show it.
+
+:::
 
 ## Wrapping up
 
@@ -232,7 +280,7 @@ Check that your `lab8.rkt`:
 - defines `lt` and `s5`;
 - uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
 - passes `lab8-test.rkt`;
-- has your answers to Tasks 3 and 10 to 15 as comments.
+- has your answers to Exercises [-@exr-lab8-3] and [-@exr-lab8-10] to [-@exr-lab8-15] as comments.
 
 ### Resources
 

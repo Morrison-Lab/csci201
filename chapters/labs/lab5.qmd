@@ -6,6 +6,16 @@ subtitle: "Recursion on lists"
 CSCI 201, Winter 2027.
 Week 5 lab.
 
+## Purpose
+
+In this lab you write recursive Racket [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): you add up a list, remove every copy of a value, reverse a list and trace the reversal by hand, and sort a list by inserting.
+For the first of these functions you answer three questions that guide its design.
+
+For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
+here is the part this lab practices:
+
+- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): recursive Racket functions on lists.
+
 ## Before you start
 
 ### The big idea
@@ -17,11 +27,11 @@ and otherwise combine the first element with the answer for the rest.
 In this lab you write five functions this way,
 ending with a sorting [algorithm](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-algorithm).
 
-### What you submit
+### Submission
 
 Submit one file, `lab5.rkt`, on Canvas by the deadline.
 Start from [`lab5.rkt`](lab5/lab5.rkt), put your name on its `Name:` line,
-and write your answers that are not code as comments under its label for each task, such as `;; Task 1`.
+and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. 
 Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
 The syllabus's rules on
@@ -56,7 +66,7 @@ Do not use `map`, `filter`, `foldl`, `foldr` or loops such as `for`,
 and do not use Racket's own `reverse`, `remove`, `remove*` or `sort`:
 write out the recursion yourself.
 
-## Tasks
+## Exercises
 
 ### Three questions
 
@@ -68,7 +78,7 @@ and how it turns that call's result into its own answer (the **combination**).
 For a function on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), the base case is usually the empty list,
 and the recursive call is usually on the `rest`.
 
-#### Task 1 {.unnumbered}
+::: {#exr-lab5-1}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `sum-list` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers and returns their sum:
 
@@ -77,15 +87,19 @@ The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-fu
 (sum-list '())         ; returns 0
 ```
 
-In comments, answer the three questions for `sum-list`.
+Answer the three questions for `sum-list` in comments.
 
-#### Task 2 {.unnumbered}
+:::
 
-Define `sum-list`.
+::: {#exr-lab5-2}
+
+Define `sum-list`, so that it returns the sums that @exr-lab5-1 shows.
+
+:::
 
 ### Leaving elements out
 
-#### Task 3 {.unnumbered}
+::: {#exr-lab5-3}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `remove-all` takes a value `x` and a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list),
 and returns the list with every element equal to `x` left out,
@@ -103,9 +117,11 @@ one when its first element equals `x`, and one when it does not.
 
 Define `remove-all`.
 
+:::
+
 ### Reversing a list
 
-#### Task 4 {.unnumbered}
+::: {#exr-lab5-4}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `rev` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and returns its elements in the opposite order:
 
@@ -122,20 +138,27 @@ so the element must be in a list of its own:
 
 Define `rev`.
 
-#### Task 5 {.unnumbered}
+:::
 
-In comments, trace `(rev '(1 2 3))` by hand,
-writing one line for each step, as the notes do for
-[appending two lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#exm-append):
-first replace each call to `rev` by what it returns in terms of a smaller call,
+::: {#exr-lab5-5}
+
+A trace by hand has one line for each step, as the notes' trace of
+[appending two lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#exm-append) does:
+it first replaces each call to `rev` by what it returns in terms of a smaller call,
 down to `(rev '())`,
-then evaluate the `append`s, innermost first.
+and then evaluates the `append`s, innermost first.
 A [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) such as `(list 3)` may stay as it is
 until an `append` joins it.
 
-#### Task 6 {.unnumbered}
+Give a trace of `(rev '(1 2 3))` by hand in comments.
 
-In comments, say how many calls to `rev` evaluating `(rev '(1 2 3))` makes, counting the first one.
+:::
+
+::: {#exr-lab5-6}
+
+Say in comments how many calls to `rev` evaluating `(rev '(1 2 3))` makes, counting the first one.
+
+:::
 
 ### Sorting by inserting
 
@@ -145,7 +168,7 @@ such as `'(2 4 4 6)`.
 To sort a list, sort its `rest`,
 then put its `first` element into the right place in that sorted list.
 
-#### Task 7 {.unnumbered}
+::: {#exr-lab5-7}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `insert` takes a number `x` and a sorted [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers,
 and returns the sorted list with `x` added in its place:
@@ -161,7 +184,9 @@ If not, it goes somewhere in the `rest`.
 
 Define `insert`.
 
-#### Task 8 {.unnumbered}
+:::
+
+::: {#exr-lab5-8}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `insertion-sort` takes a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of numbers
 and returns the same numbers, sorted:
@@ -170,9 +195,9 @@ and returns the same numbers, sorted:
 (insertion-sort '(5 3 5 1 3))  ; returns '(1 3 3 5 5)
 ```
 
-Use your `insert` from Task 7.
+Define `insertion-sort`, using your `insert` from @exr-lab5-7.
 
-Define `insertion-sort`.
+:::
 
 ## Wrapping up
 
@@ -184,7 +209,7 @@ Check that your `lab5.rkt`:
 - defines `sum-list`, `remove-all`, `rev`, `insert` and `insertion-sort`, each with a comment saying what it does;
 - uses none of the [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) the rules forbid;
 - passes `lab5-test.rkt`;
-- has your answers to Task 1, the trace for Task 5 and the count for Task 6 as comments.
+- has your answers to Exercises [-@exr-lab5-1], [-@exr-lab5-5], and [-@exr-lab5-6] as comments.
 
 ### Resources
 

@@ -49,7 +49,7 @@
        (equal? (sort (map ~a a) string<?) (sort (map ~a b) string<?))))
 
 ;; ------------------------------------------------------------
-;; Task 5: distribute
+;; Exercise 5: distribute
 ;; ------------------------------------------------------------
 
 (test-case "distribute 7 onto three lists"
@@ -62,7 +62,7 @@
   (check-equal? (distribute 'a '(())) '((a))))
 
 ;; ------------------------------------------------------------
-;; Task 6: sublists
+;; Exercise 6: sublists
 ;; ------------------------------------------------------------
 
 (test-case "sublists of the empty list"
@@ -80,7 +80,7 @@
            (1 2 3 4))))
 
 ;; ------------------------------------------------------------
-;; Task 7: element-ordered?
+;; Exercise 7: element-ordered?
 ;; ------------------------------------------------------------
 
 (test-case "element-ordered? '(1 2 3) '(1 2 4)"
@@ -95,7 +95,7 @@
   (check-false (element-ordered? '(2) '(1))))
 
 ;; ------------------------------------------------------------
-;; Task 8: length-ordered?
+;; Exercise 8: length-ordered?
 ;; ------------------------------------------------------------
 
 (test-case "length-ordered? shorter first"
@@ -111,7 +111,7 @@
                 '((5 5) (1 2 3) (3 2 1) (1 1 1 1))))
 
 ;; ------------------------------------------------------------
-;; Task 9: subsets
+;; Exercise 9: subsets
 ;; ------------------------------------------------------------
 
 (test-case "subsets of the empty list"

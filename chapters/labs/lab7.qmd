@@ -13,6 +13,16 @@ subtitle: "Multiplication in the Natural Number Game"
 CSCI 201, Winter 2027.
 Week 7 lab.
 
+## Purpose
+
+In this lab you prove the laws of multiplication by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), a game played in the Lean [proof assistant](lab4.qmd#def-proof-assistant).
+You then write three of the [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper and compare the paper proof that multiplication is commutative with its Lean version.
+
+For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
+here is the part this lab practices:
+
+- [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): induction, in Lean and on paper.
+
 ## Before you start
 
 ### The big idea
@@ -25,14 +35,14 @@ In this lab you prove facts about multiplication in the game,
 then write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper,
 as proofs by induction in the style of the course notes.
 
-### What you submit
+### Submission
 
 Submit two files on Canvas by the deadline:
 
-- `nng-progress.json`, your game progress, downloaded from the game after you finish Task 1;
-- `lab7.pdf`, your typed answers to Tasks 2 to 5, made with any tool you like.
+- `nng-progress.json`, your game progress, downloaded from the game after you finish @exr-lab7-1;
+- `lab7.pdf`, your typed answers to Exercises [-@exr-lab7-2], [-@exr-lab7-3], [-@exr-lab7-4], and [-@exr-lab7-5], made with any tool you like.
 
-The game checks Task 1 itself,
+The game checks @exr-lab7-1 itself,
 so the PDF needs nothing for it.
 
 The syllabus's rules on
@@ -48,16 +58,16 @@ Naming the AI tools that you used is a request, not a graded rule.
 
 In this lab, your answers and code are your Lean [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) in the game and your written proofs in `lab7.pdf`.
 
-At the top of `lab7.pdf`, please write "AI tools used:" followed by the name of each AI tool that you used anywhere in this lab, Task 1 included, or "none".
+At the top of `lab7.pdf`, please write "AI tools used:" followed by the name of each AI tool that you used anywhere in this lab, @exr-lab7-1 included, or "none".
 
-## Tasks
+## Exercises
 
 ### Playing the game
 
 Open the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4) in a web browser.
 Multiplication World opens
 once Addition World is finished,
-so start from your Lab 4 progress:
+so start from your [Lab 4](lab4.qmd) progress:
 open the game's menu (the three lines at the top right),
 choose **Upload**,
 and pick the `nng-progress.json` you saved in Lab 4.
@@ -66,9 +76,11 @@ so download it again from the same menu
 before you leave the lab,
 as in [Lab 4](lab4.qmd#saving-your-progress).
 
-#### Task 1 {.unnumbered}
+::: {#exr-lab7-1}
 
-Finish all 9 levels of Multiplication World. 
+Solve all 9 levels of Multiplication World. 
+
+:::
 
 ### Writing the proofs on paper
 
@@ -88,15 +100,18 @@ The game calls (M1) `mul_zero` and (M2) `mul_succ`.
 Since $\successorf{b}$ is $b + 1$,
 rule (M2) says that $a$ times $b + 1$ is $a$ times $b$, plus one more $a$.
 
-In Tasks 2 to 4, prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by induction, on paper, typed.
+In Exercises [-@exr-lab7-2], [-@exr-lab7-3], and [-@exr-lab7-4], prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), on paper, typed.
 You may use:
 
 - (M1) and (M2);
-- the addition rules (A1) $a + 0 = a$ and (A2) $a + \successorf{b} = \successorf{a + b}$ from Lab 4;
-- the facts you proved in Lab 4's Tasks 3 to 5: $0 + n = n$, $\successorf{a} + b = \successorf{a + b}$ and $a + b = b + a$;
+- the addition rules (A1) $a + 0 = a$ and (A2) $a + \successorf{b} = \successorf{a + b}$ from [Lab 4](lab4.qmd#writing-the-proofs-on-paper);
+- the facts you proved in Lab 4's Exercises 3 to 5:
+  - $0 + n = n$;
+  - $\successorf{a} + b = \successorf{a + b}$;
+  - $a + b = b + a$;
 - the fact (R) $(a + b) + c = (a + c) + b$,
   which the game calls `add_right_comm` (Addition World, level 5);
-- the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the tasks before the one you are proving.
+- the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and the exercises before the one you are proving.
 
 Each rule and fact holds for all its variables in $\nonnegints$,
 so you may apply it with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of a variable,
@@ -107,7 +122,7 @@ a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-pro
 and an inductive step that supposes $P(k)$ and proves $P(\successorf{k})$.
 Write each equation on its own line,
 and give the reason for each step in parentheses after it,
-such as (M2), (induction hypothesis) or (Task 2).
+such as (M2), (induction hypothesis), or (@exr-lab7-2).
 Using a rule left to right replaces its left side by its right side, as written above.
 When you use a rule from right to left,
 say so, as in (M1, used right to left).
@@ -115,31 +130,37 @@ You may prove an equation as one chain from its left side to its right side,
 or as two chains, one from each side, that reach the same expression.
 Replacing a term by one equal to it needs no other reason.
 
-#### Task 2 {.unnumbered}
+::: {#exr-lab7-2}
 
 Prove that $0 \mult n = 0$ for every $n$ in $\nonnegints$.
 
-#### Task 3 {.unnumbered}
+:::
 
-Prove that $\successorf{a} \mult b = a \mult b + b$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in $\nonnegints$.
-Fix $a$,
-and use induction on $b$.
+::: {#exr-lab7-3}
 
-#### Task 4 {.unnumbered}
+Prove that $\successorf{a} \mult b = a \mult b + b$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in $\nonnegints$,
+by fixing $a$ and using [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $b$.
 
-Prove that $a \mult b = b \mult a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in $\nonnegints$.
-Fix $a$,
-and use induction on $b$.
+:::
 
-#### Task 5 {.unnumbered}
+::: {#exr-lab7-4}
 
-Compare your Lean proof of `mul_comm` (Multiplication World, level 4) with your paper proof in Task 4. 
-For each tactic in the Lean proof,
-and for each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`,
-name the line or part of the paper proof that does the same job.
+Prove that $a \mult b = b \mult a$ [for all](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-universal-quantifier) $a$ and $b$ in $\nonnegints$,
+by fixing $a$ and using [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $b$.
+
+:::
+
+::: {#exr-lab7-5}
+
+Set your Lean proof of `mul_comm` (Multiplication World, level 4) beside your paper proof in @exr-lab7-4. 
 In the game, `rw` does not close a goal by itself:
 `rfl` closes it
 once both sides are the same.
+
+Name the line or part of the paper proof that does the same job as each tactic in the Lean proof
+and as each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`.
+
+:::
 
 ## Wrapping up
 
@@ -149,11 +170,11 @@ Check that:
 
 - the game shows all 9 levels of Multiplication World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lab7.pdf` has your name and your answers to Tasks 2 to 5;
+- `lab7.pdf` has your name and your answers to Exercises [-@exr-lab7-2], [-@exr-lab7-3], [-@exr-lab7-4], and [-@exr-lab7-5];
 - `lab7.pdf` starts with your "AI tools used:" line,
   naming each tool or "none"
   (a request: no points depend on it);
-- each step of Tasks 2 to 4 gives its reason.
+- each step of Exercises [-@exr-lab7-2], [-@exr-lab7-3], and [-@exr-lab7-4] gives its reason.
 
 ### Resources
 

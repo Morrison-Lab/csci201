@@ -14,49 +14,49 @@
 ;; Check your work by running lab9-test.rkt.
 ;; ------------------------------------------------------------
 
-;; Task 1
+;; Exercise 1
 
 
-;; Task 2
+;; Exercise 2
 
 
-;; Task 3
+;; Exercise 3
 
 
-;; Task 4
+;; Exercise 4
 
 
-;; Task 5
+;; Exercise 5
 
 
-;; Task 6
+;; Exercise 6
 
 
-;; Task 7
+;; Exercise 7
 
 
-;; Task 8
+;; Exercise 8
 
 
-;; Task 9
+;; Exercise 9
 
 
-;; Task 10
+;; Exercise 10
 
 
-;; Task 11
+;; Exercise 11
 
 
-;; Task 12
+;; Exercise 12
 
 
-;; Task 13
+;; Exercise 13
 
 
-;; Task 14
+;; Exercise 14
 
 
-;; Task 15
+;; Exercise 15
 
 
-;; Task 16
+;; Exercise 16

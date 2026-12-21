@@ -6,6 +6,16 @@ subtitle: "Approximating pi with recursion"
 CSCI 201, Winter 2027.
 Week 2 lab.
 
+## Purpose
+
+In this lab you write a recursive Racket [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that adds up the terms of a series for pi.
+You then find how many terms the sum needs as the tolerance shrinks, and see how Racket prints exact and inexact numbers.
+
+For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
+here is the part this lab practices:
+
+- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): a recursive Racket function.
+
 ## Before you start
 
 ### The big idea
@@ -15,11 +25,11 @@ until they are small enough
 can be written as a recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function),
 whose [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) carry everything the loop would have kept in variables.
 
-### What you submit
+### Submission
 
 Submit one file, `lab2.rkt`, on Canvas by the deadline.
 Start from [`lab2.rkt`](lab2/lab2.rkt),
-and write your answers that are not code as comments under its label for each task, such as `;; Task 1`.
+and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. 
 Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what the function takes and what it returns.
 
 The syllabus's rules on
@@ -47,7 +57,7 @@ the TA also reads your file.
 Run the tests as often as you like while you work.
 Save the checklist under "Before you submit" for the end.
 
-## Tasks
+## Exercises
 
 ### The series
 
@@ -69,17 +79,21 @@ At the start, the next term is $4/1$ and nothing has been added yet:
 | -4.0 | 3.0 | 4.0 |
 | 4.0 | 5.0 | 2.667 |
 
-#### Task 1
+::: {#exr-lab2-1}
 
-In comments, write the next three rows of the table, with each sum to three decimal places.
+Give the next three rows of the table in comments, with each sum to three decimal places.
 
-#### Task 2
+:::
 
-In comments, say in words how each row of the table is made from the row before it.
+::: {#exr-lab2-2}
+
+Explain in words, in comments, how each row of the table is made from the row before it.
+
+:::
 
 ### Writing the recursion
 
-#### Task 3
+::: {#exr-lab2-3}
 
 The recursive [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
 
@@ -99,7 +113,9 @@ the recursion does the repeating.
 
 Define `pi-sum`.
 
-#### Task 4
+:::
+
+::: {#exr-lab2-4}
 
 The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)
 
@@ -111,41 +127,46 @@ calls `pi-sum` on the first row of the table.
 `make-pi` must *return* its answer, not print it,
 so that `(+ (make-pi 0.1) (make-pi 0.1))` works.
 
-Define `make-pi`.
-It should return, for example:
+Define `make-pi`,
+so that `(make-pi 0.1)` returns `3.09162380666784` and `(make-pi 0.001)` returns `3.1410926536210413`.
 
-```racket
-(make-pi 0.1)    ; returns 3.09162380666784
-(make-pi 0.001)  ; returns 3.1410926536210413
-```
+:::
 
-### How fast it converges
+### Speed of convergence
 
-#### Task 5
+::: {#exr-lab2-5}
 
 You can find out how many terms `make-pi` adds up by reasoning about when $4/d$ becomes smaller than the tolerance,
 or by writing a second [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), such as `pi-count`,
 that recurses the same way with one more [argument](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) that counts the terms.
 Keep `pi-sum` as it is, with the four arguments above, since the tests call it.
 
-In comments, say how many terms `(make-pi 0.1)` and `(make-pi 0.001)` each add up before they stop,
+Give in comments the number of terms that `(make-pi 0.1)` and `(make-pi 0.001)` each add up before they stop,
 not counting the first term that is too small.
 
-#### Task 6
+:::
 
-In comments, explain how the number of terms grows as the tolerance gets smaller:
+::: {#exr-lab2-6}
+
+Explain in comments how the number of terms grows as the tolerance gets smaller:
 what happens to the work when you ask for one more correct decimal place?
 
-#### Task 7
+:::
+
+::: {#exr-lab2-7}
 
 The table starts from `4.0` and `1.0`, not `4` and `1`.
 Try `(pi-sum 4 1 0 0.1)` in the interactions window.
 
-In comments, write what `(pi-sum 4 1 0 0.1)` returns, as DrRacket prints it.
+Give in comments the value `(pi-sum 4 1 0 0.1)` returns, as DrRacket prints it.
 
-#### Task 8
+:::
 
-In comments, explain why the value you found in Task 7 looks different from the value `(make-pi 0.1)` returns.
+::: {#exr-lab2-8}
+
+Explain in comments why the value you found in @exr-lab2-7 looks different from the value `(make-pi 0.1)` returns.
+
+:::
 
 ## Wrapping up
 
@@ -156,7 +177,7 @@ Check that your `lab2.rkt`:
 - starts with `#lang racket`;
 - defines `pi-sum` and `make-pi`, each with a comment saying what it does;
 - passes `lab2-test.rkt`;
-- has your answers to Tasks 1, 2, 5, 6, 7 and 8 as comments;
+- has your answers to Exercises [-@exr-lab2-1], [-@exr-lab2-2], [-@exr-lab2-5], [-@exr-lab2-6], [-@exr-lab2-7], and [-@exr-lab2-8] as comments;
 - is indented the way DrRacket indents it:
   select all of it (Ctrl+A, or Cmd+A on a Mac) and press Tab.
 
@@ -169,4 +190,5 @@ Check that your `lab2.rkt`:
 ### Source
 
 Adapted from Kameron Decker Harris's Lab 2 for CSCI 201 at Western Washington University, Fall 2026.
+
 :::

@@ -46,7 +46,7 @@
        (equal? (sort (map ~a a) string<?) (sort (map ~a b) string<?))))
 
 ;; ------------------------------------------------------------
-;; Task 1: targets
+;; Exercise 1: targets
 ;; ------------------------------------------------------------
 
 (test-case "targets in the empty relation"
@@ -59,7 +59,7 @@
   (check-equal? (targets '((a x) (b x)) 'x) '()))
 
 ;; ------------------------------------------------------------
-;; Task 2: inverse
+;; Exercise 2: inverse
 ;; ------------------------------------------------------------
 
 (test-case "inverse of the empty relation"
@@ -70,7 +70,7 @@
   (check-equal? (inverse '((a a) (a b))) '((a a) (b a))))
 
 ;; ------------------------------------------------------------
-;; Task 4: add-all
+;; Exercise 4: add-all
 ;; ------------------------------------------------------------
 
 (test-case "add-all of the empty list"
@@ -83,7 +83,7 @@
   (check same-lists? (add-all '((a x) (b y)) '((b y))) '((a x) (b y))))
 
 ;; ------------------------------------------------------------
-;; Task 5: pair-with
+;; Exercise 5: pair-with
 ;; ------------------------------------------------------------
 
 (test-case "pair-with the empty list"
@@ -92,7 +92,7 @@
   (check-equal? (pair-with 'a '(x y z)) '((a x) (a y) (a z))))
 
 ;; ------------------------------------------------------------
-;; Task 6: compose
+;; Exercise 6: compose
 ;; ------------------------------------------------------------
 
 (test-case "compose with the empty relation"
@@ -111,7 +111,7 @@
   (check-equal? (compose '((k m)) '((m n))) '()))
 
 ;; ------------------------------------------------------------
-;; Task 7: subrelation?
+;; Exercise 7: subrelation?
 ;; ------------------------------------------------------------
 
 (test-case "the empty relation is a subrelation"
@@ -124,7 +124,7 @@
   (check-false (subrelation? '((a x)) '())))
 
 ;; ------------------------------------------------------------
-;; Task 8: antisymmetric?
+;; Exercise 8: antisymmetric?
 ;; ------------------------------------------------------------
 
 (test-case "the empty relation is antisymmetric"
