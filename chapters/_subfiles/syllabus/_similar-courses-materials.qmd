@@ -70,7 +70,7 @@ Each course's page linked here gives its catalog description.
   Its one-unit companion workshop,
   [CS 103A *Math Problem-Solving Strategies*](https://web.stanford.edu/class/cs103a/) (Winter 2020),
   posts ten sets of small-group class problems with solutions,
-  on proofs, logic, relations, functions, graphs, induction and automata.
+  on proofs, logic, relations, functions, graphs, induction, and automata.
 - The University of Washington's [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/),
   with lecture slides and homework from past quarters.
 - Stanford's [Math 61DM *Modern Mathematics: Discrete Methods*](https://stanford.edu/~jacobfox/61DM) (Fall 2018),
