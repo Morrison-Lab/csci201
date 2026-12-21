@@ -56,10 +56,11 @@ Click a module to open its notes.
 There is one diagram per thread.
 Each box is a topic, colored by the notes site that teaches it, as in the module diagram.
 The module diagram above and the list below show the links between threads. <!-- check-term-links: allow: "list" here means this page's bulleted list, not a Racket list -->
-Click a topic to open its notes.
 The arrows mean:
 
 {{< include _subfiles/course-connections/_arrow-key-within.qmd >}}
+
+Click a topic to open its notes.
 
 {{< include _subfiles/course-connections/_topics-by-thread.qmd >}}
 
