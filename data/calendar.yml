@@ -187,7 +187,7 @@ weeks:
     lab:
       - "Lab 1: Racket basics and functions"
     fri:
-      - "[Sets and their elements][setel]: set notation for the domains of predicates [sets]{.module}"
+      - "[Sets and their elements][setel]: set notation for the domains of predicates [logic]{.module}"
       - "[Predicates and quantifiers][pq] [logic]{.module}"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
       - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
