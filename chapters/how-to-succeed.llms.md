@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-20 18:59:23 (PST)
+Last modified: 2026-12-20 19:14:24 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -29,6 +29,12 @@ Don’t split a set of problems between partners. Each problem practices a diffe
 ## Get Stuck, Then Get Help
 
 Everyone gets stuck in this course, on a homework problem, a step in a proof, or a definition that seems wrong. That is a normal part of learning mathematics, and how you respond to it matters.
+
+Being stuck does not mean you lack a talent for mathematics. In the first weeks, some classmates will seem to write [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) without effort. Often they have written proofs before, in another course, a math club, or a contest. What you see is their experience, and experience is something you build: each problem you work through adds to yours. Over the quarter, how steadily you improve matters more than where you start. Being good at mathematics does not mean solving every problem at once, either. Most people who are good at it got there by being stuck many times.
+
+> **NOTE:**
+>
+> Advice not to mistake experience for talent comes from the “Mental Traps to Avoid” slides of [Week 1 of Stanford’s CS 103A](https://web.stanford.edu/class/cs103a/handouts/SlidesWeek1.pdf), which says, “Never Confuse Experience for Talent”.
 
 You can ask for help too early. If you ask before trying anything, you miss the practice of choosing a technique and finding out where it fails, and the exams will ask you to do that alone. Listening to someone else’s solution in office hours is not the same as finding one.
 
