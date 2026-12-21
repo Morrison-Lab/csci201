@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-20 17:59:36 (PST)
+Last modified: 2026-12-20 18:59:23 (PST)
 
 > **NOTE:**
 >
@@ -343,6 +343,7 @@ I commit to:
 
 - giving you time to think before you are put on the spot;
 - posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- reading your answers to the last question on each worksheet, which topic you would like more practice with, and starting the next class with the most common ones;
 - reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
 - summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
 
