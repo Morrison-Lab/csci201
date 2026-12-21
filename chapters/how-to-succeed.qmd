@@ -69,7 +69,7 @@ and how you respond to it matters.
 
 Being stuck does not mean you lack a talent for mathematics.
 In the first weeks,
-some classmates will seem to find [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) easy.
+some classmates will seem to write [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) without effort.
 Often they have written proofs before,
 in another course, a math club, or a contest.
 What you see is their experience,
@@ -83,7 +83,7 @@ People who are good at it got there by being stuck many times.
 ::: {.callout-note collapse="true"}
 #### Source
 
-The advice not to mistake experience for talent is adapted from
+Advice not to mistake experience for talent comes from
 the "Mental Traps to Avoid" slides of
 [Week 1 of Stanford's CS 103A](https://web.stanford.edu/class/cs103a/handouts/SlidesWeek1.pdf),
 which says, "Never Confuse Experience for Talent".
