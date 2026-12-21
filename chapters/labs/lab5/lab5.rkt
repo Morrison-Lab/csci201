@@ -14,25 +14,25 @@
 ;; Check your work by running lab5-test.rkt.
 ;; ------------------------------------------------------------
 
-;; Task 1
+;; Exercise 1
 
 
-;; Task 2
+;; Exercise 2
 
 
-;; Task 3
+;; Exercise 3
 
 
-;; Task 4
+;; Exercise 4
 
 
-;; Task 5
+;; Exercise 5
 
 
-;; Task 6
+;; Exercise 6
 
 
-;; Task 7
+;; Exercise 7
 
 
-;; Task 8
+;; Exercise 8

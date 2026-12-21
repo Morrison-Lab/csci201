@@ -46,7 +46,7 @@
 (define star '((z p q r) (p z) (q z) (r z)))
 
 ;; ------------------------------------------------------------
-;; Task 1: others
+;; Exercise 1: others
 ;; ------------------------------------------------------------
 
 (test-case "others in the empty edge list"
@@ -57,7 +57,7 @@
   (check-equal? (others 's '((p q) (q r))) '()))
 
 ;; ------------------------------------------------------------
-;; Task 2: adjacency
+;; Exercise 2: adjacency
 ;; ------------------------------------------------------------
 
 (test-case "adjacency of no vertices"
@@ -68,7 +68,7 @@
   (check-equal? (adjacency '(z p q r) '((z p) (q z) (z r))) star))
 
 ;; ------------------------------------------------------------
-;; Task 3: walk?
+;; Exercise 3: walk?
 ;; ------------------------------------------------------------
 
 (test-case "one vertex is a walk"
@@ -83,7 +83,7 @@
   (check-false (walk? star '(z z))))
 
 ;; ------------------------------------------------------------
-;; Task 4: all-different?
+;; Exercise 4: all-different?
 ;; ------------------------------------------------------------
 
 (test-case "all-different? of the empty list"
@@ -94,7 +94,7 @@
   (check-false (all-different? '(u v w v x))))
 
 ;; ------------------------------------------------------------
-;; Task 5: path?
+;; Exercise 5: path?
 ;; ------------------------------------------------------------
 
 (test-case "a path in the cycle"
@@ -105,7 +105,7 @@
   (check-false (path? star '(p q))))
 
 ;; ------------------------------------------------------------
-;; Task 7: count-walks
+;; Exercise 7: count-walks
 ;; ------------------------------------------------------------
 
 (test-case "count-walks of length 1"
