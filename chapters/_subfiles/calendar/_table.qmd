@@ -30,14 +30,15 @@
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| [**Week 3**](#week-3)    | **No class: Martin Luther    | [Sets][sets] [sets]{.module} | Lab 3: power sets            | [Sets][sets]: subsets, power |
-|                          | King Jr. Day**               |                              |                              | sets, Cartesian products;    |
-| Jan 17 -- Jan 23         |                              | **Lab 2 due**                |                              | [proofs with sets][setproof] |
-|                          |                              |                              |                              | [sets]{.module}              |
-|                          |                              |                              |                              |                              |
-|                          |                              |                              |                              | [Functions][fun]             |
+| [**Week 3**](#week-3)    | **No class: Martin Luther    | [Sets][sets]: roster and     | Lab 3: power sets            | [Subsets and power           |
+|                          | King Jr. Day**               | set-builder notation,        |                              | sets][subs]; [Cartesian      |
+| Jan 17 -- Jan 23         |                              | cardinality; [set            |                              | products][setprod]; [proofs  |
+|                          |                              | operations][setops]: union,  |                              | with sets][setproof]         |
+|                          |                              | intersection, difference,    |                              | [sets]{.module}              |
+|                          |                              | complement, Venn diagrams    |                              |                              |
+|                          |                              | [sets]{.module}              |                              | [Functions][fun]             |
 |                          |                              |                              |                              | [functions]{.module}         |
-|                          |                              |                              |                              |                              |
+|                          |                              | **Lab 2 due**                |                              |                              |
 |                          |                              |                              |                              | **Homework 2 due**           |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 4**](#week-4)    | [Mathematical                | [Mathematical                | Lab 4: induction in the      | [**Midterm                   |
@@ -114,6 +115,9 @@
 [setel]: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets
 [fun]: https://morrison-lab.github.io/mcs/chapters/functions.html
 [setproof]: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
+[setops]: https://morrison-lab.github.io/mcs/chapters/set-operations.html
+[subs]: https://morrison-lab.github.io/mcs/chapters/subsets.html
+[setprod]: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-cartesian-products
 [ind]: https://morrison-lab.github.io/mcs/chapters/induction.html
 [li]: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
 [rec]: https://morrison-lab.github.io/mcs/chapters/recursion.html
