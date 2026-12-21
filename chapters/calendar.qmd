@@ -27,7 +27,8 @@ which shows the same numbers.
 Each week's diagram draws the topics its classes teach in bold,
 with the topics they build on.
 <!-- removed-content-ok: the sentence saying a week can build on a topic from a later week was false; no week in _week-topics.qmd does (csci201#189) -->
-The colors and arrows are those of [How the Topics Connect](topic-map.qmd).
+Each diagram's caption says what that diagram's arrow styles and box colors mean,
+and the [Mapping the Topics](topic-map.qmd) page shows all the topics at once.
 Each week's label in the table above links to its diagram.
 
 {{< include _subfiles/calendar/_week-topics.qmd >}}

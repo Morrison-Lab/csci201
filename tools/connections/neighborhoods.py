@@ -4,6 +4,7 @@ import json
 
 from .config import HEADER
 from .mermaid_neighborhood import mermaid_neighborhood
+from .neighborhood_key import neighborhood_key
 from .page_of import page_of
 from .topic_url import topic_url
 from .within_topics import within_topics
@@ -15,6 +16,10 @@ def neighborhoods(d):
     For each notes page that teaches a CSCI 201 topic, `before` holds the diagram
     of the topics it builds on and `after` the diagram of the topics that build on it;
     a page with no link on a side has no entry there.
+    `key` holds, for each side and page, the sentences that say what the
+    diagram's arrows and colors mean.
+    The filter's own sentence beside each diagram already says the page's
+    topics are in bold, so the key leaves bold out.
     """
     pages = list(dict.fromkeys(page_of(topic_url(d, t)) for t in within_topics(d)))
     data = {
@@ -25,4 +30,10 @@ def neighborhoods(d):
     for side in ("before", "after"):
         diagrams = {p: mermaid_neighborhood(d, {p}, side) for p in pages}
         data[side] = {p: m for p, m in diagrams.items() if m}
+    # The key to each diagram's arrows and colors, for the filter to print
+    # beside it (csci201#252); a filter that predates the key ignores it.
+    data["key"] = {
+        side: {p: neighborhood_key(d, {p}, side, None) for p in data[side]}
+        for side in ("before", "after")
+    }
     return json.dumps(data, indent=1, ensure_ascii=False) + "\n"

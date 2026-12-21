@@ -58,14 +58,9 @@ so the diagrams below leave them out:
 
 In these diagrams, the arrows mean:
 
-- A solid arrow between two courses joins topics that both courses name:
-  CSCI 201 in its syllabus or notes,
-  and the other course in its catalog description.
-- A solid arrow within CSCI 201 follows the order its notes teach the topics.
-- A dashed arrow is an inferred link:
-  one topic plausibly builds on the other,
-  but no catalog description or syllabus says so.
-  The table at the end of the page gives the reason for each one.
+{{< include _subfiles/course-connections/_arrow-key.qmd >}}
+
+The table at the end of the page gives the reason for each dashed arrow.
 
 The syllabi of the other courses were not consulted,
 so the topics listed for them are only those that their catalog descriptions name.
