@@ -170,7 +170,7 @@ Sometimes the answer is that the other way would break something important,
 as in each of these three exercises.
 Sometimes there were several equally good choices,
 and mathematicians picked one,
-as with [whether the natural numbers include $0$](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers).
+as with [whether the natural numbers include $0$](@mcs:def-nonnegative-integers).
 Either way,
 you learn how the ideas fit together.
 
