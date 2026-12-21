@@ -1,15 +1,3 @@
-#### ABCD Cards {.unnumbered}
-
-On the first day of class, I will give each student an ABCD card,
-which you will use to vote on answers to questions in class.
-They work like electronic clickers, but they are free and need no batteries.
-They let both you and me quickly see how well you understand the material,
-so that I can adjust what I emphasize in class
-and you can adjust what you study outside it.
-Please bring this card to class each day.
-If you lose your card,
-print a new, landscape-mode color copy of the [ABCD card](../images/abcd-card.pdf).
-
 #### Worksheets {.unnumbered}
 
 Most classes include a worksheet:
