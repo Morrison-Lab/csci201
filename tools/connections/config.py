@@ -23,3 +23,12 @@ ROLES = {
     "requires-305": "Require CSCI 305",
 }
 ARROW = {"sequence": "-->", "named": "-->", "inferred": "-.->"}
+# What each arrow means, keyed like ARROW; diagram_key writes them into each
+# diagram's key, so the key and the drawing cannot drift (csci201#252).
+ARROW_MEANING = {
+    "sequence": "A solid arrow joins two CSCI 201 topics in the order the notes teach them.",
+    "named": ("A solid arrow between two courses joins topics that both courses name: "
+              "CSCI 201 in its syllabus or notes, and the other course in its catalog description."),
+    "inferred": ("A dashed arrow is an inferred link: the later topic uses the earlier one, "
+                 "but no syllabus or catalog description links them."),
+}

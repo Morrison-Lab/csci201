@@ -4,6 +4,7 @@ import yaml
 
 from connections.mermaid_neighborhood import mermaid_neighborhood
 from connections.neighborhood_alt import neighborhood_alt
+from connections.neighborhood_key import neighborhood_key
 from .config import CONNECTIONS, HEADER
 from .page import page
 from .yaml_str import yaml_str
@@ -37,11 +38,15 @@ def week_topics(data, weekly):
             out.append(f"The classes of week {n} link no page with a CSCI 201 topic "
                        "that builds on another.")
             continue
+        # The caption already says the week's topics are bold, so the key
+        # adds only the arrows and colors.
+        key = neighborhood_key(connections, pages, "before", None)
+        cap = (f"The topics of week {n}, in bold, and the topics they build on. "
+               f"{key} Click a topic to open its notes.")
         out += [
             "```{mermaid}",
             f"%%| label: fig-week-{n}",
-            f'%%| fig-cap: "The topics of week {n}, in bold, and the topics they build on. '
-            'Click a topic to open its notes."',
+            "%%| fig-cap: " + yaml_str(" ".join(cap.split())),
             "%%| fig-alt: " + yaml_str(neighborhood_alt(
                 connections, pages, "before", f"the topics of week {n}")),
             diagram.rstrip("\n"),

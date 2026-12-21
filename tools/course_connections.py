@@ -15,6 +15,8 @@ chapters/_subfiles/course-connections/:
 - _topics-<thread>.mmd: one per thread, its topics by module, and the links into them
 - _topics-within.qmd: the reason for each link inside CSCI 201
 - _site-legend.qmd: the colors of the notes sites
+- _arrow-key.qmd: what each kind of arrow means
+- _arrow-key-within.qmd: the same, for the arrows between two CSCI 201 topics
 
 and topic-neighborhoods.json at the repository root, which the site
 publishes: for each notes page that teaches a CSCI 201 topic, a Mermaid
@@ -39,7 +41,8 @@ import sys
 
 import yaml
 
-from connections.config import DATA, MODULE_NUMBERS, NEIGHBORHOODS, OUT, ROOT, SITE_CONFIG
+from connections.arrow_key import arrow_key
+from connections.config import ARROW_MEANING, DATA, MODULE_NUMBERS, NEIGHBORHOODS, OUT, ROOT, SITE_CONFIG
 from connections.check_data import check_data
 from connections.links_table import links_table
 from connections.mermaid_course_chain import mermaid_course_chain
@@ -54,6 +57,7 @@ from connections.replace_blocks import replace_blocks
 from connections.site_legend import site_legend
 from connections.this_course import this_course
 from connections.thread_figures import thread_figures
+from connections.within_links import within_links
 from connections.within_list import within_list
 
 
@@ -81,6 +85,8 @@ def main():
         "_modules.mmd": mermaid_modules(d),
         "_topics-within.qmd": within_list(d),
         "_site-legend.qmd": site_legend(d),
+        "_arrow-key.qmd": arrow_key(ARROW_MEANING),
+        "_arrow-key-within.qmd": arrow_key({l["basis"] for l in within_links(d)}),
         "_topics-by-thread.qmd": thread_figures(d),
     }
     for th in d["threads"]:
