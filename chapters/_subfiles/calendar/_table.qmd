@@ -6,7 +6,7 @@
 | [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | Lab 1: Racket basics and     | [Sets and their              |
 |                          | 5*                           |                              | functions                    | elements][setel]: set        |
 | Jan 3 -- Jan 9           |                              | [Functional programming][fp] |                              | notation for the domains of  |
-|                          |                              | [fp]{.module}                |                              | predicates [sets]{.module}   |
+|                          |                              | [fp]{.module}                |                              | predicates [logic]{.module}  |
 |                          |                              |                              |                              |                              |
 |                          |                              | [Propositional logic][prop]  |                              | [Predicates and              |
 |                          |                              | [logic]{.module}             |                              | quantifiers][pq]             |
