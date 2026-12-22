@@ -52,8 +52,12 @@ class TestCheckSchedule(unittest.TestCase):
 
     def test_topic_in_the_wrong_week_is_an_error(self):
         schedule = self.row(1, "induction") + self.row(2, "induction")
-        with self.assertRaisesRegex(ValueError, "w1 links .*induction"):
+        with self.assertRaisesRegex(ValueError, "w1 differs.*only the schedule links .*induction"):
             course_calendar.check_schedule(schedule, self.LINKS, {"w1": ["sets"], "w2": ["ind"]})
+
+    def test_page_left_out_of_the_schedule_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "only the calendar links .*induction"):
+            course_calendar.check_schedule(self.row(1, "sets"), self.LINKS, {"w1": ["sets", "ind"]})
 
     def test_missing_row_is_an_error(self):
         with self.assertRaisesRegex(ValueError, "no row for .*w2"):

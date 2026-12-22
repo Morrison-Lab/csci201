@@ -6,15 +6,15 @@ CSCI 201 has three websites of course notes:
   logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), recursion, and growth rates.
 - [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/): functional programming in Racket.
 - [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/):
-  [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and automata.
+  [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and automata.
 
 Some pages link to [*Math for Data Science*](https://morrison-lab.github.io/mds/)
 for background mathematics this course builds on.
 
 {{< slidebreak >}}
 
-The course notes are the required text;
-you do not need to buy a textbook.
+The course notes are the required text.
+You do not need to buy a textbook.
 
 The [schedule](#schedule) and each homework also list optional readings in three books. <!-- check-term-links: allow: the verb, not a Racket list -->
 They are recommended, not required:

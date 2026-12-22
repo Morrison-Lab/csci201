@@ -95,12 +95,16 @@
         {
           "title": "Loop invariants",
           "url": "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html"
+        },
+        {
+          "title": "Recursive functions",
+          "url": "https://morrison-lab.github.io/mcs/chapters/recursion.html"
         }
       ],
       "books": {
-        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 1.2, 5.1--5.5, and 6.1--6.3",
-        "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapters 5 and 12",
-        "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 2.1--2.2, 5.1--5.2, and 5.5"
+        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 1.2, 5.1--5.6, 5.9, and 6.1--6.3",
+        "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapters 5 and 12--13",
+        "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 2.1--2.2 and 5.1--5.5"
       }
     },
     "homework-4": {

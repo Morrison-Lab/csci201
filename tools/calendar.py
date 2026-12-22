@@ -20,7 +20,7 @@ This script writes:
   and each week's optional book sections as {{< var readings.w4 >}}
 
 It also fails when a week of the syllabus's schedule, which is written by hand,
-links a notes page that no class that week links here.
+and the same week here link different notes pages.
 
 Run from the repository root:
 
