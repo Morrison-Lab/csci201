@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-22 09:33:37 (PST)
+Last modified: 2026-12-22 14:12:46 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each topic below names its module, numbered in the order the course first teaches it. The module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
@@ -171,21 +171,26 @@ flowchart TB
   t_recursion["recursion"]
   t_recurrences["recurrence relations"]
   t_growth["growth rates"]
+  t_asymptotic["asymptotic notation"]
   t_recursion --> t_recurrences
   t_recurrences --> t_growth
+  t_growth --> t_asymptotic
   t_induction -.-> t_recurrences
   t_functions -.-> t_recurrences
   t_functions -.-> t_growth
+  t_functions -.-> t_asymptotic
   style t_functions fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_induction fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_recursion fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_recurrences fill:#DCEAF9,stroke:#1565C0,stroke-width:4px,font-weight:bold
   style t_growth fill:#DCEAF9,stroke:#1565C0,stroke-width:4px,font-weight:bold
+  style t_asymptotic fill:#DCEAF9,stroke:#1565C0,stroke-width:4px,font-weight:bold
   click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click t_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction" "Open the notes" _blank
   click t_recursion "https://morrison-lab.github.io/mcs/chapters/recursion.html" "Open the notes" _blank
   click t_recurrences "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
   click t_growth "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates" "Open the notes" _blank
+  click t_asymptotic "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation" "Open the notes" _blank
 ```
 
 Figure 6: The topics of week 6, in bold, and the topics they build on. A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them. Click a topic to open its notes.
