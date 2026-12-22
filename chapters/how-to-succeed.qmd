@@ -60,10 +60,8 @@ Each problem practices a different skill,
 and you will need all of them on the exams,
 where most questions are adapted from worksheet problems.
 
-## Work Through a Problem in Steps
-
 When you do not know how to start a problem,
-work through it in steps rather than staring at the whole thing.
+work through it in steps rather than all at once.
 For a proof, the steps are:
 
 1. **Understand the claim.**
@@ -74,8 +72,8 @@ For a proof, the steps are:
    and look for why it holds,
    or for a counterexample.
 3. **Make a plan.**
-   Decide what you will assume and what you must show,
-   and choose a method, such as a
+   Decide what you will assume and what you must show.
+   Then choose a method, such as a
    [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-direct-proof),
    a [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)
    or [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
@@ -98,9 +96,9 @@ and a check that finds a gap sends you back to the plan.
 ::: {.callout-note collapse="true"}
 #### Source
 
-This process follows the problem-solving steps that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
-which build on John R. Hayes's *The Complete Problem Solver* (1981).
-The steps for proofs are our own.
+The six steps for a proof follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
+which builds on Hayes's *The Complete Problem Solver* (1981).
+The wording of the steps for proofs is our own.
 :::
 
 ## Get Stuck, Then Get Help
