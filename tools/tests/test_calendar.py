@@ -36,5 +36,33 @@ class TestCompress(unittest.TestCase):
         self.assertEqual(course_calendar.compress({"5.6", "5.7", "11.1"}), "5.6--5.7 and 11.1")
 
 
+
+class TestCheckSchedule(unittest.TestCase):
+    """The syllabus's hand-written schedule against the calendar's weeks."""
+
+    MCS = "https://morrison-lab.github.io/mcs/chapters/"
+    LINKS = {"sets": MCS + "sets.html#sec-sets", "ind": MCS + "induction.html", "syl": "syllabus.qmd"}
+
+    def row(self, week, name):
+        return f"| [{week}](calendar.qmd#week-{week}) | Jan 5 | [x]({self.MCS}{name}.html#sec-x) | Lab | Epp |\n"
+
+    def test_matching_weeks_pass(self):
+        schedule = self.row(1, "sets") + self.row(2, "induction")
+        course_calendar.check_schedule(schedule, self.LINKS, {"w1": ["syl", "sets"], "w2": ["ind"]})
+
+    def test_topic_in_the_wrong_week_is_an_error(self):
+        schedule = self.row(1, "induction") + self.row(2, "induction")
+        with self.assertRaisesRegex(ValueError, "w1 differs.*only the schedule links .*induction"):
+            course_calendar.check_schedule(schedule, self.LINKS, {"w1": ["sets"], "w2": ["ind"]})
+
+    def test_page_left_out_of_the_schedule_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "only the calendar links .*induction"):
+            course_calendar.check_schedule(self.row(1, "sets"), self.LINKS, {"w1": ["sets", "ind"]})
+
+    def test_missing_row_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "no row for .*w2"):
+            course_calendar.check_schedule(self.row(1, "sets"), self.LINKS, {"w1": ["sets"], "w2": ["ind"]})
+
+
 if __name__ == "__main__":
     unittest.main()

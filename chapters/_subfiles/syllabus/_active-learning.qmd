@@ -56,7 +56,7 @@ because a grade that overstates what you can do does not help you.
 I commit to:
 
 - giving you time to think before you are put on the spot;
-- posting worksheet solutions after each deadline,
+- posting selected worksheet solutions after each deadline,
   and reviewing common mistakes at the start of the next class;
 - reading your answers to the last question on each worksheet,
   which topic you would like more practice with,

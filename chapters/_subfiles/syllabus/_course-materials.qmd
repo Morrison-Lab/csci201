@@ -2,8 +2,8 @@
 
 Do not sell or distribute questions or answers to any assignment, quiz, or exam,
 or other course materials given out on Canvas.
-The lecture notes on this site are open,
-under the license on the [home page](../index.qmd).
+The [course notes](#textbooks-and-readings) and the pages of this site are open,
+under the license on each site's home page.
 
 ::: {.callout-note collapse="true"}
 #### Source

@@ -90,6 +90,8 @@ Authoritative style guides:
   `data/readings.json` (each homework's reading, from the YAML's `readings` and `homework`, which mcsg's `tools/homework_readings.py` reads)
   and `_variables.yml` (the same dates as text, used in prose as `{{< var dates.midterm-1.long >}}`,
   and each week's optional book sections, used in the syllabus schedule as `{{< var readings.w4 >}}`).
+  The syllabus's schedule (`chapters/_subfiles/syllabus/_schedule.qmd`) is written by hand.
+  The script fails when one of its weeks does not link the same notes pages as that week in the YAML.
   Never type a course date into a page: add a key in the YAML and use its variable.
   Each lecture topic's text ends with its module tag, such as `[sets]{.module}`.
   `check-generated-files.yml` also fails when these outputs are stale.
