@@ -65,15 +65,30 @@ class TestCheckSchedule(unittest.TestCase):
             course_calendar.check_schedule(self.row(1, "sets"), self.LINKS, {"w1": ["sets"], "w2": ["ind"]})
 
 
-class TestCollect(unittest.TestCase):
-    """Links in the calendar's cells."""
+class TestLabReadings(unittest.TestCase):
+    """A homework may list the one section a lab links, but not its whole page."""
 
-    def test_lab_link_is_taught_on_friday_but_not_in_the_schedule(self):
-        data = {"term": {"first-day": dt.date(2027, 1, 5), "last-day": dt.date(2027, 3, 19)},
-                "weeks": [{"start": dt.date(2027, 1, 10), "mon": ["[Sets][sets]"], "lab": ["[Recursion][rec]"]}]}
-        _, _, _, taught, weekly = course_calendar.collect(data)
-        self.assertIn(("2027-01-15", "rec"), [(str(day), name) for day, name in taught])
-        self.assertEqual(weekly, {"w1": ["sets"]})
+    PAGE = "https://morrison-lab.github.io/mcs/chapters/recursion.html"
+    DATA = {
+        "term": {"first-day": dt.date(2027, 1, 5), "last-day": dt.date(2027, 3, 19)},
+        "links": {"rec": PAGE, "recrkt": PAGE + "#sec-racket-recursion"},
+        "readings": {"rec": {"title": "Recursion"}, "recrkt": {"title": "Recursion in Racket"}},
+        "weeks": [{"start": dt.date(2027, 1, 10), "lab": ["Lab 2: [recursion][recrkt]"],
+                   "fri": [{"text": "Homework due", "key": "due"}]}],
+    }
+
+    def readings(self, name):
+        data = {**self.DATA, "homework": [{"name": "Homework 2", "id": "hw", "due": "due", "covers": [name]}]}
+        dates, _, _, taught, weekly, labs = course_calendar.collect(data)
+        self.assertEqual(weekly, {"w1": []})
+        return course_calendar.homework_readings(data, dates, taught, labs)
+
+    def test_section_a_lab_links_is_allowed(self):
+        self.assertIn("Recursion in Racket", self.readings("recrkt"))
+
+    def test_whole_page_needs_a_class(self):
+        with self.assertRaisesRegex(ValueError, "covers 'rec', which no class or lab"):
+            self.readings("rec")
 
 
 if __name__ == "__main__":

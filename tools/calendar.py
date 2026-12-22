@@ -54,7 +54,7 @@ def main(argv=None):
     args = parser.parse_args(argv)
 
     data = yaml.safe_load(DATA.read_text())
-    dates, rows, spans, taught, weekly = collect(data)
+    dates, rows, spans, taught, weekly, labs = collect(data)
     check_readings(data)
     exam_links = {e["id"]: f"syllabus.qmd#{e['id']}" for e in data.get("exams") or []}
     links = {**(data.get("links") or {}), **exam_links}
@@ -65,7 +65,7 @@ def main(argv=None):
         TABLE: calendar,
         COVERAGE: coverage(data, dates, taught),
         DATES: dates_yaml(dates),
-        READINGS: homework_readings(data, dates, taught),
+        READINGS: homework_readings(data, dates, taught, labs),
         VARIABLES: variables_yaml(dates, spans, week_readings(data, weekly)),
         WEEK_TOPICS: week_topics(data, weekly),
     }
