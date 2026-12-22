@@ -6,7 +6,7 @@ Walks in graphs
 
 Published
 
-Last modified: 2026-12-21 03:56:12 (PST)
+Last modified: 2026-12-21 21:17:01 (PST)
 
 CSCI 201, Winter 2027. Week 9 lab.
 
@@ -76,7 +76,7 @@ Every [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-
 
 ### Walks and paths
 
-A [**walk**](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length $n$ is a [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) of vertices and edges ${v_{0}}, {e_{1}}, {v_{1}}, \ldots, {e_{n}}, {v_{n}}$ in which each edge ${e_{i}}$ has ends ${v_{i - 1}}$ and ${v_{i}}$. In a [simple graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-simple-graph), there is only one edge between two [adjacent vertices](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent), so a walk is fixed by its [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of vertices ${v_{0}}, {v_{1}}, \ldots, {v_{n}}$: the list is a walk when each vertex in it is adjacent to the next one. A [**path**](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path) is a walk whose vertices are all different.
+A [**walk**](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length $n$ is a [sequence](https://morrison-lab.github.io/mcs/chapters/functions.html#def-sequence) of vertices and edges ${v_{0}}, {e_{1}}, {v_{1}}, \ldots, {e_{n}}, {v_{n}}$ in which each edge ${e_{i}}$ has ends ${v_{i - 1}}$ and ${v_{i}}$. In a [simple graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-simple-graph), there is only one edge between two [adjacent vertices](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-adjacent), so a walk is fixed by its [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of vertices ${v_{0}}, {v_{1}}, \ldots, {v_{n}}$: the list is a walk when each vertex in it is adjacent to the next one. A [**path**](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path) is a walk whose vertices are all different.
 
 > **NOTE:**
 >
