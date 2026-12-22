@@ -98,7 +98,7 @@ and a check that finds a gap sends you back to the plan.
 
 Our six steps for a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
 which builds on Hayes's *The Complete Problem Solver* (1981).
-The wording of the steps for proofs is our own.
+The wording of the steps for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) is our own.
 :::
 
 ## Get Stuck, Then Get Help
