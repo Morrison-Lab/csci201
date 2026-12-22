@@ -70,6 +70,8 @@ links:
   ind: https://morrison-lab.github.io/mcs/chapters/induction.html
   li: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
   rec: https://morrison-lab.github.io/mcs/chapters/recursion.html
+  # Lab 2 and Homework 2 use recursion in Racket before the recursion class.
+  recrkt: https://morrison-lab.github.io/mcs/chapters/recursion.html#sec-racket-recursion
   rel: https://morrison-lab.github.io/dsc/chapters/relations.html
   gr: https://morrison-lab.github.io/dsc/chapters/graphs.html
   aut: https://morrison-lab.github.io/dsc/chapters/automata.html
@@ -77,8 +79,8 @@ links:
   fr: https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html
   dfa: https://morrison-lab.github.io/dsc/chapters/dfa.html
   sind: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
-  rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
-  gro: https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates
+  rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html
+  gro: https://morrison-lab.github.io/mcs/chapters/growth-rates.html
   asy: https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html
   # dsc splits each topic into several pages (2026-12-08).
   relprop: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
@@ -141,7 +143,8 @@ readings:
   ind: {title: Mathematical induction, epp: ["5.1", "5.2", "5.3", "5.4"], fleck: [12],
         rosen: ["5.1", "5.2"]}
   li: {title: Loop invariants, epp: ["5.5"], rosen: ["5.5"]}
-  rec: {title: Recursive functions, epp: ["5.6", "5.9"], fleck: [13], rosen: ["5.3", "5.4"]}
+  recrkt: {title: Recursion in Racket}
+  rec: {title: Recursion, epp: ["5.6", "5.9"], fleck: [13], rosen: ["5.3", "5.4"]}
   rr: {title: Recurrence relations, epp: ["5.6", "5.7", "5.8"], fleck: [13], rosen: ["8.1", "8.2"]}
   gro: {title: Growth rates of functions, epp: ["11.1", "11.2", "11.3", "11.4"], fleck: [15],
         rosen: ["3.2", "3.3"]}
@@ -175,7 +178,7 @@ readings:
 # data/readings.json lists them, with their book sections, for the homework in mcsg.
 homework:
   - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv, wf]}
-  - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs]}
+  - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs, recrkt]}
   - {name: Homework 3, id: homework-3, due: homework-3-due,
      covers: [setel, sets, card, setops, subs, setprod, setproof, ind, li, rec]}
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
@@ -233,7 +236,7 @@ weeks:
       - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
       - {key: worksheet-4, show: false}
     lab:
-      - "[Lab 2][lab2]: approximating pi with recursion"
+      - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt]"
     fri:
       - "[Contrapositive and contradiction][cc] [proofs]{.module}"
       - "[Proving non-conditional statements][ncs] [proofs]{.module}"

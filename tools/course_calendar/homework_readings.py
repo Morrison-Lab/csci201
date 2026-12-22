@@ -6,11 +6,12 @@ from .config import HEADER
 from .merged_sections import merged_sections
 
 
-def homework_readings(data, dates, taught):
+def homework_readings(data, dates, taught, labs):
     """Return data/readings.json: each homework's chapters and optional book sections.
 
     JSON, so the homework in mcsg reads it with Python's standard library alone.
-    Each chapter a homework covers must be linked by a class on or before its due date.
+    Each chapter a homework covers must be linked by a class on or before its due date,
+    or by name in a lab: a lab's link to one section does not stand for its whole page.
     """
     links = data.get("links") or {}
     readings = data.get("readings") or {}
@@ -23,12 +24,13 @@ def homework_readings(data, dates, taught):
         due = dates[hw["due"]]
         # A page counts as taught once a class links it or any section of it.
         before = {links[n].split("#")[0] for day, n in taught if day <= due}
+        in_labs = {n for day, n in labs if day <= due}
         notes = []
         for name in hw["covers"]:
             if name not in readings:
                 raise ValueError(f"{where}: no reading for {name!r}")
-            if links[name].split("#")[0] not in before:
-                raise ValueError(f"{where}: covers {name!r}, which no class before {due} links")
+            if links[name].split("#")[0] not in before and name not in in_labs:
+                raise ValueError(f"{where}: covers {name!r}, which no class or lab before {due} links")
             notes.append({"title": readings[name]["title"], "url": links[name]})
         books = {s: f"{sources[s]['name']}, {sources[s]['book']}: {parts}"
                  for s, parts in merged_sections(hw["covers"], data)}
