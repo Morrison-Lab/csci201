@@ -75,7 +75,7 @@ For a proof, the steps are:
    Decide what you will assume and what you must show.
    Then choose a method, such as a
    [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-direct-proof),
-   a [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction)
+   a [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction),
    or [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
 4. **Write the proof.**
    Follow the plan,
@@ -96,7 +96,7 @@ and a check that finds a gap sends you back to the plan.
 ::: {.callout-note collapse="true"}
 #### Source
 
-The six steps for a proof follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
+Six steps for a proof like these follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
 which builds on Hayes's *The Complete Problem Solver* (1981).
 The wording of the steps for proofs is our own.
 :::
