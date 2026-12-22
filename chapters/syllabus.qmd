@@ -56,6 +56,8 @@ I will announce in class any change made after the first day of class.
 
 {{< include _subfiles/syllabus/_writing-to-think.qmd >}}
 
+{{< include _subfiles/syllabus/_start-survey.qmd >}}
+
 {{< include _subfiles/syllabus/_feedback.qmd >}}
 
 ## Grades and Assessment {.unnumbered}

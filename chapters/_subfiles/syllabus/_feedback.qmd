@@ -1,25 +1,3 @@
-### Start-of-Quarter Survey {.unnumbered}
-
-Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/forms/d/e/1FAIpQLSeR4g368PE_HCeyF2IVcyVmSFBxhTfrTP69BX8ZCSfB6_R80A/viewform)
-before class on {{< var dates.survey-due.long >}}.
-Every question is optional.
-A few more optional questions need your name, so they are not on the form;
-answer them in a Canvas message to me instead.
-In class on {{< var dates.survey-summary.long >}},
-I will show a summary of the class's answers:
-who is in the room, the goals you named,
-and the obstacles you named, each with strategies for it.
-The summary quotes no one's answers.
-
-::: {.callout-note collapse="true"}
-#### Source
-
-Summarizing the start-of-quarter survey back to the class,
-with each obstacle paired with strategies,
-is adapted from Caroline Hardin's week-1 slides for CSCI 241 at Western Washington University (Fall 2024).
-The idea is adapted; the wording here is new.
-:::
-
 ### Mid-Quarter Survey {.unnumbered}
 
 In week 5, after Midterm 1 comes back,
