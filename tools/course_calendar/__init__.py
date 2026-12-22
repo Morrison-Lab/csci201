@@ -23,6 +23,7 @@ from .cell_lines import cell_lines
 from .row_text import row_text
 from .table import table
 from .check_links import check_links
+from .check_schedule import check_schedule
 from .dates_yaml import dates_yaml
 from .variables_yaml import variables_yaml
 
@@ -50,6 +51,7 @@ __all__ = [
     "row_text",
     "table",
     "check_links",
+    "check_schedule",
     "dates_yaml",
     "variables_yaml",
 ]

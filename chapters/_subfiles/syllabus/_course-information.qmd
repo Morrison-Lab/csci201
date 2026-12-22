@@ -6,8 +6,9 @@ Number
 Name
 : Discrete Math and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists
 
-Website
-: [*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/)
+Websites
+: [CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/), with this syllabus, the calendar, and the labs,
+  and the three sites of [course notes](#textbooks-and-readings)
 
 Term
 : Winter 2027 ({{< var dates.term-start.long >}} to {{< var dates.term-end.long >}}, 2027)
@@ -44,8 +45,8 @@ Attend the lecture and the lab of the section you registered for.
 
 The times and rooms are from
 [WWU's class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C),
-read on 2026-12-05;
-check there for any change.
+read on 2026-12-22.
+Check there for any change.
 Bryce Richmond and Maria Iliescu are the lab teaching assistants (TAs),
 and each leads the lab of the section in the table.
 Both also help me grade.

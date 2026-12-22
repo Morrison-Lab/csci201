@@ -15,6 +15,10 @@
         {
           "title": "Logical equivalence and negation",
           "url": "https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html"
+        },
+        {
+          "title": "Writing functions in Racket",
+          "url": "https://morrison-lab.github.io/ifp/chapters/writing-functions.html"
         }
       ],
       "books": {
@@ -27,7 +31,15 @@
       "name": "Homework 2",
       "notes": [
         {
-          "title": "Inference and direct proof",
+          "title": "Rules of inference",
+          "url": "https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html"
+        },
+        {
+          "title": "Divisibility",
+          "url": "https://morrison-lab.github.io/mcs/chapters/divisibility.html"
+        },
+        {
+          "title": "Direct proof",
           "url": "https://morrison-lab.github.io/mcs/chapters/direct-proof.html"
         },
         {
@@ -57,6 +69,22 @@
           "url": "https://morrison-lab.github.io/mcs/chapters/sets.html"
         },
         {
+          "title": "Cardinality",
+          "url": "https://morrison-lab.github.io/mcs/chapters/cardinality.html"
+        },
+        {
+          "title": "Set operations",
+          "url": "https://morrison-lab.github.io/mcs/chapters/set-operations.html"
+        },
+        {
+          "title": "Subsets and power sets",
+          "url": "https://morrison-lab.github.io/mcs/chapters/subsets.html"
+        },
+        {
+          "title": "Cartesian products",
+          "url": "https://morrison-lab.github.io/mcs/chapters/cartesian-products.html"
+        },
+        {
           "title": "Proofs with sets",
           "url": "https://morrison-lab.github.io/mcs/chapters/set-proofs.html"
         },
@@ -83,8 +111,16 @@
           "url": "https://morrison-lab.github.io/mcs/chapters/recursion.html"
         },
         {
-          "title": "Recurrence relations and growth rates",
-          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html"
+          "title": "Recurrence relations",
+          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations"
+        },
+        {
+          "title": "Growth rates of functions",
+          "url": "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates"
+        },
+        {
+          "title": "Asymptotic notation",
+          "url": "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html"
         }
       ],
       "books": {

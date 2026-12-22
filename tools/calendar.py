@@ -19,6 +19,9 @@ This script writes:
   each week's class days as {{< var weeks.w4.days >}} ("Jan 25--29"),
   and each week's optional book sections as {{< var readings.w4 >}}
 
+It also fails when a week of the syllabus's schedule, which is written by hand,
+links a notes page that no class that week links here.
+
 Run from the repository root:
 
     python3 tools/calendar.py          # write the files
@@ -30,9 +33,11 @@ import sys
 
 import yaml
 
-from course_calendar.config import COVERAGE, DATA, DATES, READINGS, ROOT, TABLE, VARIABLES, WEEK_TOPICS
+from course_calendar.config import (
+    COVERAGE, DATA, DATES, READINGS, ROOT, SCHEDULE, TABLE, VARIABLES, WEEK_TOPICS)
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
+from course_calendar.check_schedule import check_schedule
 from course_calendar.collect import collect
 from course_calendar.coverage import coverage
 from course_calendar.dates_yaml import dates_yaml
@@ -55,6 +60,7 @@ def main(argv=None):
     links = {**(data.get("links") or {}), **exam_links}
     calendar = table(rows, links)
     check_links(calendar, links, exam_links)
+    check_schedule(SCHEDULE.read_text(), links, weekly)
     outputs = {
         TABLE: calendar,
         COVERAGE: coverage(data, dates, taught),

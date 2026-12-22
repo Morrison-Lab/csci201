@@ -48,9 +48,13 @@ links:
   syl: syllabus.qmd
   q0: syllabus.qmd#quiz-0
   fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
+  wf: https://morrison-lab.github.io/ifp/chapters/writing-functions.html
   prop: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
   pq: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
   eqv: https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html
+  # mcs gives inference and direct proof three pages, in this order.
+  roi: https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html
+  dvs: https://morrison-lab.github.io/mcs/chapters/divisibility.html
   dp: https://morrison-lab.github.io/mcs/chapters/direct-proof.html
   cc: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
   ncs: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
@@ -61,11 +65,11 @@ links:
   setproof: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
   setops: https://morrison-lab.github.io/mcs/chapters/set-operations.html
   subs: https://morrison-lab.github.io/mcs/chapters/subsets.html
-  setprod: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-cartesian-products
+  setprod: https://morrison-lab.github.io/mcs/chapters/cartesian-products.html
+  card: https://morrison-lab.github.io/mcs/chapters/cardinality.html
   ind: https://morrison-lab.github.io/mcs/chapters/induction.html
   li: https://morrison-lab.github.io/mcs/chapters/loop-invariants.html
   rec: https://morrison-lab.github.io/mcs/chapters/recursion.html
-  rg: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html
   rel: https://morrison-lab.github.io/dsc/chapters/relations.html
   gr: https://morrison-lab.github.io/dsc/chapters/graphs.html
   aut: https://morrison-lab.github.io/dsc/chapters/automata.html
@@ -75,6 +79,7 @@ links:
   sind: https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction
   rr: https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations
   gro: https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates
+  asy: https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html
   # dsc splits each topic into several pages (2026-12-08).
   relprop: https://morrison-lab.github.io/dsc/chapters/relation-properties.html
   eqrel: https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html
@@ -86,6 +91,17 @@ links:
   tt: https://morrison-lab.github.io/dsc/chapters/transition-tables.html
   rtree: https://morrison-lab.github.io/dsc/chapters/rooted-trees.html
   ttrav: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
+  # The lab pages, which the grading repository's publish job writes.
+  lab1: labs/lab1.qmd
+  lab2: labs/lab2.qmd
+  lab3: labs/lab3.qmd
+  lab4: labs/lab4.qmd
+  lab5: labs/lab5.qmd
+  lab6: labs/lab6.qmd
+  lab7: labs/lab7.qmd
+  lab8: labs/lab8.qmd
+  lab9: labs/lab9.qmd
+  lab10: labs/lab10.qmd
 
 # The optional books, in the order the readings list them, and what their numbers count.
 # Epp gives sections of the 5th edition, from its table of contents;
@@ -102,11 +118,13 @@ reading-sources:
 # Quote sections ("2.1"), since an unquoted 2.10 is the number 2.1.
 # The syllabus's schedule lists a chapter's book sections in the first week that links it.
 readings:
+  wf: {title: Writing functions in Racket}
   prop: {title: Propositional logic, epp: ["1.1", "2.1", "2.2"], fleck: [2], rosen: ["1.1", "1.2"]}
   pq: {title: Predicates and quantifiers, epp: ["3.1", "3.2", "3.3"], fleck: [2], rosen: ["1.4", "1.5"]}
   eqv: {title: Logical equivalence and negation, epp: ["2.1", "3.2"], fleck: [2], rosen: ["1.3"]}
-  dp: {title: Inference and direct proof, epp: ["2.3", "3.4", "4.1", "4.2", "4.4"],
-       fleck: [3], rosen: ["1.6", "1.7"]}
+  roi: {title: Rules of inference, epp: ["2.3", "3.4"], rosen: ["1.6"]}
+  dvs: {title: Divisibility, epp: ["4.4"]}
+  dp: {title: Direct proof, epp: ["4.1", "4.2"], fleck: [3], rosen: ["1.7"]}
   cc: {title: Contrapositive and contradiction, epp: ["4.7", "4.8"], fleck: [3, 18], rosen: ["1.7"]}
   ncs: {title: Proving non-conditional statements, epp: ["4.1", "4.5"], fleck: [3], rosen: ["1.7", "1.8"]}
   # Epp's 1.2, the language of sets, comes before its logic chapters, as the week-1 preview does.
@@ -114,6 +132,8 @@ readings:
   sets: {title: Sets, epp: ["6.1"], fleck: [5], rosen: ["2.1"]}
   setops: {title: Set operations}
   subs: {title: Subsets and power sets}
+  setprod: {title: Cartesian products}
+  card: {title: Cardinality}
   setproof: {title: Proofs with sets, epp: ["6.1", "6.2", "6.3"], fleck: [5], rosen: ["2.2"]}
   ind: {title: Mathematical induction, epp: ["5.1", "5.2", "5.3", "5.4"], fleck: [12],
         rosen: ["5.1", "5.2"]}
@@ -122,6 +142,7 @@ readings:
   rr: {title: Recurrence relations, epp: ["5.6", "5.7", "5.8"], fleck: [13], rosen: ["8.1", "8.2"]}
   gro: {title: Growth rates of functions, epp: ["11.1", "11.2", "11.3", "11.4"], fleck: [15],
         rosen: ["3.2", "3.3"]}
+  asy: {title: Asymptotic notation}
   rel: {title: Relations, epp: ["1.3", "8.1", "8.2", "8.3"], fleck: [6], rosen: ["9.1", "9.3", "9.5"]}
   # The books' function sections go with the week-3 functions page, which comes first.
   fun: {title: Functions, epp: ["7.1", "7.2", "7.3"], fleck: [7, 8], rosen: ["2.3"]}
@@ -131,9 +152,6 @@ readings:
   aut: {title: State machines, fleck: [19], rosen: ["13.2"]}
   dfa: {title: Finite automata, epp: ["12.2"], fleck: [19], rosen: ["13.3"]}
   tr: {title: Trees, epp: ["10.4", "10.5", "10.6"], fleck: [14], rosen: ["11.1", "11.2", "11.3"]}
-  # The whole recurrences page, for a homework that needs all of it; no class links it alone.
-  rg: {title: Recurrence relations and growth rates, epp: ["5.6", "5.7", "5.8", "11.1", "11.2", "11.3", "11.4"],
-       fleck: [13, 15], rosen: ["3.2", "3.3", "8.1", "8.2"]}
   # The other pages of a dsc topic; the topic's first page above carries its book sections.
   relprop: {title: Properties of relations}
   eqrel: {title: Equivalence relations and partitions}
@@ -151,10 +169,11 @@ readings:
 # Each must be linked by a class on or before the homework's `due` date;
 # data/readings.json lists them, with their book sections, for the homework in mcsg.
 homework:
-  - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv]}
-  - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [dp, cc, ncs]}
-  - {name: Homework 3, id: homework-3, due: homework-3-due, covers: [setel, sets, setproof, ind, li]}
-  - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rg]}
+  - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv, wf]}
+  - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs]}
+  - {name: Homework 3, id: homework-3, due: homework-3-due,
+     covers: [setel, sets, card, setops, subs, setprod, setproof, ind, li]}
+  - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
   - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt]}
@@ -186,11 +205,11 @@ weeks:
       - "*Classes begin {day:term-start}*"
     wed:
       - {text: "[Syllabus][syl]", key: first-lecture}
-      - "[Functional programming][fp] [fp]{.module}"
+      - "[Functional programming][fp]; [writing functions][wf] in Racket [fp]{.module}"
       - "[Propositional logic][prop] [logic]{.module}"
       - {key: worksheet-1, show: false}
     lab:
-      - "Lab 1: Racket basics and functions"
+      - "[Lab 1][lab1]: Racket basics and functions"
     fri:
       - "[Sets and their elements][setel]: set notation for the domains of predicates [logic]{.module}"
       - "[Predicates and quantifiers][pq] [logic]{.module}"
@@ -206,10 +225,10 @@ weeks:
       - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}
     wed:
-      - "[Inference and direct proof][dp] [proofs]{.module}"
+      - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
       - {key: worksheet-4, show: false}
     lab:
-      - "Lab 2: approximating pi with recursion"
+      - "[Lab 2][lab2]: approximating pi with recursion"
     fri:
       - "[Contrapositive and contradiction][cc] [proofs]{.module}"
       - "[Proving non-conditional statements][ncs] [proofs]{.module}"
@@ -221,11 +240,11 @@ weeks:
     mon:
       - {text: "**No class: Martin Luther King Jr. Day**", key: mlk-day}
     wed:
-      - "[Sets][sets]: roster and set-builder notation, cardinality; [set operations][setops]: union, intersection, difference, complement, Venn diagrams [sets]{.module}"
+      - "[Sets][sets]: roster and set-builder notation; [cardinality][card]; [set operations][setops]: union, intersection, difference, complement, Venn diagrams [sets]{.module}"
       - {text: "**Lab 2 due**", key: lab-2-due}
       - {key: worksheet-6, show: false}
     lab:
-      - "Lab 3: power sets"
+      - "[Lab 3][lab3]: power sets"
     fri:
       - "[Subsets and power sets][subs]; [Cartesian products][setprod]; [proofs with sets][setproof] [sets]{.module}"
       - "[Functions][fun] [functions]{.module}"
@@ -242,7 +261,7 @@ weeks:
       - "**Review** in the second half of class"
       - {key: worksheet-10, show: false}
     lab:
-      - "Lab 4: induction in the Natural Number Game"
+      - "[Lab 4][lab4]: induction in the Natural Number Game"
     fri:
       - {text: "**Midterm 1**", key: midterm-1}
       - {text: "**Homework 3 released**", key: homework-3-release}
@@ -257,7 +276,7 @@ weeks:
       - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
-      - "Lab 5: recursion on lists"
+      - "[Lab 5][lab5]: recursion on lists"
     fri:
       - "[Recurrence relations][rr] [growth]{.module}"
       - {text: "**Homework 3 due**", key: homework-3-due}
@@ -270,13 +289,13 @@ weeks:
       - {text: "**Lab 5 due**", key: lab-5-due}
       - {key: worksheet-13, show: false}
     wed:
-      - "[Growth rates of functions][gro]: big-O [growth]{.module}"
+      - "[Growth rates of functions][gro]: [big-O][asy] [growth]{.module}"
       - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
       - {key: worksheet-14, show: false}
     lab:
-      - "Lab 6: counting the work recursion does"
+      - "[Lab 6][lab6]: counting the work recursion does"
     fri:
-      - "[Asymptotic notation][gro] [growth]{.module}"
+      - "[Asymptotic notation][asy] [growth]{.module}"
       - {text: "**Homework 4 due**", key: homework-4-due}
       - "**Review** (second half)"
       - {key: worksheet-15, show: false}
@@ -288,7 +307,7 @@ weeks:
       - {text: "**Midterm 2**", key: midterm-2}
       - {text: "**Lab 6 due**", key: lab-6-due}
     lab:
-      - "Lab 7: multiplication in the Natural Number Game"
+      - "[Lab 7][lab7]: multiplication in the Natural Number Game"
     fri:
       - "[Relations][rel] and [their properties][relprop] [relations]{.module}"
       - {text: "**Homework 5 released**", key: homework-5-release}
@@ -303,7 +322,7 @@ weeks:
       - "[Graphs][gr] and [their representations][sgr]; [walks and connectivity][walks] [graphs]{.module}"
       - {key: worksheet-18, show: false}
     lab:
-      - "Lab 8: relations as lists of pairs"
+      - "[Lab 8][lab8]: relations as lists of pairs"
     fri:
       - "[Graph search][gsearch]: breadth-first and depth-first [graphs]{.module}"
       - {text: "**Homework 5 due**", key: homework-5-due}
@@ -319,7 +338,7 @@ weeks:
       - "[Trees][tr] and [rooted trees][rtree] [trees]{.module}"
       - {key: worksheet-23, show: false}
     lab:
-      - "Lab 9: walks in graphs"
+      - "[Lab 9][lab9]: walks in graphs"
     fri:
       - "[Tree traversal][ttrav] [trees]{.module}"
       - {key: worksheet-24, show: false}
@@ -335,7 +354,7 @@ weeks:
       - "**Review** (second half)"
       - {key: worksheet-22, show: false}
     lab:
-      - "Lab 10: binary search trees"
+      - "[Lab 10][lab10]: binary search trees"
     fri:
       - {text: "**Midterm 3**", key: midterm-3}
       - {key: worksheet-25, show: false}
