@@ -70,7 +70,7 @@ For a proof, the steps are:
 2. **Try small cases.**
    Check the claim on a few examples,
    and look for why it holds,
-   or for a counterexample.
+   or for a [counterexample](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample).
 3. **Make a plan.**
    Decide what you will assume and what you must show.
    Then choose a method, such as a
@@ -82,7 +82,7 @@ For a proof, the steps are:
    and justify every step.
 5. **Check it.**
    Reread it as a skeptical reader would,
-   with a list such as Stanford CS103's
+   with a list such as Stanford CS103's <!-- check-term-links: allow: "list" means a checklist here, not the Racket data structure -->
    [Proofwriting Checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/proofwriting_checklist).
 6. **Reflect.**
    Ask what worked,
@@ -96,7 +96,7 @@ and a check that finds a gap sends you back to the plan.
 ::: {.callout-note collapse="true"}
 #### Source
 
-Our six steps for a proof follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
+Our six steps for a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
 which builds on Hayes's *The Complete Problem Solver* (1981).
 The wording of the steps for proofs is our own.
 :::
