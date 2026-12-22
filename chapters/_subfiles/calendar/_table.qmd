@@ -80,9 +80,9 @@
 | [**Week 9**](#week-9)    | [Graph search][gsearch],     | [Trees][tr], [rooted         | [Lab 9][lab9]: walks in      | [Tree traversal][ttrav]      |
 |                          | continued; [Euler circuits   | trees][rtree], and [binary   | graphs                       | [trees]{.module}             |
 | Feb 28 -- Mar 6          | and Hamiltonian              | trees][bintree]              |                              |                              |
-|                          | cycles][euler]               | [trees]{.module}             |                              |                              |
-|                          | [graphs]{.module}            |                              |                              |                              |
-|                          |                              |                              |                              |                              |
+|                          | cycles][euler]               | [trees]{.module}             |                              | **Worksheet 25** given out   |
+|                          | [graphs]{.module}            |                              |                              | (optional practice, not      |
+|                          |                              |                              |                              | graded)                      |
 |                          | **Lab 8 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 10**](#week-10)  | [State machines][aut]        | [Finite automata][dfa] and   | [Lab 10][lab10]: binary      | [**Midterm                   |

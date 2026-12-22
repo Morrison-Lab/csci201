@@ -350,6 +350,7 @@ weeks:
     fri:
       - "[Tree traversal][ttrav] [trees]{.module}"
       - {key: worksheet-24, show: false}
+      - {text: "**Worksheet 25** given out (optional practice, not graded)", key: worksheet-25}
 
   - start: 2027-03-07
     mon:
@@ -365,7 +366,6 @@ weeks:
       - "[Lab 10][lab10]: binary search trees"
     fri:
       - {text: "**Midterm 3**", key: midterm-3}
-      - {key: worksheet-25, show: false}
 
 finals:
   start: 2027-03-14
