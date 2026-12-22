@@ -96,7 +96,7 @@ and a check that finds a gap sends you back to the plan.
 ::: {.callout-note collapse="true"}
 #### Source
 
-Six steps for a proof like these follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
+Our six steps for a proof follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University,
 which builds on Hayes's *The Complete Problem Solver* (1981).
 The wording of the steps for proofs is our own.
 :::
