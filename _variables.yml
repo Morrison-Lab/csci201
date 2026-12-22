@@ -183,10 +183,10 @@ dates:
   worksheet-22:
     long: "Wednesday, March 10"
     short: "Wednesday, Mar 10"
-  midterm-3:
-    long: "Friday, March 12"
-    short: "Friday, Mar 12"
   worksheet-25:
+    long: "Wednesday, March 10"
+    short: "Wednesday, Mar 10"
+  midterm-3:
     long: "Friday, March 12"
     short: "Friday, Mar 12"
   finals-start:

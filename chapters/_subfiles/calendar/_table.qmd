@@ -80,8 +80,8 @@
 | [**Week 9**](#week-9)    | [Graph search][gsearch],     | [Trees][tr], [rooted         | [Lab 9][lab9]: walks in      | [Tree traversal][ttrav]      |
 |                          | continued; [Euler circuits   | trees][rtree], and [binary   | graphs                       | [trees]{.module}             |
 | Feb 28 -- Mar 6          | and Hamiltonian              | trees][bintree]              |                              |                              |
-|                          | cycles][euler]               | [trees]{.module}             |                              |                              |
-|                          | [graphs]{.module}            |                              |                              |                              |
+|                          | cycles][euler]               | [trees]{.module}             |                              | **Worksheet 25 released**    |
+|                          | [graphs]{.module}            |                              |                              | (take-home)                  |
 |                          |                              |                              |                              |                              |
 |                          | **Lab 8 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -94,6 +94,9 @@
 |                          |                              | extension)                   |                              |                              |
 |                          |                              |                              |                              |                              |
 |                          |                              | **Review** (second half)     |                              |                              |
+|                          |                              |                              |                              |                              |
+|                          |                              | **Worksheet 25 due**         |                              |                              |
+|                          |                              | (take-home)                  |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
