@@ -15,7 +15,9 @@ def collect(data):
     """Return (keyed dates in order, table rows, week spans, taught pages by day,
     link names by week)."""
     dates = {}
-    taught = []  # (day, link name) for every link in a dated, shown cell item
+    # (day, link name) for every link in a shown cell item; a lab counts from Friday,
+    # when the later section's lab meets.
+    taught = []
     # A one-day exam's cell links to what it covers; an exam held on a different day
     # per section (the final) links from its own heading text instead.
     exam_of = {exam["keys"][0]: exam["id"] for exam in data.get("exams") or []
@@ -52,9 +54,9 @@ def collect(data):
                         raise ValueError(f"{where}: lab items have no single date, so no key")
                     add(item["key"], day, where)
             shown = [i for i in items if i.get("show", True)]
+            names = [name for i in shown for name in LINK_REF.findall(i["text"])]
+            taught += [(day or start + dt.timedelta(days=5), name) for name in names]
             if day is not None:
-                names = [name for i in shown for name in LINK_REF.findall(i["text"])]
-                taught += [(day, name) for name in names]
                 weekly.setdefault(f"w{n}", []).extend(names)
             cells.append([(link_exam(i, exam_of), day) for i in shown])
         # The label links to the week's diagram below the table (week_topics).

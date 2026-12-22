@@ -49,6 +49,10 @@
         {
           "title": "Proving non-conditional statements",
           "url": "https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html"
+        },
+        {
+          "title": "Recursion in Racket",
+          "url": "https://morrison-lab.github.io/mcs/chapters/recursion.html#sec-racket-recursion"
         }
       ],
       "books": {
@@ -97,7 +101,7 @@
           "url": "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html"
         },
         {
-          "title": "Recursive functions",
+          "title": "Recursion",
           "url": "https://morrison-lab.github.io/mcs/chapters/recursion.html"
         }
       ],
@@ -111,16 +115,16 @@
       "name": "Homework 4",
       "notes": [
         {
-          "title": "Recursive functions",
+          "title": "Recursion",
           "url": "https://morrison-lab.github.io/mcs/chapters/recursion.html"
         },
         {
           "title": "Recurrence relations",
-          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations"
+          "url": "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html"
         },
         {
           "title": "Growth rates of functions",
-          "url": "https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates"
+          "url": "https://morrison-lab.github.io/mcs/chapters/growth-rates.html"
         },
         {
           "title": "Asymptotic notation",

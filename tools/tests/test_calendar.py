@@ -1,5 +1,6 @@
 """Tests for tools/calendar.py: joining lists with the serial comma (csci201#215)."""
 
+import datetime as dt
 import sys
 import unittest
 from pathlib import Path
@@ -62,6 +63,17 @@ class TestCheckSchedule(unittest.TestCase):
     def test_missing_row_is_an_error(self):
         with self.assertRaisesRegex(ValueError, "no row for .*w2"):
             course_calendar.check_schedule(self.row(1, "sets"), self.LINKS, {"w1": ["sets"], "w2": ["ind"]})
+
+
+class TestCollect(unittest.TestCase):
+    """Links in the calendar's cells."""
+
+    def test_lab_link_is_taught_on_friday_but_not_in_the_schedule(self):
+        data = {"term": {"first-day": dt.date(2027, 1, 5), "last-day": dt.date(2027, 3, 19)},
+                "weeks": [{"start": dt.date(2027, 1, 10), "mon": ["[Sets][sets]"], "lab": ["[Recursion][rec]"]}]}
+        _, _, _, taught, weekly = course_calendar.collect(data)
+        self.assertIn(("2027-01-15", "rec"), [(str(day), name) for day, name in taught])
+        self.assertEqual(weekly, {"w1": ["sets"]})
 
 
 if __name__ == "__main__":
