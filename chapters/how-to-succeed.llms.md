@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-21 23:00:29 (PST)
+Last modified: 2026-12-22 09:33:37 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -25,6 +25,21 @@ Take notes in your own words, on paper if you can. The notes site has the defini
 You are encouraged to work on worksheets and homework with classmates (see [Collaboration and AI Tools](../chapters/syllabus.llms.md#collaboration-and-ai-tools)). Get the most out of that by trying every problem on your own first, then comparing answers. When your answers disagree, decide together whether both are right or one is wrong; that argument is some of the best proof-reading practice you will get.
 
 Don’t split a set of problems between partners. Each problem practices a different skill, and you will need all of them on the exams, where most questions are adapted from worksheet problems.
+
+When you do not know how to start a problem, work through it in steps rather than all at once. For a proof, the steps are:
+
+1.  **Understand the claim.** Restate it in your own words, and look up the definition of every term it uses.
+2.  **Try small cases.** Check the claim on a few examples, and look for why it holds, or for a [counterexample](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-counterexample).
+3.  **Make a plan.** Decide what you will assume and what you must show. Then choose a method, such as a [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-direct-proof), a [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), or [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
+4.  **Write the proof.** Follow the plan, and justify every step.
+5.  **Check it.** Reread it as a skeptical reader would, with a list such as Stanford CS103’s [Proofwriting Checklist](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/proofwriting_checklist).
+6.  **Reflect.** Ask what worked, what you would try first next time, and which step took longest.
+
+You will often go back a step: a plan that fails sends you back to small cases, and a check that finds a gap sends you back to the plan.
+
+> **NOTE:**
+>
+> Our six steps for a [proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) follow the problem-solving process that Caroline Hardin teaches at the start of CSCI 241 at Western Washington University, which builds on Hayes’s *The Complete Problem Solver* (1981). The wording of the steps for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) is our own.
 
 ## Get Stuck, Then Get Help
 
