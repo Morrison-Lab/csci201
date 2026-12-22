@@ -2,13 +2,13 @@
 
 Code
 
-The weekly Racket labs, with their starter and test files
+The weekly labs, with their starter and test files
 
 Published
 
-Last modified: 2026-12-21 21:51:04 (PST)
+Last modified: 2026-12-22 14:45:39 (PST)
 
-Each lab meets once a week; the [calendar](../chapters/calendar.llms.md) gives its week and due date. Each lab page links its starter file, which you complete and submit on Canvas, and its test file, which checks your work in DrRacket.
+Each section has one lab a week. The [calendar](../chapters/calendar.llms.md) gives each lab’s week and due date. Each Racket lab’s page links its starter file, which you complete and submit on Canvas, and its test file, which checks your work in DrRacket. Labs [4](../chapters/labs/lab4.llms.md) and [7](../chapters/labs/lab7.llms.md) use a game that runs in a web browser instead, and their pages say what to submit.
 
 | Title | Subtitle |
 |----|----|

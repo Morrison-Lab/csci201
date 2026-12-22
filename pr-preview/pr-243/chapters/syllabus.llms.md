@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-21 21:51:04 (PST)
+Last modified: 2026-12-22 14:45:39 (PST)
 
 > **NOTE:**
 >
@@ -22,8 +22,8 @@ Number
 Name  
 Discrete Math and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists
 
-Website  
-[*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/)
+Websites  
+[CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/), with this syllabus, the calendar, and the labs, and the three sites of [course notes](#textbooks-and-readings)
 
 Term  
 Winter 2027 (Tuesday, January 5 to Friday, March 19, 2027)
@@ -52,7 +52,7 @@ Each section pairs a lecture time with a lab time. Attend the lecture and the la
 | 13746 | 11:00–11:50am, Environmental Studies Center 313 | Friday 12:00–1:50pm, Communication Facility 164 | Bryce Richmond |
 | 13748 | 9:00–9:50am, Communication Facility 023 | Thursday 12:00–1:50pm, Communication Facility 026 | Maria Iliescu |
 
-The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-05; check there for any change. Bryce Richmond and Maria Iliescu are the lab teaching assistants (TAs), and each leads the lab of the section in the table. Both also help me grade. Message a TA through Canvas, like all course messages. The TAs’ office hours are **TBD**.
+The times and rooms are from [WWU’s class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C), read on 2026-12-22. Check there for any change. Bryce Richmond and Maria Iliescu are the lab teaching assistants (TAs), and each leads the lab of the section in the table. Both also help me grade. Message a TA through Canvas, like all course messages. The TAs’ office hours are **TBD**.
 
 My office hours and the TAs’ office hours add to lecture and lab. They do not replace them. If you miss a lecture or lab, first work through its posted notes and materials, then bring your specific questions to office hours, rather than asking us to re-teach the session one-on-one. For when to ask for help, and how to study for a proof-based course, see the [Succeeding in CSCI 201](../chapters/how-to-succeed.llms.md) page.
 
@@ -100,9 +100,15 @@ Homework, labs, and exams test and measure the outcomes below. On completion of 
 
 ### Textbooks and Readings
 
-The course notes are this site, [*Math for Computer Science* (mcs)](https://morrison-lab.github.io/mcs/). Its definitions come from the lab’s [*Math for Data Science* (mds)](https://morrison-lab.github.io/mds/) notes, which also cover background mathematics this course builds on.
+CSCI 201 has three websites of course notes:
 
-These notes are the required text; you do not need to buy a textbook.
+- [*Math for Computer Science*](https://morrison-lab.github.io/mcs/): logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), recursion, and growth rates.
+- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/): functional programming in Racket.
+- [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/): [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and automata.
+
+Some pages link to [*Math for Data Science*](https://morrison-lab.github.io/mds/) for background mathematics this course builds on.
+
+The course notes are the required text. You do not need to buy a textbook.
 
 The [schedule](#schedule) and each homework also list optional readings in three books. They are recommended, not required: their readings and exercises give more practice, but nothing graded depends on them.
 
@@ -222,7 +228,7 @@ I will distribute worksheets, homework, and lab materials on Canvas. The lecture
 
 ### Course Materials
 
-Do not sell or distribute questions or answers to any assignment, quiz, or exam, or other course materials given out on Canvas. The lecture notes on this site are open, under the license on the [home page](../index.llms.md).
+Do not sell or distribute questions or answers to any assignment, quiz, or exam, or other course materials given out on Canvas. The [course notes](#textbooks-and-readings) and the pages of this site are open, under the license on each site’s home page.
 
 > **NOTE:**
 >
@@ -257,16 +263,16 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 
 | Week | Dates | Topics | Assigned work | Reading |
 |:---|:---|:---|:---|:---|
-| [1](../chapters/calendar.llms.md#week-1) | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html), [logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html); [set notation](https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | Epp sections 1.1–1.2, 2.1–2.2, and 3.1–3.3; Fleck chapter 2; Rosen sections 1.1–1.2 and 1.4–1.5 |
-| [2](../chapters/calendar.llms.md#week-2) | Jan 11–15 | [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [inference and direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive, and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | Lab 2; Homework 1 | Epp sections 2.3, 3.4, 4.1–4.2, 4.4–4.5, and 4.7–4.8; Fleck chapters 3 and 18; Rosen sections 1.3 and 1.6–1.8 |
-| [3](../chapters/calendar.llms.md#week-3) | Jan 18–22 | [Proofs, continued](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html); [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | Epp sections 6.1–6.3 and 7.1–7.3; Fleck chapters 5 and 7–8; Rosen sections 2.1–2.3 |
+| [1](../chapters/calendar.llms.md#week-1) | Jan 5–8 | Introduction to [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html); [writing functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html) in Racket; [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [set notation](https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets), and [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [Quiz 0](#quiz-0); [syllabus quiz](#syllabus-quiz); Lab 1 | Epp sections 1.1–1.2, 2.1–2.2, and 3.1–3.3; Fleck chapter 2; Rosen sections 1.1–1.2 and 1.4–1.5 |
+| [2](../chapters/calendar.llms.md#week-2) | Jan 11–15 | [Logical equivalence and negation](https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html); [rules of inference](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html); [divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html); [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive and contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html), and [non-conditional statements](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html) | Lab 2; Homework 1 | Epp sections 2.3, 3.4, 4.1–4.2, 4.4–4.5, and 4.7–4.8; Fleck chapters 3 and 18; Rosen sections 1.3 and 1.6–1.8 |
+| [3](../chapters/calendar.llms.md#week-3) | Jan 18–22 | [Sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [cardinality](https://morrison-lab.github.io/mcs/chapters/cardinality.html), [set operations](https://morrison-lab.github.io/mcs/chapters/set-operations.html), [subsets](https://morrison-lab.github.io/mcs/chapters/subsets.html), [Cartesian products](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html), and [proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html); [functions](https://morrison-lab.github.io/mcs/chapters/functions.html) | Lab 3; Homework 2 | Epp sections 6.1–6.3 and 7.1–7.3; Fleck chapters 5 and 7–8; Rosen sections 2.1–2.3 |
 | [4](../chapters/calendar.llms.md#week-4) | Jan 25–29 | [Mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html), including [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction) | **Midterm 1**, Friday, Jan 29; Lab 4 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 5.1–5.4; Fleck chapter 12; Rosen sections 5.1–5.2 |
 | [5](../chapters/calendar.llms.md#week-5) | Feb 1–5 | [Loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html); [recursive functions](https://morrison-lab.github.io/mcs/chapters/recursion.html); [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) | Lab 5; Homework 3 | Epp sections 5.5–5.9; Fleck chapter 13; Rosen sections 5.3–5.5 and 8.1–8.2 |
-| [6](../chapters/calendar.llms.md#week-6) | Feb 8–12 | [Growth rates of functions](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | Epp sections 11.1–11.4; Fleck chapter 15; Rosen sections 3.2–3.3 |
-| [7](../chapters/calendar.llms.md#week-7) | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), [cycles](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle), and [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) | **Midterm 2**, Wednesday, Feb 17; Lab 7 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 1.3 and 8.1–8.3; Fleck chapter 6; Rosen sections 9.1, 9.3, and 9.5 |
-| [8](../chapters/calendar.llms.md#week-8) | Feb 22–26 | [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html): [breadth-first](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-bfs) and [depth-first traversal](https://morrison-lab.github.io/dsc/chapters/graph-search.html#sec-dfs) | Lab 8; Homework 5 | Epp sections 1.4, 4.9, 9.1–9.2, 9.4, and 10.1–10.3; Fleck chapter 9; Rosen sections 6.1–6.2 and 10.1–10.4 |
-| [9](../chapters/calendar.llms.md#week-9) | Mar 1–5 | [Trees](https://morrison-lab.github.io/dsc/chapters/trees.html) and [their traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 9 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
-| [10](../chapters/calendar.llms.md#week-10) | Mar 8–12 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html) | Lab 10; Homework 6; **Midterm 3**, Friday, Mar 12 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
+| [6](../chapters/calendar.llms.md#week-6) | Feb 8–12 | [Recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations), continued; [growth rates of functions](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates) ([big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation)) | Lab 6; Homework 4 | Epp sections 11.1–11.4; Fleck chapter 15; Rosen sections 3.2–3.3 |
+| [7](../chapters/calendar.llms.md#week-7) | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [their properties](https://morrison-lab.github.io/dsc/chapters/relation-properties.html) | **Midterm 2**, Wednesday, Feb 17; Lab 7 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 1.3 and 8.1–8.3; Fleck chapter 6; Rosen sections 9.1, 9.3, and 9.5 |
+| [8](../chapters/calendar.llms.md#week-8) | Feb 22–26 | [Equivalence relations](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html); [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [their inverses and composition](https://morrison-lab.github.io/dsc/chapters/inverse-functions.html), and [counting](https://morrison-lab.github.io/mcs/chapters/counting.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [their representations](https://morrison-lab.github.io/dsc/chapters/special-graphs.html), [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected), and [graph search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) | Lab 8; Homework 5 | Epp sections 1.4, 4.9, 9.1–9.2, 9.4, and 10.1–10.3; Fleck chapter 9; Rosen sections 6.1–6.2 and 10.1–10.4 |
+| [9](../chapters/calendar.llms.md#week-9) | Mar 1–5 | [Graph search](https://morrison-lab.github.io/dsc/chapters/graph-search.html), continued; [Euler circuits and Hamiltonian cycles](https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html); [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), [rooted trees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html), [binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html), and [tree traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html) | Lab 9 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
+| [10](../chapters/calendar.llms.md#week-10) | Mar 8–12 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with their [state-transition tables](https://morrison-lab.github.io/dsc/chapters/transition-tables.html) | Lab 10; Homework 6; **Midterm 3**, Friday, Mar 12 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
 | Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
@@ -342,7 +348,7 @@ This is not a model where you are a candidate and I am a judge. In that model, y
 I commit to:
 
 - giving you time to think before you are put on the spot;
-- posting worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
+- posting selected worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
 - reading your answers to the last question on each worksheet, which topic you would like more practice with, and starting the next class with the most common ones;
 - reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
 - summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
