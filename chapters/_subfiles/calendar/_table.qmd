@@ -69,17 +69,20 @@
 |                          |                              |                              |                              | **Homework 5 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 8**](#week-8)    | [Equivalence                 | [Graphs][gr] and [their      | [Lab 8][lab8]: relations as  | [Graph search][gsearch]:     |
-|                          | relations][eqrel];           | representations][sgr];       | lists of pairs               | breadth-first and            |
-| Feb 21 -- Feb 27         | [functions][fr] and [their   | [walks and                   |                              | depth-first                  |
-|                          | composition][invf];          | connectivity][walks]         |                              | [graphs]{.module}            |
+|                          | relations][eqrel];           | representations][sgr];       | lists of pairs, with         | breadth-first and            |
+| Feb 21 -- Feb 27         | [functions][fr] and [their   | [walks and                   | [inverses and composition of | depth-first                  |
+|                          | composition][invf];          | connectivity][walks]         | relations][relcomp]          | [graphs]{.module}            |
 |                          | [counting functions][cnt]    | [graphs]{.module}            |                              |                              |
 |                          | [relations]{.module}         |                              |                              | **Homework 5 due**           |
 |                          |                              |                              |                              |                              |
 |                          | **Lab 7 due**                |                              |                              | **Homework 6 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| [**Week 9**](#week-9)    | [Graph search][gsearch],     | [Trees][tr] and [rooted      | [Lab 9][lab9]: walks in      | [Tree traversal][ttrav]      |
-|                          | continued [graphs]{.module}  | trees][rtree]                | graphs                       | [trees]{.module}             |
-| Feb 28 -- Mar 6          |                              | [trees]{.module}             |                              |                              |
+| [**Week 9**](#week-9)    | [Graph search][gsearch],     | [Trees][tr], [rooted         | [Lab 9][lab9]: walks in      | [Tree traversal][ttrav]      |
+|                          | continued; [Euler circuits   | trees][rtree], and [binary   | graphs                       | [trees]{.module}             |
+| Feb 28 -- Mar 6          | and Hamiltonian              | trees][bintree]              |                              |                              |
+|                          | cycles][euler]               | [trees]{.module}             |                              |                              |
+|                          | [graphs]{.module}            |                              |                              |                              |
+|                          |                              |                              |                              |                              |
 |                          | **Lab 8 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 10**](#week-10)  | [State machines][aut]        | [Finite automata][dfa] and   | [Lab 10][lab10]: binary      | [**Midterm                   |
@@ -144,6 +147,9 @@
 [tt]: https://morrison-lab.github.io/dsc/chapters/transition-tables.html
 [rtree]: https://morrison-lab.github.io/dsc/chapters/rooted-trees.html
 [ttrav]: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
+[euler]: https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html
+[bintree]: https://morrison-lab.github.io/dsc/chapters/binary-trees.html
+[relcomp]: https://morrison-lab.github.io/dsc/chapters/relation-composition.html
 [lab1]: labs/lab1.qmd
 [lab2]: labs/lab2.qmd
 [lab3]: labs/lab3.qmd

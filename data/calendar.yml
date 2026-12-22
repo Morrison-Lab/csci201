@@ -91,6 +91,9 @@ links:
   tt: https://morrison-lab.github.io/dsc/chapters/transition-tables.html
   rtree: https://morrison-lab.github.io/dsc/chapters/rooted-trees.html
   ttrav: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
+  euler: https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html
+  bintree: https://morrison-lab.github.io/dsc/chapters/binary-trees.html
+  relcomp: https://morrison-lab.github.io/dsc/chapters/relation-composition.html
   # The lab pages, which the grading repository's publish job writes.
   lab1: labs/lab1.qmd
   lab2: labs/lab2.qmd
@@ -164,6 +167,8 @@ readings:
   tt: {title: State-transition tables}
   rtree: {title: Rooted trees}
   ttrav: {title: Tree traversals}
+  euler: {title: Euler circuits and Hamiltonian cycles}
+  bintree: {title: Binary trees}
 
 # The notes chapters each homework covers, by link name.
 # Each must be linked by a class on or before the homework's `due` date;
@@ -322,7 +327,7 @@ weeks:
       - "[Graphs][gr] and [their representations][sgr]; [walks and connectivity][walks] [graphs]{.module}"
       - {key: worksheet-18, show: false}
     lab:
-      - "[Lab 8][lab8]: relations as lists of pairs"
+      - "[Lab 8][lab8]: relations as lists of pairs, with [inverses and composition of relations][relcomp]"
     fri:
       - "[Graph search][gsearch]: breadth-first and depth-first [graphs]{.module}"
       - {text: "**Homework 5 due**", key: homework-5-due}
@@ -331,11 +336,11 @@ weeks:
 
   - start: 2027-02-28
     mon:
-      - "[Graph search][gsearch], continued [graphs]{.module}"
+      - "[Graph search][gsearch], continued; [Euler circuits and Hamiltonian cycles][euler] [graphs]{.module}"
       - {text: "**Lab 8 due**", key: lab-8-due}
       - {key: worksheet-20, show: false}
     wed:
-      - "[Trees][tr] and [rooted trees][rtree] [trees]{.module}"
+      - "[Trees][tr], [rooted trees][rtree], and [binary trees][bintree] [trees]{.module}"
       - {key: worksheet-23, show: false}
     lab:
       - "[Lab 9][lab9]: walks in graphs"
