@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-23 05:28:42 (PST)
+Last modified: 2026-12-23 05:37:49 (PST)
 
 > **NOTE:**
 >
@@ -391,6 +391,12 @@ The same holds for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-p
 ### Start-of-Quarter Survey
 
 Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/forms/d/e/1FAIpQLSeR4g368PE_HCeyF2IVcyVmSFBxhTfrTP69BX8ZCSfB6_R80A/viewform) before class on Friday, January 8. Every question is optional. A few more optional questions need your name, so they are not on the form; answer them in a Canvas message to me instead.
+
+In class on Monday, January 11, I will show a summary of the class’s answers: who is in the room, the goals you named, and the obstacles you named, each with strategies for it. The summary quotes no one’s answers.
+
+> **NOTE:**
+>
+> Summarizing the start-of-quarter survey back to the class, with each obstacle paired with strategies, is adapted from Caroline Hardin’s week-1 slides for CSCI 241 at Western Washington University (Fall 2024). The idea is adapted, not the wording.
 
 ### Mid-Quarter Survey
 
