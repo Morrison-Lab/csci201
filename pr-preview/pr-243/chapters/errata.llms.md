@@ -6,7 +6,7 @@ Errors fixed in the course pages since they were published
 
 Published
 
-Last modified: 2026-12-22 16:36:09 (PST)
+Last modified: 2026-12-22 17:14:39 (PST)
 
 # Pages covered
 
