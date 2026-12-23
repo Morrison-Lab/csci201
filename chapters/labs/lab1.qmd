@@ -11,12 +11,12 @@ Week 1 lab.
 
 ## Purpose
 
-In this lab you write your first [Racket expressions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) built with `and`, and functions on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) built from `first`, `rest`, `cons` and `list`.
+In this lab you write your first [Racket expressions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) built with `and`, and functions on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) built from `first`, `rest`, `cons`, and `list`.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket expressions, predicates and functions on lists.
+- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket expressions, predicates, and functions on lists.
 
 ## Before you start
 
