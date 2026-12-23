@@ -10,6 +10,8 @@ within a mathematically grounded framework,
 and the course compares [what functional programming does well with what it does less well](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming).
 [Mapping the Topics](topic-map.qmd) diagrams how these topics build on each other.
 
+{{< slidebreak >}}
+
 This description adds two topics to the university's own:
 counting, and the comparison of what functional programming does well and less well.
 The university's description, from
