@@ -242,7 +242,7 @@ weeks:
       - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
       - {key: worksheet-4, show: false}
     lab:
-      - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt]: [base cases and recursive calls][rfun]"
+      - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt], using [base cases and recursive calls][rfun]"
     fri:
       - "[Contrapositive and contradiction][cc] [proofs]{.module}"
       - "[Proving non-conditional statements][ncs] [proofs]{.module}"

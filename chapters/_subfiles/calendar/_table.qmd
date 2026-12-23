@@ -20,9 +20,9 @@
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 2**](#week-2)    | [Logical equivalence and     | [Rules of inference][roi];   | [Lab 2][lab2]: approximating | [Contrapositive and          |
 |                          | negation][eqv]               | [divisibility][dvs]; [direct | pi with [recursion in        | contradiction][cc]           |
-| Jan 10 -- Jan 16         | [logic]{.module}             | proof][dp] [proofs]{.module} | Racket][recrkt]: [base cases | [proofs]{.module}            |
-|                          |                              |                              | and recursive calls][rfun]   |                              |
-|                          | Start-of-quarter survey      |                              |                              | [Proving non-conditional     |
+| Jan 10 -- Jan 16         | [logic]{.module}             | proof][dp] [proofs]{.module} | Racket][recrkt], using [base | [proofs]{.module}            |
+|                          |                              |                              | cases and recursive          |                              |
+|                          | Start-of-quarter survey      |                              | calls][rfun]                 | [Proving non-conditional     |
 |                          | summary                      |                              |                              | statements][ncs]             |
 |                          |                              |                              |                              | [proofs]{.module}            |
 |                          | **Lab 1 due**                |                              |                              |                              |
