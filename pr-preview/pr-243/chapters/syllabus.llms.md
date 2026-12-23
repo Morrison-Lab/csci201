@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-22 14:45:39 (PST)
+Last modified: 2026-12-22 16:36:09 (PST)
 
 > **NOTE:**
 >
@@ -478,7 +478,7 @@ The course has three in-class midterm exams, on Friday, January 29 (week 4), Wed
 
 - Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 
-- Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations), and [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#sec-growth-rates).
+- Midterm 2 covers [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html), [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-strong-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html), and [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html).
 
 - Midterm 3 covers [relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html).
 

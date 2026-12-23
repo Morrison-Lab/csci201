@@ -6,7 +6,7 @@ Induction in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-22 14:45:39 (PST)
+Last modified: 2026-12-22 16:36:09 (PST)
 
 CSCI 201, Winter 2027. Week 4 lab.
 
@@ -96,7 +96,7 @@ $$a + {\operatorname{succ}\mathopen{}\left(b\right)\mathclose{}} = {\operatornam
 
 The game calls (A1) `add_zero` and (A2) `add_succ`.
 
-In Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), and [5](#exr-lab4-5), prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), and the exercises before the one you are proving. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
+In Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), and [5](#exr-lab4-5), prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), on paper, typed. Use only (A1), (A2), the [induction hypothesis](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), and the paper exercises before the one you are proving. Do not cite a level of the game: Addition World proves these same statements in Lean, so citing it would prove each one by itself. (A1) and (A2) hold for all $a$ and $b$ in ${\mathbb{Z}_{\geq 0}}$, so you may apply them with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of $a$ or $b$, such as ${\operatorname{succ}\mathopen{}\left(a\right)\mathclose{}}$ or 0. Write the proof in the shape the course notes give for a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction):
 
 - the statement $P$ you prove, and the variable you induct on;
 - a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), which proves $P(0)$;
@@ -127,7 +127,7 @@ So this is ordinary induction starting at 0. Write each equation on its own line
 
 > **NOTE:**
 >
-> **Exercise 6** This exercise compares your Lean proof of `add_comm` from level 3 of Addition World with your paper proof in [Exercise 5](#exr-lab4-5).
+> **Exercise 6** This exercise compares your Lean proof of `add_comm` from level 3 of Addition World with your paper proof in [Exercise 5](#exr-lab4-5). Your answer in `lab4.pdf` starts with a copy of that Lean proof, pasted from the game, so that the grader sees both [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) side by side.
 >
 > Name the line or part of the paper proof that does the same job as each tactic in the Lean proof and as each [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) named inside a `rw [...]`.
 
@@ -139,7 +139,7 @@ Check that:
 
 - the game shows all 8 levels of Tutorial World and all 5 levels of Addition World as solved;
 - you downloaded `nng-progress.json` after finishing them;
-- `lab4.pdf` has your answers to Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), [5](#exr-lab4-5), and [6](#exr-lab4-6);
+- `lab4.pdf` has your answers to Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), [5](#exr-lab4-5), and [6](#exr-lab4-6), with your Lean proof of `add_comm` pasted at the start of your answer to [Exercise 6](#exr-lab4-6);
 - `lab4.pdf` starts with your name and then your “AI tools used:” line, naming each tool or “none” (a request: no points depend on it);
 - each step of Exercises [3](#exr-lab4-3), [4](#exr-lab4-4), and [5](#exr-lab4-5) gives its reason.
 
