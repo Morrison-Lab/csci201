@@ -21,7 +21,7 @@ follow the instructions of the instructor, the TA, or emergency officials,
 and know the evacuation routes from our lecture and lab rooms.
 If you are told to evacuate,
 leave calmly and help anyone who needs it to reach an accessible exit.
-To sign up for emergency alerts and read Western's emergency procedures, <!-- check-term-links: allow: emergency procedures, not a Racket procedure -->
+To sign up for emergency alerts and read Western's emergency procedures,
 see [Safety and Emergency Information](https://emergency.wwu.edu/).
 
 ### Student Services {.unnumbered}
@@ -69,7 +69,7 @@ Please read [Syllabi\@WWU](https://syllabi.wwu.edu/) for additional, important p
 including:
 
 - accommodations;
-- equal opportunity and bias response;
+- equal opportunity and bias response; <!-- check-term-links: allow: "equal opportunity" is a policy name, not equality of values -->
 - the rules for Finals Preparation Week and Finals Week;
 - the medical excuse policy;
 - ethical use of WWU computing resources;
