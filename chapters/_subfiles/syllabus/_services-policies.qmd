@@ -21,7 +21,7 @@ follow the instructions of the instructor, the TA, or emergency officials,
 and know the evacuation routes from our lecture and lab rooms.
 If you are told to evacuate,
 leave calmly and help anyone who needs it to reach an accessible exit.
-To sign up for emergency alerts and read Western's emergency procedures,
+To sign up for emergency alerts and read Western's emergency procedures, <!-- check-term-links: allow: emergency procedures, not a Racket procedure -->
 see [Safety and Emergency Information](https://emergency.wwu.edu/).
 
 ### Student Services {.unnumbered}
