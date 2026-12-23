@@ -49,6 +49,10 @@ links:
   q0: syllabus.qmd#quiz-0
   fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   wf: https://morrison-lab.github.io/ifp/chapters/writing-functions.html
+  # The Racket pages the labs use (csci201#270).
+  pure: https://morrison-lab.github.io/ifp/chapters/pure-functions.html
+  lst: https://morrison-lab.github.io/ifp/chapters/lists.html
+  rfun: https://morrison-lab.github.io/ifp/chapters/recursive-functions.html
   prop: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
   pq: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
   eqv: https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html
@@ -95,6 +99,7 @@ links:
   ttrav: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
   euler: https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html
   bintree: https://morrison-lab.github.io/dsc/chapters/binary-trees.html
+  etree: https://morrison-lab.github.io/dsc/chapters/expression-trees.html
   relcomp: https://morrison-lab.github.io/dsc/chapters/relation-composition.html
   # The lab pages, which the grading repository's publish job writes.
   lab1: labs/lab1.qmd
@@ -217,7 +222,7 @@ weeks:
       - "[Propositional logic][prop] [logic]{.module}"
       - {key: worksheet-1, show: false}
     lab:
-      - "[Lab 1][lab1]: Racket basics and functions"
+      - "[Lab 1][lab1]: Racket basics, [pure functions][pure], and [lists][lst]"
     fri:
       - "[Sets and their elements][setel]: set notation for the domains of predicates [logic]{.module}"
       - "[Predicates and quantifiers][pq] [logic]{.module}"
@@ -237,7 +242,7 @@ weeks:
       - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
       - {key: worksheet-4, show: false}
     lab:
-      - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt]"
+      - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt]: [base cases and recursive calls][rfun]"
     fri:
       - "[Contrapositive and contradiction][cc] [proofs]{.module}"
       - "[Proving non-conditional statements][ncs] [proofs]{.module}"
@@ -285,7 +290,7 @@ weeks:
       - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
-      - "[Lab 5][lab5]: recursion on lists"
+      - "[Lab 5][lab5]: recursion on [lists][lst]"
     fri:
       - "[Recurrence relations][rr] [growth]{.module}"
       - {text: "**Homework 3 due**", key: homework-3-due}
@@ -351,7 +356,7 @@ weeks:
     fri:
       - "[Tree traversal][ttrav] [trees]{.module}"
       - {key: worksheet-24, show: false}
-      - {text: "**Worksheet 25** given out (optional practice, not graded)", key: worksheet-25}
+      - {text: "**Worksheet 25** given out (optional practice on binary trees and [expression trees][etree], not graded)", key: worksheet-25}
 
   - start: 2027-03-07
     mon:

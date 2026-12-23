@@ -3,10 +3,10 @@
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 |                          | Monday                       | Wednesday                    | Lab (Thursday or Friday)     | Friday                       |
 +:=========================+:=============================+:=============================+:=============================+:=============================+
-| [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | [Lab 1][lab1]: Racket basics | [Sets and their              |
-|                          | 5*                           |                              | and functions                | elements][setel]: set        |
-| Jan 3 -- Jan 9           |                              | [Functional                  |                              | notation for the domains of  |
-|                          |                              | programming][fp]; [writing   |                              | predicates [logic]{.module}  |
+| [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | [Syllabus][syl]              | [Lab 1][lab1]: Racket        | [Sets and their              |
+|                          | 5*                           |                              | basics, [pure                | elements][setel]: set        |
+| Jan 3 -- Jan 9           |                              | [Functional                  | functions][pure], and        | notation for the domains of  |
+|                          |                              | programming][fp]; [writing   | [lists][lst]                 | predicates [logic]{.module}  |
 |                          |                              | functions][wf] in Racket     |                              |                              |
 |                          |                              | [fp]{.module}                |                              | [Predicates and              |
 |                          |                              |                              |                              | quantifiers][pq]             |
@@ -20,8 +20,8 @@
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 2**](#week-2)    | [Logical equivalence and     | [Rules of inference][roi];   | [Lab 2][lab2]: approximating | [Contrapositive and          |
 |                          | negation][eqv]               | [divisibility][dvs]; [direct | pi with [recursion in        | contradiction][cc]           |
-| Jan 10 -- Jan 16         | [logic]{.module}             | proof][dp] [proofs]{.module} | Racket][recrkt]              | [proofs]{.module}            |
-|                          |                              |                              |                              |                              |
+| Jan 10 -- Jan 16         | [logic]{.module}             | proof][dp] [proofs]{.module} | Racket][recrkt]: [base cases | [proofs]{.module}            |
+|                          |                              |                              | and recursive calls][rfun]   |                              |
 |                          | Start-of-quarter survey      |                              |                              | [Proving non-conditional     |
 |                          | summary                      |                              |                              | statements][ncs]             |
 |                          |                              |                              |                              | [proofs]{.module}            |
@@ -49,7 +49,7 @@
 |                          |                              | half of class                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 5**](#week-5)    | [Loop invariants][li]        | [Recursive functions][rec]   | [Lab 5][lab5]: recursion on  | [Recurrence relations][rr]   |
-|                          | [induction]{.module}         | [induction]{.module}         | lists                        | [growth]{.module}            |
+|                          | [induction]{.module}         | [induction]{.module}         | [lists][lst]                 | [growth]{.module}            |
 | Jan 31 -- Feb 6          |                              |                              |                              |                              |
 |                          | **Lab 4 due**                | Mid-quarter survey opens     |                              | **Homework 3 due**           |
 |                          |                              |                              |                              |                              |
@@ -81,9 +81,9 @@
 |                          | continued; [Euler circuits   | trees][rtree], and [binary   | graphs                       | [trees]{.module}             |
 | Feb 28 -- Mar 6          | and Hamiltonian              | trees][bintree]              |                              |                              |
 |                          | cycles][euler]               | [trees]{.module}             |                              | **Worksheet 25** given out   |
-|                          | [graphs]{.module}            |                              |                              | (optional practice, not      |
-|                          |                              |                              |                              | graded)                      |
-|                          | **Lab 8 due**                |                              |                              |                              |
+|                          | [graphs]{.module}            |                              |                              | (optional practice on binary |
+|                          |                              |                              |                              | trees and [expression        |
+|                          | **Lab 8 due**                |                              |                              | trees][etree], not graded)   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 10**](#week-10)  | [State machines][aut]        | [Finite automata][dfa] and   | [Lab 10][lab10]: binary      | [**Midterm                   |
 |                          | [automata]{.module}          | [state-transition            | search trees                 | 3**][exam-midterm-3]         |
@@ -109,6 +109,9 @@
 [q0]: syllabus.qmd#quiz-0
 [fp]: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
 [wf]: https://morrison-lab.github.io/ifp/chapters/writing-functions.html
+[pure]: https://morrison-lab.github.io/ifp/chapters/pure-functions.html
+[lst]: https://morrison-lab.github.io/ifp/chapters/lists.html
+[rfun]: https://morrison-lab.github.io/ifp/chapters/recursive-functions.html
 [prop]: https://morrison-lab.github.io/mcs/chapters/propositional-logic.html
 [pq]: https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html
 [eqv]: https://morrison-lab.github.io/mcs/chapters/equivalence-negation.html
@@ -150,6 +153,7 @@
 [ttrav]: https://morrison-lab.github.io/dsc/chapters/tree-traversals.html
 [euler]: https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html
 [bintree]: https://morrison-lab.github.io/dsc/chapters/binary-trees.html
+[etree]: https://morrison-lab.github.io/dsc/chapters/expression-trees.html
 [relcomp]: https://morrison-lab.github.io/dsc/chapters/relation-composition.html
 [lab1]: labs/lab1.qmd
 [lab2]: labs/lab2.qmd
