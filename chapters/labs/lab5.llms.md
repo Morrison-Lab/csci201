@@ -6,13 +6,13 @@ Recursion on lists
 
 Published
 
-Last modified: 2026-12-23 10:25:58 (PST)
+Last modified: 2026-12-23 13:36:51 (PST)
 
 CSCI 201, Winter 2027. Week 5 lab.
 
 ## Purpose
 
-In this lab you write recursive Racket [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): you add up a list, remove every copy of a value, reverse a list and trace the reversal by hand, and sort a list by inserting. For the first of these functions you answer three questions that guide its design.
+In this lab you write recursive Racket [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list): you add up a list, remove every copy of a value, reverse a list, and sort a list by inserting. For the function that adds up a list you answer three questions that guide its design. You also trace the reversal by hand.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward, here is the part this lab practices:
 

@@ -6,17 +6,17 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-23 10:25:58 (PST)
+Last modified: 2026-12-23 13:36:51 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
 ## Purpose
 
-In this lab you write your first [Racket expressions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) built with [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), and functions on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) built from [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation") and [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation").
+In this lab you write your first [Racket expressions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-racket-expression) and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [predicates](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) built with [`and`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._and%29%29 "and in the Racket documentation"), and functions on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) built from [`first`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._first%29%29 "first in the Racket documentation"), [`rest`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Flist..rkt%29._rest%29%29 "rest in the Racket documentation"), [`cons`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._cons%29%29 "cons in the Racket documentation"), and [`list`](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28quote._~23~25kernel%29._list%29%29 "list in the Racket documentation").
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward, here is the part this lab practices:
 
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket expressions, predicates and functions on lists.
+- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket expressions, predicates, and functions on lists.
 
 ## Before you start
 

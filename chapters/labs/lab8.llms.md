@@ -6,13 +6,13 @@ Relations as lists of pairs
 
 Published
 
-Last modified: 2026-12-23 10:25:58 (PST)
+Last modified: 2026-12-23 13:36:51 (PST)
 
 CSCI 201, Winter 2027. Week 8 lab.
 
 ## Purpose
 
-In this lab you store a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) in Racket as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs ([tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple) of length two), and write [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that find its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation), compose two relations, and test whether a relation is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive).
+In this lab you store a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) in Racket as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs ([tuples](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple) of length two), and write [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that find its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation), compose two relations, and test whether a relation is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive).
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward, here is the part this lab practices:
 
@@ -23,7 +23,7 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 ### The big idea
 
-A [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs, so the recursion you used on lists in [Lab 5](../../chapters/labs/lab5.llms.md) works on relations too. In this lab you write the [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) and the [composition of relations](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition), then use them to test a relation for transitivity, as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in the notes says you can.
+A [finite](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs, so the recursion you used on lists in [Lab 5](../../chapters/labs/lab5.llms.md) works on relations too. In this lab you write the [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) and the [composition of relations](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition), then use them to test a relation for transitivity, as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in the notes says you can.
 
 ### Submission
 
@@ -45,7 +45,7 @@ Work through [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#
 
 ### Storing a relation
 
-As in [the notes](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#exr-racket-member), a [finite](https://morrison-lab.github.io/mcs/chapters/sets.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is stored as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on ${\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}$ is
+As in [the notes](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#exr-racket-member), a [finite](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is stored as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of two-element lists, one for each pair, with no pair listed twice. For example, the relation “less than” on ${\mathopen{}\left\{1, 2, 3, 4\right\}\mathclose{}}$ is
 
 ``` racket
 (define lt '((1 2) (1 3) (1 4) (2 3) (2 4) (3 4)))
