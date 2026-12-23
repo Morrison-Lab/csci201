@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-23 05:14:00 (PST)
+Last modified: 2026-12-23 08:14:49 (PST)
 
 > **NOTE:**
 >
@@ -72,6 +72,10 @@ All course-related correspondence goes through Canvas, including confidential ma
 ### Course Description
 
 This course is a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html), [counting](https://morrison-lab.github.io/mcs/chapters/counting.html), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with an emphasis on formal definitions and logical precision. You will learn to write mathematical [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html). [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) is introduced as a way to express computation and [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) within a mathematically grounded framework, and the course compares [what functional programming does well with what it does less well](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming). [Mapping the Topics](../chapters/topic-map.llms.md) diagrams how these topics build on each other.
+
+This description adds two topics to the university’s own: counting, and the comparison of what functional programming does well and less well. The university’s description, from [WWU’s course listing for Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_display_courses?term_in=202710&one_subj=CSCI&sel_crse_strt=201&sel_crse_end=201&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=) (read on 2026-12-23), follows.
+
+> This course provides a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science. Topics include sets, functions, relations, graphs, trees, and finite automata, with an emphasis on formal definitions and logical precision. Students will develop proficiency in constructing mathematical proofs using direct, contrapositive, contradiction, and inductive methods. Functional programming is introduced as a vehicle for expressing computation and recursion within a mathematically grounded framework.
 
 ### Course Outcomes
 
@@ -388,6 +392,12 @@ The same holds for [proofs](https://morrison-lab.github.io/mcs/chapters/direct-p
 
 Please fill out the anonymous [start-of-quarter survey](https://docs.google.com/forms/d/e/1FAIpQLSeR4g368PE_HCeyF2IVcyVmSFBxhTfrTP69BX8ZCSfB6_R80A/viewform) before class on Friday, January 8. Every question is optional. A few more optional questions need your name, so they are not on the form; answer them in a Canvas message to me instead.
 
+In class on Monday, January 11, I will show a summary of the class’s answers: who is in the room, the goals you named, and the obstacles you named, each with strategies for it. The summary quotes no one’s answers.
+
+> **NOTE:**
+>
+> Summarizing the start-of-quarter survey back to the class, with each obstacle paired with strategies, is adapted from Caroline Hardin’s week-1 slides for CSCI 241 at Western Washington University (Fall 2024). The idea is adapted, not the wording.
+
 ### Mid-Quarter Survey
 
 In week 5, after Midterm 1 comes back, I will post a short, anonymous mid-quarter survey on Canvas about the pace of the class and which activities help you learn. It opens on Wednesday, February 3 and closes on Wednesday, February 10; Canvas gives the closing time. Every question is optional, and it is not graded. In the class after it closes, I will summarize the responses, with what I will change, and what I will keep and why.
@@ -580,6 +590,14 @@ I am committed to maintaining an inclusive, supportive, and professional environ
 
 Reasonable accommodation for persons with documented disabilities should be established within the first two weeks of class and arranged through the Disability Access Center: telephone 360-650-3083; email <drsfrontdesk@wwu.edu>; and on the web at [Disability Access Center](https://disability.wwu.edu/).
 
+### Religious Accommodation
+
+Western provides reasonable accommodation for students to take holidays for reasons of faith or conscience. To ask for one, send me written notice through Canvas within the first two weeks of the quarter, or at least three weeks before the day you need. The Religious Accommodations section of [Syllabi@WWU](https://syllabi.wwu.edu/) gives the full policy.
+
+### Safety and Emergencies
+
+If an emergency happens during class, follow the instructions of the instructor, the TA, or emergency officials. Know the evacuation routes from our lecture and lab rooms. If you are told to evacuate, leave calmly, and help anyone who needs it to reach an accessible exit. To sign up for emergency alerts and read Western’s emergency procedures, see [Safety and Emergency Information](https://emergency.wwu.edu/).
+
 ### Student Services
 
 Western encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.
@@ -606,7 +624,14 @@ I am glad to meet with you to discuss your short-, medium-, and long-term career
 
 ### Other Policies
 
-Please read [Syllabi@WWU](https://syllabi.wwu.edu/) for additional, important policies, including accommodations, equal opportunity, the medical excuse policy, ethical use of WWU computing resources, and the student conduct code.
+Please read [Syllabi@WWU](https://syllabi.wwu.edu/) for additional, important policies, including:
+
+- accommodations;
+- equal opportunity and bias response;
+- the rules for Finals Preparation Week and Finals Week;
+- the medical excuse policy;
+- ethical use of WWU computing resources;
+- the student conduct code.
 
 ### If You Are Struggling
 
