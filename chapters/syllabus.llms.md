@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-22 16:03:24 (PST)
+Last modified: 2026-12-23 05:23:54 (PST)
 
 > **NOTE:**
 >
@@ -580,6 +580,14 @@ I am committed to maintaining an inclusive, supportive, and professional environ
 
 Reasonable accommodation for persons with documented disabilities should be established within the first two weeks of class and arranged through the Disability Access Center: telephone 360-650-3083; email <drsfrontdesk@wwu.edu>; and on the web at [Disability Access Center](https://disability.wwu.edu/).
 
+### Religious Accommodation
+
+Western provides reasonable accommodation for students to take holidays for reasons of faith or conscience. To ask for one, send me written notice through Canvas within the first two weeks of the quarter, or at least three weeks before the day you need. The Religious Accommodations section of [Syllabi@WWU](https://syllabi.wwu.edu/) gives the full policy.
+
+### Safety and Emergencies
+
+If an emergency happens during class, follow the instructions of the instructor, the TA, or emergency officials. Know the evacuation routes from our lecture and lab rooms. If you are told to evacuate, leave calmly, and help anyone who needs it to reach an accessible exit. To sign up for emergency alerts and read Western’s emergency procedures, see [Safety and Emergency Information](https://emergency.wwu.edu/).
+
 ### Student Services
 
 Western encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.
@@ -606,7 +614,14 @@ I am glad to meet with you to discuss your short-, medium-, and long-term career
 
 ### Other Policies
 
-Please read [Syllabi@WWU](https://syllabi.wwu.edu/) for additional, important policies, including accommodations, equal opportunity, the medical excuse policy, ethical use of WWU computing resources, and the student conduct code.
+Please read [Syllabi@WWU](https://syllabi.wwu.edu/) for additional, important policies, including:
+
+- accommodations;
+- equal opportunity and bias response;
+- the rules for Finals Preparation Week and Finals Week;
+- the medical excuse policy;
+- ethical use of WWU computing resources;
+- the student conduct code.
 
 ### If You Are Struggling
 
