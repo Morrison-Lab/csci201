@@ -6,6 +6,24 @@ and arranged through the Disability Access Center:
 telephone 360-650-3083; email <drsfrontdesk@wwu.edu>;
 and on the web at [Disability Access Center](https://disability.wwu.edu/).
 
+### Religious Accommodation {.unnumbered}
+
+Western provides reasonable accommodation for students to take holidays for reasons of faith or conscience.
+To ask for one, send me written notice through Canvas
+within the first two weeks of the quarter,
+or at least three weeks before the day you need.
+The Religious Accommodations section of [Syllabi\@WWU](https://syllabi.wwu.edu/) gives the full policy.
+
+### Safety and Emergencies {.unnumbered}
+
+If an emergency happens during class,
+follow the instructions of the instructor, the TA, or emergency officials,
+and know the evacuation routes from our lecture and lab rooms.
+If you are told to evacuate,
+leave calmly and help anyone who needs it to reach an accessible exit.
+To sign up for emergency alerts and read Western's emergency procedures,
+see [Safety and Emergency Information](https://emergency.wwu.edu/).
+
 ### Student Services {.unnumbered}
 
 Western encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.
@@ -48,5 +66,11 @@ such as finding jobs and internships or getting feedback on your resume.
 ### Other Policies {.unnumbered}
 
 Please read [Syllabi\@WWU](https://syllabi.wwu.edu/) for additional, important policies,
-including accommodations, equal opportunity, the medical excuse policy,
-ethical use of WWU computing resources, and the student conduct code.
+including:
+
+- accommodations;
+- equal opportunity and bias response;
+- the rules for Finals Preparation Week and Finals Week;
+- the medical excuse policy;
+- ethical use of WWU computing resources;
+- the student conduct code.
