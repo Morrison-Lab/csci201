@@ -6,7 +6,7 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-23 05:37:49 (PST)
+Last modified: 2026-12-23 10:25:58 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
