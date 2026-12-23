@@ -230,6 +230,7 @@ weeks:
   - start: 2027-01-10
     mon:
       - "[Logical equivalence and negation][eqv] [logic]{.module}"
+      - {text: "Start-of-quarter survey summary", key: survey-summary}
       - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}
     wed:

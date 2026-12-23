@@ -22,10 +22,10 @@
 |                          | negation][eqv]               | [divisibility][dvs]; [direct | pi with [recursion in        | contradiction][cc]           |
 | Jan 10 -- Jan 16         | [logic]{.module}             | proof][dp] [proofs]{.module} | Racket][recrkt]              | [proofs]{.module}            |
 |                          |                              |                              |                              |                              |
-|                          | **Lab 1 due**                |                              |                              | [Proving non-conditional     |
-|                          |                              |                              |                              | statements][ncs]             |
+|                          | Start-of-quarter survey      |                              |                              | [Proving non-conditional     |
+|                          | summary                      |                              |                              | statements][ncs]             |
 |                          |                              |                              |                              | [proofs]{.module}            |
-|                          |                              |                              |                              |                              |
+|                          | **Lab 1 due**                |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 1 due**           |
 |                          |                              |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 2 released**      |
