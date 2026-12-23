@@ -10,6 +10,17 @@ within a mathematically grounded framework,
 and the course compares [what functional programming does well with what it does less well](https://morrison-lab.github.io/ifp/chapters/conclusions.html#sec-why-functional-programming).
 [Mapping the Topics](topic-map.qmd) diagrams how these topics build on each other.
 
+This description adds two things to the university's own:
+counting, and the comparison of what functional programming does well and less well.
+The university's description, from
+[WWU's course listing for Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_display_courses?term_in=202710&one_subj=CSCI&sel_crse_strt=201&sel_crse_end=201&sel_subj=&sel_levl=&sel_schd=&sel_coll=&sel_divs=&sel_dept=&sel_attr=)
+(read on 2026-12-23), is:
+
+> This course provides a rigorous introduction to the mathematical structures and reasoning techniques underlying computer science.
+> Topics include sets, functions, relations, graphs, trees, and finite automata, with an emphasis on formal definitions and logical precision.
+> Students will develop proficiency in constructing mathematical proofs using direct, contrapositive, contradiction, and inductive methods.
+> Functional programming is introduced as a vehicle for expressing computation and recursion within a mathematically grounded framework.
+
 ### Course Outcomes {.unnumbered}
 
 Homework, labs, and exams test and measure the outcomes below.
