@@ -1,4 +1,4 @@
-::: {#exr-pm1-quantifier-negation answer-space="1in"}
+::: {#exr-pm1-quantifier-negation answer-space="page"}
 #### Negating the statement in symbols (2 points)
 
 Give the [negation](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not) of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) in @exr-pm1-quantifier-symbols in symbols,

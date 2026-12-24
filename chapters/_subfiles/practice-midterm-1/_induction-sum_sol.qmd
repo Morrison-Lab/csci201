@@ -1,4 +1,6 @@
 ::: {#sol-pm1-induction-sum}
+<!-- restated-ok: a practice-exam solution, so its result is the answer to this exercise and not a result the notes restate -->
+<!-- lemma-ok: a practice-exam solution, so the general fact is the answer this exercise asks for -->
 
 [Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($n = 1$):
 the left side is $4 \cdot 1 - 3 = 1$,

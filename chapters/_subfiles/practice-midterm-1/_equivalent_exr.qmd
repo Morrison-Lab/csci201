@@ -1,4 +1,4 @@
-::: {#exr-pm1-equivalent answer-space="1in"}
+::: {#exr-pm1-equivalent answer-space="page"}
 #### Equivalent or not (2 points)
 
 Use your table from @exr-pm1-truth-table
