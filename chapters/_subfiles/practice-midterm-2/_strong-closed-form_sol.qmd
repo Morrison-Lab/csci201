@@ -1,4 +1,6 @@
 ::: {#sol-pm2-strong-closed-form}
+<!-- restated-ok: a practice-exam solution, so its result is the answer to this exercise and not a result the notes restate -->
+<!-- lemma-ok: a practice-exam solution, so the general fact is the answer this exercise asks for -->
 
 Let $P(n)$ be the equation $c_n = 3^n + 1$.
 

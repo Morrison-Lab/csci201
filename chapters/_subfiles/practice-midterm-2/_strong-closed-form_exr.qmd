@@ -1,4 +1,4 @@
-::: {#exr-pm2-strong-closed-form answer-space="4in"}
+::: {#exr-pm2-strong-closed-form answer-space="page"}
 #### A proof by strong induction (8 points)
 
 A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $c_0 = 2$, $c_1 = 4$, and

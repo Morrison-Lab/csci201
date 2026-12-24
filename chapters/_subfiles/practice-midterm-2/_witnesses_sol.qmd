@@ -1,4 +1,5 @@
 ::: {#sol-pm2-witnesses}
+<!-- restated-ok: a practice-exam solution, so its result is the answer to this exercise and not a result the notes restate -->
 
 For every $n \ge 1$, $n \le n^3$ and $1 \le n^3$, so
 

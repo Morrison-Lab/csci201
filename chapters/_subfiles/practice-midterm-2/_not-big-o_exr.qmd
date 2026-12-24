@@ -1,4 +1,4 @@
-::: {#exr-pm2-not-big-o answer-space="2.5in"}
+::: {#exr-pm2-not-big-o answer-space="page"}
 #### A big-O bound that fails (4 points)
 
 Prove that $n \log_2 n = \bigO{n}$ is false.

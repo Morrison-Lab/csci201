@@ -1,4 +1,4 @@
-::: {#exr-pm2-trace-mc answer-space="0.5in"}
+::: {#exr-pm2-trace-mc answer-space="page"}
 #### Tracing a recursive function (2 points)
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->

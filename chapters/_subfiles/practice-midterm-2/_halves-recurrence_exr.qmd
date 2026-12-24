@@ -1,4 +1,4 @@
-::: {#exr-pm2-halves-recurrence answer-space="1.5in"}
+::: {#exr-pm2-halves-recurrence answer-space="page"}
 #### A recurrence for a call count (2 points)
 
 ```racket
