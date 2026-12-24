@@ -1,0 +1,38 @@
+# Checks that each practice-midterm exercise leaves room to write its answer
+# in the PDF (csci201#274): gha's check-answer-space renders the student PDF
+# and the key PDF (the `key` profile) and compares the room after each
+# exercise with the length of its answer in the key.
+name: Check answer space
+
+on:
+  pull_request:
+    paths:
+      - 'chapters/practice-exams/**'
+      - 'chapters/_subfiles/practice-midterm-*/**'
+      - '_quarto*.yml'
+      - '_extensions/**'
+      - '.github/workflows/check-answer-space.yml'
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  answer-space:
+    uses: Morrison-Lab/gha/.github/workflows/check-answer-space.yml@v3
+    with:
+      checkout-submodules: true
+      student-render: >-
+        for f in chapters/practice-exams/midterm-*.qmd;
+        do quarto render "$f" --to pdf || exit 1; done
+      key-render: >-
+        for f in chapters/practice-exams/midterm-*.qmd;
+        do quarto render "$f" --to pdf --profile key,website || exit 1; done
+      student-dir: _site
+      key-dir: _key
+      files: chapters/practice-exams/*.pdf
+      labels: Exercise
+      key-stop: Full credit

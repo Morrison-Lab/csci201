@@ -1,0 +1,6 @@
+# The answer-key profile for the practice midterms (csci201#274).
+# Render with `--profile key,website`: the practice midterms then put each
+# solution in their PDF too, and the PDFs go to _key/ rather than _site/.
+# check-answer-space.yml compares each key PDF with the student PDF.
+project:
+  output-dir: _key

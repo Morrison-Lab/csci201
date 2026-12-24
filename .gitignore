@@ -1,6 +1,7 @@
 # Quarto
 /.quarto/
 /_site/
+/_key/
 /_freeze/
 *.pdf
 *.docx
