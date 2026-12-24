@@ -1,4 +1,4 @@
-::: {#exr-pm3-dfa-runs answer-space="1.25in"}
+::: {#exr-pm3-dfa-runs answer-space="page"}
 #### Two runs (2 points)
 
 <!-- multipart-ok: the same question on two input strings -->

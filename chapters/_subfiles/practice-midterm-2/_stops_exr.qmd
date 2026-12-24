@@ -1,4 +1,4 @@
-::: {#exr-pm2-stops answer-space="1.5in"}
+::: {#exr-pm2-stops answer-space="page"}
 #### The stopping condition of a recursion (2 points)
 
 ```racket

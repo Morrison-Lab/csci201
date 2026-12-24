@@ -1,4 +1,4 @@
-::: {#exr-pm3-bfs-order answer-space="1in"}
+::: {#exr-pm3-bfs-order answer-space="page"}
 #### Breadth-first search (2 points)
 
 The [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ has the [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) below.

@@ -1,4 +1,4 @@
-::: {#exr-pm2-check-closed-form answer-space="1in"}
+::: {#exr-pm2-check-closed-form answer-space="page"}
 #### Checking a closed form (1 point)
 
 A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $S(0) = 1$ and $S(n) = S(n - 1) + 2n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$.

@@ -1,4 +1,4 @@
-::: {#exr-pm3-bipartite answer-space="1in"}
+::: {#exr-pm3-bipartite answer-space="page"}
 #### Bipartite or not (2 points)
 
 Is the [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ above [bipartite](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-bipartite)?

@@ -1,4 +1,4 @@
-::: {#exr-pm1-subset-membership answer-space="0.5in"}
+::: {#exr-pm1-subset-membership answer-space="page"}
 #### Membership and subsets (2 points)
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->

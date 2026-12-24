@@ -1,4 +1,4 @@
-::: {#exr-pm3-equivalence answer-space="3in"}
+::: {#exr-pm3-equivalence answer-space="page"}
 #### Divisibility by 3 gives an equivalence relation (5 points)
 
 Define the [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) $\sim$ on $\bbZ$ by

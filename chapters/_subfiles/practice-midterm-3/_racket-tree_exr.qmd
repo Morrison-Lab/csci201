@@ -1,4 +1,4 @@
-::: {#exr-pm3-racket-tree answer-space="2.5in"}
+::: {#exr-pm3-racket-tree answer-space="page"}
 #### Counting vertices with one child in Racket (3 points)
 
 Store [binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) as in the [inorder](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html#def-inorder) exercise above.

@@ -1,4 +1,4 @@
-::: {#exr-pm1-contrapositive-statement answer-space="1in"}
+::: {#exr-pm1-contrapositive-statement answer-space="page"}
 #### The contrapositive (2 points)
 
 Give the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of this [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition):
