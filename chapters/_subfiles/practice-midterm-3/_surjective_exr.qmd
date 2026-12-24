@@ -1,4 +1,4 @@
-::: {#exr-pm3-surjective answer-space="1.75in"}
+::: {#exr-pm3-surjective answer-space="page"}
 #### A surjective function of two integers (3 points)
 
 Let $g : \bbZ \times \bbZ \to \bbZ$ be the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $g(a, b) = 2 a + 3 b$

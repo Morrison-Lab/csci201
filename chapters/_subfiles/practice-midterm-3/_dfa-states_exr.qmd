@@ -1,4 +1,4 @@
-::: {#exr-pm3-dfa-states answer-space="1.25in"}
+::: {#exr-pm3-dfa-states answer-space="page"}
 #### The meaning of each state (2 points)
 
 Look at each state of your [DFA](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) from the exercise just before this one.

@@ -1,4 +1,4 @@
-::: {#exr-pm3-inverse answer-space="1.75in"}
+::: {#exr-pm3-inverse answer-space="page"}
 #### An inverse function (2 points)
 
 On the [real numbers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $\bbR$, the [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) $h : \bbR \to \bbR$, $h(x) = \dfrac{x^3 + 4}{2}$, is [bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective).

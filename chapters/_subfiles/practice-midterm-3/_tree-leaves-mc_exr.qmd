@@ -1,4 +1,4 @@
-::: {#exr-pm3-tree-leaves-mc answer-space="0.75in"}
+::: {#exr-pm3-tree-leaves-mc answer-space="page"}
 #### Vertices of degree 1 in a tree (2 points)
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
