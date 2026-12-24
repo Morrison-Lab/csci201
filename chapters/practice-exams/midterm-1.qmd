@@ -20,7 +20,7 @@ format:
     # Quarto numbers them within sections, which this page leaves unnumbered.
     include-before-body:
       text: '\counterwithout{exercise}{section}'
-answer-space: 2in
+answer-space: page
 ---
 
 {{< include ../../latex-macros/macros.qmd >}}
@@ -53,6 +53,8 @@ under Practice Exams.
 Each solution says what a full-credit answer includes
 and names the chapter of the notes to review if you missed the exercise.
 
+{{< pagebreak >}}
+
 # Multiple choice
 
 Exercises 1 to 5 are worth 2 points each.
@@ -60,7 +62,7 @@ Circle one answer for each.
 
 {{< include ../_subfiles/practice-midterm-1/_negate-nested_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_negate-nested_sol.qmd >}}
 
@@ -68,7 +70,7 @@ Circle one answer for each.
 
 {{< include ../_subfiles/practice-midterm-1/_converse_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_converse_sol.qmd >}}
 
@@ -76,7 +78,7 @@ Circle one answer for each.
 
 {{< include ../_subfiles/practice-midterm-1/_subset-membership_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_subset-membership_sol.qmd >}}
 
@@ -84,7 +86,7 @@ Circle one answer for each.
 
 {{< include ../_subfiles/practice-midterm-1/_divides_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_divides_sol.qmd >}}
 
@@ -92,7 +94,7 @@ Circle one answer for each.
 
 {{< include ../_subfiles/practice-midterm-1/_inductive-step_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_inductive-step_sol.qmd >}}
 
@@ -104,7 +106,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_truth-table_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_truth-table_sol.qmd >}}
 
@@ -112,7 +114,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_equivalent_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_equivalent_sol.qmd >}}
 
@@ -120,7 +122,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_quantifier-symbols_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_quantifier-symbols_sol.qmd >}}
 
@@ -128,7 +130,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_quantifier-negation_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_quantifier-negation_sol.qmd >}}
 
@@ -136,7 +138,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_quantifier-truth_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_quantifier-truth_sol.qmd >}}
 
@@ -144,7 +146,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_contrapositive-statement_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_contrapositive-statement_sol.qmd >}}
 
@@ -152,7 +154,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_contrapositive-proof_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_contrapositive-proof_sol.qmd >}}
 
@@ -160,7 +162,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_contradiction-proof_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_contradiction-proof_sol.qmd >}}
 
@@ -168,7 +170,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_set-identity_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_set-identity_sol.qmd >}}
 
@@ -176,7 +178,7 @@ Show your work and give reasons for each answer.
 
 {{< include ../_subfiles/practice-midterm-1/_induction-sum_exr.qmd >}}
 
-::: {.content-visible when-format="html"}
+::: {.content-hidden when-format="pdf" unless-profile="key"}
 
 {{< include ../_subfiles/practice-midterm-1/_induction-sum_sol.qmd >}}
 

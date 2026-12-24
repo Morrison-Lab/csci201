@@ -1,4 +1,4 @@
-::: {#exr-pm1-quantifier-symbols answer-space="1in"}
+::: {#exr-pm1-quantifier-symbols answer-space="page"}
 #### Writing a statement in symbols (2 points)
 
 Write this [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) in symbols, with [quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier):

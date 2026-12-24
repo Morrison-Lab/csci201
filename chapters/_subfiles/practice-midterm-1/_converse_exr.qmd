@@ -1,4 +1,4 @@
-::: {#exr-pm1-converse answer-space="0.5in"}
+::: {#exr-pm1-converse answer-space="page"}
 #### The converse of a conditional (2 points)
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->

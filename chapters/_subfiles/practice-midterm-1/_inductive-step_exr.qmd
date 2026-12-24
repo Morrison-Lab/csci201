@@ -1,4 +1,4 @@
-::: {#exr-pm1-inductive-step answer-space="0.5in"}
+::: {#exr-pm1-inductive-step answer-space="page"}
 #### Setting up an inductive step (2 points)
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->

@@ -1,4 +1,4 @@
-::: {#exr-pm1-induction-sum answer-space="4in"}
+::: {#exr-pm1-induction-sum answer-space="page"}
 #### A proof by induction (8 points)
 
 Prove by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$,
