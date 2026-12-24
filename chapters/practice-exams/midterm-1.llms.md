@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-24 05:45:03 (PST)
+Last modified: 2026-12-24 05:50:53 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -109,7 +109,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 6 (A truth table (4 points))** Make a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) for $P \Rightarrow (Q \land R)$ and $(P \Rightarrow Q) \land R$, with a column for each of $Q \land R$ and $P \Rightarrow Q$.
+> **Exercise 6 (A truth table (4 points))** Construct a [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) for $P \Rightarrow (Q \land R)$ and $(P \Rightarrow Q) \land R$, with a column for each of $Q \land R$ and $P \Rightarrow Q$.
 
 > **NOTE:**
 >
@@ -186,7 +186,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 12*. We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive): for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even.
+> *Solution 12*.
+>
+> We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive): for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even.
 >
 > Let $n$ be an [odd integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd). Then $n = 2k + 1$ for some integer $k$. So
 >
@@ -240,7 +242,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 15*. [Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($n = 1$): the left side is $4 \cdot 1 - 3 = 1$, and the right side is $1 \cdot (2 \cdot 1 - 1) = 1$.
+> *Solution 15*.
+>
+> [Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($n = 1$): the left side is $4 \cdot 1 - 3 = 1$, and the right side is $1 \cdot (2 \cdot 1 - 1) = 1$.
 >
 > Inductive step: suppose that $\sum_{i=1}^{k} (4i - 3) = k(2k - 1)$ for some [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k \ge 1$. Then
 >
