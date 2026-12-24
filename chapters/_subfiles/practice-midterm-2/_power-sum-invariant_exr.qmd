@@ -1,4 +1,4 @@
-::: {#exr-pm2-power-sum-invariant answer-space="4in"}
+::: {#exr-pm2-power-sum-invariant answer-space="page"}
 #### Proving a loop correct (8 points)
 
 ```text
@@ -18,6 +18,6 @@ using the [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-inva
 $$
 s = p - 1 \quad\text{and}\quad p = 2^i \quad\text{and}\quad i \le n.
 $$
-Label your initialization, maintenance and termination steps.
+Give the initialization, maintenance, and termination steps of your proof under their own labels.
 
 :::

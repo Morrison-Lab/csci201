@@ -1,4 +1,5 @@
 ::: {#sol-pm2-iterate}
+<!-- restated-ok: a practice-exam solution, so its result is the answer to this exercise and not a result the notes restate -->
 
 Iterating,
 

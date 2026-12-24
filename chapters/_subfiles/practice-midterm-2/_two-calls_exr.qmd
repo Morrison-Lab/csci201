@@ -1,4 +1,4 @@
-::: {#exr-pm2-two-calls answer-space="1.5in"}
+::: {#exr-pm2-two-calls answer-space="page"}
 #### A function that calls itself twice (2 points)
 
 ```racket

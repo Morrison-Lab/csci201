@@ -1,4 +1,4 @@
-::: {#exr-pm2-iterate answer-space="2.5in"}
+::: {#exr-pm2-iterate answer-space="page"}
 #### Solving a recurrence by iteration (3 points)
 
 A [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `split` makes two recursive calls on $n - 1$ and 3 more steps of its own
