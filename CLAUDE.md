@@ -122,7 +122,8 @@ Authoritative style guides:
   A labeled PR with no well-formed `Errata:` line makes the fetch fail, so the list never silently drops a fix
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
-- `.github/scripts/` --- helper scripts used by workflows
+- `.github/scripts/` --- helper scripts used by workflows.
+  `add-page-banners.py`, which adds the PR-preview banners, is vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here)
 - `.github/instructions/` --- path-scoped Copilot rules that attach by file glob (see `.github/copilot-instructions.md`)
 - `CONTRIBUTING.md` --- contributor guide
 - `_site/`, `_freeze/`, `.quarto/` --- build artifacts (do not edit by hand)
