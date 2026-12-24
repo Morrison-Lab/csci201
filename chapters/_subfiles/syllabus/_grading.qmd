@@ -125,9 +125,10 @@ which will typically be 10pm on the Monday after the lab
 
 - If you do not attend lab but submit the deliverable on time,
   your score is multiplied by 0.5.
-  This penalty is waived automatically for one lab;
-  if you have a legitimate reason to miss more,
-  contact me and the TA ahead of time.
+  This penalty is waived automatically for one lab.
+  If you have a legitimate reason to miss more,
+  contact me and the TA ahead of time,
+  and we may waive the penalty for that lab too.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
 - Late lab submissions are not accepted,
   so a lab deliverable submitted after its deadline scores 0.
