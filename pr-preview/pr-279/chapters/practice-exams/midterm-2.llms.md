@@ -6,7 +6,7 @@ Loop invariants, strong induction, recursion, recurrences and growth rates, with
 
 Published
 
-Last modified: 2026-12-23 19:36:01 (PST)
+Last modified: 2026-12-24 06:32:09 (PST)
 
 This practice exam has the length and point total of Midterm 2: 15 exercises worth 48 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -200,11 +200,13 @@ Show your work and give reasons for each answer.
 >     return s
 > ```
 >
-> Prove that `powSum(n)` returns $2^n - 1$, using the [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant) $$s = p - 1 \quad\text{and}\quad p = 2^i \quad\text{and}\quad i \le n.$$ Label your initialization, maintenance and termination steps.
+> Prove that `powSum(n)` returns $2^n - 1$, using the [loop invariant](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant) $$s = p - 1 \quad\text{and}\quad p = 2^i \quad\text{and}\quad i \le n.$$ Give the initialization, maintenance, and termination steps of your proof under their own labels.
 
 > **NOTE:**
 >
-> *Solution 8*. Let $I$ be the invariant.
+> *Solution 8*.
+>
+> Let $I$ be the invariant.
 >
 > **Initialization.** At the first test, $i = 0$, $s = 0$ and $p = 1$, so $s = 0 = p - 1$, $p = 1 = 2^0$, and $i = 0 \le n$.
 >
@@ -233,7 +235,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 9*. Let $P(n)$ be the equation $c_n = 3^n + 1$.
+> *Solution 9*.
+>
+> Let $P(n)$ be the equation $c_n = 3^n + 1$.
 >
 > **[Base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).** $c_0 = 2 = 3^0 + 1$ and $c_1 = 4 = 3^1 + 1$. Two are needed, since the recurrence uses the two terms before $c_n$, so it applies only from $n = 2$.
 >
@@ -306,7 +310,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 12*. Iterating,
+> *Solution 12*.
+>
+> Iterating,
 >
 > $$\begin{aligned}
 > T(n)
@@ -343,7 +349,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 14*. For every $n \ge 1$, $n \le n^3$ and $1 \le n^3$, so
+> *Solution 14*.
+>
+> For every $n \ge 1$, $n \le n^3$ and $1 \le n^3$, so
 >
 > $$\begin{aligned}
 > \mathopen{}\left|4 n^3 - 5 n + 9\right|\mathclose{}

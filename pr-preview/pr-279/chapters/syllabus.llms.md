@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-23 19:36:01 (PST)
+Last modified: 2026-12-24 06:32:09 (PST)
 
 > **NOTE:**
 >
@@ -474,7 +474,7 @@ When writing up your work:
 
 Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser; the other labs use Racket. The deliverable for each of those two labs is the game’s progress file, downloaded from the game’s menu, together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which will typically be 10pm on the Monday after the lab (or the next class day, when that Monday is a holiday).
 
-- If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab; if you have a legitimate reason to miss more, contact me and the TA ahead of time.
+- If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab. If you have a legitimate reason to miss more, contact me and the TA ahead of time, and we may waive the penalty for that lab too.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
 - Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.
 

@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees, with solutions
 
 Published
 
-Last modified: 2026-12-23 19:36:01 (PST)
+Last modified: 2026-12-24 06:32:09 (PST)
 
 This practice exam has the length and point total of Midterm 3: 23 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -168,7 +168,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 7*. We check the three properties of an [equivalence relation](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-relation).
+> *Solution 7*.
+>
+> We check the three properties of an [equivalence relation](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-relation).
 >
 > **[Reflexive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-reflexive).** Let $a \in \mathbb{Z}$. Then $a + 2 a = 3 a$, which $3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides), so $a \sim a$.
 >
@@ -192,7 +194,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 8 (Elements of a class (2 points))** For the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of the exercise just before this one, list the elements of the [equivalence class](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-class) $[1]$ from $-6$ to $12$.
+> **Exercise 8 (Elements of a class (2 points))** List the elements of the [equivalence class](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-class) $[1]$ from $-6$ to $12$, for the [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) $\sim$ of the exercise just before this one.
 
 > **NOTE:**
 >
@@ -224,7 +226,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 10*. Let $n \in \mathbb{Z}$. Then $(-n, n) \in \mathbb{Z}\times \mathbb{Z}$, and
+> *Solution 10*.
+>
+> Let $n \in \mathbb{Z}$. Then $(-n, n) \in \mathbb{Z}\times \mathbb{Z}$, and
 >
 > $$g(-n, n) = 2 (-n) + 3 n = n.$$
 >
