@@ -10,7 +10,8 @@ meaning whether you made a solid effort to solve each problem that counts:
 - Missing: 0%
 
 Some worksheets mark a few *core exercises*,
-which we work on in class and you hand in at the end of class.
+which we work on in class
+and you hand in at the end of class.
 On those worksheets, only the core exercises count toward your grade.
 The other exercises are practice for the exams.
 
