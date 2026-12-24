@@ -54,6 +54,11 @@ meaning whether you made a solid effort to solve each problem:
 - Minimal effort: 40%
 - Missing: 0%
 
+Some worksheets mark a few *core exercises*, which we work on in class.
+On those worksheets, hand in the core exercises at the end of class.
+Your grade depends only on them,
+and the other exercises are practice for the exams.
+
 Your three lowest worksheet scores are dropped,
 so missing a few lectures for illness or a conflict does not lower your worksheet grade,
 and you do not need to tell me why.
