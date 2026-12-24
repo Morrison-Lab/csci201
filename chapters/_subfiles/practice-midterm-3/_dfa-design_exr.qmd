@@ -1,4 +1,4 @@
-::: {#exr-pm3-dfa-design answer-space="2.5in"}
+::: {#exr-pm3-dfa-design answer-space="page"}
 #### Designing a DFA (3 points)
 
 Let $L$ be the [language](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-formal-language) of the [strings](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-string) over $\set{\mathtt{a}, \mathtt{b}}$

@@ -1,4 +1,4 @@
-::: {#exr-pm3-inorder answer-space="1in"}
+::: {#exr-pm3-inorder answer-space="page"}
 #### Inorder (2 points)
 
 In Racket, store the empty [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) as `'()`,

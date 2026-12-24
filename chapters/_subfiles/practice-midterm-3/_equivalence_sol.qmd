@@ -1,4 +1,5 @@
 ::: {#sol-pm3-equivalence}
+<!-- restated-ok: a practice-exam solution, so its result is the answer to this exercise and not a result the notes restate -->
 
 We check the three properties of an [equivalence relation](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-relation).
 

@@ -1,4 +1,4 @@
-::: {#exr-pm3-symmetric-mc answer-space="0.5in"}
+::: {#exr-pm3-symmetric-mc answer-space="page"}
 #### Symmetric but not transitive (2 points)
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
