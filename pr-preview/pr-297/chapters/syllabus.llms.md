@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-24 22:23:51 (PST)
+Last modified: 2026-12-24 22:46:33 (PST)
 
 > **NOTE:**
 >
@@ -650,6 +650,9 @@ Other places to get help with the material:
 - Office hours, mine and the TAs’, and the TA in your lab section (see [Sections](#sections)).
 - The [CS Tutors Program](https://cs.wwu.edu/cs-tutors-program), free drop-in help with CSCI classes from student tutors, in person in Communication Facility 162 and 164, Monday to Friday, 4 to 7pm, except in the first week of the quarter and finals week.
 - The [Tutoring Center](https://library.wwu.edu/use/tutoring-center/welcome), in Wilson Library 280, for one-on-one study skills appointments: how to study actively, plan your week and keep up with several classes.
+
+&nbsp;
+
 - The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws) (see [Library Writing Resources](#library-writing-resources)), for feedback on how clearly your [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) read to someone else. A proof is an argument written for a reader, and the Studio’s staff can tell you where they lost the thread, though they will not check your math.
 - The [Succeeding in CSCI 201](../chapters/how-to-succeed.llms.md) page, my advice on studying for a proof-based course, such as trying each problem before you compare answers, and studying for exams by redoing worksheet problems instead of rereading.
 
@@ -666,8 +669,17 @@ The CS department’s [CS Mentoring Program](https://cs.wwu.edu/cs-mentoring-pro
 Trouble in a course often starts outside it: stress, illness, family, money, housing or work. Those are worth getting help with for their own sake, and the course gets easier once they are under control.
 
 - **Counseling.** The [Counseling and Wellness Center](https://cwc.wwu.edu/) offers counseling to WWU students (see [Student Services](#student-services) for its phone number and other health services).
+
+&nbsp;
+
 - **Accommodations.** If a disability affects your work in this course, the [Disability Access Center](https://disability.wwu.edu/) can arrange accommodations (see [Disabilities](#disabilities)). Contact the Center as early in the quarter as you can, since setting up an accommodation takes time.
+
+&nbsp;
+
 - **Crises and emergencies.** In an emergency, call 911. The [Office of Student Life](https://osl.wwu.edu/), which works as Western’s dean of students office, helps students in a crisis or a difficult situation find the resources they need on and off campus. To talk to a counselor at any hour, call the Counseling and Wellness Center at 360-650-3164, and press 1 after hours.
+
+&nbsp;
+
 - **Food, housing and money.** The [Basic Needs Hub](https://basicneeds.wwu.edu/) covers food, housing and emergency funds. The [WHOLE Pantry](https://basicneeds.wwu.edu/whole-pantry), in Viking Union 435, gives free food and hygiene items to any WWU student, and [Student Emergency Funding](https://basicneeds.wwu.edu/student-emergency-funding) lists grants and short-term loans for unexpected costs.
 
 If something outside the course affects your work, tell me in a Canvas message, in as much or as little detail as you like. I cannot help with what I do not know about.
@@ -684,15 +696,25 @@ The course is built so that a bad week does not sink your grade:
 
 Sometimes the right choice is to take the course another way, or another time. That is a normal, sensible decision, not a failure, and an [academic advisor](https://aacr.wwu.edu/aa/home) or your [CS department advisor](https://cs.wwu.edu/advisors) can tell you how each option below affects your degree plan, your financial aid and your time to graduation. Talk to them, and to me, before you decide.
 
-- **Drop or withdraw, and take it later.** You can drop the course with no record on your transcript through Sunday, January 17, and withdraw from it, with a W on your transcript, through Sunday, February 21 (see the [Registrar’s deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293)). After that deadline, a student facing a serious hardship, such as an illness or injury, can petition the Office of Student Life for a [Dean’s Withdrawal](https://osl.wwu.edu/deans-withdrawals) from one class until the Friday of week 8, or from all of their classes until the last Friday of classes. If you plan to apply to the [Computer Science major](https://cs.wwu.edu/computer-science-bs-0), first read its retake limit under “Repeat the course”, since the department counts a late withdrawal as an attempt.
+- **Drop or withdraw, and take it later.** You can drop the course with no record on your transcript through Sunday, January 17, and withdraw from it, with a W on your transcript, through Sunday, February 21 (see the [Registrar’s deadline calendar](https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293)). After that deadline, a student facing a serious hardship, such as an illness or injury, can petition the Office of Student Life for a [Dean’s Withdrawal](https://osl.wwu.edu/deans-withdrawals) from one class until the Friday of week 8, or from all of their classes until the last Friday of classes. If you plan to apply to the major, check its retake limit first, since a late withdrawal counts as an attempt.
+
+&nbsp;
 
 - **Repeat the course.** If you finish with a grade you are unhappy with, you may take the course again. WWU uses the later grade in your grade point average ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)). You can repeat a course you have passed only once. If you earned a C- or better, you must wait until Phase III of registration to sign up for it again ([Repeat Policy FAQ](https://registrar.wwu.edu/registration/policies/repeat-policy/faqs)).
 
-  The [Computer Science major](https://cs.wwu.edu/computer-science-bs-0) has a limit of its own. To raise the grade point average in your application, you may retake only one of CSCI 201, CSCI 247, and CSCI 305, and a late withdrawal counts as an attempt. The department makes exceptions only for a hardship withdrawal from the quarter.
+&nbsp;
+
+- **If you plan to apply to the major, check its retake limit.** To raise the grade point average in your application to the [Computer Science major](https://cs.wwu.edu/computer-science-bs-0), you may retake only one of CSCI 201, CSCI 247, and CSCI 305, and a late withdrawal counts as an attempt. The department makes exceptions only for a hardship withdrawal from the quarter.
+
+&nbsp;
 
 - **Take an Incomplete.** If an emergency late in the quarter keeps you from finishing, after you have done passing work for most of the quarter, we can agree on an Incomplete (a grade of K) and a contract for the remaining work. An unfinished Incomplete becomes an F after four months ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)).
 
+&nbsp;
+
 - **Pass/No Pass.** This course is graded with letter grades. WWU lets you switch some elective courses to Pass/No Pass through the fourth week of the quarter, but a course taken Pass/No Pass cannot count toward your major, minor, supporting courses or General University Requirements ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)), so for most students in this course it is not an option.
+
+&nbsp;
 
 - **Take a slower route through the material.** Two mathematics courses teach proof writing on much of the same ground as the first half of this course, at a slower pace and without the programming: [MATH 309 *Introduction to Proof in Discrete Mathematics*](https://morrison-lab.github.io/swc/course/MATH-309.html) and [MATH 302 *Introduction to Proofs Via Number Theory*](https://morrison-lab.github.io/swc/course/MATH-302.html) (see [Similar Courses](#similar-courses)). Taking one of them first, then returning to CSCI 201, gives you a whole quarter of proof practice before you see this course’s pace. Ask an advisor whether either counts toward your degree.
 
