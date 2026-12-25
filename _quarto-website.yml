@@ -13,10 +13,9 @@ project:
     - "*.qmd"
     - "chapters/*.qmd"
     # "chapters/*.qmd" does not recurse, so the exam note sheets,
-    # the practice exams, the study guides and the labs need their own globs.
+    # the practice exams and the labs need their own globs.
     - "chapters/note-sheets/*.qmd"
     - "chapters/practice-exams/*.qmd"
-    - "chapters/study-guides/*.qmd"
     - "chapters/labs/*.qmd"
     - "!README.md"
     - "!appendix-document-metadata.qmd"
@@ -90,9 +89,6 @@ website:
         href: chapters/labs.qmd
       - text: "Exams"
         menu:
-          - text: "Midterm 1 Study Guide"
-            href: chapters/study-guides/midterm-1.qmd
-          - text: "---"
           - text: "Practice Exams"
           - text: "All practice exams"
             href: chapters/practice-exams.qmd
@@ -166,7 +162,6 @@ website:
       - chapters/labs.qmd
       - section: "Exams"
         contents:
-          - chapters/study-guides/midterm-1.qmd
           - section: "Practice Exams"
             href: chapters/practice-exams.qmd
             contents:
