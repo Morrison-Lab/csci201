@@ -6,7 +6,7 @@ Logic, integers, sets and induction
 
 Published
 
-Last modified: 2026-12-24 20:46:43 (PST)
+Last modified: 2026-12-24 20:52:36 (PST)
 
 This sheet comes printed with Midterm 1. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-1.pdf) to print it.
 
@@ -73,7 +73,7 @@ Table 4: Integers.
 | [Set equality](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion) | $(A = B) \Leftrightarrow ((A \subseteq B) \land (B \subseteq A))$ |
 | [Union](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-union) | $A \cup B = {\mathopen{}\left\{x : (x \in A) \lor (x \in B)\right\}\mathclose{}}$ |
 | [Intersection](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-intersection) | $A \cap B = {\mathopen{}\left\{x : (x \in A) \land (x \in B)\right\}\mathclose{}}$ |
-| [Difference](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-set-difference) | $A - B = {\mathopen{}\left\{x : (x \in A) \land (x \notin B)\right\}\mathclose{}}$ |
+| [Difference](https://morrison-lab.github.io/mcs/chapters/set-operations.html#def-set-difference) | ${A \setminus B} = A - B = {\mathopen{}\left\{x : (x \in A) \land (x \notin B)\right\}\mathclose{}}$ |
 | [Power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set) | ${\mathcal{P}\mathopen{}\left(A\right)\mathclose{}} = {\mathopen{}\left\{S : S \subseteq A\right\}\mathclose{}}$ |
 | [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) | $A \times B = {\mathopen{}\left\{(a, b) : (a \in A) \land (b \in B)\right\}\mathclose{}}$ |
 

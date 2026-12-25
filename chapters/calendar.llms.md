@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-24 20:46:43 (PST)
+Last modified: 2026-12-24 20:52:36 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each topic below names its module, numbered in the order the course first teaches it. The module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
@@ -319,8 +319,8 @@ Winter quarter runs from Tuesday, January 5 to Friday, March 19, 2027, and the l
 
 Canvas lists every due date and is the place to submit work.
 
-- Each homework is released on the Friday a week before it is due.
-- Homework is due on Friday at 10pm, with no penalty until 10pm that Sunday. Homework 6 has no extension.
+- Homework 1 through Homework 5 are each due on a Friday at 10pm, with no penalty until 10pm that Sunday. Each is released a week before it is due.
+- Homework 6 is due on Wednesday, March 10, at 10pm, with no extension. It is released on Friday, February 26.
 - Each lab is due at 10pm on the Monday after the lab, or on the next class day when that Monday is a holiday.
 - [Quiz 0](../chapters/syllabus.llms.md#quiz-0) is given in class on Friday, January 8.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.

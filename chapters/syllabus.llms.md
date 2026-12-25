@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-24 20:46:43 (PST)
+Last modified: 2026-12-24 20:52:36 (PST)
 
 > **NOTE:**
 >
@@ -540,8 +540,8 @@ If you have a question about a grade, send it to me in writing, as a Canvas mess
 
 Canvas lists every due date.
 
-- Homework is due Friday at 10pm, with no-penalty extensions until Sunday at 10pm. The extension is automatic; you do not need to ask for it. I will not be available for help on weekends.
-- The last homework, Homework 6, is due before finals week and has no extension.
+- Homework 1 through Homework 5 are each due on a Friday at 10pm, with no-penalty extensions until Sunday at 10pm. The extension is automatic, so you do not need to ask for it. I will not be available for help on weekends.
+- The last homework, Homework 6, is due on Wednesday, March 10, at 10pm, before finals week, and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
 
 Please talk to me *in advance* if you need an accommodation or an extension; the day an assignment is due is too late. If you miss a deadline or an exam because of a medical emergency, contact me as soon as possible to discuss arrangements.
