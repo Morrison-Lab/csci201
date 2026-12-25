@@ -9,14 +9,14 @@ format:
 
 Check these skills before Midterm 2 on {{< var dates.midterm-2.long >}}.
 You will have the [note sheet](note-sheets/midterm-2.qmd) during the exam.
-It gives many of the definitions and formulas,
+It gives many of the definitions and [formulas](@mcs:def-closed-form-expression),
 but not all of them:
 it leaves out the [order of the common growth rates](@mcs:thm-growth-chain), for example. <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
 
 1. Try each row's exercise on paper
    before you open its solution.
-   Some rows have an example or a theorem instead.
-   For those, read only the first lines, which say what to find or prove.
+   Some rows have an example or a [theorem](@mcs:def-theorem) instead.
+   For those rows, read only the first lines, which say what to find or prove.
    Then write your own answer before you read the rest.
 2. If you get stuck,
    reread the part of the notes that the skill links to.
@@ -35,7 +35,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | show that one pass through the body keeps a [loop invariant](@mcs:def-loop-invariant) true? | [One pass through the body](@mcs:exr-root-step) exercise |
 | show that a [statement](@mcs:def-proposition) is a loop invariant, at the first test and after each pass? | [The two ends of a reversal](@mcs:exr-reverse-sum) exercise |
 | explain why a loop stops, with a [loop variant](@mcs:def-loop-variant)? | [A loop that halves](@mcs:exr-halving-stops) exercise |
-| prove that an algorithm is [correct](@mcs:def-correct-algorithm), with [initialization, maintenance and termination](@mcs:rem-invariant-parts) steps? | [The square-root loop is correct](@mcs:exm-root-correct) example, after [what the loop promises](@mcs:exm-root-spec) |
+| prove that an [algorithm](@mcs:def-algorithm) is [correct](@mcs:def-correct-algorithm), with [initialization, maintenance and termination](@mcs:rem-invariant-parts) steps? | [The square-root loop is correct](@mcs:exm-root-correct) example, after [what the loop promises](@mcs:exm-root-spec) |
 | choose a loop invariant that is [strong enough](@mcs:sec-strong-invariants) to give the result? | [The reversal is correct](@mcs:exm-reverse-correct) example |
 
 : [Loop invariant](@mcs:def-loop-invariant) skills. {#tbl-sg2-loop-invariants tbl-colwidths="[62,38]"}
@@ -54,7 +54,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | Can you... | Practice |
 | :--- | :--- |
 | find the first terms of a [recursively defined sequence](@mcs:def-recursive-sequence)? | [Double and subtract one](@mcs:exr-doubling-terms) exercise |
-| find the elements of a [recursively defined set](@mcs:def-recursive-set)? | [Building a set of integers](@mcs:exr-odd-set) exercise |
+| find the [elements](@mcs:def-element) of a [recursively defined set](@mcs:def-recursive-set)? | [Building a set of integers](@mcs:exr-odd-set) exercise |
 | run a [recursive function in Racket](@mcs:sec-racket-recursion) by hand? | [Tracing a recursive Racket function](@mcs:exr-binary-trace) exercise |
 | write down each call that a [recursive algorithm](@mcs:def-recursive-algorithm) makes, and what it returns? | [Is it a palindrome?](@mcs:exr-palindrome-trace) exercise |
 | build a [list](@mcs:def-list) with `cons`? | [Building a list with `cons`](@mcs:exr-cons-list) exercise |
@@ -66,22 +66,22 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 : [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) skills. {#tbl-sg2-recursion tbl-colwidths="[62,38]"}
 
 For each recursive function,
-also check which inputs reach its [base case](@mcs:def-recursive-definition).
+also check which [inputs](@mcs:def-argument) reach its [base case](@mcs:def-recursive-definition).
 A call that never reaches one does not stop.
 
 # Recurrence relations
 
 | Can you... | Practice |
 | :--- | :--- |
-| find the first terms of a sequence from its [recurrence relation](@mcs:def-recurrence-relation)? | [Double and add a power of 2](@mcs:exr-double-plus-power-terms) exercise |
+| find the first terms of a [sequence](@mcs:def-sequence) from its [recurrence relation](@mcs:def-recurrence-relation)? | [Double and add a power of 2](@mcs:exr-double-plus-power-terms) exercise |
 | substitute a recurrence relation into itself, which is the first part of [iteration](@mcs:def-iteration)? | [Using the recurrence relation three times](@mcs:exr-substitute-once) exercise |
 | find a [closed form](@mcs:def-closed-form) by [iteration](@mcs:def-iteration)? | [Unrolling a recurrence relation](@mcs:exm-double-plus-power-iteration) example |
 | check a [closed form](@mcs:def-closed-form) against the first few terms? | [Checking a guess](@mcs:exr-triple-plus-power-check) exercise |
-| [prove a closed form by induction](@mcs:sec-closed-form-induction)? | [A closed form and its proof](@mcs:thm-triple-plus-power-closed) theorem |
-| count the calls that a recursive algorithm makes? | [How many calls does `pal` make?](@mcs:exr-pal-calls) exercise |
+| [prove a closed form by induction](@mcs:sec-closed-form-induction)? | [A closed form and its proof](@mcs:thm-triple-plus-power-closed) [theorem](@mcs:def-theorem) |
+| count the calls that a [recursive algorithm](@mcs:def-recursive-algorithm) makes? | [How many calls does `pal` make?](@mcs:exr-pal-calls) exercise |
 | write a recurrence relation for the number of calls? | [The running time of `pal`](@mcs:exm-pal-running-time) example |
 | write down every call when a function [calls itself twice](@mcs:sec-two-calls)? | [A function that calls itself twice](@mcs:exr-twice-calls) exercise |
-| write a recurrence relation for the [running time](@mcs:def-running-time) of an algorithm that [splits its input](@mcs:def-divide-and-conquer)? | [The same check on a cube](@mcs:exr-scan-recurrence) exercise |
+| write a recurrence relation for the [running time](@mcs:def-running-time) of an [algorithm](@mcs:def-algorithm) that [splits its input](@mcs:def-divide-and-conquer)? | [The same check on a cube](@mcs:exr-scan-recurrence) exercise |
 
 : [Recurrence relation](@mcs:def-recurrence-relation) skills. {#tbl-sg2-recurrences tbl-colwidths="[62,38]"}
 
@@ -89,7 +89,7 @@ A call that never reaches one does not stop.
 
 | Can you... | Practice |
 | :--- | :--- |
-| say which of two running times is smaller on large inputs? | [Which running time is better?](@mcs:exr-linear-quadratic) exercise |
+| say which of two [running times](@mcs:def-running-time) is smaller on large [inputs](@mcs:def-argument)? | [Which running time is better?](@mcs:exr-linear-quadratic) exercise |
 | put the [common growth rates](@mcs:thm-growth-chain) in order? | [Ordering growth rates at four](@mcs:exr-growth-order-four) exercise |
 | find [witnesses](@mcs:def-witness) for a [big-O](@mcs:def-big-o) bound? | [One constant for every term of a quadratic](@mcs:exr-quadratic-witness) exercise and [combining two bounds](@mcs:exr-combine-bounds) exercise |
 | prove that a big-O bound is [false](@mcs:sec-disproving-bounds)? | [A bound to disprove](@mcs:exr-not-big-o) exercise |
@@ -100,7 +100,7 @@ A call that never reaches one does not stop.
 
 # Skills from Midterm 1
 
-A proof about a loop or a closed form uses [induction](@mcs:def-proof-by-induction).
+A proof about a loop or a [closed form](@mcs:def-closed-form) uses [induction](@mcs:def-proof-by-induction).
 If the maintenance step of a loop proof is hard,
 or the inductive step for a closed form,
 go back to the induction rows of the [Midterm 1 Study Guide](midterm-1-study-guide.qmd#tbl-sg1-induction).
