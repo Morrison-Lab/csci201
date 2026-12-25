@@ -36,7 +36,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | show that a [statement](@mcs:def-proposition) is a loop invariant, at the first test and after each pass? | [The two ends of a reversal](@mcs:exr-reverse-sum) exercise |
 | explain why a loop stops, with a [loop variant](@mcs:def-loop-variant)? | [A loop that halves](@mcs:exr-halving-stops) exercise |
 | prove that an [algorithm](@mcs:def-algorithm) is [correct](@mcs:def-correct-algorithm), with [initialization, maintenance and termination](@mcs:rem-invariant-parts) steps? | [The square-root loop is correct](@mcs:exm-root-correct) example, after [what the loop promises](@mcs:exm-root-spec) |
-| choose a loop invariant that is [strong enough](@mcs:sec-strong-invariants) to give the result? | [The reversal is correct](@mcs:exm-reverse-correct) example |
+| choose a loop invariant that is [strong enough](@mcs:sec-strong-invariants) to prove what the loop promises? | [The reversal is correct](@mcs:exm-reverse-correct) example |
 
 : [Loop invariant](@mcs:def-loop-invariant) skills. {#tbl-sg2-loop-invariants tbl-colwidths="[62,38]"}
 
