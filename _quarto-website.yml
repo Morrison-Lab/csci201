@@ -89,6 +89,9 @@ website:
         href: chapters/labs.qmd
       - text: "Exams"
         menu:
+          - text: "Midterm 1 Study Guide"
+            href: chapters/midterm-1-study-guide.qmd
+          - text: "---"
           - text: "Practice Exams"
           - text: "All practice exams"
             href: chapters/practice-exams.qmd
@@ -162,6 +165,7 @@ website:
       - chapters/labs.qmd
       - section: "Exams"
         contents:
+          - chapters/midterm-1-study-guide.qmd
           - section: "Practice Exams"
             href: chapters/practice-exams.qmd
             contents:
