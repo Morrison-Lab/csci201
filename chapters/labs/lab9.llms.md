@@ -6,7 +6,7 @@ Walks in graphs
 
 Published
 
-Last modified: 2026-12-24 15:59:28 (PST)
+Last modified: 2026-12-24 20:38:24 (PST)
 
 CSCI 201, Winter 2027. Week 9 lab.
 
