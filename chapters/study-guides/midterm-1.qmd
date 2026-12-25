@@ -7,73 +7,75 @@ format:
   html: default
 ---
 
-This guide lists skills to check before Midterm 1 on {{< var dates.midterm-1.long >}}.
-It goes in the order of the lectures.
+These are the skills to check before Midterm 1 on {{< var dates.midterm-1.long >}},
+in the order of the lectures.
 The [note sheet](../note-sheets/midterm-1.qmd) gives you the definitions and laws during the exam,
 so spend your time on using them.
 
 1. Read each row and try its exercise on paper, without looking at the solution.
-2. If you get stuck, reread the linked part of the notes and try again.
+2. If you get stuck, follow the link in the skill, reread that part of the notes and try again.
 3. When you can do the rows, take [Practice Midterm 1](../practice-exams/midterm-1.qmd) in 50 minutes.
 4. Come back to the rows that match the exercises you missed.
 
-The guide does not list every kind of question that the exam may ask.
+The exam may ask other kinds of questions too.
 
 ## Logic
 
-| Can you... | Reread | Practice |
-| :--- | :--- | :--- |
-| make a truth table with a column for each part? | [Truth tables](@mcs:sec-truth-tables) | [Three propositions](@mcs:exr-truth-table-not-and) |
-| say when a conditional is true, even if its premise is false? | [Implies](@mcs:def-implies) | [A false premise](@mcs:exr-false-premise) |
-| state the converse of a conditional and decide whether it is true? | [Converse](@mcs:def-converse) | [Reverse an implication](@mcs:exr-converse) |
-| rewrite "only if" as "if ..., then ..."? | [Conditionals in English](@mcs:sec-conditionals-english) | ["Only if"](@mcs:exr-only-if) |
-| write an English sentence in symbols, with quantifiers? | [Quantifier](@mcs:def-quantifier) | [English to symbols](@mcs:exr-translate) |
-| explain how the order of two quantifiers changes the meaning? | [Universal](@mcs:def-universal-quantifier) and [existential](@mcs:def-existential-quantifier) quantifiers | [Who takes what](@mcs:exr-enrollment) and [a course everyone takes](@mcs:exr-enrollment-shared-course) |
-| use a truth table to decide whether two propositions are logically equivalent? | [Logically equivalent](@mcs:def-logically-equivalent) | [Does "or" distribute over "and"?](@mcs:exr-or-distributes) |
-| negate a conditional? | [Negating a conditional](@mcs:thm-negate-conditional) | [A broken deployment rule](@mcs:exr-negate-conditional) |
-| negate a statement that has two quantifiers? | [Negating a quantifier](@mcs:thm-negate-quantifiers) | [Completing a palindrome](@mcs:exr-palindrome) |
+| Can you... | Practice |
+| :--- | :--- |
+| make a [truth table](@mcs:def-truth-table) with a column for each part? | [Three propositions](@mcs:exr-truth-table-not-and) |
+| say when a [conditional](@mcs:def-implies) is true, even if its [premise](@mcs:def-implies) is false? | [A false premise](@mcs:exr-false-premise) |
+| state the [converse](@mcs:def-converse) of a conditional and say whether it is true? | [Reverse an implication](@mcs:exr-converse) |
+| rewrite ["only if"](@mcs:sec-conditionals-english) as "if ..., then ..."? | ["Only if"](@mcs:exr-only-if) |
+| write an English sentence in symbols, with [quantifiers](@mcs:def-quantifier)? | [English to symbols](@mcs:exr-translate) |
+| explain how the order of a [universal quantifier](@mcs:def-universal-quantifier) and an [existential quantifier](@mcs:def-existential-quantifier) changes the meaning? | [Who takes what](@mcs:exr-enrollment) and [a course everyone takes](@mcs:exr-enrollment-shared-course) |
+| use a truth table to check whether two [propositions](@mcs:def-proposition) are [logically equivalent](@mcs:def-logically-equivalent)? | [Does "or" distribute over "and"?](@mcs:exr-or-distributes) |
+| [negate a conditional](@mcs:thm-negate-conditional)? | [A broken deployment rule](@mcs:exr-negate-conditional) |
+| [negate a statement](@mcs:thm-negate-quantifiers) that has two quantifiers? | [Completing a palindrome](@mcs:exr-palindrome) |
 
-: Logic skills. {#tbl-sg1-logic tbl-colwidths="[46,24,30]"}
+: [Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) skills. {#tbl-sg1-logic tbl-colwidths="[62,38]"}
 
 ## Proofs
 
-| Can you... | Reread | Practice |
-| :--- | :--- | :--- |
-| decide whether an argument is valid, and name the rule it uses? | [Rules of inference](@mcs:thm-inference-rules) | [Which conclusions are safe?](@mcs:exr-valid-arguments) and [finding Sam](@mcs:exr-where-is-sam) |
-| decide whether one integer divides another? | [Divides](@mcs:def-divides) | [Differences divisible by five](@mcs:exr-minus-eight) |
-| start a direct proof from a definition? | [Direct proof](@mcs:def-direct-proof) | [An odd input](@mcs:exr-odd-linear) and [divisors of divisors](@mcs:exr-divides-transitive) |
-| give a reason for each step of a proof? | [Annotate each step](@mcs:sec-annotate-each-step) | [A proof with its reasons left out](@mcs:exr-missing-reasons) |
-| prove a conditional by proving its contrapositive? | [Proof by contrapositive](@mcs:def-proof-by-contrapositive) | [A square not divisible by three](@mcs:exr-square-three) |
-| prove by contradiction that something does not exist? | [Proof by contradiction](@mcs:def-proof-by-contradiction) | [Squares one apart](@mcs:exr-difference-squares) |
-| prove an "if and only if" statement in two directions? | [A biconditional is two conditionals](@mcs:thm-biconditional-split) | [A sum of squares equal to zero](@mcs:exr-squares-zero) |
-| prove that something exists by giving an example? | [Constructive proof](@mcs:def-constructive-proof) | [A solution in integers](@mcs:exr-five-three) |
-| disprove a "for every" statement? | [Counterexample](@mcs:def-counterexample) | [Prove or disprove](@mcs:exr-squares-gt-one) |
+| Can you... | Practice |
+| :--- | :--- |
+| say whether an argument is valid, and name the [rule of inference](@mcs:thm-inference-rules) it uses? | [Which conclusions are safe?](@mcs:exr-valid-arguments) and [finding Sam](@mcs:exr-where-is-sam) |
+| say whether one [integer](@mcs:def-integers) [divides](@mcs:def-divides) another? | [Differences divisible by five](@mcs:exr-minus-eight) |
+| start a [direct proof](@mcs:def-direct-proof) from a definition? | [An odd input](@mcs:exr-odd-linear) and [divisors of divisors](@mcs:exr-divides-transitive) |
+| [give a reason for each step](@mcs:sec-annotate-each-step) of a proof? | [A proof with its reasons left out](@mcs:exr-missing-reasons) |
+| state the [contrapositive](@mcs:def-contrapositive) of a [conditional](@mcs:def-implies) and [prove the conditional with it](@mcs:def-proof-by-contrapositive)? | [A square not divisible by three](@mcs:exr-square-three) |
+| [prove by contradiction](@mcs:def-proof-by-contradiction) that something does not exist? | [Squares one apart](@mcs:exr-difference-squares) |
+| prove an ["if and only if"](@mcs:def-iff) [statement](@mcs:def-proposition) [in two directions](@mcs:thm-biconditional-split)? | [A sum of squares equal to zero](@mcs:exr-squares-zero) |
+| prove that something exists by [giving an example](@mcs:def-constructive-proof)? | [A solution in integers](@mcs:exr-five-three) |
+| [disprove](@mcs:def-disproof) a "for every" statement with a [counterexample](@mcs:def-counterexample)? | [Prove or disprove](@mcs:exr-squares-gt-one) |
 
-: Proof skills. {#tbl-sg1-proofs tbl-colwidths="[46,24,30]"}
+: Proof skills. {#tbl-sg1-proofs tbl-colwidths="[62,38]"}
 
 ## Sets
 
-| Can you... | Reread | Practice |
-| :--- | :--- | :--- |
-| list the elements of a set given in set-builder notation? | [Set-builder notation](@mcs:def-set-builder) and its [version with an expression](@mcs:def-set-builder-expression) | [Turning an expression into a roster](@mcs:exr-repeated-values) |
-| find unions, intersections and differences, and place an element in a Venn diagram? | [Set Operations](https://morrison-lab.github.io/mcs/chapters/set-operations.html) | [Two sets from their overlap](@mcs:exr-build-sets) and [a region of a Venn diagram](@mcs:exr-venn-region) |
-| tell an element of a set from a subset of it? | [Subset](@mcs:def-subset) | [An element that is also a subset](@mcs:exr-element-and-subset) |
-| list every element of a power set? | [Power set](@mcs:def-power-set) | [Lamps that could be on](@mcs:exr-three-lamps) |
-| list every pair in a Cartesian product? | [Cartesian product](@mcs:def-cartesian-product) | [Sandwich orders](@mcs:exr-menu) |
-| prove that two sets are equal by showing that each is a subset of the other? | [Equal sets are subsets of each other](@mcs:thm-double-inclusion) | [Absorbing an intersection](@mcs:exr-set-absorption) |
-| show that a claim about all sets is false? | [Counterexample](@mcs:def-counterexample) | [Regrouping differences](@mcs:exr-difference-regroup) |
+| Can you... | Practice |
+| :--- | :--- |
+| turn [set-builder notation](@mcs:def-set-builder-expression) into [roster notation](@mcs:def-roster-notation)? | [Turning an expression into a roster](@mcs:exr-repeated-values) |
+| find a [union](@mcs:def-union), an [intersection](@mcs:def-intersection) and a [difference](@mcs:def-set-difference)? | [Two sets from their overlap](@mcs:exr-build-sets) and [lost access](@mcs:exr-lost-access) |
+| place an [element](@mcs:def-element) in a [Venn diagram](@mcs:def-venn-diagram)? | [A region of a Venn diagram](@mcs:exr-venn-region) |
+| tell an element of a [set](@mcs:def-set) from a [subset](@mcs:def-subset) of it? | [An element that is also a subset](@mcs:exr-element-and-subset) |
+| write out a [power set](@mcs:def-power-set)? | [Lamps that could be on](@mcs:exr-three-lamps) |
+| write out a [Cartesian product](@mcs:def-cartesian-product)? | [Sandwich orders](@mcs:exr-menu) |
+| prove that two sets are equal by showing that [each is a subset of the other](@mcs:thm-double-inclusion)? | [Absorbing an intersection](@mcs:exr-set-absorption) |
+| show with a [counterexample](@mcs:def-counterexample) that a claim about all sets is false? | [Regrouping differences](@mcs:exr-difference-regroup) |
 
-: Set skills. {#tbl-sg1-sets tbl-colwidths="[46,24,30]"}
+: [Set](@mcs:def-set) skills. {#tbl-sg1-sets tbl-colwidths="[62,38]"}
 
 ## Induction
 
-| Can you... | Reread | Practice |
-| :--- | :--- | :--- |
-| check a claim about every positive integer for the first few? | [Proof by induction](@mcs:def-proof-by-induction) | [Adding unit fractions of neighbors](@mcs:exr-unit-fractions) |
-| assume the claim for $k$ and show it for $k + 1$? | [Proof by induction](@mcs:def-proof-by-induction) | [From one positive integer to the next](@mcs:exr-unit-fractions-step) |
-| finish a proof by induction, with its algebra? | [Proof by induction](@mcs:def-proof-by-induction) | [A sum of cubes](@mcs:exr-cubes-sum-faded) |
+| Can you... | Practice |
+| :--- | :--- |
+| check the first few cases of a claim about every [positive integer](@mcs:def-positive-integer)? | [Adding unit fractions of neighbors](@mcs:exr-unit-fractions) |
+| assume the claim for $k$ and show it for $k + 1$, as in a [proof by induction](@mcs:def-proof-by-induction)? | [From one positive integer to the next](@mcs:exr-unit-fractions-step) |
+| finish a whole proof by induction, with its algebra? | [A sum of cubes](@mcs:exr-cubes-sum-faded) |
 
-: Induction skills. {#tbl-sg1-induction tbl-colwidths="[46,24,30]"}
+: [Induction](@mcs:def-proof-by-induction) skills. {#tbl-sg1-induction tbl-colwidths="[62,38]"}
 
-Strong induction is a topic of Midterm 2, and functions are a topic of Midterm 3
+[Strong induction](@mcs:def-strong-induction) is a topic of Midterm 2,
+and [functions](@mcs:def-function) are a topic of Midterm 3
 ([what each exam covers](../syllabus.qmd#exam-midterm-1)).
