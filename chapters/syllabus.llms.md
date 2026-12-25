@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-24 23:52:51 (PST)
+Last modified: 2026-12-25 10:49:06 (PST)
 
 > **NOTE:**
 >
@@ -688,7 +688,7 @@ If something outside the course affects your work, tell me in a Canvas message, 
 
 The course is built so that a bad week does not sink your grade:
 
-- Homework has an automatic, no-penalty extension to Sunday (see [Deadlines and Late Work](#deadlines-and-late-work)).
+- Homework 1 through Homework 5 each have an automatic, no-penalty extension to Sunday (see [Deadlines and Late Work](#deadlines-and-late-work)).
 - Your three lowest worksheet scores are dropped, and the lab attendance penalty is waived for one lab (see [Grading](#grading)).
 - The optional final exam replaces all three midterm grades if it is higher than their average (see [Exams](#exams)), so a weak midterm early on can still be made up by the end of the quarter.
 
