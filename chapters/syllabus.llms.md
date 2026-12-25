@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-24 20:52:36 (PST)
+Last modified: 2026-12-24 21:16:38 (PST)
 
 > **NOTE:**
 >
@@ -604,9 +604,11 @@ If an emergency happens during class, follow the instructions of the instructor,
 
 Western encourages students to seek assistance and support at the onset of an illness, difficulty, or crisis.
 
+- In an emergency, call 911.
+
 - In the case of a medical concern or question, please contact the Health Center: 360-650-3400, or visit [Student Health](https://studenthealth.wwu.edu/).
 
-- In the case of an emotional or psychological concern or question, please contact the Counseling and Wellness Center: 360-650-3164, or visit [Counseling and Wellness Center](https://cwc.wwu.edu/).
+- In the case of an emotional or psychological concern or question, please contact the Counseling and Wellness Center: 360-650-3164, or visit [Counseling and Wellness Center](https://cwc.wwu.edu/). After hours, press 1 at that number to reach an on-call counselor.
 
 - For support with executive function skills, any WWU student can use [Brain Studio](https://chss.wwu.edu/slhs/brain-studio), a free service of the [Department of Speech, Language, and Hearing Sciences](https://chss.wwu.edu/slhs). It requires no diagnosis or documentation, and it offers:
 
@@ -614,11 +616,11 @@ Western encourages students to seek assistance and support at the onset of an il
   - short one-on-one drop-in sessions with a peer leader;
   - a monthly peer group.
 
-- In the case of a health and safety concern, please contact the University Police: 360-650-3555, or visit [University Police](https://police.wwu.edu/).
+- In the case of a health and safety concern that is not an emergency, please contact the University Police: 360-676-6911, or visit [University Police](https://police.wwu.edu/).
 
-- In the case of a family or personal crisis or emergency, please contact the [Dean of Students](https://www.wwu.edu/dean-students).
+- In the case of a family or personal crisis, please contact the [Office of Student Life](https://osl.wwu.edu/), which works as Western’s dean of students office: email <student.life@wwu.edu>, or call 360-650-3706 and leave a voicemail.
 
-- To seek confidential support related to sexual violence, please contact CASAS (360-650-3700), the Student Health Center, and/or the Counseling and Wellness Center. To report sexual violence, please contact University Police, [Bellingham Police](https://cob.org/gov/dept/police), and/or the Title IX Coordinator in Western’s [Civil Rights and Title IX Compliance](https://crtc.wwu.edu/) office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.
+- To seek confidential support related to sexual violence, please contact [Survivor Advocacy Services](https://cwc.wwu.edu/survivorservices) (360-650-7982), the Student Health Center, and/or the Counseling and Wellness Center. At any hour, you can call the helpline of [Domestic Violence and Sexual Assault Services](https://www.dvsas.org/), a local organization outside Western: 1-877-715-1563. To report sexual violence, please contact University Police, [Bellingham Police](https://cob.org/gov/dept/police), and/or the Title IX Coordinator in Western’s [Civil Rights and Title IX Compliance](https://crtc.wwu.edu/) office (360-650-3307). Faculty are responsible employees who are required to report sex discrimination, including sexual violence that they learn about, to the Title IX Coordinator.
 
 ### Career Advising
 
@@ -665,7 +667,7 @@ Trouble in a course often starts outside it: stress, illness, family, money, hou
 
 - **Counseling.** The [Counseling and Wellness Center](https://cwc.wwu.edu/) offers counseling to WWU students (see [Student Services](#student-services) for its phone number and other health services).
 - **Accommodations.** If a disability affects your work in this course, the [Disability Access Center](https://disability.wwu.edu/) can arrange accommodations (see [Disabilities](#disabilities)). Contact the Center as early in the quarter as you can, since setting up an accommodation takes time.
-- **Crises and emergencies.** The [Office of Student Life](https://osl.wwu.edu/), which works as Western’s dean of students office, helps students in a crisis or a difficult situation find the resources they need on and off campus.
+- **Crises and emergencies.** In an emergency, call 911. The [Office of Student Life](https://osl.wwu.edu/), which works as Western’s dean of students office, helps students in a crisis or a difficult situation find the resources they need on and off campus. To talk to a counselor at any hour, call the Counseling and Wellness Center at 360-650-3164, and press 1 after hours.
 - **Food, housing and money.** The [Basic Needs Hub](https://basicneeds.wwu.edu/) covers food, housing and emergency funds. The [WHOLE Pantry](https://basicneeds.wwu.edu/whole-pantry), in Viking Union 435, gives free food and hygiene items to any WWU student, and [Student Emergency Funding](https://basicneeds.wwu.edu/student-emergency-funding) lists grants and short-term loans for unexpected costs.
 
 If something outside the course affects your work, tell me in a Canvas message, in as much or as little detail as you like. I cannot help with what I do not know about.
