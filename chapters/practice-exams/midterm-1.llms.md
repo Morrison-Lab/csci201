@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-24 20:38:24 (PST)
+Last modified: 2026-12-24 20:46:43 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -84,7 +84,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > *Solution 4*. (c). $-4 \mid 12$ because $12 = (-4)(-3)$ and $-3$ is an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers). No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$, so the other three are false.
 >
-> [Direct Proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) defines [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides).
+> [Divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html) defines [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides).
 
 > **NOTE:**
 >
@@ -176,9 +176,11 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 11*. For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even. The [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of $P \Rightarrow Q$ is $\neg Q \Rightarrow \neg P$, and an integer that is not even is odd. The [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) “for every integer $n$” stays as it is.
+> *Solution 11*.
 >
-> [Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) defines the contrapositive.
+> For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even. The [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of $P \Rightarrow Q$ is $\neg Q \Rightarrow \neg P$, and an integer that is not even is odd. The [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) “for every integer $n$” stays as it is.
+>
+> [Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) defines the contrapositive.
 
 > **NOTE:**
 >
