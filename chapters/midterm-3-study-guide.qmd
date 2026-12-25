@@ -1,0 +1,126 @@
+---
+title: "Midterm 3 Study Guide"
+subtitle: "What to be able to do, what to reread and what to practice"
+number-sections: false
+toc: false
+format:
+  html: default
+---
+
+Check these skills before Midterm 3 on {{< var dates.midterm-3.long >}},
+in the order of the lectures.
+You will have the [note sheet](note-sheets/midterm-3.qmd) during the exam.
+It gives many of the definitions,
+but not all of the [theorems](@mcs:def-theorem):
+it leaves out the [test for an Euler circuit](@dsc:thm-euler-circuit), for example. <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
+
+1. Try each row's exercise on paper
+   before you open its solution.
+   Some rows have an example instead,
+   and many of the examples give their answer right away.
+   For those rows, first find what the example is about, such as a [graph](@dsc:def-graph-vertices-edges).
+   Then write your own answer before you read what the example says.
+2. If you get stuck,
+   reread the part of the notes that the skill links to.
+3. When you can do the rows,
+   take [Practice Midterm 3](practice-exams/midterm-3.qmd) in 50 minutes.
+4. Come back to the rows that match the exercises you missed.
+
+This guide is not a list of the exam's questions. <!-- check-term-links: allow: "list" is the ordinary word, not the data structure -->
+
+# Relations
+
+| Can you... | Practice |
+| :--- | :--- |
+| write a [relation](@dsc:def-binary-relation) as a [set](@mcs:def-set) of [ordered pairs](@mcs:def-ordered-pair)? | [Rock, paper, scissors](@dsc:exr-beats) exercise |
+| draw the [directed graph of a relation](@dsc:def-relation-digraph), and write its [matrix](@dsc:def-relation-matrix)? | [The directed graph of "beats"](@dsc:exm-relation-digraph) example and [matrices of two relations](@dsc:exm-relation-matrix) example |
+| say whether a relation is [reflexive](@dsc:def-reflexive)? | [Reflexive or not](@dsc:exm-reflexive-or-not) example |
+| say whether a relation is [symmetric](@dsc:def-symmetric-relation), and whether it is [antisymmetric](@dsc:def-antisymmetric)? | [Symmetric or not](@dsc:exm-symmetric-or-not) example and [antisymmetric or not](@dsc:exm-antisymmetric-or-not) example |
+| find three [elements](@mcs:def-element) that show that a relation is not [transitive](@dsc:def-transitive)? | [Does rock beat paper?](@dsc:exr-beats-transitive) exercise, then [transitive or not](@dsc:exm-transitive-or-not) example |
+| say whether a [partial order](@dsc:def-partial-order) is a [total order](@dsc:def-total-order)? | [Comparing powers of 2 by "divides"](@dsc:exr-powers-of-two-order) exercise |
+| prove that a relation is an [equivalence relation](@dsc:def-equivalence-relation)? | [Having the same length is an equivalence relation](@dsc:exm-same-length) example and [integers with an even difference](@dsc:exm-equivalence-relation) example |
+| find the [equivalence class](@dsc:def-equivalence-class) of an element? | [Hours that look the same on a clock](@dsc:exr-clock-classes) exercise |
+| split a set into a [partition](@dsc:def-set-partition)? | [Grouping words by their first letter](@dsc:exr-first-letter) exercise |
+| find the [inverse](@dsc:def-inverse-relation) of a relation, and the [composition](@dsc:def-relation-composition) of two relations? | [Reversing "teaches"](@dsc:exr-teaches-inverse) exercise and [two bus rides in a row](@dsc:exr-bus-stops) exercise |
+
+: [Relation](@dsc:def-binary-relation) skills. {#tbl-sg3-relations tbl-colwidths="[62,38]"}
+
+# Functions
+
+| Can you... | Practice |
+| :--- | :--- |
+| say whether a [relation](@dsc:def-binary-relation) is [a function](@dsc:thm-function-relation)? | [Relations that are functions and relations that are not](@dsc:exm-function-or-not) example |
+| say whether an [element](@mcs:def-element) of the [codomain](@mcs:def-codomain) is in the [image](@mcs:def-image-of-subset) of a [function](@mcs:def-function)? | [Writing a string twice](@dsc:exr-dup-odd) exercise |
+| prove that a function is [injective](@dsc:def-injective), or give two [inputs](@mcs:def-argument) that show it is not? | [An injective proof and a counterexample](@dsc:exm-injective-proof) example |
+| prove that a function is [surjective](@dsc:def-surjective), or give a missed value? | [A surjective proof and a missed value](@dsc:exm-surjective-proof) example |
+| prove that a function is [bijective](@dsc:def-bijective)? | [Flipping a string is bijective](@dsc:exm-bijective-or-not) example |
+| find an [inverse function](@mcs:def-inverse-function), or explain why there is none? | [Undoing "the next day"](@dsc:exr-next-day) exercise and [no way back to one key](@mcs:exr-hash-invertible) exercise |
+| find the inverse function of a function given by a [formula](@mcs:def-closed-form-expression)? | [An invertible function, and one that is not](@mcs:exm-inverse-function) example |
+| find a value of a [composition](@mcs:def-composition) of two functions, in the right order? | [Padding and then doubling a string](@dsc:exr-dup-after-pad) exercise |
+| use the [pigeonhole principle](@mcs:thm-pigeonhole)? | [One concerto each weekday](@mcs:exr-concerto-week) exercise |
+
+: [Function](@mcs:def-function) skills. {#tbl-sg3-functions tbl-colwidths="[62,38]"}
+
+# Graphs
+
+| Can you... | Practice |
+| :--- | :--- |
+| find the [degree](@dsc:def-degree) of each [vertex](@dsc:def-graph-vertices-edges) of a [graph](@dsc:def-graph-vertices-edges), and [add up the degrees](@dsc:thm-handshake)? | [Adding up the cables](@dsc:exr-degree-sum) exercise |
+| explain why no graph has a given list of degrees? <!-- check-term-links: allow: "list" is the ordinary word, not the data structure --> | [Counting friends at a party](@dsc:exr-party-friends) exercise and [degrees that no graph has](@dsc:exm-degree-list) example |
+| count the [edges](@dsc:def-graph-vertices-edges) of a [complete graph](@dsc:def-complete-graph)? | [A chess tournament](@dsc:exr-round-robin) exercise |
+| say whether a graph is [bipartite](@dsc:def-bipartite)? | [The cube graph is bipartite](@dsc:exm-cube-bipartite) example |
+| say whether two graphs are [isomorphic](@dsc:def-isomorphism)? | [Two descriptions of one network](@dsc:exr-same-network) exercise |
+| write the [adjacency list](@dsc:def-adjacency-list) and the [adjacency matrix](@dsc:def-adjacency-matrix) of a graph? | [Two adjacency lists](@dsc:exm-adjacency-list) example and [the adjacency matrix of the office graph](@dsc:exm-adjacency-matrix) example |
+| say whether a [walk](@dsc:def-walk) is a [trail](@dsc:def-trail), and whether it is a [path](@dsc:def-graph-path)? | [Walks, trails and paths](@dsc:exm-trail-path) example |
+| say whether a graph is [connected](@dsc:def-connected), and find its [connected components](@dsc:def-connected-component)? | [Two cut cables](@dsc:exr-cut-cables) exercise, then [the components of the cut office](@dsc:exm-connected-component) example |
+| find the [distance](@dsc:def-graph-distance) between two vertices? | [The fewest cables](@dsc:exr-office-distance) exercise |
+| run [breadth-first search](@dsc:def-bfs) by hand, with its [queue](@dsc:def-queue)? | [Breadth-first search in the office graph](@dsc:exm-bfs-trace) example |
+| run [depth-first search](@dsc:def-dfs) by hand? | [Exploring as far as you can](@dsc:exr-follow-first) exercise |
+| use the degrees to say whether a graph has an [Euler circuit](@dsc:thm-euler-circuit) or an [Euler trail](@dsc:thm-euler-trail)? | [No walk over each bridge once](@dsc:exm-konigsberg-euler) example and [where an Euler trail can start](@dsc:exm-euler-trail) example |
+| find a [Hamiltonian cycle](@dsc:def-hamiltonian-cycle)? | [A tour of the office](@dsc:exr-office-tour) exercise |
+
+: [Graph](@dsc:def-graph-vertices-edges) skills. {#tbl-sg3-graphs tbl-colwidths="[62,38]"}
+
+# Trees
+
+| Can you... | Practice |
+| :--- | :--- |
+| say whether a [graph](@dsc:def-graph-vertices-edges) is a [tree](@dsc:def-tree)? | [Trees and graphs that are not trees](@dsc:exm-trees-or-not) example |
+| find the [cycle](@dsc:def-graph-cycle) that one more [edge](@dsc:def-graph-vertices-edges) makes in a tree? | [One pipe too many](@dsc:exr-extra-pipe) exercise |
+| find the [level](@dsc:def-tree-level) of a [vertex](@dsc:def-graph-vertices-edges) of a [rooted tree](@dsc:def-rooted-tree)? | [Passing the news](@dsc:exr-phone-calls) exercise |
+| find the [leaves](@dsc:def-tree-leaf) and the [height](@dsc:def-tree-height) of a rooted tree? | [Leaves of the phone tree](@dsc:exm-tree-leaf) example and [the height of the phone tree](@dsc:exm-tree-height) example |
+| find the [number of edges of a tree](@dsc:thm-tree-edges) from its number of [vertices](@dsc:def-graph-vertices-edges)? | [Counting the calls](@dsc:exr-all-calls) exercise and [joining two phone trees](@dsc:exr-join-phone-trees) exercise |
+| find [the number of internal vertices from the number of leaves](@dsc:thm-full-m-ary-count), or the other way around, in a tree where [every internal vertex has the same number of children](@dsc:def-full-m-ary-tree)? | [A tournament of three-player games](@dsc:exr-three-player-games) exercise |
+| find [the most leaves](@dsc:thm-leaf-bound) that a tree of a given height can have, when each vertex has at most three [children](@dsc:def-tree-child)? | [People called in the fourth round](@dsc:exr-fourth-round) exercise |
+| find [the most vertices](@dsc:thm-binary-size) that a [binary tree](@dsc:def-binary-tree) of a given height can have? | [The largest binary tree of a given height](@dsc:exr-largest-size) exercise |
+| write the [preorder](@dsc:def-preorder) of a binary tree? | [Root first](@dsc:exr-root-first) exercise |
+| write the [inorder](@dsc:def-inorder) and the [postorder](@dsc:def-postorder) of a binary tree? | [Inorder of a nine-vertex tree](@dsc:exm-inorder) example and [postorder of the same tree](@dsc:exm-postorder) example |
+| write the [level order](@dsc:def-level-order) of a binary tree? | [Level by level](@dsc:exr-level-by-level) exercise |
+| read a binary tree that is stored as a [list](@mcs:def-list) [in Racket](@dsc:sec-racket-trees)? | [A binary tree in Racket](@dsc:exr-racket-tree) exercise |
+| write a [recursive function](@mcs:rem-racket-recursion) on a binary tree in Racket? | [Size and height in Racket](@dsc:exm-racket-height) example |
+
+: [Tree](@dsc:def-tree) skills. {#tbl-sg3-trees tbl-colwidths="[62,38]"}
+
+# Finite automata
+
+| Can you... | Practice |
+| :--- | :--- |
+| draw the [state diagram](@dsc:def-state-diagram) of a [state machine](@dsc:def-state-machine)? | [The state diagram of the door](@dsc:exm-door-diagram) example |
+| write the [run](@dsc:def-run) of a state machine? | [Following the door](@dsc:exr-door-run) exercise |
+| read a [DFA](@dsc:def-dfa) from a [state-transition table](@dsc:def-transition-table), and say whether it [accepts](@dsc:def-accept) a [string](@mcs:def-string)? | [Reading a DFA from a table](@dsc:exr-table-trace) exercise |
+| describe the [language of a DFA](@dsc:def-automaton-language) in words, and say what each state records? | [What the table's DFA accepts](@dsc:exm-table-language) example |
+| design a DFA for a given language? | [Recognizing decimal numerals](@dsc:exr-decimal-numeral) exercise and [counting 0s modulo 3](@dsc:exm-zeros-mod-3) example |
+| change a DFA so that it accepts exactly [the strings that it rejected](@dsc:thm-complement-dfa)? | [The strings that fail the check](@dsc:exm-pairs-complement) example |
+| explain why a language needs [at least a given number of states](@dsc:cor-fewest-states)? | [A smaller machine for the same job](@dsc:exr-two-states) exercise |
+
+: [Finite automaton](@dsc:def-dfa) skills. {#tbl-sg3-automata tbl-colwidths="[62,38]"}
+
+# Skills from the earlier midterms
+
+A proof that a [relation](@dsc:def-binary-relation) is an [equivalence relation](@dsc:def-equivalence-relation)
+can start from the definition of ["divides"](@mcs:def-divides),
+which the Midterm 3 note sheet does not give.
+If such a proof is hard,
+go back to the proof rows of the [Midterm 1 Study Guide](midterm-1-study-guide.qmd#tbl-sg1-proofs).
+If a [recursive function](@mcs:rem-racket-recursion) on a [binary tree](@dsc:def-binary-tree) is hard to write,
+go back to the recursion rows of the [Midterm 2 Study Guide](midterm-2-study-guide.qmd#tbl-sg2-recursion).
