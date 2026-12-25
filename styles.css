@@ -296,6 +296,13 @@ main a.quarto-xref:not(table a) {
     max-width: 100%;
     overflow-x: auto;
   }
+
+  /* Quarto's `.table a { word-break: break-word }` lets a column shrink below
+   * the width of a linked word, which split "Mathematical" in the calendar.
+   * The table scrolls here, so keep each word whole. */
+  main .table a {
+    word-break: normal;
+  }
 }
 
 /* Number the lines of every code block, so a line can be named in class.
