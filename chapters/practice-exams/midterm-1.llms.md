@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-25 10:49:06 (PST)
+Last modified: 2026-12-25 10:55:20 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -210,13 +210,13 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 13 (A proof by contradiction (6 points))** Prove by [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction) that there are no [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$ and $y$ such that $6x + 9y = 1$.
+> **Exercise 13 (A proof by contradiction (6 points))** Prove by [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction) that there are no [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $x$ and $y$ such that $10x + 15y = 4$.
 
 > **NOTE:**
 >
-> *Solution 13*. Suppose, for a [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that there are [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$ and $y$ with $6x + 9y = 1$. Then $3(2x + 3y) = 1$, so $2x + 3y = \frac{1}{3}$. But $2x + 3y$ is an integer, because sums and products of integers are integers, while $\frac{1}{3}$ lies strictly between the consecutive integers $0$ and $1$, so it is not an integer. This is a contradiction, so no such integers $x$ and $y$ exist.
+> *Solution 13*. Suppose, for a [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that there are [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $x$ and $y$ with $10x + 15y = 4$. Then $5(2x + 3y) = 4$, so $2x + 3y = \frac{4}{5}$. But $2x + 3y$ is an integer, because sums and products of integers are integers, while $\frac{4}{5}$ lies strictly between the consecutive integers $0$ and $1$, so it is not an integer. This is a contradiction, so no such integers $x$ and $y$ exist.
 >
-> Full credit needs a supposition that states the existence of such $x$ and $y$, the factor of 3, a reason that $2x + 3y$ is an integer, and the contradiction.
+> Full credit needs a supposition that states the existence of such $x$ and $y$, the factor of 5, a reason that $2x + 3y$ is an integer, and the contradiction.
 >
 > [Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) sets out [proof by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction).
 
