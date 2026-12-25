@@ -2,7 +2,7 @@
 
 Canvas lists every due date.
 
-- Homeworks 1 to 5 are each due on a Friday at 10pm,
+- Homework 1 through Homework 5 are each due on a Friday at 10pm,
   with no-penalty extensions until Sunday at 10pm.
   The extension is automatic,
   so you do not need to ask for it.
