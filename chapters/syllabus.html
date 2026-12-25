@@ -205,6 +205,16 @@ div.csl-indent {
 <meta name="rainbow-parens" data-math="true" data-code="*">
 <script type="application/json" id="xref-previews-config">{"kinds":["def","thm","lem","cor","prp","cnj","exm","exr","sol","rem","alg","fig","tbl","lst","eq","sec"],"sites":["https://morrison-lab.github.io/"]}</script>
 <style>
+div.callout-exr.callout {
+  border-left-color: #FFA500;
+}
+div.callout-exr.callout-style-default .callout-header {
+  background-color: rgba(255, 165, 0, 0.13);
+}
+div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-solution.callout {
   border-left-color: #4E342E;
 }
@@ -214,16 +224,6 @@ div.callout-solution.callout-style-default .callout-header {
 div.callout-solution .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
 div.callout-solution.callout-style-default .callout-icon::before, div.callout-solution.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%234E342E" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-exm.callout {
-  border-left-color: #6A1B9A;
-}
-div.callout-exm.callout-style-default .callout-header {
-  background-color: rgba(106, 27, 154, 0.13);
-}
-div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-lem.callout {
   border-left-color: #1565C0;
@@ -235,6 +235,16 @@ div.callout-lem .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-lem.callout-style-default .callout-icon::before, div.callout-lem.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%231565C0" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
+div.callout-prp.callout {
+  border-left-color: #827717;
+}
+div.callout-prp.callout-style-default .callout-header {
+  background-color: rgba(130, 119, 23, 0.13);
+}
+div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+}
 div.callout-cnj.callout {
   border-left-color: #558B2F;
 }
@@ -245,25 +255,15 @@ div.callout-cnj .callout-toggle::before {  background-image: url('data:image/svg
 div.callout-cnj.callout-style-default .callout-icon::before, div.callout-cnj.callout-titled .callout-icon::before {
   background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23558B2F" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
-div.callout-exr.callout {
-  border-left-color: #FFA500;
+div.callout-exm.callout {
+  border-left-color: #6A1B9A;
 }
-div.callout-exr.callout-style-default .callout-header {
-  background-color: rgba(255, 165, 0, 0.13);
+div.callout-exm.callout-style-default .callout-header {
+  background-color: rgba(106, 27, 154, 0.13);
 }
-div.callout-exr .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-exr.callout-style-default .callout-icon::before, div.callout-exr.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23FFA500" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
-}
-div.callout-prp.callout {
-  border-left-color: #827717;
-}
-div.callout-prp.callout-style-default .callout-header {
-  background-color: rgba(130, 119, 23, 0.13);
-}
-div.callout-prp .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
-div.callout-prp.callout-style-default .callout-icon::before, div.callout-prp.callout-titled .callout-icon::before {
-  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%23827717" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
+div.callout-exm .callout-toggle::before {  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgb(33, 37, 41)" class="bi bi-chevron-down" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z"/></svg>');}
+div.callout-exm.callout-style-default .callout-icon::before, div.callout-exm.callout-titled .callout-icon::before {
+  background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="%236A1B9A" class="bi bi-exclamation-triangle" viewBox="0 0 16 16"><path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.146.146 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.163.163 0 0 1-.054.06.116.116 0 0 1-.066.017H1.146a.115.115 0 0 1-.066-.017.163.163 0 0 1-.054-.06.176.176 0 0 1 .002-.183L7.884 2.073a.147.147 0 0 1 .054-.057zm1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767L8.982 1.566z"/></svg>');
 }
 div.callout-def.callout {
   border-left-color: #1B5E20;
@@ -953,7 +953,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">Last modified: 2026-12-24 22:16:50 (PST)</p>
+      <p class="date">Last modified: 2026-12-24 22:54:16 (PST)</p>
     </div>
   </div>
   
@@ -1948,6 +1948,8 @@ hours and any time my door is open you are welcome to drop in."
 <li>Office hours, mine and the TAs’, and the TA in your lab section (see <a href="#sections">Sections</a>).</li>
 <li>The <a href="https://cs.wwu.edu/cs-tutors-program">CS Tutors Program</a>, free drop-in help with CSCI classes from student tutors, <!-- check-term-links: allow: class meetings or courses, not equivalence classes --> in person in Communication Facility 162 and 164, Monday to Friday, 4 to 7pm, except in the first week of the quarter and finals week.</li>
 <li>The <a href="https://library.wwu.edu/use/tutoring-center/welcome">Tutoring Center</a>, in Wilson Library 280, for one-on-one study skills appointments: how to study actively, plan your week and keep up with several classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes --></li>
+</ul>
+<ul>
 <li>The <a href="https://library.wwu.edu/rws">Hacherl Research &amp; Writing Studio</a> (see <a href="#library-writing-resources">Library Writing Resources</a>), for feedback on how clearly your <a href="https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof">proofs</a> read to someone else. A proof is an argument written for a reader, and the Studio’s staff can tell you where they lost the thread, though they will not check your math.</li>
 <li>The <a href="../chapters/how-to-succeed.html">Succeeding in CSCI 201</a> page, my advice on studying for a proof-based course, such as trying each problem before you compare answers, and studying for exams by redoing worksheet problems instead of rereading.</li>
 </ul>
@@ -1963,8 +1965,14 @@ hours and any time my door is open you are welcome to drop in."
 <p>Trouble in a course often starts outside it: stress, illness, family, money, housing or work. Those are worth getting help with for their own sake, and the course gets easier once they are under control.</p>
 <ul>
 <li><strong>Counseling.</strong> The <a href="https://cwc.wwu.edu/">Counseling and Wellness Center</a> offers counseling to WWU students (see <a href="#student-services">Student Services</a> for its phone number and other health services).</li>
+</ul>
+<ul>
 <li><strong>Accommodations.</strong> If a disability affects your work in this course, the <a href="https://disability.wwu.edu/">Disability Access Center</a> can arrange accommodations (see <a href="#disabilities">Disabilities</a>). Contact the Center as early in the quarter as you can, since setting up an accommodation takes time.</li>
+</ul>
+<ul>
 <li><strong>Crises and emergencies.</strong> In an emergency, call 911. The <a href="https://osl.wwu.edu/">Office of Student Life</a>, which works as Western’s dean of students office, helps students in a crisis or a difficult situation find the resources they need on and off campus. To talk to a counselor at any hour, call the Counseling and Wellness Center at 360-650-3164, and press 1 after hours.</li>
+</ul>
+<ul>
 <li><strong>Food, housing and money.</strong> The <a href="https://basicneeds.wwu.edu/">Basic Needs Hub</a> covers food, housing and emergency funds. The <a href="https://basicneeds.wwu.edu/whole-pantry">WHOLE Pantry</a>, in Viking Union 435, <!-- check-term-links: allow: the Viking Union building, not a set union --> gives free food and hygiene items to any WWU student, and <a href="https://basicneeds.wwu.edu/student-emergency-funding">Student Emergency Funding</a> lists grants and short-term loans for unexpected costs. <!-- check-term-links: allow: the verb, not the list data structure --></li>
 </ul>
 <p>If something outside the course affects your work, tell me in a Canvas message, in as much or as little detail as you like. I cannot help with what I do not know about.</p>
@@ -1982,10 +1990,21 @@ hours and any time my door is open you are welcome to drop in."
 <h4 class="unnumbered anchored" data-anchor-id="change-how-you-take-the-course">Change How You Take the Course</h4>
 <p>Sometimes the right choice is to take the course another way, or another time. That is a normal, sensible decision, not a failure, and an <a href="https://aacr.wwu.edu/aa/home">academic advisor</a> or your <a href="https://cs.wwu.edu/advisors">CS department advisor</a> can tell you how each option below affects your degree plan, <!-- check-term-links: allow: an academic degree, not the degree of a vertex --> your financial aid and your time to graduation. Talk to them, and to me, before you decide. <!-- check-term-links: allow: an everyday choice, not a decidable problem --></p>
 <ul>
-<li><strong>Drop or withdraw, and take it later.</strong> You can drop the course with no record on your transcript through Sunday, January 17, and withdraw from it, with a W on your transcript, through Sunday, February 21 (see the <a href="https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293">Registrar’s deadline calendar</a>). After that deadline, a student facing a serious hardship, such as an illness or injury, can petition the Office of Student Life for a <a href="https://osl.wwu.edu/deans-withdrawals">Dean’s Withdrawal</a> from one class until the Friday of week 8, or from all of their classes until the last Friday of classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes --></li>
-<li><strong>Repeat the course.</strong> If you finish with a grade you are unhappy with, you may take the course again; WWU uses the later grade in your grade point average (<a href="https://registrar.wwu.edu/student-services/records-and-grading">Records and Grading</a>).</li>
+<li><strong>Drop or withdraw, and take it later.</strong> You can drop the course with no record on your transcript through Sunday, January 17, and withdraw from it, with a W on your transcript, through Sunday, February 21 (see the <a href="https://registrar.wwu.edu/registration-deadline-calendar?field_quarter_target_id=293">Registrar’s deadline calendar</a>). After that deadline, a student facing a serious hardship, such as an illness or injury, can petition the Office of Student Life for a <a href="https://osl.wwu.edu/deans-withdrawals">Dean’s Withdrawal</a> from one class until the Friday of week 8, or from all of their classes until the last Friday of classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes --> If you plan to apply to the major, check its retake limit first, since a late withdrawal counts as an attempt.</li>
+</ul>
+<ul>
+<li><strong>Repeat the course.</strong> If you finish with a grade you are unhappy with, you may take the course again. WWU uses the later grade in your grade point average (<a href="https://registrar.wwu.edu/student-services/records-and-grading">Records and Grading</a>). You can repeat a course you have passed only once. If you earned a C- or better, you must wait until Phase III of registration to sign up for it again (<a href="https://registrar.wwu.edu/registration/policies/repeat-policy/faqs">Repeat Policy FAQ</a>).</li>
+</ul>
+<ul>
+<li><strong>If you plan to apply to the major, check its retake limit.</strong> To raise the grade point average in your application to the <a href="https://cs.wwu.edu/computer-science-bs-0">Computer Science major</a>, you may retake only one of CSCI 201, CSCI 247, and CSCI 305, and a late withdrawal counts as an attempt. The department makes exceptions only for a hardship withdrawal from the quarter.</li>
+</ul>
+<ul>
 <li><strong>Take an Incomplete.</strong> If an emergency late in the quarter keeps you from finishing, after you have done passing work for most of the quarter, we can agree on an Incomplete (a grade of K) and a contract for the remaining work. An unfinished Incomplete becomes an F after four months (<a href="https://registrar.wwu.edu/student-services/records-and-grading">Records and Grading</a>).</li>
+</ul>
+<ul>
 <li><strong>Pass/No Pass.</strong> This course is graded with letter grades. WWU lets you switch some elective courses to Pass/No Pass through the fourth week of the quarter, but a course taken Pass/No Pass cannot count toward your major, minor, supporting courses or General University Requirements (<a href="https://registrar.wwu.edu/student-services/records-and-grading">Records and Grading</a>), so for most students in this course it is not an option.</li>
+</ul>
+<ul>
 <li><strong>Take a slower route through the material.</strong> Two mathematics courses teach proof writing on much of the same ground as the first half of this course, at a slower pace and without the programming: <a href="https://morrison-lab.github.io/swc/course/MATH-309.html">MATH 309 <em>Introduction to Proof in Discrete Mathematics</em></a> and <a href="https://morrison-lab.github.io/swc/course/MATH-302.html">MATH 302 <em>Introduction to Proofs Via Number Theory</em></a> (see <a href="#similar-courses">Similar Courses</a>). Taking one of them first, then returning to CSCI 201, gives you a whole quarter of proof practice before you see this course’s pace. Ask an advisor whether either counts toward your degree. <!-- check-term-links: allow: an academic degree, not the degree of a vertex --></li>
 </ul>
 
