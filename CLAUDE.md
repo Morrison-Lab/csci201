@@ -122,7 +122,8 @@ Authoritative style guides:
   A labeled PR with no well-formed `Errata:` line makes the fetch fail, so the list never silently drops a fix.
   `check-errata-label.yml` fails a PR that edits a page here and says neither: any other edit takes `Errata: none: <reason>` in its body.
   Start each line with `Errata:`, with no bullet or bold.
-  The lab pages and the Corrections table are machine-written, so the check skips them
+  The lab pages and the Corrections table are machine-written, so the check skips them.
+  It also skips `references.qmd` and `appendix-document-metadata.qmd`, which the website does not render
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows.
