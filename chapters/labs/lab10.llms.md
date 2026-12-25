@@ -6,7 +6,7 @@ Binary search trees
 
 Published
 
-Last modified: 2026-12-25 13:41:03 (PST)
+Last modified: 2026-12-25 14:54:32 (PST)
 
 CSCI 201, Winter 2027. Week 10 lab.
 
