@@ -25,3 +25,5 @@ and then check your answers against the solutions on its page.
 Before Practice Midterm 1,
 the [Midterm 1 Study Guide](midterm-1-study-guide.qmd) page names each skill to check
 and an exercise in the notes for it.
+The [Midterm 2 Study Guide](midterm-2-study-guide.qmd) page does the same
+for Practice Midterm 2.
