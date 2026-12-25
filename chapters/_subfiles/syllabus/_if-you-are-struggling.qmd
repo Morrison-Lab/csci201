@@ -10,6 +10,8 @@ the more options you have.
 This section lists those options, <!-- check-term-links: allow: the verb, not the list data structure -->
 roughly from the smallest change to the largest.
 
+{{< slidebreak >}}
+
 #### Ask for Help Early {.unnumbered}
 
 Talk to me
@@ -22,6 +24,8 @@ Send me a Canvas message (see [Communication](#communication))
 or come to office hours (see [Course Information](#course-information)),
 and tell me what is going wrong;
 you do not need to have a specific math question.
+
+{{< slidebreak >}}
 
 Other places to get help with the material:
 
@@ -39,6 +43,9 @@ Other places to get help with the material:
   how to study actively,
   plan your week
   and keep up with several classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
+
+{{< slidebreak >}}
+
 - The [Hacherl Research & Writing Studio](https://library.wwu.edu/rws)
   (see [Library Writing Resources](#library-writing-resources)),
   for feedback on
@@ -53,6 +60,8 @@ Other places to get help with the material:
   before you compare answers,
   and studying for exams by redoing worksheet problems instead of rereading.
 
+{{< slidebreak >}}
+
 #### Study with Other Students {.unnumbered}
 
 Find one to three classmates to study with,
@@ -64,6 +73,8 @@ and argue about the ones
 you disagree on
 (see [Collaboration and AI Tools](#collaboration-and-ai-tools)
 for what you may and may not share).
+
+{{< slidebreak >}}
 
 A study partner can also hold you to your plans:
 tell them what you plan to finish this week,
@@ -82,6 +93,8 @@ The CS department's [CS Mentoring Program](https://cs.wwu.edu/cs-mentoring-progr
 pairs you with a more experienced student in the department,
 who can help you plan your courses and your path through the major. <!-- check-term-links: allow: a route through a degree program, not a path in a graph -->
 
+{{< slidebreak >}}
+
 #### Take Care of Yourself {.unnumbered}
 
 Trouble in a course often starts outside it:
@@ -94,6 +107,9 @@ once they are under control.
   The [Counseling and Wellness Center](https://cwc.wwu.edu/)
   offers counseling to WWU students
   (see [Student Services](#student-services) for its phone number and other health services).
+
+{{< slidebreak >}}
+
 - **Accommodations.**
   If a disability affects your work in this course,
   the [Disability Access Center](https://disability.wwu.edu/) can arrange accommodations
@@ -101,6 +117,9 @@ once they are under control.
   Contact the Center as early in the quarter
   as you can,
   since setting up an accommodation takes time.
+
+{{< slidebreak >}}
+
 - **Crises and emergencies.**
   In an emergency, call 911.
   The [Office of Student Life](https://osl.wwu.edu/),
@@ -111,6 +130,9 @@ once they are under control.
   To talk to a counselor at any hour,
   call the Counseling and Wellness Center at 360-650-3164,
   and press 1 after hours.
+
+{{< slidebreak >}}
+
 - **Food, housing and money.**
   The [Basic Needs Hub](https://basicneeds.wwu.edu/)
   covers food, housing and emergency funds.
@@ -124,6 +146,8 @@ If something outside the course affects your work,
 tell me in a Canvas message,
 in as much or as little detail as you like.
 I cannot help with what I do not know about.
+
+{{< slidebreak >}}
 
 #### Use the Course's Second Chances {.unnumbered}
 
@@ -140,6 +164,8 @@ so that a bad week does not sink your grade:
   (see [Exams](#exams)),
   so a weak midterm early on can still be made up by the end of the quarter.
 
+{{< slidebreak >}}
+
 #### Change How You Take the Course {.unnumbered}
 
 Sometimes the right choice is to take the course another way, or another time.
@@ -151,6 +177,8 @@ how each option below affects your degree plan, <!-- check-term-links: allow: an
 your financial aid and your time to graduation.
 Talk to them, and to me,
 before you decide. <!-- check-term-links: allow: an everyday choice, not a decidable problem -->
+
+{{< slidebreak >}}
 
 - **Drop or withdraw, and take it later.**
   You can drop the course with no record on your transcript
@@ -164,9 +192,12 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   [Dean's Withdrawal](https://osl.wwu.edu/deans-withdrawals)
   from one class until the Friday of week 8,
   or from all of their classes until the last Friday of classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
-  If you plan to apply to the [Computer Science major](https://cs.wwu.edu/computer-science-bs-0),
-  first read its retake limit under "Repeat the course",
-  since the department counts a late withdrawal as an attempt.
+  If you plan to apply to the major,
+  check its retake limit first,
+  since a late withdrawal counts as an attempt.
+
+{{< slidebreak >}}
+
 - **Repeat the course.**
   If you finish with a grade
   you are unhappy with,
@@ -178,11 +209,17 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   you must wait until Phase III of registration to sign up for it again
   ([Repeat Policy FAQ](https://registrar.wwu.edu/registration/policies/repeat-policy/faqs)).
 
-  The [Computer Science major](https://cs.wwu.edu/computer-science-bs-0) has a limit of its own.
-  To raise the grade point average in your application,
+{{< slidebreak >}}
+
+- **If you plan to apply to the major, check its retake limit.**
+  To raise the grade point average in your application to the
+  [Computer Science major](https://cs.wwu.edu/computer-science-bs-0),
   you may retake only one of CSCI 201, CSCI 247, and CSCI 305,
   and a late withdrawal counts as an attempt.
   The department makes exceptions only for a hardship withdrawal from the quarter.
+
+{{< slidebreak >}}
+
 - **Take an Incomplete.**
   If an emergency late in the quarter keeps you from finishing,
   after you have done passing work for most of the quarter,
@@ -190,6 +227,9 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   and a contract for the remaining work.
   An unfinished Incomplete becomes an F after four months
   ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)).
+
+{{< slidebreak >}}
+
 - **Pass/No Pass.**
   This course is graded with letter grades.
   WWU lets you switch some elective courses to Pass/No Pass
@@ -198,6 +238,9 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   supporting courses or General University Requirements
   ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)),
   so for most students in this course it is not an option.
+
+{{< slidebreak >}}
+
 - **Take a slower route through the material.**
   Two mathematics courses teach proof writing
   on much of the same ground as the first half of this course,
