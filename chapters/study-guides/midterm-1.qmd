@@ -55,7 +55,7 @@ The guide does not list every kind of question that the exam may ask.
 
 | Can you... | Reread | Practice |
 | :--- | :--- | :--- |
-| list the elements of a set given in set-builder notation? | [Set-builder notation](@mcs:def-set-builder) | [Turning an expression into a roster](@mcs:exr-repeated-values) |
+| list the elements of a set given in set-builder notation? | [Set-builder notation](@mcs:def-set-builder) and its [version with an expression](@mcs:def-set-builder-expression) | [Turning an expression into a roster](@mcs:exr-repeated-values) |
 | find unions, intersections and differences, and place an element in a Venn diagram? | [Set Operations](https://morrison-lab.github.io/mcs/chapters/set-operations.html) | [Two sets from their overlap](@mcs:exr-build-sets) and [a region of a Venn diagram](@mcs:exr-venn-region) |
 | tell an element of a set from a subset of it? | [Subset](@mcs:def-subset) | [An element that is also a subset](@mcs:exr-element-and-subset) |
 | list every element of a power set? | [Power set](@mcs:def-power-set) | [Lamps that could be on](@mcs:exr-three-lamps) |
