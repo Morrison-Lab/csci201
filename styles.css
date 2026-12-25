@@ -276,6 +276,17 @@ main a {
   overflow-wrap: break-word;
 }
 
+/* Let a cross-reference link wrap.
+ * Quarto keeps `.quarto-xref` on one line, for short text like "Exercise 6".
+ * xref-previews.js adds that class to links whose text can be a long phrase,
+ * which then stuck out past a phone screen. "Exercise 6" still stays on one
+ * line, because Quarto writes a non-breaking space in it.
+ * Links in a table keep Quarto's rule: a table scrolls in its own box on a
+ * phone, and wrapping there breaks words in a narrow column. */
+main a.quarto-xref:not(table a) {
+  white-space: normal;
+}
+
 /* On a phone, scroll a too-wide table inside its own box. `display: block`
  * would shrink a full-width table to its content on wider screens, so it
  * applies only below Bootstrap's `sm` breakpoint. */
