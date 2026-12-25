@@ -164,13 +164,13 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   [Dean's Withdrawal](https://osl.wwu.edu/deans-withdrawals)
   from one class until the Friday of week 8,
   or from all of their classes until the last Friday of classes. <!-- check-term-links: allow: class meetings or courses, not equivalence classes -->
-  If you plan to apply to the Computer Science major,
-  first read the retake limit under "Repeat the course" in this list,
+  If you plan to apply to the [Computer Science major](https://cs.wwu.edu/computer-science-bs-0),
+  first read its retake limit under "Repeat the course",
   since the department counts a late withdrawal as an attempt.
 - **Repeat the course.**
   If you finish with a grade
   you are unhappy with,
-  you may take the course again;
+  you may take the course again.
   WWU uses the later grade in your grade point average
   ([Records and Grading](https://registrar.wwu.edu/student-services/records-and-grading)).
   You can repeat a course you have passed only once.
@@ -178,12 +178,11 @@ before you decide. <!-- check-term-links: allow: an everyday choice, not a decid
   you must wait until Phase III of registration to sign up for it again
   ([Repeat Policy FAQ](https://registrar.wwu.edu/registration/policies/repeat-policy/faqs)).
 
-  The Computer Science major has a limit of its own.
+  The [Computer Science major](https://cs.wwu.edu/computer-science-bs-0) has a limit of its own.
   To raise the grade point average in your application,
   you may retake only one of CSCI 201, CSCI 247, and CSCI 305,
   and a late withdrawal counts as an attempt.
-  The department makes exceptions only for a hardship withdrawal from the quarter
-  ([Computer Science, BS](https://cs.wwu.edu/computer-science-bs-0)).
+  The department makes exceptions only for a hardship withdrawal from the quarter.
 - **Take an Incomplete.**
   If an emergency late in the quarter keeps you from finishing,
   after you have done passing work for most of the quarter,
