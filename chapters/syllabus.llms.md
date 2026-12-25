@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-24 06:44:03 (PST)
+Last modified: 2026-12-24 15:59:28 (PST)
 
 > **NOTE:**
 >
@@ -353,7 +353,7 @@ I commit to:
 
 - giving you time to think before you are put on the spot;
 - posting selected worksheet solutions after each deadline, and reviewing common mistakes at the start of the next class;
-- reading your answers to the last question on each worksheet, which topic you would like more practice with, and starting the next class with the most common ones;
+- reading your answers to the ungraded question on each worksheet: which topic you would like more practice with, and starting the next class with the most common ones;
 - reading every anonymous feedback response and every reflection you hand in after a midterm, and using them to decide what to review;
 - summarizing the mid-quarter survey in class, with what I will change, and what I will keep and why.
 
@@ -447,12 +447,14 @@ The syllabus quiz is a short take-home quiz on Canvas about this syllabus, due F
 
 #### Homework and Worksheets
 
-Homework assignments combine written work and programming. Homework and worksheets are graded on completion, meaning whether you made a solid effort to solve each problem:
+Homework assignments combine written work and programming. Homework and worksheets are graded on completion, meaning whether you made a solid effort to solve each problem that counts:
 
 - Complete: 100%
 - Substantial effort: 80%
 - Minimal effort: 40%
 - Missing: 0%
+
+Some worksheets mark a few *core exercises*, which we work on in class and you hand in at the end of class. On those worksheets, only the core exercises count toward your grade. The other exercises are practice for the exams.
 
 Your three lowest worksheet scores are dropped, so missing a few lectures for illness or a conflict does not lower your worksheet grade, and you do not need to tell me why. A missed lab is graded by the lab rules instead. The idea of a few free misses is adapted from the [participation score](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#grading) in the Fall 2026 CS 103 syllabus, Stanford University.
 
