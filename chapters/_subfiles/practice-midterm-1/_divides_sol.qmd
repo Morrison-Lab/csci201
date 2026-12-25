@@ -7,6 +7,6 @@ and $-3$ is an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proo
 No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$,
 so the other three are false.
 
-[Divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html) defines [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides).
+[Divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html) defines [divides](@mcs:def-divides).
 
 :::
