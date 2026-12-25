@@ -32,9 +32,9 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | write an English sentence in symbols, with one or more [quantifiers](@mcs:def-quantifier)? | [English to symbols](@mcs:exr-translate) and [a largest element](@mcs:exr-translate-largest-element) |
 | explain how the order of a [universal quantifier](@mcs:def-universal-quantifier) and an [existential quantifier](@mcs:def-existential-quantifier) changes the meaning? | [Who takes what](@mcs:exr-enrollment) and [a course everyone takes](@mcs:exr-enrollment-shared-course) |
 | use a truth table to check whether two [propositions](@mcs:def-proposition) are [logically equivalent](@mcs:def-logically-equivalent)? | [Does "or" distribute over "and"?](@mcs:exr-or-distributes) |
-| negate an "and" or an "or" with [De Morgan's laws](@mcs:thm-de-morgan-logic)? | [Not both](@mcs:exr-not-and) and [when is the door locked?](@mcs:exr-badge-check) |
+| negate an "and" with [De Morgan's law](@mcs:thm-de-morgan-logic)? | [Not both](@mcs:exr-not-and) and [when is the door locked?](@mcs:exr-badge-check) |
 | [negate a conditional](@mcs:thm-negate-conditional)? | [A broken deployment rule](@mcs:exr-negate-conditional) |
-| [negate a statement](@mcs:thm-negate-quantifiers) that has two quantifiers? | [Completing a palindrome](@mcs:exr-palindrome) |
+| negate a statement that has [a "for all"](@mcs:thm-negate-quantifiers) and [a "there exists"](@mcs:thm-negate-existential)? | [Completing a palindrome](@mcs:exr-palindrome) |
 
 : [Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) skills. {#tbl-sg1-logic tbl-colwidths="[62,38]"}
 
@@ -84,7 +84,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 
 : [Induction](@mcs:def-proof-by-induction) skills. {#tbl-sg1-induction tbl-colwidths="[62,38]"}
 
-These exercises give you part of each proof.
+Each of these exercises practices one part of a proof by induction.
 Practice Midterm 1 has a proof by induction to write from the start.
 
 ## Topics for later exams
