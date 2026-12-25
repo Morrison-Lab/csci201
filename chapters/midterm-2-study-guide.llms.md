@@ -6,7 +6,7 @@ What to be able to do, what to reread and what to practice
 
 Published
 
-Last modified: 2026-12-25 12:44:35 (PST)
+Last modified: 2026-12-25 13:36:41 (PST)
 
 Check these skills before Midterm 2 on Wednesday, February 17. You will have the [note sheet](../chapters/note-sheets/midterm-2.llms.md) during the exam. It gives many of the definitions and [formulas](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression), but not all of them: it leaves out the [order of the common growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#thm-growth-chain), for example.
 
