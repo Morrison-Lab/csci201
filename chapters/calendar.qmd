@@ -50,11 +50,10 @@ set as the third Mondays of January and February
 
 Canvas lists every due date and is the place to submit work.
 
-- Homeworks 1 to 5 are each released on a Friday and due the next Friday at 10pm,
+- Each homework is released on the Friday a week before it is due.
+- Homework is due on Friday at 10pm,
   with no penalty until 10pm that Sunday.
-- Homework 6, the last one, is released on {{< var dates.homework-6-release.long >}}.
-  It is due on {{< var dates.homework-6-due.long >}}, at 10pm,
-  and has no extension.
+  Homework 6 has no extension.
 - Each lab is due at 10pm on the Monday after the lab,
   or on the next class day when that Monday is a holiday.
 - [Quiz 0](syllabus.qmd#quiz-0) is given in class on {{< var dates.quiz-0.long >}}.

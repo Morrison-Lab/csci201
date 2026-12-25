@@ -10,7 +10,7 @@
 | [Set equality](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion) | $(A = B) \Leftrightarrow ((A \subseteq B) \land (B \subseteq A))$ |
 | [Union](@mcs:def-union) | $A \cup B = \set{x : (x \in A) \lor (x \in B)}$ |
 | [Intersection](@mcs:def-intersection) | $A \cap B = \set{x : (x \in A) \land (x \in B)}$ |
-| [Difference](@mcs:def-set-difference) | $\setdiff{A}{B} = \set{x : (x \in A) \land (x \notin B)}$, also written $A - B$ |
+| [Difference](@mcs:def-set-difference) | $A - B = \set{x : (x \in A) \land (x \notin B)}$ |
 | [Power set](@mcs:def-power-set) | $\powerset{A} = \set{S : S \subseteq A}$ |
 | [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) | $A \times B = \set{(a, b) : (a \in A) \land (b \in B)}$ |
 

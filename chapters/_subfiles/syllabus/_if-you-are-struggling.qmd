@@ -126,7 +126,7 @@ I cannot help with what I do not know about.
 The course is built
 so that a bad week does not sink your grade:
 
-- Homeworks 1 to 5 each have an automatic, no-penalty extension to Sunday
+- Homework has an automatic, no-penalty extension to Sunday
   (see [Deadlines and Late Work](#deadlines-and-late-work)).
 - Your three lowest worksheet scores are dropped,
   and the lab attendance penalty is waived for one lab

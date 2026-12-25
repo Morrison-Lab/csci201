@@ -5,6 +5,6 @@ The [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-
 and an integer that is not even is odd.
 The [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) "for every integer $n$" stays as it is.
 
-[Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) defines the contrapositive.
+[Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) defines the contrapositive.
 
 :::
