@@ -1,5 +1,12 @@
 /* Custom styles for the CSCI 201 course logistics site */
 
+/* Quarto lets a link in a table break inside a word, so on a phone a narrow
+   column splits "Mathematical" in two. Break only between words; a table too
+   wide for the screen scrolls in its own box (csci201#295). */
+main .table a {
+  word-break: normal;
+}
+
 /* PR Preview Feature Styles */
 
 /* Preview combined banner (replaces both file-level and content-level banners) */
