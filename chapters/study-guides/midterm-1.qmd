@@ -12,14 +12,14 @@ in the order of the lectures.
 You will have the [note sheet](../note-sheets/midterm-1.qmd) during the exam.
 It gives many of the definitions and laws,
 but not all of them:
-it leaves out the rules of inference, for example.
+it leaves out the [rules of inference](@mcs:thm-inference-rules), for example. <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
 
 1. Try each row's exercise on paper before you open its solution.
 2. If you get stuck, reread the part of the notes that the skill links to.
 3. When you can do the rows, take [Practice Midterm 1](../practice-exams/midterm-1.qmd) in 50 minutes.
 4. Come back to the rows that match the exercises you missed.
 
-This guide is not a list of the exam's questions.
+This guide is not a list of the exam's questions. <!-- check-term-links: allow: "list" is the ordinary word, not the data structure -->
 
 ## Logic
 
@@ -61,7 +61,7 @@ This guide is not a list of the exam's questions.
 | Can you... | Practice |
 | :--- | :--- |
 | turn [set-builder notation](@mcs:def-set-builder-expression) into [roster notation](@mcs:def-roster-notation)? | [Turning an expression into a roster](@mcs:exr-repeated-values) |
-| find the [cardinality](@mcs:def-cardinality) of a set that has sets as elements? | [Counting the items in a folder](@mcs:exr-folder-cardinality) |
+| find the [cardinality](@mcs:def-cardinality) of a [set](@mcs:def-set) that has sets as [elements](@mcs:def-element)? | [Counting the items in a folder](@mcs:exr-folder-cardinality) |
 | find a [union](@mcs:def-union), an [intersection](@mcs:def-intersection) and a [difference](@mcs:def-set-difference)? | [Two sets from their overlap](@mcs:exr-build-sets) and [lost access](@mcs:exr-lost-access) |
 | find the [complement](@mcs:def-complement) of a set? | [Questions skipped on a quiz](@mcs:exr-skipped-questions) |
 | place an [element](@mcs:def-element) in a [Venn diagram](@mcs:def-venn-diagram)? | [A region of a Venn diagram](@mcs:exr-venn-region) |
@@ -80,7 +80,7 @@ This guide is not a list of the exam's questions.
 | check the first few cases of a claim about every [positive integer](@mcs:def-positive-integer)? | [Adding unit fractions of neighbors](@mcs:exr-unit-fractions) |
 | assume the claim for $k$ and show it for $k + 1$, which is the inductive step of a [proof by induction](@mcs:def-proof-by-induction)? | [From one positive integer to the next](@mcs:exr-unit-fractions-step) |
 | give a reason for each line of algebra in an inductive step? | [A sum of cubes](@mcs:exr-cubes-sum-faded-step) |
-| find where an [inequality](@mcs:def-inequality) starts to hold, so that you know the base case? | [When does one side catch up?](@mcs:exr-squares-powers) |
+| find where an [inequality](@mcs:def-inequality) starts to hold, so that you know the [base case](@mcs:def-proof-by-induction)? | [When does one side catch up?](@mcs:exr-squares-powers) |
 
 : [Induction](@mcs:def-proof-by-induction) skills. {#tbl-sg1-induction tbl-colwidths="[62,38]"}
 
