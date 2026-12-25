@@ -34,7 +34,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | use a truth table to check whether two [propositions](@mcs:def-proposition) are [logically equivalent](@mcs:def-logically-equivalent)? | [Does "or" distribute over "and"?](@mcs:exr-or-distributes) |
 | negate an "and" with [De Morgan's law](@mcs:thm-de-morgan-logic)? | [Not both](@mcs:exr-not-and) and [when is the door locked?](@mcs:exr-badge-check) |
 | [negate a conditional](@mcs:thm-negate-conditional)? | [A broken deployment rule](@mcs:exr-negate-conditional) |
-| negate a statement that has [a "for all"](@mcs:thm-negate-quantifiers) and [a "there exists"](@mcs:thm-negate-existential)? | [Completing a palindrome](@mcs:exr-palindrome) |
+| negate a [statement](@mcs:def-proposition) that has [a "for all"](@mcs:thm-negate-quantifiers) and [a "there exists"](@mcs:thm-negate-existential)? | [Completing a palindrome](@mcs:exr-palindrome) |
 
 : [Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) skills. {#tbl-sg1-logic tbl-colwidths="[62,38]"}
 
