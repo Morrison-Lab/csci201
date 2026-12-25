@@ -1,6 +1,6 @@
 ::: {#exr-pm1-contradiction-proof answer-space="page"}
 #### A proof by contradiction (6 points)
 
-Prove by [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction) that there are no [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $x$ and $y$ such that $10x + 15y = 4$.
+Prove by [contradiction](@mcs:def-proof-by-contradiction) that there are no [integers](@mcs:def-integers) $x$ and $y$ such that $10x + 15y = 4$.
 
 :::
