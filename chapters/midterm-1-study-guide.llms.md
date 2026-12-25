@@ -6,7 +6,7 @@ What to be able to do, what to reread and what to practice
 
 Published
 
-Last modified: 2026-12-25 12:39:23 (PST)
+Last modified: 2026-12-25 12:44:35 (PST)
 
 Check these skills before Midterm 1 on Friday, January 29, in the order of the lectures. You will have the [note sheet](../chapters/note-sheets/midterm-1.llms.md) during the exam. It gives many of the definitions and laws, but not all of them: it leaves out the [rules of inference](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html#thm-inference-rules), for example.
 
