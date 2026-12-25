@@ -23,10 +23,9 @@ exclude = [
   "https://127.0.0.1.*",
   # quarto.org is a trusted site but may be unreachable from CI runners
   "https://quarto.org/.*",
-  # These syllabus pages load in a browser but answer CI's link checker with
-  # 403 Forbidden (the same exclusions as mcs).
+  # This syllabus page loads in a browser but answers CI's link checker with
+  # 403 Forbidden (the same exclusion as mcs).
   "https://www.acm.org/code-of-ethics",
-  "https://www.wwu.edu/dean-students",
   # courses.cs.washington.edu resets connections from CI runners and cloud
   # hosts (a timeout on every main run since 2026-11-15, csci201#22), while
   # www.cs.washington.edu answers normally.
