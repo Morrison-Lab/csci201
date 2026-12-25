@@ -12,6 +12,8 @@ Canvas lists every due date.
   and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
 
+{{< slidebreak >}}
+
 Please talk to me *in advance* if you need an accommodation or an extension;
 the day an assignment is due is too late.
 If you miss a deadline or an exam because of a medical emergency,
