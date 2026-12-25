@@ -119,7 +119,10 @@ Authoritative style guides:
   `Errata: [Page title](https://morrison-lab.github.io/<site>/<page>.html): what changed.`
   `.github/workflows/update-errata.yml` runs `python3 tools/errata.py --fetch` weekly, which rewrites the CSV from those PRs, and opens a PR with the change;
   `python3 tools/errata.py` alone writes the table under `chapters/_subfiles/errata/` from the CSV, and `check-generated-files.yml` fails when it is stale.
-  A labeled PR with no well-formed `Errata:` line makes the fetch fail, so the list never silently drops a fix
+  A labeled PR with no well-formed `Errata:` line makes the fetch fail, so the list never silently drops a fix.
+  `check-errata-label.yml` fails a PR that edits a page here and says neither: any other edit takes `Errata: none: <reason>` in its body.
+  Start each line with `Errata:`, with no bullet or bold.
+  The lab pages and the Corrections table are machine-written, so the check skips them
 - `images/` --- the syllabus's ABCD card (`abcd-card.pdf`) and the script that draws it (`abcd-card.py`)
 - `.github/workflows/` --- CI workflow definitions
 - `.github/scripts/` --- helper scripts used by workflows.
