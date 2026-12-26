@@ -174,7 +174,7 @@ When you meet a new definition,
 try it on examples before you try to prove anything with it.
 
 For example,
-the notes say that an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$
+the notes say that an [integer](@mcs:def-integers) $a$ [divides](@mcs:def-divides) an integer $b$
 if $b = ac$ for some integer $c$.
 Try it:
 does $3$ divide $12$?
@@ -185,7 +185,7 @@ Some of the answers may surprise you,
 and the definition, not your intuition, decides each one.
 Answer them yourself first,
 then check your answers against
-[the example in the notes](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#exm-divides),
+[the example in the notes](@mcs:exm-divides),
 which works through all four.
 
 ## Ask Why It Isn't Some Other Way
@@ -194,8 +194,8 @@ A good question to ask of any definition or rule is:
 why is it this way, and not some other way?
 
 - Why does the definition of
-  [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides)
-  require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)?
+  [divides](@mcs:def-divides)
+  require $c$ to be an [integer](@mcs:def-integers)?
   (What would divide what if $c$ could be any fraction?
   Try [the exercise](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#exr-divides-fraction).)
 - Why does the definition of

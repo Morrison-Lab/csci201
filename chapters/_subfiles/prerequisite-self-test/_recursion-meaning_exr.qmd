@@ -11,6 +11,6 @@ def p(b, n):
 ```
 
 In one sentence,
-what does `p(b, n)` compute for a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) `n`?
+what does `p(b, n)` compute for a nonnegative [integer](@mcs:def-integers) `n`?
 
 :::

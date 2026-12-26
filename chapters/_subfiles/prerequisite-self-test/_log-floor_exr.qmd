@@ -2,7 +2,7 @@
 #### Rounding a logarithm down
 
 For a [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $x$,
-the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) $\floor{x}$ is the largest [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) that is at most $x$.
+the [floor](@mcs:def-floor) $\floor{x}$ is the largest [integer](@mcs:def-integers) that is at most $x$.
 
 Find $\floor{\log_2 100}$ without a calculator.
 
