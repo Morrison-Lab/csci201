@@ -1,7 +1,7 @@
 :::{#exr-prereq-power-double}
 #### Doubling a power
 
-Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
+Let $n$ be an [integer](@mcs:def-integers).
 
 Write $2^n + 2^n$ as a single [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of 2.
 

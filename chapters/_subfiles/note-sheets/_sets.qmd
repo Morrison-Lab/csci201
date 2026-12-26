@@ -5,13 +5,13 @@
 | | |
 | --- | --- |
 | [Element](@mcs:def-element) | $x \in A$ |
-| [Empty set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-empty-set), [cardinality](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cardinality) | $\emptyset$, $\card{A}$ |
+| [Empty set](@mcs:def-empty-set), [cardinality](@mcs:def-cardinality) | $\emptyset$, $\card{A}$ |
 | [Subset](@mcs:def-subset) | $(A \subseteq B) \Leftrightarrow (\forall x, ((x \in A) \Rightarrow (x \in B)))$ |
 | [Set equality](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#thm-double-inclusion) | $(A = B) \Leftrightarrow ((A \subseteq B) \land (B \subseteq A))$ |
 | [Union](@mcs:def-union) | $A \cup B = \set{x : (x \in A) \lor (x \in B)}$ |
 | [Intersection](@mcs:def-intersection) | $A \cap B = \set{x : (x \in A) \land (x \in B)}$ |
 | [Difference](@mcs:def-set-difference) | $\setdiff{A}{B} = A - B = \set{x : (x \in A) \land (x \notin B)}$ |
 | [Power set](@mcs:def-power-set) | $\powerset{A} = \set{S : S \subseteq A}$ |
-| [Cartesian product](https://morrison-lab.github.io/mcs/chapters/sets.html#def-cartesian-product) | $A \times B = \set{(a, b) : (a \in A) \land (b \in B)}$ |
+| [Cartesian product](@mcs:def-cartesian-product) | $A \times B = \set{(a, b) : (a \in A) \land (b \in B)}$ |
 
 : Sets. {#tbl-ns-sets tbl-colwidths="[42,58]"}

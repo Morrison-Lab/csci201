@@ -14,7 +14,7 @@ outcomes:
     modules: [sets, functions, relations]
     text: |-
       A thorough understanding of the mathematical definitions of concepts important to computer science,
-      including [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [tuples](https://morrison-lab.github.io/mcs/chapters/sets.html#def-tuple), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), and [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation).
+      including [sets](@mcs:def-set), [tuples](@mcs:def-tuple), [functions](@mcs:def-function), and [relations](@dsc:def-binary-relation).
   - key: graphs-trees
     modules: [graphs, trees]
     text: |-

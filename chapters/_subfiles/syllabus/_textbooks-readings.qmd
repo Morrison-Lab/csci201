@@ -109,7 +109,7 @@ More references for discrete mathematics:
   which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/);
   its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.),
-  by Oscar Levin, a free textbook covering logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), graphs, counting, [sequences](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence), recurrences and induction.
+  by Oscar Levin, a free textbook covering logic, [proofs](@mcs:def-proof), graphs, counting, [sequences](@mcs:def-sequence), recurrences and induction.
 
 {{< slidebreak >}}
 
@@ -151,7 +151,7 @@ References on proofs:
   by Daniel Solow (Wiley, 2014),
   which teaches how to start a proof you have not seen before:
   how to choose a technique from the form of the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition),
-  and how to work forward from the hypothesis and backward from the [conclusion](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-conclusion).
+  and how to work forward from the hypothesis and backward from the [conclusion](@mcs:def-conclusion).
 
 {{< slidebreak >}}
 
