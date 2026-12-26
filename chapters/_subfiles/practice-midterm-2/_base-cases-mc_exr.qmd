@@ -3,8 +3,8 @@
 
 <!-- multipart-ok: the lettered lines are the options of one single-choice question -->
 
-A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $u_0 = 1$, $u_1 = 1$, $u_2 = 2$,
-and $u_n = u_{n-1} + u_{n-3}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$.
+A [sequence](@mcs:def-sequence) has $u_0 = 1$, $u_1 = 1$, $u_2 = 2$,
+and $u_n = u_{n-1} + u_{n-3}$ for every [integer](@mcs:def-integers) $n \ge 3$.
 A [proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) shows that $u_n \le 2^n$ for every integer $n \ge 0$.
 Its inductive step proves the bound for $u_n$ from the bounds for $u_{n-1}$ and $u_{n-3}$.
 Which [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) does the proof need?

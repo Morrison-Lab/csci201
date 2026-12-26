@@ -9,7 +9,7 @@ $$
 g(-n, n) = 2 (-n) + 3 n = n.
 $$
 
-So every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) is a value of $g$,
+So every [integer](@mcs:def-integers) is a value of $g$,
 and $g$ is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective).
 
 Full credit needs an arbitrary integer $n$,

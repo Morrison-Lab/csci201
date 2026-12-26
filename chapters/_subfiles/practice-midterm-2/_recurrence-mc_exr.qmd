@@ -14,7 +14,7 @@ Here `(quotient n 3)` is $n / 3$ rounded down.
 
 Let $T(n)$ be the number of calls of `digits3` that the call `(digits3 n)` makes, counting itself.
 Then $T(n) = 1$ for $n < 3$.
-For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$, which recurrence holds?
+For every [integer](@mcs:def-integers) $n \ge 3$, which recurrence holds?
 
 a. $T(n) = T(n - 1) + 1$
 b. $T(n) = T(\floor{n / 3}) + 1$

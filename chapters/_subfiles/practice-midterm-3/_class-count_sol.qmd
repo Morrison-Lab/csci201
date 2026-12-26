@@ -3,8 +3,8 @@
 Three: $[0]$, $[1]$ and $[2]$.
 
 Since $a + 2 b = (a - b) + 3 b$,
-$3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) $a + 2 b$ exactly when $3$ divides $a - b$.
-So $a \sim b$ exactly when $a$ and $b$ have the same [remainder](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-remainder) on division by $3$,
+$3$ [divides](@mcs:def-divides) $a + 2 b$ exactly when $3$ divides $a - b$.
+So $a \sim b$ exactly when $a$ and $b$ have the same [remainder](@mcs:def-remainder) on division by $3$,
 and there is one class for each of the remainders $0$, $1$ and $2$.
 
 Full credit needs the count $3$ and a reason that names the remainders,

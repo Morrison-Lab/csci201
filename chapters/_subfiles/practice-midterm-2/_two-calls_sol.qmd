@@ -1,6 +1,6 @@
 ::: {#sol-pm2-two-calls}
 
-For the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$.
+For the [odd](@mcs:def-odd) $n$.
 When $n \ge 1$ is even,
 the second clause makes one call, `(q (- n 1))`,
 and doubles its value.

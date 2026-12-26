@@ -4,7 +4,7 @@
 It is [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective):
 $7 - n = 7 - m$ gives $n = m$.
 It is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective):
-for any [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k$,
+for any [integer](@mcs:def-integers) $k$,
 $f(7 - k) = 7 - (7 - k) = k$.
 The other options fail:
 

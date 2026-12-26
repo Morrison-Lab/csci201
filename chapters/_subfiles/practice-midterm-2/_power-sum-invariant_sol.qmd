@@ -23,7 +23,7 @@ s'
 $$
 
 and $p' = 2p = 2 \cdot 2^i = 2^{i + 1} = 2^{i'}$ by $I$.
-Since $i$ and $n$ are [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) and $i < n$,
+Since $i$ and $n$ are [integers](@mcs:def-integers) and $i < n$,
 $i' = i + 1 \le n$.
 
 **Termination.**

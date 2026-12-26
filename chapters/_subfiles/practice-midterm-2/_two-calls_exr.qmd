@@ -8,7 +8,7 @@
         [else (+ (q (- n 1)) (q (- n 1)))]))
 ```
 
-For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$ does the call `(q n)` call `q` twice directly, rather than once?
+For which [integers](@mcs:def-integers) $n \ge 1$ does the call `(q n)` call `q` twice directly, rather than once?
 Explain why.
 
 :::
