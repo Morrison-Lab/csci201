@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-25 14:54:32 (PST)
+Last modified: 2026-12-26 04:34:13 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -22,7 +22,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > **Exercise 1 (Negating a nested quantifier (2 points))**  
 >
-> Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is the [negation](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not) of “for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, there is an integer $m$ such that $m + n = 0$”?
+> Which [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is the [negation](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-not) of “for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n$, there is an integer $m$ such that $m + n = 0$”?
 >
 > 1.  For every integer $n$, there is an integer $m$ such that $m + n \neq 0$.
 > 2.  There is an integer $n$ and an integer $m$ such that $m + n \neq 0$.
@@ -82,7 +82,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 4*. (c). $-4 \mid 12$ because $12 = (-4)(-3)$ and $-3$ is an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers). No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$, so the other three are false.
+> *Solution 4*. (c). $-4 \mid 12$ because $12 = (-4)(-3)$ and $-3$ is an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers). No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$, so the other three are false.
 >
 > [Divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html) defines [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides).
 
@@ -90,7 +90,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > **Exercise 5 (Setting up an inductive step (2 points))**  
 >
-> A [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) shows that $2^n > n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 2$. Which is the inductive step?
+> A [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) shows that $2^n > n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 2$. Which is the inductive step?
 >
 > 1.  Assume that $2^n > n + 1$ for every integer $n \ge 2$, and show that $2^{k + 1} > k + 2$.
 > 2.  Assume that $2^k > k + 1$ for some integer $k \ge 2$, and show that $2^{k + 1} > k + 2$.
@@ -99,7 +99,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 5*. (b). The inductive step assumes the claim for one [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k$ and shows it for $k + 1$. Option (a) assumes what the proof sets out to show, option (c) runs the step backwards, and option (d) is the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
+> *Solution 5*. (b). The inductive step assumes the claim for one [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $k$ and shows it for $k + 1$. Option (a) assumes what the proof sets out to show, option (c) runs the step backwards, and option (d) is the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
 >
 > [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) sets out the parts of a [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).
 
@@ -172,27 +172,27 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 11 (The contrapositive (2 points))** Give the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of this [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition): “for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n^3 + 5$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n$ is even.”
+> **Exercise 11 (The contrapositive (2 points))** Give the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of this [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition): “for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n$, if $n^3 + 5$ is [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd), then $n$ is even.”
 
 > **NOTE:**
 >
 > *Solution 11*.
 >
-> For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even. The [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of $P \Rightarrow Q$ is $\neg Q \Rightarrow \neg P$, and an integer that is not even is odd. The [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) “for every integer $n$” stays as it is.
+> For every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd), then $n^3 + 5$ is even. The [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) of $P \Rightarrow Q$ is $\neg Q \Rightarrow \neg P$, and an integer that is not even is odd. The [quantifier](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#def-quantifier) “for every integer $n$” stays as it is.
 >
 > [Contrapositive and Contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) defines the contrapositive.
 
 > **NOTE:**
 >
-> **Exercise 12 (A proof by contrapositive (6 points))** Prove that for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n^3 + 5$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n$ is even, by proving its [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) from [Exercise 11](#exr-pm1-contrapositive-statement).
+> **Exercise 12 (A proof by contrapositive (6 points))** Prove that for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n$, if $n^3 + 5$ is [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd), then $n$ is even, by proving its [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive) from [Exercise 11](#exr-pm1-contrapositive-statement).
 
 > **NOTE:**
 >
 > *Solution 12*.
 >
-> We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive): for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even.
+> We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive): for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd), then $n^3 + 5$ is even.
 >
-> Let $n$ be an [odd integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd). Then $n = 2k + 1$ for some integer $k$. So
+> Let $n$ be an [odd integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd). Then $n = 2k + 1$ for some integer $k$. So
 >
 > $$\begin{aligned}
 > n^3 + 5
@@ -240,7 +240,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 15 (A proof by induction (8 points))** Prove by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$, $$\sum_{i=1}^{n} (4i - 3) = n(2n - 1).$$
+> **Exercise 15 (A proof by induction (8 points))** Prove by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 1$, $$\sum_{i=1}^{n} (4i - 3) = n(2n - 1).$$
 
 > **NOTE:**
 >
@@ -248,7 +248,7 @@ Show your work and give reasons for each answer.
 >
 > [Base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) ($n = 1$): the left side is $4 \cdot 1 - 3 = 1$, and the right side is $1 \cdot (2 \cdot 1 - 1) = 1$.
 >
-> Inductive step: suppose that $\sum_{i=1}^{k} (4i - 3) = k(2k - 1)$ for some [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k \ge 1$. Then
+> Inductive step: suppose that $\sum_{i=1}^{k} (4i - 3) = k(2k - 1)$ for some [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $k \ge 1$. Then
 >
 > $$\begin{aligned}
 > \sum_{i=1}^{k + 1} (4i - 3)

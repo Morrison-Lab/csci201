@@ -6,7 +6,7 @@ Loop invariants, strong induction, recursion, recurrences and growth rates, with
 
 Published
 
-Last modified: 2026-12-25 14:54:32 (PST)
+Last modified: 2026-12-26 04:34:13 (PST)
 
 This practice exam has the length and point total of Midterm 2: 15 exercises worth 48 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -53,7 +53,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >
 > **Exercise 2 (Base cases for a strong induction (2 points))**  
 >
-> A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $u_0 = 1$, $u_1 = 1$, $u_2 = 2$, and $u_n = u_{n-1} + u_{n-3}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$. A [proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) shows that $u_n \le 2^n$ for every integer $n \ge 0$. Its inductive step proves the bound for $u_n$ from the bounds for $u_{n-1}$ and $u_{n-3}$. Which [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) does the proof need?
+> A [sequence](https://morrison-lab.github.io/mcs/chapters/functions.html#def-sequence) has $u_0 = 1$, $u_1 = 1$, $u_2 = 2$, and $u_n = u_{n-1} + u_{n-3}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 3$. A [proof by strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) shows that $u_n \le 2^n$ for every integer $n \ge 0$. Its inductive step proves the bound for $u_n$ from the bounds for $u_{n-1}$ and $u_{n-3}$. Which [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) does the proof need?
 >
 > 1.  $n = 0$ only
 > 2.  $n = 0$ and $n = 1$
@@ -86,7 +86,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 3*. (a). Working from the end of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), `(g '())` is 0, `(g '(1))` is $0 - 1 = -1$, `(g '(5 1))` is $-1 - 1 = -2$, `(g '(6 5 1))` is $6 + (-2) = 4$, `(g '(3 6 5 1))` is $4 - 1 = 3$, and `(g '(4 3 6 5 1))` is $4 + 3 = 7$. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) adds the even elements and subtracts 1 for each [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) one. Option (b) adds only the even numbers, and (c) and (d) are the values of two of the inner calls.
+> *Solution 3*. (a). Working from the end of the [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), `(g '())` is 0, `(g '(1))` is $0 - 1 = -1$, `(g '(5 1))` is $-1 - 1 = -2$, `(g '(6 5 1))` is $6 + (-2) = 4$, `(g '(3 6 5 1))` is $4 - 1 = 3$, and `(g '(4 3 6 5 1))` is $4 + 3 = 7$. The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) adds the even elements and subtracts 1 for each [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) one. Option (b) adds only the even numbers, and (c) and (d) are the values of two of the inner calls.
 >
 > [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html) traces [recursive algorithms](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-recursive-algorithm) on [lists](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list), and [The structure of a recursive function](https://morrison-lab.github.io/ifp/chapters/recursive-functions.html) does the same in Racket.
 
@@ -103,7 +103,7 @@ Exercises 1 to 5 are worth 2 points each. Circle one answer for each.
 >       (+ 1 (digits3 (quotient n 3)))))
 > ```
 >
-> Let $T(n)$ be the number of calls of `digits3` that the call `(digits3 n)` makes, counting itself. Then $T(n) = 1$ for $n < 3$. For every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 3$, which recurrence holds?
+> Let $T(n)$ be the number of calls of `digits3` that the call `(digits3 n)` makes, counting itself. Then $T(n) = 1$ for $n < 3$. For every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 3$, which recurrence holds?
 >
 > 1.  $T(n) = T(n - 1) + 1$
 > 2.  $T(n) = T(\mathopen{}\left\lfloor n / 3\right\rfloor\mathclose{}) + 1$
@@ -174,11 +174,11 @@ Show your work and give reasons for each answer.
 >       (cons n (evens-down (- n 2)))))
 > ```
 >
-> For example, `(evens-down 6)` returns `'(6 4 2)`. For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 0$ does the call `(evens-down n)` stop? Explain why.
+> For example, `(evens-down 6)` returns `'(6 4 2)`. For which [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 0$ does the call `(evens-down n)` stop? Explain why.
 
 > **NOTE:**
 >
-> *Solution 7*. It stops exactly when $n$ is even. Each call subtracts 2, so the [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) are $n$, $n - 2$, $n - 4$, and so on, which all have the same parity as $n$. For even $n$ they reach the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) $0$. For [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$ they go from $1$ to $-1$ and then keep decreasing, so they never equal $0$ and the calls never stop. (Testing [`(<= n 0)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c~3d%29%29 "<= in the Racket documentation") instead of [`(= n 0)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29 "= in the Racket documentation") would make it stop for every $n$.)
+> *Solution 7*. It stops exactly when $n$ is even. Each call subtracts 2, so the [arguments](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) are $n$, $n - 2$, $n - 4$, and so on, which all have the same parity as $n$. For even $n$ they reach the [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) $0$. For [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) $n$ they go from $1$ to $-1$ and then keep decreasing, so they never equal $0$ and the calls never stop. (Testing [`(<= n 0)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3c~3d%29%29 "<= in the Racket documentation") instead of [`(= n 0)`](https://docs.racket-lang.org/reference/generic-numbers.html#%28def._%28%28quote._~23~25kernel%29._~3d%29%29 "= in the Racket documentation") would make it stop for every $n$.)
 >
 > Full credit needs the answer “the even $n$” and the reason that odd arguments skip over the base case.
 >
@@ -221,7 +221,7 @@ Show your work and give reasons for each answer.
 > \\&= p' - 1,
 > \end{aligned}$$
 >
-> and $p' = 2p = 2 \cdot 2^i = 2^{i + 1} = 2^{i'}$ by $I$. Since $i$ and $n$ are [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) and $i < n$, $i' = i + 1 \le n$.
+> and $p' = 2p = 2 \cdot 2^i = 2^{i + 1} = 2^{i'}$ by $I$. Since $i$ and $n$ are [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) and $i < n$, $i' = i + 1 \le n$.
 >
 > **Termination.** Each pass raises $i$ by 1, and by $I$, $i \le n$ at every test, so $n - i$ is a nonnegative integer that falls by 1 on each pass, and the loop stops. It stops at a test where $i < n$ is false, so $i \ge n$, and with $i \le n$, $i = n$. Then $p = 2^n$ and $s = 2^n - 1$, which `powSum` returns.
 >
@@ -231,7 +231,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 9 (A proof by strong induction (8 points))** A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $c_0 = 2$, $c_1 = 4$, and $$c_n = 4 c_{n-1} - 3 c_{n-2} \quad\text{for every integer } n \ge 2.$$ Prove by [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) that $c_n = 3^n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 0$. Label your [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), inductive hypothesis and inductive step.
+> **Exercise 9 (A proof by strong induction (8 points))** A [sequence](https://morrison-lab.github.io/mcs/chapters/functions.html#def-sequence) has $c_0 = 2$, $c_1 = 4$, and $$c_n = 4 c_{n-1} - 3 c_{n-2} \quad\text{for every integer } n \ge 2.$$ Prove by [strong induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-strong-induction) that $c_n = 3^n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 0$. Label your [base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), inductive hypothesis and inductive step.
 
 > **NOTE:**
 >
@@ -241,7 +241,7 @@ Show your work and give reasons for each answer.
 >
 > **[Base cases](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction).** $c_0 = 2 = 3^0 + 1$ and $c_1 = 4 = 3^1 + 1$. Two are needed, since the recurrence uses the two terms before $c_n$, so it applies only from $n = 2$.
 >
-> **Inductive hypothesis.** Let $k \ge 1$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers), and suppose $P(m)$ holds for every integer $m$ with $0 \le m$ and $m \le k$.
+> **Inductive hypothesis.** Let $k \ge 1$ be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers), and suppose $P(m)$ holds for every integer $m$ with $0 \le m$ and $m \le k$.
 >
 > **Inductive step.** The goal is $c_{k + 1} = 3^{k + 1} + 1$. Since $k + 1 \ge 2$, the recurrence applies, and $k$ and $k - 1$ are both between $0$ and $k$, so
 >
@@ -273,11 +273,11 @@ Show your work and give reasons for each answer.
 >         [else (+ (q (- n 1)) (q (- n 1)))]))
 > ```
 >
-> For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$ does the call `(q n)` call `q` twice directly, rather than once? Explain why.
+> For which [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 1$ does the call `(q n)` call `q` twice directly, rather than once? Explain why.
 
 > **NOTE:**
 >
-> *Solution 10*. For the [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd) $n$. When $n \ge 1$ is even, the second clause makes one call, `(q (- n 1))`, and doubles its value. When $n$ is odd, the [`else`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._else%29%29 "else in the Racket documentation") clause computes `(q (- n 1))` twice and adds the two values.
+> *Solution 10*. For the [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) $n$. When $n \ge 1$ is even, the second clause makes one call, `(q (- n 1))`, and doubles its value. When $n$ is odd, the [`else`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._else%29%29 "else in the Racket documentation") clause computes `(q (- n 1))` twice and adds the two values.
 >
 > Full credit needs “odd $n$” and a reason that points to the two calls in the [`else`](https://docs.racket-lang.org/reference/if.html#%28form._%28%28lib._racket%2Fprivate%2Fletstx-scheme..rkt%29._else%29%29 "else in the Racket documentation") clause.
 >
@@ -333,7 +333,7 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 13 (Checking a closed form (1 point))** A [sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-sequence) has $S(0) = 1$ and $S(n) = S(n - 1) + 2n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 1$. Someone claims the [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) $S(n) = (n + 1)^2$. Find $S(4)$ from the recurrence and from the claimed [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression), and say whether the two agree.
+> **Exercise 13 (Checking a closed form (1 point))** A [sequence](https://morrison-lab.github.io/mcs/chapters/functions.html#def-sequence) has $S(0) = 1$ and $S(n) = S(n - 1) + 2n + 1$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 1$. Someone claims the [closed form](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form) $S(n) = (n + 1)^2$. Find $S(4)$ from the recurrence and from the claimed [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression), and say whether the two agree.
 
 > **NOTE:**
 >
@@ -363,7 +363,7 @@ Show your work and give reasons for each answer.
 >
 > So $c = 18$ and $N = 1$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness). Other witnesses are fine with a correct argument, such as $c = 4$ and $N = 2$, since $-5 n + 9 < 0$ when $n \ge 2$.
 >
-> Full credit needs a pair $c$ and $N$ and a chain of [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) that holds for every $n \ge N$.
+> Full credit needs a pair $c$ and $N$ and a chain of [inequalities](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-inequality) that holds for every $n \ge N$.
 >
 > [Asymptotic Notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and its [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness).
 
@@ -373,9 +373,9 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> *Solution 15*. Suppose, for a [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that $c > 0$ and $N$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness), so that $n \log_2 n \le c n$ for every $n \ge N$. Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) with $n \ge N$, $n \ge 2$ and $n > 2^c$. Then $\log_2 n > c$, and since $n > 0$, $n \log_2 n > c n$, which contradicts $n \log_2 n \le c n$. So no witnesses exist, and $n \log_2 n = {O\mathopen{}\left(n\right)\mathclose{}}$ is false.
+> *Solution 15*. Suppose, for a [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-proof-by-contradiction), that $c > 0$ and $N$ are [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness), so that $n \log_2 n \le c n$ for every $n \ge N$. Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) with $n \ge N$, $n \ge 2$ and $n > 2^c$. Then $\log_2 n > c$, and since $n > 0$, $n \log_2 n > c n$, which contradicts $n \log_2 n \le c n$. So no witnesses exist, and $n \log_2 n = {O\mathopen{}\left(n\right)\mathclose{}}$ is false.
 >
-> Full credit needs a [disproof](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html#def-disproof) that works for every $c$ and $N$: assuming witnesses, choosing $n$ in terms of both $c$ and $N$, the [inequality](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality), and the conclusion. Checking a few values of $c$ is not a disproof.
+> Full credit needs a [disproof](https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html#def-disproof) that works for every $c$ and $N$: assuming witnesses, choosing $n$ in terms of both $c$ and $N$, the [inequality](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-inequality), and the conclusion. Checking a few values of $c$ is not a disproof.
 >
 > [Asymptotic Notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html) shows how to disprove a [big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) bound.
 
