@@ -1,0 +1,50 @@
+# CSCI 201's course outcomes, the one place they are written (csci201#218).
+# tools/outcomes.py writes the syllabus's outcome list from this file
+# (chapters/_subfiles/syllabus/_outcomes.qmd), and the site publishes it
+# at https://morrison-lab.github.io/csci201/data/outcomes.yml,
+# so other repositories read the keys from here instead of keeping a copy.
+#
+# Each outcome has:
+# - key: a short, stable name; never rename one, since other repositories use it
+# - modules: the ids of the modules in data/course-connections.yml that teach it
+# - text: the outcome as the syllabus prints it, in Markdown, one clause per line,
+#   completing "On completion of CSCI 201, students will demonstrate:"
+outcomes:
+  - key: definitions
+    modules: [sets, functions, relations]
+    text: |-
+      A thorough understanding of the mathematical definitions of concepts important to computer science,
+      including [sets](@mcs:def-set), [tuples](@mcs:def-tuple), [functions](@mcs:def-function), and [relations](@dsc:def-binary-relation).
+  - key: graphs-trees
+    modules: [graphs, trees]
+    text: |-
+      A basic understanding of [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), and their traversals.
+  - key: automata
+    modules: [automata]
+    text: |-
+      A basic understanding of the mathematical definition of [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa).
+  # The calendar teaches counting functions in a class it tags [relations]{.module}.
+  - key: counting
+    modules: [relations]
+    text: |-
+      The ability to [count](https://morrison-lab.github.io/mcs/chapters/counting.html) the functions between [finite sets](@mcs:def-finite-set)
+      with the [product principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-addition-product),
+      and to prove claims with the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#sec-pigeonhole).
+  - key: asymptotics
+    modules: [growth]
+    text: |-
+      A basic understanding of [asymptotic notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#sec-asymptotic-notation).
+  # Loop invariants are in the Induction and Recursion module (topic loop-invariants).
+  - key: recurrences-invariants
+    modules: [growth, induction]
+    text: |-
+      A basic understanding of [recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html).
+  - key: proofs
+    modules: [proofs, induction]
+    text: |-
+      The ability to prove basic [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) involving these concepts
+      using [direct proof](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-direct-proof), [contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contradiction), [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#sec-proof-by-contrapositive), and [mathematical induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
+  - key: functional
+    modules: [fp]
+    text: |-
+      The ability to use [functional](https://morrison-lab.github.io/mcs/chapters/functions.html#def-functional) style effectively in a [functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) language.
