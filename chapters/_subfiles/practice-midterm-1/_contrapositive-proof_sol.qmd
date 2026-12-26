@@ -2,9 +2,9 @@
 <!-- restated-ok: a practice-exam solution, so its result is the answer to this exercise and not a result the notes restate -->
 
 We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive):
-for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$, if $n$ is [odd](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd), then $n^3 + 5$ is even.
+for every [integer](@mcs:def-integers) $n$, if $n$ is [odd](@mcs:def-odd), then $n^3 + 5$ is even.
 
-Let $n$ be an [odd integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-odd).
+Let $n$ be an [odd integer](@mcs:def-odd).
 Then $n = 2k + 1$ for some integer $k$.
 So
 

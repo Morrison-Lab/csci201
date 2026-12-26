@@ -6,12 +6,12 @@ We check the three properties of an [equivalence relation](https://morrison-lab.
 **[Reflexive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-reflexive).**
 Let $a \in \bbZ$.
 Then $a + 2 a = 3 a$,
-which $3$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides),
+which $3$ [divides](@mcs:def-divides),
 so $a \sim a$.
 
 **[Symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation).**
 Let $a, b \in \bbZ$ with $a \sim b$,
-so $a + 2 b = 3 k$ for some [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $k$.
+so $a + 2 b = 3 k$ for some [integer](@mcs:def-integers) $k$.
 Then
 
 $$

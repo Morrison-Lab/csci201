@@ -19,7 +19,7 @@ such as $c = 4$ and $N = 2$,
 since $-5 n + 9 < 0$
 when $n \ge 2$.
 
-Full credit needs a pair $c$ and $N$ and a chain of [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) that holds for every $n \ge N$.
+Full credit needs a pair $c$ and $N$ and a chain of [inequalities](@mcs:def-inequality) that holds for every $n \ge N$.
 
 [Asymptotic Notation](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html) defines [big-O](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-big-o) and its [witnesses](https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html#def-witness).
 

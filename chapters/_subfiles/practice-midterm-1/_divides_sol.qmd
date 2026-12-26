@@ -3,7 +3,7 @@
 (c).
 $-4 \mid 12$
 because $12 = (-4)(-3)$
-and $-3$ is an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
+and $-3$ is an [integer](@mcs:def-integers).
 No integer $k$ gives $10 = 3k$, $6 = 0k$ or $4 = 12k$,
 so the other three are false.
 

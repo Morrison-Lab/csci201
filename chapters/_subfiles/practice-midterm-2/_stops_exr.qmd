@@ -9,7 +9,7 @@
 ```
 
 For example, `(evens-down 6)` returns `'(6 4 2)`.
-For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n \ge 0$ does the call `(evens-down n)` stop?
+For which [integers](@mcs:def-integers) $n \ge 0$ does the call `(evens-down n)` stop?
 Explain why.
 
 :::

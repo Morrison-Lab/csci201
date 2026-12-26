@@ -11,7 +11,7 @@ since the recurrence uses the two terms before $c_n$,
 so it applies only from $n = 2$.
 
 **Inductive hypothesis.**
-Let $k \ge 1$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers),
+Let $k \ge 1$ be an [integer](@mcs:def-integers),
 and suppose $P(m)$ holds for every integer $m$ with $0 \le m$ and $m \le k$.
 
 **Inductive step.**
