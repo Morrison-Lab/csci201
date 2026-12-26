@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-26 04:34:13 (PST)
+Last modified: 2026-12-26 04:40:12 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -42,27 +42,27 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 2 (Integer division)** In Python, `//` is [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division.
+> **Exercise 2 (Integer division)** In Python, `//` is [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) division.
 >
 > What is the value of `2027 // 10`?
 
 > **NOTE:**
 >
-> *Solution 2*. The value is 202. Dividing a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) by 10 with `//` drops its last decimal digit.
+> *Solution 2*. The value is 202. Dividing a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) by 10 with `//` drops its last decimal digit.
 >
 > For nonnegative integers, `n // d` is the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) of $n / d$.
 
 > **NOTE:**
 >
-> **Exercise 3 (A remainder)** In Python, `%` gives the remainder after [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division.
+> **Exercise 3 (A remainder)** In Python, `%` gives the remainder after [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) division.
 >
 > What is the value of `2027 % 10`?
 
 > **NOTE:**
 >
-> *Solution 3*. The value is 7. The remainder after dividing a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) by 10 is its last decimal digit, because $2027 = 202 \cdot 10 + 7$.
+> *Solution 3*. The value is 7. The remainder after dividing a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) by 10 is its last decimal digit, because $2027 = 202 \cdot 10 + 7$.
 >
-> To review remainders and [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides), read the definition of [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides).
+> To review remainders and [divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides), read the definition of [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides).
 
 > **NOTE:**
 >
@@ -124,7 +124,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >     return b * p(b, n - 1)
 > ```
 >
-> In one sentence, what does `p(b, n)` compute for a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) `n`?
+> In one sentence, what does `p(b, n)` compute for a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) `n`?
 
 > **NOTE:**
 >
@@ -204,7 +204,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 11 (Doubling a power)** Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
+> **Exercise 11 (Doubling a power)** Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers).
 >
 > Write $2^n + 2^n$ as a single [power](https://morrison-lab.github.io/mds/algebra-basics.html#def-power) of 2.
 
@@ -226,7 +226,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 13 (Rounding a logarithm down)** For a [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $x$, the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) $\mathopen{}\left\lfloor x\right\rfloor\mathclose{}$ is the largest [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) that is at most $x$.
+> **Exercise 13 (Rounding a logarithm down)** For a [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $x$, the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) $\mathopen{}\left\lfloor x\right\rfloor\mathclose{}$ is the largest [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) that is at most $x$.
 >
 > Find $\mathopen{}\left\lfloor\log_2 100\right\rfloor\mathclose{}$ without a calculator.
 
@@ -284,7 +284,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 18 (Expanding a square)** Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
+> **Exercise 18 (Expanding a square)** Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers).
 >
 > Simplify $(n + 1)^2 - n^2$.
 
@@ -296,7 +296,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 19 (Adding to a fraction)** Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers).
+> **Exercise 19 (Adding to a fraction)** Let $n$ be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers).
 >
 > Write $\dfrac{n(n + 1)}{2} + (n + 1)$ as one fraction whose numerator is factored.
 
@@ -310,11 +310,11 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 20 (Solving an inequality)** For which [integers](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n$ is $3n - 7 > n + 5$?
+> **Exercise 20 (Solving an inequality)** For which [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n$ is $3n - 7 > n + 5$?
 
 > **NOTE:**
 >
-> *Solution 20*. The [inequality](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) holds for every [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $n > 6$, that is, for $n \ge 7$. Subtracting $n$ from both sides and adding 7 gives $2n > 12$, and dividing both sides by 2 gives $n > 6$.
+> *Solution 20*. The [inequality](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-inequality) holds for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n > 6$, that is, for $n \ge 7$. Subtracting $n$ from both sides and adding 7 gives $2n > 12$, and dividing both sides by 2 gives $n > 6$.
 >
 > To review, read the rule for [multiplying both sides of an inequality by a positive number](https://morrison-lab.github.io/mds/algebra-basics.html#thm-mult-ineq).
 
@@ -324,7 +324,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> *Solution 21*. The [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is false. Multiplying both sides of an [inequality](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) by a negative number reverses it, so $a < b$ gives $-a > -b$. For example, $1 < 2$, but $-1 > -2$.
+> *Solution 21*. The [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) is false. Multiplying both sides of an [inequality](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-inequality) by a negative number reverses it, so $a < b$ gives $-a > -b$. For example, $1 < 2$, but $-1 > -2$.
 >
 > To review, read the rule for [negating both sides of an inequality](https://morrison-lab.github.io/mds/algebra-basics.html#thm-neg-ineq).
 
@@ -334,14 +334,14 @@ The table groups the exercises by topic. If you missed most of a group, start wi
 
 | Group | Exercise numbers | Where to review |
 |:---|:---|:---|
-| Boolean [expressions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-expression), [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides); CSCI 141 or 145 notes on loops and [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator) |
+| Boolean [expressions](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression), [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides); CSCI 141 or 145 notes on loops and [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator) |
 | Loops and counting | 4 | [Growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html) |
 | Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) |
 | [Stacks](https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack) and [queues](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
 | [Exponents](https://morrison-lab.github.io/mds/algebra-basics.html#def-power-exponent) and [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) | 10 to 13 | [Exponentials](https://morrison-lab.github.io/mds/algebra-exponentials.html), [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) |
 | [Function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) | 14 and 15 | [Functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) |
 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) | 16 and 17 | [Summation notation](https://morrison-lab.github.io/mds/algebra-sums.html#def-summation) |
-| Algebra and [inequalities](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-inequality) | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |
+| Algebra and [inequalities](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-inequality) | 18 to 21 | [Basic algebra](https://morrison-lab.github.io/mds/algebra-basics.html), [Induction](https://morrison-lab.github.io/mcs/chapters/induction.html) for the algebra it uses |
 
 If you are unsure whether you are ready for the course, the exercises you missed matter more than the total: a miss in recursion (exercises 5 to 7) or in exponents, logarithms and composition (exercises 10 to 15) is the one to fix first, because the first weeks build on them.
 

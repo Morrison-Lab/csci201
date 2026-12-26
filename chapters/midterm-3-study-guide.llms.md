@@ -6,7 +6,7 @@ What to be able to do, what to reread and what to practice
 
 Published
 
-Last modified: 2026-12-26 04:34:13 (PST)
+Last modified: 2026-12-26 04:40:12 (PST)
 
 Check these skills before Midterm 3 on Friday, March 12, in the order of the lectures. You will have the [note sheet](../chapters/note-sheets/midterm-3.llms.md) during the exam. It gives many of the definitions, but not all of the [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem): it leaves out the [test for an Euler circuit](https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html#thm-euler-circuit), for example.
 

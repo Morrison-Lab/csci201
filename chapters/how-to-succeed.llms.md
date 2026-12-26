@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-26 04:34:13 (PST)
+Last modified: 2026-12-26 04:40:12 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -65,13 +65,13 @@ You did not become a programmer by reading about programming; you wrote programs
 
 When you meet a new definition, try it on examples before you try to prove anything with it.
 
-For example, the notes say that an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers) $a$ [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) an integer $b$ if $b = ac$ for some integer $c$. Try it: does $3$ divide $12$? Does $3$ divide $0$? Does $0$ divide $3$? Does $0$ divide $0$? Some of the answers may surprise you, and the definition, not your intuition, decides each one. Answer them yourself first, then check your answers against [the example in the notes](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#exm-divides), which works through all four.
+For example, the notes say that an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $a$ [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) an integer $b$ if $b = ac$ for some integer $c$. Try it: does $3$ divide $12$? Does $3$ divide $0$? Does $0$ divide $3$? Does $0$ divide $0$? Some of the answers may surprise you, and the definition, not your intuition, decides each one. Answer them yourself first, then check your answers against [the example in the notes](https://morrison-lab.github.io/mcs/chapters/divisibility.html#exm-divides), which works through all four.
 
 ## Ask Why It Isn’t Some Other Way
 
 A good question to ask of any definition or rule is: why is it this way, and not some other way?
 
-- Why does the definition of [divides](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-divides) require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-integers)? (What would divide what if $c$ could be any fraction? Try [the exercise](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#exr-divides-fraction).)
+- Why does the definition of [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers)? (What would divide what if $c$ could be any fraction? Try [the exercise](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#exr-divides-fraction).)
 - Why does the definition of [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime) leave out $1$? (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/induction.html#exr-one-not-prime).)
 - Why is the [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) “if $p$, then $q$” true whenever $p$ is false? (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#exr-false-premise-for-all).)
 
