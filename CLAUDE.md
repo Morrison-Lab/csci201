@@ -63,7 +63,8 @@ Authoritative style guides:
 - `anchor-index.py` --- vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here).
 - `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here;
   fix them in qwx and run `quarto update Morrison-Lab/qwx`).
-  This site lists two of them by path in `_quarto.yml`.
+  This site lists three of them by path in `_quarto.yml`.
+  `slide-room.lua` leaves room below the last line of a scrolling slide.
   `a11y.lua` adds the fixes of the [WCAG 2.1 AA audit](https://github.com/Morrison-Lab/csci201/issues/203) to HTML pages.
   `cross-site-xrefs.lua` turns `@mcs:def-expression` or `[expression](@mcs:def-expression)` into a link to the page of mcs that holds the id now, read from mcs's published `anchor-index.json`,
   so a link to another lab site survives the id moving to another page.
