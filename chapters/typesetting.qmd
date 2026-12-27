@@ -238,6 +238,7 @@ Each row shows what to type between dollar signs and what you get.
 
 ## Sets
 
+<!-- check-table-captions: allow: a reference table under its own heading, like the page's other tables -->
 | You type | You get |
 |---|---|
 | `\{1, 2, 3\}` | $\{1, 2, 3\}$ |
@@ -247,7 +248,8 @@ Each row shows what to type between dollar signs and what you get.
 | `A \cup B`, `A \cap B`, `A \setminus B` | $A \cup B$, $A \cap B$, $A \setminus B$ |
 | `\overline{A}`, `\emptyset` | $\overline{A}$, $\emptyset$ |
 | `A \times B`, `\mathcal{P}(A)`, `\lvert A \rvert` | $A \times B$, $\mathcal{P}(A)$, $\lvert A \rvert$ |
-| `\mathbb{N}`, `\mathbb{Z}`, `\mathbb{Q}`, `\mathbb{R}` | $\mathbb{N}$, $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ |
+| `\mathbb{Z}`, `\mathbb{Q}`, `\mathbb{R}` | $\mathbb{Z}$, $\mathbb{Q}$, $\mathbb{R}$ <!-- check-raw-operatorname: allow: this page shows the plain LaTeX students type, with no shared macros --> |
+| `\mathbb{Z}_{\geq 0}`, `\mathbb{Z}_{> 0}` | $\mathbb{Z}_{\geq 0}$, $\mathbb{Z}_{> 0}$ <!-- check-number-sets: allow: students type plain LaTeX, and this is what the notes print for the non-negative and positive integers --> <!-- check-raw-operatorname: allow: this page shows the plain LaTeX students type, with no shared macros --> <!-- check-macro-expansions: allow: this page shows the plain LaTeX students type, with no shared macros --> |
 
 Plain `{` and `}` are invisible in LaTeX math,
 so [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) braces need the backslash:
