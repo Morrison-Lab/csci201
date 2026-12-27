@@ -6,7 +6,7 @@ Power sets
 
 Published
 
-Last modified: 2026-12-27 12:16:12 (PST)
+Last modified: 2026-12-27 12:23:03 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
