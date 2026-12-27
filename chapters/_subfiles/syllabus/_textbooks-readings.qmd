@@ -23,7 +23,7 @@ You do not need to buy a textbook.
 If you want a second explanation or more practice,
 start with one of these three free texts:
 
-- For the week's discrete mathematics topic,
+- For the week's [discrete mathematics](@mcs:def-discrete-mathematics) topic,
   read Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/version-1.4/building-blocks.html).
   The [schedule](#schedule) gives its chapters for each week.
 - For writing [proofs](@mcs:def-proof),
@@ -139,7 +139,7 @@ To buy or borrow:
 
 #### Functional Programming {.unnumbered}
 
-For the [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) half of the course, free online:
+For the [functional programming](@ifp:def-functional-programming) half of the course, free online:
 
 - [*The Racket Guide*](https://docs.racket-lang.org/guide/),
   free on the [Racket](https://racket-lang.org/) website,
@@ -176,7 +176,7 @@ To buy or borrow:
 
 #### Discrete Mathematics through Functional Programming {.unnumbered}
 
-These textbooks teach discrete mathematics through a [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language other than Racket,
+These textbooks teach [discrete mathematics](@mcs:def-discrete-mathematics) through a [functional programming](@ifp:def-functional-programming) language other than Racket,
 so their code will not run in the labs either.
 None of them is free online:
 
