@@ -21,7 +21,7 @@ You do not need to buy a textbook.
 #### Three Free Starting Points {.unnumbered}
 
 If you want a second explanation or more practice,
-start with one of these three free texts:
+start with the free text that fits what you need:
 
 - For the week's [discrete mathematics](@mcs:def-discrete-mathematics) topic,
   read Fleck's [*Building Blocks for Theoretical Computer Science*](https://mfleck.cs.illinois.edu/building-blocks/version-1.4/building-blocks.html).
@@ -31,7 +31,8 @@ start with one of these three free texts:
 - For Racket,
   read [*The Racket Guide*](https://docs.racket-lang.org/guide/).
 
-The other texts are grouped by topic, with the free ones first in each group.
+Next come the three books on the schedule,
+and then more texts by topic, with the free ones first.
 
 {{< slidebreak >}}
 
@@ -161,7 +162,6 @@ For the [functional programming](@ifp:def-functional-programming) half of the co
   by Dorai Sitaram,
   free online, is a short, practical introduction to Scheme;
   its Chapters 2 to 6, on data types, procedures, conditionals, local variables and recursion, fit this course. <!-- check-term-links: allow: Scheme's if and cond forms, not a logical conditional -->
-- The Racket website's [list of books](https://racket-lang.org/books.html) names more textbooks that teach Racket.
 
 {{< slidebreak >}}
 
@@ -172,13 +172,15 @@ To buy or borrow:
   It applies the same ideas to statistical programming in the language [R](https://www.r-project.org/),
   so its code will not run in the labs.
 
+The Racket website's [list of books](https://racket-lang.org/books.html) names more textbooks that teach Racket.
+
 {{< slidebreak >}}
 
 #### Discrete Mathematics through Functional Programming {.unnumbered}
 
 These textbooks teach [discrete mathematics](@mcs:def-discrete-mathematics) through a [functional programming](@ifp:def-functional-programming) language other than Racket,
 so their code will not run in the labs either.
-None of them is free online:
+To buy or borrow:
 
 - [*Discrete Mathematics and Functional Programming*](https://cs.wheaton.edu/~tvandrun/dmfp/),
   by Thomas VanDrunen (Franklin, Beedle and Associates, 2012),
