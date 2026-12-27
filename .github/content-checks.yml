@@ -19,4 +19,9 @@ checks:
   check-new-line-breaks:
     # The check's default is '*.md'; the pages here are .qmd.
     globs: '*.md *.qmd'
+  check-submodule-includes:
+    # Warn when a PR edits a subfile that no page includes, or removes the
+    # last include of one: such a subfile belongs on the site that shows it
+    # (gha#2404). The warning never fails the job.
+    orphans: true
   check-term-links: false
