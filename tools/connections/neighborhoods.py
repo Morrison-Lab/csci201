@@ -4,6 +4,7 @@ import json
 
 from .config import HEADER
 from .mermaid_neighborhood import mermaid_neighborhood
+from .neighborhood_alt import neighborhood_alt
 from .neighborhood_key import neighborhood_key
 from .page_of import page_of
 from .topic_url import topic_url
@@ -20,6 +21,7 @@ def neighborhoods(d):
     diagram's arrows and colors mean.
     The filter's own sentence beside each diagram already says the page's
     topics are in bold, so the key leaves bold out.
+    `alt` holds, for each side and page, the diagram's text alternative.
     """
     pages = list(dict.fromkeys(page_of(topic_url(d, t)) for t in within_topics(d)))
     data = {
@@ -34,6 +36,12 @@ def neighborhoods(d):
     # beside it (csci201#252); a filter that predates the key ignores it.
     data["key"] = {
         side: {p: neighborhood_key(d, {p}, side, None) for p in data[side]}
+        for side in ("before", "after")
+    }
+    # What a screen reader says for each diagram (qwt#259); a filter that
+    # predates it ignores it.
+    data["alt"] = {
+        side: {p: neighborhood_alt(d, {p}, side, "this page's topics") for p in data[side]}
         for side in ("before", "after")
     }
     return json.dumps(data, indent=1, ensure_ascii=False) + "\n"
