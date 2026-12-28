@@ -6,7 +6,7 @@ Study habits that work for a proof-based course
 
 Published
 
-Last modified: 2026-12-27 16:37:50 (PST)
+Last modified: 2026-12-27 18:29:44 (PST)
 
 CSCI 201 is probably different from the math courses you have taken before. In algebra and calculus, you mostly learned a method and then used it on many problems. Here, most problems ask you to explain and justify: to give an argument that convinces a skeptical reader that a claim holds. That calls for different study habits, and this page describes the ones I recommend.
 
@@ -73,7 +73,7 @@ A good question to ask of any definition or rule is: why is it this way, and not
 
 - Why does the definition of [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) require $c$ to be an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers)? (What would divide what if $c$ could be any fraction? Try [the exercise](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#exr-divides-fraction).)
 - Why does the definition of [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime) leave out $1$? (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/induction.html#exr-one-not-prime).)
-- Why is the [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) “if $p$, then $q$” true whenever $p$ is false? (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#exr-false-premise-for-all).)
+- Why is the [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication) “if $p$, then $q$” true whenever $p$ is false? (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#exr-false-premise-for-all).)
 
 Sometimes the answer is that the other way would break something important, as in each of these three exercises. Sometimes there were several equally good choices, and mathematicians picked one, as with [whether the natural numbers include](https://morrison-lab.github.io/mcs/chapters/sets.html#def-natural-numbers) $0$. Either way, you learn how the ideas fit together.
 

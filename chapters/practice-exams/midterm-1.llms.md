@@ -6,7 +6,7 @@ Logic, integers, sets and induction, with solutions
 
 Published
 
-Last modified: 2026-12-27 16:37:50 (PST)
+Last modified: 2026-12-27 18:29:44 (PST)
 
 This practice exam has the length and point total of Midterm 1: 15 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -126,7 +126,7 @@ Show your work and give reasons for each answer.
 > | F | F | T | F | T | T | T |
 > | F | F | F | F | T | T | F |
 >
-> Full credit needs all eight rows right. A [conditional](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies) with a false hypothesis is true, which decides the last four rows of both $P \Rightarrow$ columns.
+> Full credit needs all eight rows right. A [conditional](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implication) with a false hypothesis is true, which decides the last four rows of both $P \Rightarrow$ columns.
 >
 > [Propositional Logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) gives the [truth table](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-truth-table) of each connective.
 
