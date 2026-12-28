@@ -55,7 +55,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | prove that a function is [surjective](@dsc:def-surjective), or give a missed value? | [A surjective proof and a missed value](@dsc:exm-surjective-proof) example |
 | prove that a function is [bijective](@dsc:def-bijective)? | [Flipping a string is bijective](@dsc:exm-bijective-or-not) example |
 | find an [inverse function](@mcs:def-inverse-function), or explain why there is none? | [Undoing "the next day"](@dsc:exr-next-day) exercise and [no way back to one key](@mcs:exr-hash-invertible) exercise |
-| find the inverse function of a function given by a [formula](@mcs:def-closed-form-expression)? | [An invertible function, and one that is not](@mcs:exm-inverse-function) example |
+| find the inverse function of a function given by a [formula](@mcs:def-closed-form-expression)? | [An invertible function and a noninvertible function](@mcs:exm-inverse-function) example |
 | find a value of a [composition](@mcs:def-composition) of two functions, in the right order? | [Padding and then doubling a string](@dsc:exr-dup-after-pad) exercise |
 | use the [pigeonhole principle](@mcs:thm-pigeonhole)? | [One concerto each weekday](@mcs:exr-concerto-week) exercise |
 
