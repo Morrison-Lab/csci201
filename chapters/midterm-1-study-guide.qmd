@@ -29,7 +29,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | Can you... | Practice |
 | :--- | :--- |
 | make a [truth table](@mcs:def-truth-table) with a column for each part? | [Three propositions](@mcs:exr-truth-table-not-and) exercise |
-| say when a [conditional](@mcs:def-implies) is true, even if its [premise](@mcs:def-implies) is false? | [A false premise](@mcs:exr-false-premise) exercise |
+| say when a [conditional](@mcs:def-implication) is true, even if its [premise](@mcs:def-implication-premise) is false? | [A false premise](@mcs:exr-false-premise) exercise |
 | state the [converse](@mcs:def-converse) of a conditional and say whether it is true? | [Reverse an implication](@mcs:exr-converse) exercise |
 | rewrite ["only if"](@mcs:sec-conditionals-english) as "if ..., then ..."? | ["Only if"](@mcs:exr-only-if) exercise |
 | write an English sentence in symbols, with one or more [quantifiers](@mcs:def-quantifier)? <!-- check-term-links: allow: logical notation, not the Racket symbol data type --> | [English to symbols](@mcs:exr-translate) exercise and [a largest element](@mcs:exr-translate-largest-element) exercise |
@@ -51,7 +51,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | start a [direct proof](@mcs:def-direct-proof) from a definition? | [An odd input](@mcs:exr-odd-linear) exercise and [divisors of divisors](@mcs:exr-divides-transitive) exercise |
 | [give a reason for each step](@mcs:sec-annotate-each-step) of a proof? | [A proof with its reasons left out](@mcs:exr-missing-reasons) exercise |
 | split a proof [into cases](@mcs:def-proof-by-cases)? | [Even for every integer](@mcs:exr-consecutive-product) exercise |
-| state the [contrapositive](@mcs:def-contrapositive) of a [conditional](@mcs:def-implies) and [prove the conditional with it](@mcs:def-proof-by-contrapositive)? | [A square not divisible by three](@mcs:exr-square-three) exercise |
+| state the [contrapositive](@mcs:def-contrapositive) of a [conditional](@mcs:def-implication) and [prove the conditional with it](@mcs:def-proof-by-contrapositive)? | [A square not divisible by three](@mcs:exr-square-three) exercise |
 | [prove by contradiction](@mcs:def-proof-by-contradiction) that something does not exist? | [Squares one apart](@mcs:exr-difference-squares) exercise |
 | prove an ["if and only if"](@mcs:def-iff) [statement](@mcs:def-proposition) [in two directions](@mcs:thm-biconditional-split)? | [A sum of squares equal to zero](@mcs:exr-squares-zero) exercise |
 | prove that something exists by [giving an example](@mcs:def-constructive-proof)? | [A solution in integers](@mcs:exr-five-three) exercise |

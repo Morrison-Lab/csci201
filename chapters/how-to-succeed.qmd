@@ -203,7 +203,7 @@ why is it this way, and not some other way?
   leave out $1$?
   (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/induction.html#exr-one-not-prime).)
 - Why is the
-  [implication](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-implies)
+  [implication](@mcs:def-implication)
   "if $p$, then $q$" true whenever $p$ is false?
   (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html#exr-false-premise-for-all).)
 
