@@ -201,7 +201,7 @@ topics:
   - id: tcalc-growth
     course: calculus
     label: growth and decay
-    url: https://morrison-lab.github.io/mds/calculus-derivatives.html#sec-exponential-growth-decay
+    url: https://morrison-lab.github.io/mds/calculus-exponential-growth.html#sec-exponential-growth-decay
   # CSCI 201
   - id: logic
     course: csci201
