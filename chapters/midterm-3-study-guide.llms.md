@@ -6,7 +6,7 @@ What to be able to do, what to reread and what to practice
 
 Published
 
-Last modified: 2026-12-27 16:32:39 (PST)
+Last modified: 2026-12-27 16:37:50 (PST)
 
 Check these skills before Midterm 3 on Friday, March 12, in the order of the lectures. You will have the [note sheet](../chapters/note-sheets/midterm-3.llms.md) during the exam. It gives many of the definitions, but not all of the [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem): it leaves out the [test for an Euler circuit](https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html#thm-euler-circuit), for example.
 
@@ -44,7 +44,7 @@ Table 1: [Relation](https://morrison-lab.github.io/dsc/chapters/relations.html#
 | prove that a function is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective), or give a missed value? | [A surjective proof and a missed value](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-surjective-proof) example |
 | prove that a function is [bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective)? | [Flipping a string is bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-bijective-or-not) example |
 | find an [inverse function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function), or explain why there is none? | [Undoing “the next day”](https://morrison-lab.github.io/dsc/chapters/inverse-functions.html#exr-next-day) exercise and [no way back to one key](https://morrison-lab.github.io/mcs/chapters/functions.html#exr-hash-invertible) exercise |
-| find the inverse function of a function given by a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression)? | [An invertible function, and one that is not](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-inverse-function) example |
+| find the inverse function of a function given by a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression)? | [An invertible function and a noninvertible function](https://morrison-lab.github.io/mcs/chapters/functions.html#exm-inverse-function) example |
 | find a value of a [composition](https://morrison-lab.github.io/mcs/chapters/functions.html#def-composition) of two functions, in the right order? | [Padding and then doubling a string](https://morrison-lab.github.io/dsc/chapters/inverse-functions.html#exr-dup-after-pad) exercise |
 | use the [pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole)? | [One concerto each weekday](https://morrison-lab.github.io/mcs/chapters/counting.html#exr-concerto-week) exercise |
 
