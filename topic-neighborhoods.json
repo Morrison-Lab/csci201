@@ -75,5 +75,43 @@
    "https://morrison-lab.github.io/dsc/chapters/graphs.html": "A solid arrow joins two CSCI 201 topics in the order the notes teach them. A dashed arrow is an inferred link: the later topic uses the earlier one, but no syllabus or catalog description links them.",
    "https://morrison-lab.github.io/dsc/chapters/trees.html": "A solid arrow joins two CSCI 201 topics in the order the notes teach them."
   }
+ },
+ "alt": {
+  "before": {
+   "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html": "A flowchart of this page's topics: predicates and quantifiers. They build on: propositional logic.",
+   "https://morrison-lab.github.io/mcs/chapters/direct-proof.html": "A flowchart of this page's topics: direct proofs. They build on: propositional logic; predicates and quantifiers.",
+   "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html": "A flowchart of this page's topics: contrapositive proofs; proofs by contradiction. They build on: propositional logic; direct proofs.",
+   "https://morrison-lab.github.io/mcs/chapters/sets.html": "A flowchart of this page's topics: sets. They build on: propositional logic; predicates and quantifiers.",
+   "https://morrison-lab.github.io/mcs/chapters/set-proofs.html": "A flowchart of this page's topics: proofs with sets. They build on: propositional logic; direct proofs; sets.",
+   "https://morrison-lab.github.io/mcs/chapters/functions.html": "A flowchart of this page's topics: functions. They build on: sets.",
+   "https://morrison-lab.github.io/mcs/chapters/induction.html": "A flowchart of this page's topics: induction; strong induction. They build on: proofs by contradiction.",
+   "https://morrison-lab.github.io/mcs/chapters/loop-invariants.html": "A flowchart of this page's topics: loop invariants. They build on: induction.",
+   "https://morrison-lab.github.io/mcs/chapters/recursion.html": "A flowchart of this page's topics: recursion. They build on: functions; induction; functional programming in Racket.",
+   "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html": "A flowchart of this page's topics: recurrence relations. They build on: functions; induction; recursion.",
+   "https://morrison-lab.github.io/mcs/chapters/growth-rates.html": "A flowchart of this page's topics: growth rates. They build on: functions; recurrence relations.",
+   "https://morrison-lab.github.io/mcs/chapters/asymptotic-notation.html": "A flowchart of this page's topics: asymptotic notation. They build on: functions; growth rates.",
+   "https://morrison-lab.github.io/dsc/chapters/relations.html": "A flowchart of this page's topics: relations. They build on: sets; functions.",
+   "https://morrison-lab.github.io/dsc/chapters/graphs.html": "A flowchart of this page's topics: graphs; paths; connectivity. They build on: relations.",
+   "https://morrison-lab.github.io/dsc/chapters/graph-search.html": "A flowchart of this page's topics: breadth-first search; depth-first search. They build on: connectivity.",
+   "https://morrison-lab.github.io/dsc/chapters/dfa.html": "A flowchart of this page's topics: state machines; finite automata. They build on: functions; graphs.",
+   "https://morrison-lab.github.io/dsc/chapters/trees.html": "A flowchart of this page's topics: trees; tree traversals. They build on: recursion; functional programming in Racket; graphs.",
+   "https://morrison-lab.github.io/dsc/chapters/spanning-trees.html": "A flowchart of this page's topics: spanning trees. They build on: trees."
+  },
+  "after": {
+   "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html": "A flowchart of this page's topics: propositional logic. They are built on by: predicates and quantifiers; direct proofs; contrapositive proofs; proofs by contradiction; sets; proofs with sets.",
+   "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html": "A flowchart of this page's topics: predicates and quantifiers. They are built on by: direct proofs; sets.",
+   "https://morrison-lab.github.io/mcs/chapters/direct-proof.html": "A flowchart of this page's topics: direct proofs. They are built on by: contrapositive proofs; proofs with sets.",
+   "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html": "A flowchart of this page's topics: contrapositive proofs; proofs by contradiction. They are built on by: induction.",
+   "https://morrison-lab.github.io/mcs/chapters/sets.html": "A flowchart of this page's topics: sets. They are built on by: proofs with sets; functions; relations.",
+   "https://morrison-lab.github.io/mcs/chapters/functions.html": "A flowchart of this page's topics: functions. They are built on by: recursion; recurrence relations; growth rates; asymptotic notation; relations; finite automata.",
+   "https://morrison-lab.github.io/mcs/chapters/induction.html": "A flowchart of this page's topics: induction; strong induction. They are built on by: loop invariants; recursion; recurrence relations.",
+   "https://morrison-lab.github.io/mcs/chapters/recursion.html": "A flowchart of this page's topics: recursion. They are built on by: recurrence relations; trees; tree traversals.",
+   "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html": "A flowchart of this page's topics: recurrence relations. They are built on by: growth rates.",
+   "https://morrison-lab.github.io/mcs/chapters/growth-rates.html": "A flowchart of this page's topics: growth rates. They are built on by: asymptotic notation.",
+   "https://morrison-lab.github.io/ifp/chapters/functional-programming.html": "A flowchart of this page's topics: functional programming in Racket. They are built on by: recursion; trees.",
+   "https://morrison-lab.github.io/dsc/chapters/relations.html": "A flowchart of this page's topics: relations. They are built on by: graphs.",
+   "https://morrison-lab.github.io/dsc/chapters/graphs.html": "A flowchart of this page's topics: graphs; paths; connectivity. They are built on by: breadth-first search; depth-first search; state machines; trees.",
+   "https://morrison-lab.github.io/dsc/chapters/trees.html": "A flowchart of this page's topics: trees; tree traversals. They are built on by: spanning trees."
+  }
  }
 }
