@@ -1,0 +1,62 @@
+---
+title: "Final Exam Study Guide"
+subtitle: "What to be able to do, what to reread and what to practice"
+number-sections: false
+toc: false
+format:
+  html: default
+---
+
+The [final exam](syllabus.qmd#exams) is optional,
+and it covers the whole course.
+It is 120 minutes long, from 10:30am to 12:30pm.
+The 11:00 section takes it on {{< var dates.final-13746.long >}},
+and the 9:00 section takes it on {{< var dates.final-13748.long >}}.
+If your grade on the final is higher than the average of your three midterm grades,
+it replaces all three of them.
+
+You will have the [final exam note sheet](note-sheets/final.qmd) during the exam.
+It holds every table of the three midterm note sheets,
+so it gives the definition of ["divides"](@mcs:def-divides),
+which the Midterm 3 sheet leaves out. <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
+It still leaves out the results that the midterm sheets leave out,
+such as the [rules of inference](@mcs:thm-inference-rules). <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
+
+1. Start from the midterms you took.
+   Mark each exercise where you lost points,
+   and find the row of a study guide below that matches it.
+2. Try that row's exercise on paper
+   before you open its solution.
+3. If you get stuck,
+   reread the part of the notes that the row links to.
+4. When you can do those rows,
+   work through the other rows of the same table.
+5. Take each practice midterm again, in 50 minutes.
+   Then come back to the rows that match the exercises you missed.
+
+This guide is not a list of the exam's questions. <!-- check-term-links: allow: "list" is the ordinary word, not the data structure -->
+
+# Skills by midterm
+
+Each study guide has one table of skills per topic.
+
+| Midterm | Topics | Practice exam |
+| :--- | :--- | :--- |
+| 1 | [Logic](midterm-1-study-guide.qmd#tbl-sg1-logic), [proofs](midterm-1-study-guide.qmd#tbl-sg1-proofs), [sets](midterm-1-study-guide.qmd#tbl-sg1-sets), and [induction](midterm-1-study-guide.qmd#tbl-sg1-induction) | [Practice Midterm 1](practice-exams/midterm-1.qmd) |
+| 2 | [Loop invariants](midterm-2-study-guide.qmd#tbl-sg2-loop-invariants), [strong induction](midterm-2-study-guide.qmd#tbl-sg2-strong-induction), [recursion](midterm-2-study-guide.qmd#tbl-sg2-recursion), [recurrence relations](midterm-2-study-guide.qmd#tbl-sg2-recurrences), and [growth rates](midterm-2-study-guide.qmd#tbl-sg2-growth) | [Practice Midterm 2](practice-exams/midterm-2.qmd) |
+| 3 | [Relations](midterm-3-study-guide.qmd#tbl-sg3-relations), [functions](midterm-3-study-guide.qmd#tbl-sg3-functions), [graphs](midterm-3-study-guide.qmd#tbl-sg3-graphs), [trees](midterm-3-study-guide.qmd#tbl-sg3-trees), and [finite automata](midterm-3-study-guide.qmd#tbl-sg3-automata) | [Practice Midterm 3](practice-exams/midterm-3.qmd) |
+
+: The study guide tables for each midterm, and its practice exam. {#tbl-sgf-midterms tbl-colwidths="[14,60,26]"}
+
+# Skills that join topics
+
+A final exam question can use a skill from one midterm inside a topic of another.
+The later study guides name three such skills:
+
+- A proof about a loop or a [closed form](@mcs:def-closed-form) uses [induction](@mcs:def-proof-by-induction),
+  from the [induction rows](midterm-1-study-guide.qmd#tbl-sg1-induction) of Midterm 1.
+- A proof that a [relation](@dsc:def-binary-relation) is an [equivalence relation](@dsc:def-equivalence-relation)
+  can start from the definition of ["divides"](@mcs:def-divides),
+  from the [proof rows](midterm-1-study-guide.qmd#tbl-sg1-proofs) of Midterm 1.
+- A [recursive function](@mcs:rem-racket-recursion) on a [binary tree](@dsc:def-binary-tree)
+  uses the [recursion rows](midterm-2-study-guide.qmd#tbl-sg2-recursion) of Midterm 2.
