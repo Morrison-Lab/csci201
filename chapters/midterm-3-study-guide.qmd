@@ -49,7 +49,7 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 
 | Can you... | Practice |
 | :--- | :--- |
-| say whether a [relation](@dsc:def-binary-relation) is [a function](@dsc:thm-function-relation)? | [Relations that are functions and relations that are not](@dsc:exm-function-or-not) example |
+| say whether a [relation](@dsc:def-binary-relation) is [a function](@dsc:thm-function-relation)? | [A function and two relations that are not functions](@dsc:exm-function-or-not) example |
 | say whether an [element](@mcs:def-element) of the [codomain](@mcs:def-codomain) is in the [image](@mcs:def-image-of-subset) of a [function](@mcs:def-function)? | [Writing a string twice](@dsc:exr-dup-odd) exercise |
 | prove that a function is [injective](@dsc:def-injective), or give two [inputs](@mcs:def-argument) that show it is not? | [An injective proof and a counterexample](@dsc:exm-injective-proof) example |
 | prove that a function is [surjective](@dsc:def-surjective), or give a missed value? | [A surjective proof and a missed value](@dsc:exm-surjective-proof) example |
