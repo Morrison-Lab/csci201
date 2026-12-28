@@ -1,6 +1,8 @@
 [default.extend-words]
 # Quarto theorem crossref prefix (#thm-, @thm-), as in Morrison-Lab/lds's _typos.toml.
 thm = "thm"
+# Packt is the publisher of a book on the syllabus's reading list.
+Packt = "Packt"
 
 [files]
 # The racket-doc-links extension's Python name table holds real API names
