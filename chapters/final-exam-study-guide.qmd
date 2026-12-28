@@ -8,7 +8,7 @@ format:
 ---
 
 The [final exam](syllabus.qmd#exams) is optional,
-and it covers the whole course.
+and its questions come from the whole course.
 It is 120 minutes long, from 10:30am to 12:30pm.
 The 11:00 section takes it on {{< var dates.final-13746.long >}},
 and the 9:00 section takes it on {{< var dates.final-13748.long >}}.
@@ -19,8 +19,8 @@ You will have the [final exam note sheet](note-sheets/final.qmd) during the exam
 It holds every table of the three midterm note sheets,
 so it gives the definition of ["divides"](@mcs:def-divides),
 which the Midterm 3 sheet leaves out. <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
-It still leaves out the results that the midterm sheets leave out,
-such as the [rules of inference](@mcs:thm-inference-rules). <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
+It still leaves out the results that the midterm sheets leave out, <!-- check-term-links: allow: "leaves out" is the verb, not the leaves of a tree -->
+such as the [rules of inference](@mcs:thm-inference-rules).
 
 1. Start from the midterms you took.
    Mark each exercise where you lost points,
