@@ -6,7 +6,7 @@ Loop invariants, strong induction, recursion, recurrences and growth rates, with
 
 Published
 
-Last modified: 2026-12-27 12:52:03 (PST)
+Last modified: 2026-12-27 16:27:33 (PST)
 
 This practice exam has the length and point total of Midterm 2: 15 exercises worth 48 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
