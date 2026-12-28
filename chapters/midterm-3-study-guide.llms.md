@@ -6,7 +6,7 @@ What to be able to do, what to reread and what to practice
 
 Published
 
-Last modified: 2026-12-27 16:27:33 (PST)
+Last modified: 2026-12-27 16:32:39 (PST)
 
 Check these skills before Midterm 3 on Friday, March 12, in the order of the lectures. You will have the [note sheet](../chapters/note-sheets/midterm-3.llms.md) during the exam. It gives many of the definitions, but not all of the [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem): it leaves out the [test for an Euler circuit](https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html#thm-euler-circuit), for example.
 
@@ -38,7 +38,7 @@ Table 1: [Relation](https://morrison-lab.github.io/dsc/chapters/relations.html#
 
 | Can you… | Practice |
 |:---|:---|
-| say whether a [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) is [a function](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#thm-function-relation)? | [Relations that are functions and relations that are not](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-function-or-not) example |
+| say whether a [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) is [a function](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#thm-function-relation)? | [A function and two relations that are not functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-function-or-not) example |
 | say whether an [element](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of the [codomain](https://morrison-lab.github.io/mcs/chapters/functions.html#def-codomain) is in the [image](https://morrison-lab.github.io/mcs/chapters/functions.html#def-image-of-subset) of a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function)? | [Writing a string twice](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exr-dup-odd) exercise |
 | prove that a function is [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective), or give two [inputs](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument) that show it is not? | [An injective proof and a counterexample](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-injective-proof) example |
 | prove that a function is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective), or give a missed value? | [A surjective proof and a missed value](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#exm-surjective-proof) example |
