@@ -2,9 +2,9 @@
 %%{init: {"flowchart": {"curve": "linear"}}}%%
 flowchart TB
   m_fp["1. Functional Programming"]
-  m_logic["2. Logic"]
-  m_proofs["3. Proofs"]
-  m_sets["4. Sets"]
+  m_sets["2. Sets"]
+  m_logic["3. Logic"]
+  m_proofs["4. Proofs"]
   m_functions["5. Functions"]
   m_induction["6. Induction and Recursion"]
   m_growth["7. Recurrences and Growth"]
@@ -14,12 +14,12 @@ flowchart TB
   m_automata["11. State Machines and Automata"]
   m_fp --> m_induction
   m_fp --> m_trees
-  m_logic --> m_proofs
-  m_logic --> m_sets
-  m_proofs --> m_sets
-  m_proofs --> m_induction
+  m_sets --> m_logic
+  m_sets --> m_proofs
   m_sets --> m_functions
   m_sets --> m_relations
+  m_logic --> m_proofs
+  m_proofs --> m_induction
   m_functions --> m_induction
   m_functions --> m_growth
   m_functions --> m_relations
@@ -29,11 +29,13 @@ flowchart TB
   m_relations --> m_graphs
   m_graphs --> m_trees
   m_graphs --> m_automata
+  m_fp ~~~ m_logic
   m_fp ~~~ m_proofs
-  m_fp ~~~ m_sets
+  m_fp ~~~ m_functions
+  m_fp ~~~ m_relations
+  style m_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_logic fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_proofs fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
-  style m_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_functions fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_induction fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_growth fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
@@ -42,9 +44,9 @@ flowchart TB
   style m_graphs fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   style m_trees fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   style m_automata fill:#FCE6CF,stroke:#E65100,stroke-width:2px
+  click m_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
   click m_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
   click m_proofs "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
-  click m_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
   click m_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click m_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction" "Open the notes" _blank
   click m_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank

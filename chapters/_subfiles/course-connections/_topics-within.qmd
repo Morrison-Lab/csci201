@@ -7,8 +7,7 @@
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html): A predicate becomes a proposition once each of its variables is given a value or quantified.
 - [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html): Most theorems are quantified conditionals, and a direct proof assumes the hypothesis about an arbitrary element.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) and [proofs by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html): A proof is a chain of inference rules and logical equivalences applied to propositions.
-- [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Union, intersection and complement are defined by or, and and not.
-- [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional.
+- [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html): A subset claim is a quantified conditional about the elements of the two sets.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) and [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) to [proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html): A set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional.
 
 #### From Proofs
@@ -20,6 +19,7 @@
 #### From Sets
 
 - [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [functions](https://morrison-lab.github.io/mcs/chapters/functions.html): A function assigns to each element of one set, its domain, one element of another set, its codomain.
+- [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html): The domain of a predicate is a set, and a quantifier ranges over that set.
 - [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [relations](https://morrison-lab.github.io/dsc/chapters/relations.html): A relation is a set of ordered pairs, a subset of a Cartesian product.
 
 #### From Functions

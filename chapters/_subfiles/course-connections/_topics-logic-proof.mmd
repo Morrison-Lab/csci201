@@ -5,6 +5,7 @@ flowchart TB
   t_proof_direct["direct proofs"]
   t_proof_contrapositive["contrapositive proofs"]
   t_proof_contradiction["proofs by contradiction"]
+  t_set_proofs["proofs with sets"]
   t_logic --> t_predicates
   t_predicates --> t_proof_direct
   t_proof_direct --> t_proof_contrapositive
@@ -12,13 +13,18 @@ flowchart TB
   t_logic -.-> t_proof_direct
   t_logic -.-> t_proof_contrapositive
   t_logic -.-> t_proof_contradiction
+  t_predicates -.-> t_set_proofs
+  t_logic -.-> t_set_proofs
+  t_proof_direct -.-> t_set_proofs
   style t_logic fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_predicates fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_proof_direct fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_proof_contrapositive fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_proof_contradiction fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style t_set_proofs fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
   click t_predicates "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html" "Open the notes" _blank
   click t_proof_direct "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
   click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
   click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_set_proofs "https://morrison-lab.github.io/mcs/chapters/set-proofs.html" "Open the notes" _blank
