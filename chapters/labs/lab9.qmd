@@ -13,13 +13,13 @@ Week 9 lab.
 
 ## Purpose
 
-In this lab you store a [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) in Racket, write [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that check [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) and [paths](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-path), and count the walks between two vertices.
+In this lab you store a [graph](@dsc:def-graph-vertices-edges) in Racket, write [functions](@mcs:def-function) that check [walks](@dsc:def-walk) and [paths](@dsc:def-graph-path), and count the walks between two vertices.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree): graphs, walks, and paths.
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket functions on graphs.
+- [Graphs](@dsc:def-graph-vertices-edges) and [trees](@dsc:def-tree): graphs, walks, and paths.
+- [Functional style](@ifp:def-functional-programming): Racket functions on graphs.
 
 ## Before you start
 

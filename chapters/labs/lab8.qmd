@@ -14,13 +14,13 @@ Week 8 lab.
 
 ## Purpose
 
-In this lab you store a [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) in Racket as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs ([tuples](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html#def-tuple) of length two), and write [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that find its [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation), compose two relations, and test whether a relation is [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive).
+In this lab you store a [relation](@mcs:def-relation) in Racket as a [list](@mcs:def-list) of pairs ([tuples](@mcs:def-tuple) of length two), and write [functions](@mcs:def-function) that find its [inverse](@dsc:def-inverse-relation), compose two relations, and test whether a relation is [transitive](@dsc:def-transitive).
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
 - Mathematical definitions: relations stored as lists of pairs.
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket functions on relations.
+- [Functional style](@ifp:def-functional-programming): Racket functions on relations.
 
 ## Before you start
 

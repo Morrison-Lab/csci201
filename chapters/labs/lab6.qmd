@@ -11,14 +11,14 @@ Week 6 lab.
 
 ## Purpose
 
-In this lab you write a recursive Racket [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) for the Fibonacci numbers and a second function that counts its calls by the same two cases.
-You guess a [formula](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-closed-form-expression) for that count in terms of the Fibonacci numbers, write a version that calls itself once instead of twice, and time the two versions.
+In this lab you write a recursive Racket [function](@mcs:def-function) for the Fibonacci numbers and a second function that counts its calls by the same two cases.
+You guess a [formula](@mcs:def-closed-form-expression) for that count in terms of the Fibonacci numbers, write a version that calls itself once instead of twice, and time the two versions.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Recurrence relations](https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#def-recurrence-relation) and [loop invariants](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-loop-invariant): counting the calls of a recursive function and guessing a formula for the count.
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): recursive Racket functions.
+- [Recurrence relations](@mcs:def-recurrence-relation) and [loop invariants](@mcs:def-loop-invariant): counting the calls of a recursive function and guessing a formula for the count.
+- [Functional style](@ifp:def-functional-programming): recursive Racket functions.
 
 ## Before you start
 

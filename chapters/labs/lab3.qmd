@@ -14,17 +14,17 @@ Week 3 lab.
 
 ## Purpose
 
-In this lab you store a [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) as a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) and write a recursive Racket [function](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) `sublists` that returns the list of the set's sublists, one for each [subset](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-subset).
-Together the sublists form the set's [power set](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-power-set).
-You work out how many subsets a set with $n$ [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) has and explain why.
-You then write comparison [functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html#def-program-function) for pairs of sublists.
+In this lab you store a [set](@mcs:def-set) as a [list](@mcs:def-list) and write a recursive Racket [function](@ifp:def-program-function) `sublists` that returns the list of the set's sublists, one for each [subset](@mcs:def-subset).
+Together the sublists form the set's [power set](@mcs:def-power-set).
+You work out how many subsets a set with $n$ [elements](@mcs:def-element) has and explain why.
+You then write comparison [functions](@ifp:def-program-function) for pairs of sublists.
 You sort the sublists with them.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
 - Mathematical definitions: sets and power sets.
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): recursive Racket functions on lists.
+- [Functional style](@ifp:def-functional-programming): recursive Racket functions on lists.
 
 ## Before you start
 

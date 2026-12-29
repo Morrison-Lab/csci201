@@ -16,14 +16,14 @@ Week 4 lab.
 
 ## Purpose
 
-In this lab you prove laws of addition, such as $0 + n = n$ and $a + b = b + a$, by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4).
+In this lab you prove laws of addition, such as $0 + n = n$ and $a + b = b + a$, by [induction](@mcs:def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4).
 In that game you type each step in [Lean](https://lean-lang.org/).
-You then write a few of the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper and compare one of them with its Lean version.
+You then write a few of the same [proofs](@mcs:def-proof) on paper and compare one of them with its Lean version.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): induction.
+- [Proofs](@mcs:def-proof): induction.
 
 ## Before you start
 
