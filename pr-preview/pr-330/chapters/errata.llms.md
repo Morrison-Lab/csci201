@@ -6,7 +6,7 @@ Errors fixed in the course pages since they were published
 
 Published
 
-Last modified: 2026-12-28 10:44:22 (PST)
+Last modified: 2026-12-28 20:44:37 (PST)
 
 # Pages covered
 
@@ -49,6 +49,8 @@ If you find an error, use the “Report an issue” link on the page that holds 
 | 2026-12-25 | [Syllabus](https://morrison-lab.github.io/csci201/chapters/syllabus.html#student-services) | corrected the contacts for University Police, survivor services and the dean of students office. | [csci201#292](https://github.com/Morrison-Lab/csci201/pull/292) |
 | 2026-12-23 | [Proofs with Sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | the power-set intersection proof now links “argument” to the definition of a logical argument, not of a function’s input. | [mcs#507](https://github.com/Morrison-Lab/mcs/pull/507) |
 | 2026-12-22 | [Syllabus](https://morrison-lab.github.io/csci201/chapters/syllabus.html) | the week-by-week schedule put some topics in different weeks than the calendar. | [csci201#258](https://github.com/Morrison-Lab/csci201/pull/258) |
+
+Table 1: Errors fixed in the published course pages, newest first.
 
 # Collecting the corrections
 
