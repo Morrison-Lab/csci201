@@ -10,7 +10,9 @@
 #   which needs a checkout of those repositories that the bundle does not make.
 defaults:
   # `**`, not `*`: gha's matcher stops a single `*` at a `/`.
-  paths-ignore: '_extensions/**,**/outtakes/**,latex-macros/**,chapters/labs/lab*/**,chapters/labs/lab*.qmd,chapters/_subfiles/course-connections/**,chapters/_subfiles/calendar/_table.qmd'
+  # The two `_table.qmd` files are written by tools/calendar.py and tools/errata.py,
+  # so they are fixed at their source; the errata rows quote each fix's own PR.
+  paths-ignore: '_extensions/**,**/outtakes/**,latex-macros/**,chapters/labs/lab*/**,chapters/labs/lab*.qmd,chapters/_subfiles/course-connections/**,chapters/_subfiles/calendar/_table.qmd,chapters/_subfiles/errata/_table.qmd'
 checks:
   # Off, as in mcs (mcs#352): its fixes (\predvar, \outvar) name
   # statistical roles, while these notes write x and n as a function's argument.
