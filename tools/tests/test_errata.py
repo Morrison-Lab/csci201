@@ -80,6 +80,21 @@ class TestRowsAndTable(unittest.TestCase):
         self.assertIn("$\\|x\\|$ was $x$.", table)
         self.assertIn("[mcs#7](https://github.com/Morrison-Lab/mcs/pull/7)", table)
 
+    def test_table_has_a_numbered_caption(self):
+        rows = [
+            {
+                "date": "2026-12-20",
+                "page_title": "Sets",
+                "page_url": "https://morrison-lab.github.io/mcs/chapters/sets.html",
+                "change": "fixed a typo.",
+                "pr_url": "https://github.com/Morrison-Lab/mcs/pull/7",
+            }
+        ]
+        lines = errata.Errata.table(rows).splitlines()
+        self.assertEqual(lines[2], "::: {#tbl-errata}")
+        self.assertEqual(lines[-3], errata.CAPTION)
+        self.assertEqual(lines[-1], ":::")
+
 
 if __name__ == "__main__":
     unittest.main()

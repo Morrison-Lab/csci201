@@ -41,7 +41,10 @@ jobs:
       # The calendar is a grid table (written by tools/calendar.py into
       # chapters/_subfiles/calendar/), whose fixed column widths a link would break;
       # its cells already link each topic to its chapter.
-      paths-ignore: '_extensions/**,latex-macros/**,chapters/labs/lab*,chapters/_subfiles/course-connections/**,chapters/calendar.qmd,chapters/_subfiles/calendar/**'
+      # The Corrections table (written by tools/errata.py into
+      # chapters/_subfiles/errata/) quotes each fix's own `Errata:` line,
+      # so its wording is checked in that fix's PR, not here.
+      paths-ignore: '_extensions/**,latex-macros/**,chapters/labs/lab*,chapters/_subfiles/course-connections/**,chapters/calendar.qmd,chapters/_subfiles/calendar/**,chapters/_subfiles/errata/**'
       # A manual run has no PR to diff against, and would otherwise skip
       # having examined nothing; make it report the whole tree instead.
       whole-tree: ${{ github.event_name == 'workflow_dispatch' }}
