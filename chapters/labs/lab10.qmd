@@ -11,14 +11,14 @@ Week 10 lab.
 
 ## Purpose
 
-In this lab you store a [binary tree](https://morrison-lab.github.io/dsc/chapters/binary-trees.html#def-binary-tree) in Racket, write a [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that checks whether it is a [binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree), search such a [tree](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) for a number, insert numbers into it, and sort a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) by building a tree from it.
+In this lab you store a [binary tree](@dsc:def-binary-tree) in Racket, write a [function](@mcs:def-function) that checks whether it is a [binary search tree](https://en.wikipedia.org/wiki/Binary_search_tree), search such a [tree](@dsc:def-tree) for a number, insert numbers into it, and sort a [list](@mcs:def-list) by building a tree from it.
 You then compare a tree built from numbers in order with a balanced one.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree): binary search trees.
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket functions on trees.
+- [Graphs](@dsc:def-graph-vertices-edges) and [trees](@dsc:def-tree): binary search trees.
+- [Functional style](@ifp:def-functional-programming): Racket functions on trees.
 
 ## Before you start
 

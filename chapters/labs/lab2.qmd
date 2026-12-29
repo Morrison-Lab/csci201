@@ -8,13 +8,13 @@ Week 2 lab.
 
 ## Purpose
 
-In this lab you write a recursive Racket [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) that adds up the terms of a series for pi.
+In this lab you write a recursive Racket [function](@mcs:def-function) that adds up the terms of a series for pi.
 You then find how many terms the sum needs as the tolerance shrinks, and see how Racket prints exact and inexact numbers.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): a recursive Racket function.
+- [Functional style](@ifp:def-functional-programming): a recursive Racket function.
 
 ## Before you start
 

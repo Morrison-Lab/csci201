@@ -15,13 +15,13 @@ Week 7 lab.
 
 ## Purpose
 
-In this lab you prove the laws of multiplication by [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), a game played in the Lean [proof assistant](lab4.qmd#def-proof-assistant).
-You then write three of the [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper and compare the paper proof that multiplication is commutative with its Lean version.
+In this lab you prove the laws of multiplication by [induction](@mcs:def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), a game played in the Lean [proof assistant](lab4.qmd#def-proof-assistant).
+You then write three of the [proofs](@mcs:def-proof) on paper and compare the paper proof that multiplication is commutative with its Lean version.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- [Proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof): induction, in Lean and on paper.
+- [Proofs](@mcs:def-proof): induction, in Lean and on paper.
 
 ## Before you start
 
