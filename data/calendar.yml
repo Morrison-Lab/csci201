@@ -63,7 +63,7 @@ links:
   cc: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
   ncs: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
   sets: https://morrison-lab.github.io/mcs/chapters/sets.html
-  # Truth sets need both predicates and set operations, so their page follows the proofs.
+  # The truth-sets page proves its theorems, so it comes after the proof pages.
   tset: https://morrison-lab.github.io/mcs/chapters/truth-sets.html
   fun: https://morrison-lab.github.io/mcs/chapters/functions.html
   setproof: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
