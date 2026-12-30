@@ -6,7 +6,7 @@ Relations as lists of pairs
 
 Published
 
-Last modified: 2026-12-29 21:41:59 (PST)
+Last modified: 2026-12-29 22:01:00 (PST)
 
 CSCI 201, Winter 2027. Week 8 lab.
 
