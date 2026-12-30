@@ -166,9 +166,9 @@ threads:
   - {id: structures, label: "Graphs, Trees and Automata"}
   - {id: recursion, label: Recursion}
 modules:
-  - {id: logic, number: 2, label: Logic, thread: logic-proof}
-  - {id: proofs, number: 3, label: Proofs, thread: logic-proof}
-  - {id: sets, number: 4, label: Sets, thread: sets-functions}
+  - {id: sets, number: 2, label: Sets, thread: sets-functions}
+  - {id: logic, number: 3, label: Logic, thread: logic-proof}
+  - {id: proofs, number: 4, label: Proofs, thread: logic-proof}
   - {id: functions, number: 5, label: Functions, thread: sets-functions}
   - {id: induction, number: 6, label: Induction and Recursion, thread: recursion}
   - {id: growth, number: 7, label: Recurrences and Growth, thread: recursion}
@@ -235,7 +235,7 @@ topics:
     url: https://morrison-lab.github.io/mcs/chapters/sets.html
   - id: set-proofs
     course: csci201
-    module: sets
+    module: proofs
     label: proofs with sets
     url: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
   - id: functions
@@ -478,10 +478,10 @@ links:
   # Inside CSCI 201, across the notes' order
   - {from: logic, to: [proof-direct, proof-contrapositive, proof-contradiction], basis: inferred,
      why: "a proof is a chain of inference rules and logical equivalences applied to propositions"}
-  - {from: logic, to: sets, basis: inferred,
-     why: "union, intersection and complement are defined by or, and and not"}
-  - {from: predicates, to: sets, basis: inferred,
-     why: "set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional"}
+  - {from: sets, to: predicates, basis: inferred,
+     why: "the domain of a predicate is a set, and a quantifier ranges over that set"}
+  - {from: predicates, to: set-proofs, basis: inferred,
+     why: "a subset claim is a quantified conditional about the elements of the two sets"}
   - {from: sets, to: set-proofs, basis: sequence}
   - {from: [logic, proof-direct], to: set-proofs, basis: inferred,
      why: "a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional"}

@@ -20,7 +20,9 @@ This script writes:
   and each week's optional book sections as {{< var readings.w4 >}}
 
 It also fails when a week of the syllabus's schedule, which is written by hand,
-and the same week here link different notes pages.
+and the same week here link different notes pages,
+and when only one of the two lab sections meets between a homework's
+last new topic and its due date.
 
 Run from the repository root:
 
@@ -35,6 +37,7 @@ import yaml
 
 from course_calendar.config import (
     COVERAGE, DATA, DATES, READINGS, ROOT, SCHEDULE, TABLE, VARIABLES, WEEK_TOPICS)
+from course_calendar.check_lab_sections import check_lab_sections
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
 from course_calendar.check_schedule import check_schedule
@@ -56,6 +59,7 @@ def main(argv=None):
     data = yaml.safe_load(DATA.read_text())
     dates, rows, spans, taught, weekly, labs = collect(data)
     check_readings(data)
+    check_lab_sections(data, dates, taught)
     exam_links = {e["id"]: f"syllabus.qmd#{e['id']}" for e in data.get("exams") or []}
     links = {**(data.get("links") or {}), **exam_links}
     calendar = table(rows, links)

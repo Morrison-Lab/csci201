@@ -35,8 +35,7 @@ def week_topics(data, weekly):
             connections, pages, "before", link_bold=True)
         out += ["", f"#### Week {n} {{#week-{n}}}", ""]
         if diagram is None:
-            out.append(f"The classes of week {n} link no page with a CSCI 201 topic "
-                       "that builds on another.")
+            out.append(f"No topic of week {n} builds on another CSCI 201 topic.")
             continue
         # The caption already says the week's topics are bold, so the key
         # adds only the arrows and colors.

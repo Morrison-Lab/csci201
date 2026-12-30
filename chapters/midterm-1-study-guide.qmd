@@ -24,6 +24,21 @@ it leaves out the [rules of inference](@mcs:thm-inference-rules), for example. <
 
 This guide is not a list of the exam's questions. <!-- check-term-links: allow: "list" is the ordinary word, not the data structure -->
 
+# Sets
+
+| Can you... | Practice |
+| :--- | :--- |
+| turn [set-builder notation](@mcs:def-set-builder-expression) into [roster notation](@mcs:def-roster-notation)? | [Turning an expression into a roster](@mcs:exr-repeated-values) exercise |
+| find the [cardinality](@mcs:def-cardinality) of a [set](@mcs:def-set) that has sets as [elements](@mcs:def-element)? | [Counting the items in a folder](@mcs:exr-folder-cardinality) exercise |
+| find a [union](@mcs:def-union), an [intersection](@mcs:def-intersection) and a [difference](@mcs:def-set-difference)? | [Two sets from their overlap](@mcs:exr-build-sets) exercise and [lost access](@mcs:exr-lost-access) exercise |
+| find the [complement](@mcs:def-complement) of a set? | [Questions skipped on a quiz](@mcs:exr-skipped-questions) exercise |
+| place an [element](@mcs:def-element) in a [Venn diagram](@mcs:def-venn-diagram)? | [A region of a Venn diagram](@mcs:exr-venn-region) exercise |
+| tell an element of a [set](@mcs:def-set) from a [subset](@mcs:def-subset) of it? | [An element that is also a subset](@mcs:exr-element-and-subset) exercise |
+| write out a [power set](@mcs:def-power-set)? | [Lamps that could be on](@mcs:exr-three-lamps) exercise |
+| write out a [Cartesian product](@mcs:def-cartesian-product)? | [Sandwich orders](@mcs:exr-menu) exercise |
+
+: [Set](@mcs:def-set) skills. {#tbl-sg1-sets tbl-colwidths="[62,38]"}
+
 # Logic
 
 | Can you... | Practice |
@@ -56,25 +71,10 @@ This guide is not a list of the exam's questions. <!-- check-term-links: allow: 
 | prove an ["if and only if"](@mcs:def-iff) [statement](@mcs:def-proposition) [in two directions](@mcs:thm-biconditional-split)? | [A sum of squares equal to zero](@mcs:exr-squares-zero) exercise |
 | prove that something exists by [giving an example](@mcs:def-constructive-proof)? | [A solution in integers](@mcs:exr-five-three) exercise |
 | [disprove](@mcs:def-disproof) a "for every" statement with a [counterexample](@mcs:def-counterexample)? | [Prove or disprove](@mcs:exr-squares-gt-one) exercise |
-
-: [Proof](@mcs:def-proof) skills. {#tbl-sg1-proofs tbl-colwidths="[62,38]"}
-
-# Sets
-
-| Can you... | Practice |
-| :--- | :--- |
-| turn [set-builder notation](@mcs:def-set-builder-expression) into [roster notation](@mcs:def-roster-notation)? | [Turning an expression into a roster](@mcs:exr-repeated-values) exercise |
-| find the [cardinality](@mcs:def-cardinality) of a [set](@mcs:def-set) that has sets as [elements](@mcs:def-element)? | [Counting the items in a folder](@mcs:exr-folder-cardinality) exercise |
-| find a [union](@mcs:def-union), an [intersection](@mcs:def-intersection) and a [difference](@mcs:def-set-difference)? | [Two sets from their overlap](@mcs:exr-build-sets) exercise and [lost access](@mcs:exr-lost-access) exercise |
-| find the [complement](@mcs:def-complement) of a set? | [Questions skipped on a quiz](@mcs:exr-skipped-questions) exercise |
-| place an [element](@mcs:def-element) in a [Venn diagram](@mcs:def-venn-diagram)? | [A region of a Venn diagram](@mcs:exr-venn-region) exercise |
-| tell an element of a [set](@mcs:def-set) from a [subset](@mcs:def-subset) of it? | [An element that is also a subset](@mcs:exr-element-and-subset) exercise |
-| write out a [power set](@mcs:def-power-set)? | [Lamps that could be on](@mcs:exr-three-lamps) exercise |
-| write out a [Cartesian product](@mcs:def-cartesian-product)? | [Sandwich orders](@mcs:exr-menu) exercise |
 | prove that two sets are equal by showing that [each is a subset of the other](@mcs:thm-double-inclusion)? | [Absorbing an intersection](@mcs:exr-set-absorption) exercise |
 | show with a [counterexample](@mcs:def-counterexample) that a claim about all sets is false? | [Regrouping differences](@mcs:exr-difference-regroup) exercise |
 
-: [Set](@mcs:def-set) skills. {#tbl-sg1-sets tbl-colwidths="[62,38]"}
+: [Proof](@mcs:def-proof) skills. {#tbl-sg1-proofs tbl-colwidths="[62,38]"}
 
 # Induction
 

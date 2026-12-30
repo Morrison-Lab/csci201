@@ -91,5 +91,32 @@ class TestLabReadings(unittest.TestCase):
             self.readings("rec")
 
 
+
+class TestCheckLabSections(unittest.TestCase):
+    """A homework's dates give both lab sections a lab on its topics, or neither."""
+
+    TOPIC = "https://morrison-lab.github.io/dsc/chapters/graph-search.html"
+
+    def check(self, topic_day, due_day):
+        """Teach one topic in week 1 on `topic_day`, and set the homework due in week 2 on `due_day`."""
+        weeks = [{"start": dt.date(2027, 2, 21), "lab": ["Lab 8"], topic_day: ["[Search][gsearch]"]},
+                 {"start": dt.date(2027, 2, 28), "lab": ["Lab 9"], due_day: [{"text": "Due", "key": "due"}]}]
+        data = {"term": {"first-day": dt.date(2027, 1, 5), "last-day": dt.date(2027, 3, 19)},
+                "links": {"gsearch": self.TOPIC}, "weeks": weeks,
+                "homework": [{"name": "Homework 5", "id": "hw", "due": "due", "covers": ["gsearch"]}]}
+        dates, _, _, taught, _, _ = course_calendar.collect(data)
+        course_calendar.check_lab_sections(data, dates, taught)
+
+    def test_friday_topic_due_wednesday_helps_one_section(self):
+        with self.assertRaisesRegex(ValueError, "Homework 5.*only the Friday lab section"):
+            self.check("fri", "wed")
+
+    def test_friday_topic_due_friday_helps_both(self):
+        self.check("fri", "fri")
+
+    def test_wednesday_topic_due_wednesday_helps_both(self):
+        self.check("wed", "wed")
+
+
 if __name__ == "__main__":
     unittest.main()

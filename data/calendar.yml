@@ -63,8 +63,8 @@ links:
   cc: https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html
   ncs: https://morrison-lab.github.io/mcs/chapters/iff-existence-disproof.html
   sets: https://morrison-lab.github.io/mcs/chapters/sets.html
-  # Week 1 previews set notation (csci201#179), since a predicate's domain is a set.
-  setel: https://morrison-lab.github.io/mcs/chapters/sets.html#sec-sets
+  # The truth-sets page proves its theorems, so it comes after the proof pages.
+  tset: https://morrison-lab.github.io/mcs/chapters/truth-sets.html
   fun: https://morrison-lab.github.io/mcs/chapters/functions.html
   setproof: https://morrison-lab.github.io/mcs/chapters/set-proofs.html
   setops: https://morrison-lab.github.io/mcs/chapters/set-operations.html
@@ -137,13 +137,13 @@ readings:
   dp: {title: Direct proof, epp: ["4.1", "4.2"], fleck: [3], rosen: ["1.7"]}
   cc: {title: Contrapositive and contradiction, epp: ["4.7", "4.8"], fleck: [3, 18], rosen: ["1.7"]}
   ncs: {title: Proving non-conditional statements, epp: ["4.1", "4.5"], fleck: [3], rosen: ["1.7", "1.8"]}
-  # Epp's 1.2, the language of sets, comes before its logic chapters, as the week-1 preview does.
-  setel: {title: Sets and their elements, epp: ["1.2"]}
-  sets: {title: Sets, epp: ["6.1"], fleck: [5], rosen: ["2.1"]}
+  # Epp's 1.2, the language of sets, comes before its logic chapters, as the sets classes here do.
+  sets: {title: Sets, epp: ["1.2", "6.1"], fleck: [5], rosen: ["2.1"]}
   setops: {title: Set operations}
   subs: {title: Subsets and power sets}
   setprod: {title: Cartesian products}
   card: {title: Cardinality}
+  tset: {title: Truth sets}
   setproof: {title: Proofs with sets, epp: ["6.1", "6.2", "6.3"], fleck: [5], rosen: ["2.2"]}
   ind: {title: Mathematical induction, epp: ["5.1", "5.2", "5.3", "5.4"], fleck: [12],
         rosen: ["5.1", "5.2"]}
@@ -182,10 +182,11 @@ readings:
 # Each must be linked by a class on or before the homework's `due` date;
 # data/readings.json lists them, with their book sections, for the homework in mcsg.
 homework:
-  - {name: Homework 1, id: homework-1, due: homework-1-due, covers: [prop, pq, eqv, wf]}
+  - {name: Homework 1, id: homework-1, due: homework-1-due,
+     covers: [sets, card, setops, subs, setprod, prop, pq, eqv, wf]}
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs, recrkt]}
   - {name: Homework 3, id: homework-3, due: homework-3-due,
-     covers: [setel, sets, card, setops, subs, setprod, setproof, ind, li, rec]}
+     covers: [tset, setproof, ind, li, rec]}
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
@@ -219,13 +220,12 @@ weeks:
     wed:
       - {text: "[Syllabus][syl]", key: first-lecture}
       - "[Functional programming][fp]; [writing functions][wf] in Racket [fp]{.module}"
-      - "[Propositional logic][prop] [logic]{.module}"
+      - "[Sets][sets]: roster and set-builder notation; [cardinality][card]; [set operations][setops]: union, intersection, difference, complement, Venn diagrams [sets]{.module}"
       - {key: worksheet-1, show: false}
     lab:
       - "[Lab 1][lab1]: Racket basics, [pure functions][pure], and [lists][lst]"
     fri:
-      - "[Sets and their elements][setel]: set notation for the domains of predicates [logic]{.module}"
-      - "[Predicates and quantifiers][pq] [logic]{.module}"
+      - "[Subsets and power sets][subs]; [Cartesian products][setprod] [sets]{.module}"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
       - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
       - {text: "**Homework 1 released**", key: homework-1-release}
@@ -234,19 +234,17 @@ weeks:
 
   - start: 2027-01-10
     mon:
-      - "[Logical equivalence and negation][eqv] [logic]{.module}"
+      - "[Propositional logic][prop] [logic]{.module}"
       - {text: "Start-of-quarter survey summary", key: survey-summary}
       - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}
     wed:
-      - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
+      - "[Predicates and quantifiers][pq]; [logical equivalence and negation][eqv] [logic]{.module}"
       - {key: worksheet-4, show: false}
     lab:
       - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt], using [base cases and recursive calls][rfun]"
     fri:
-      - "[Contrapositive and contradiction][cc] [proofs]{.module}"
-      - "[Proving non-conditional statements][ncs] [proofs]{.module}"
-      - {text: "**Homework 1 due**", key: homework-1-due}
+      - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
       - {text: "**Homework 2 released**", key: homework-2-release}
       - {key: worksheet-5, show: false}
 
@@ -254,15 +252,16 @@ weeks:
     mon:
       - {text: "**No class: Martin Luther King Jr. Day**", key: mlk-day}
     wed:
-      - "[Sets][sets]: roster and set-builder notation; [cardinality][card]; [set operations][setops]: union, intersection, difference, complement, Venn diagrams [sets]{.module}"
+      - "[Contrapositive and contradiction][cc] [proofs]{.module}"
+      - "[Proving non-conditional statements][ncs] [proofs]{.module}"
       - {text: "**Lab 2 due**", key: lab-2-due}
+      - {text: "**Homework 1 due**", key: homework-1-due}
       - {key: worksheet-6, show: false}
     lab:
       - "[Lab 3][lab3]: power sets"
     fri:
-      - "[Subsets and power sets][subs]; [Cartesian products][setprod]; [proofs with sets][setproof] [sets]{.module}"
+      - "[Truth sets][tset]; [proofs with sets][setproof] [proofs]{.module}"
       - "[Functions][fun] [functions]{.module}"
-      - {text: "**Homework 2 due**", key: homework-2-due}
       - {key: worksheet-7, show: false}
 
   - start: 2027-01-24
@@ -272,6 +271,7 @@ weeks:
       - {key: worksheet-8, show: false}
     wed:
       - "[Mathematical induction][ind], continued [induction]{.module}"
+      - {text: "**Homework 2 due**", key: homework-2-due}
       - "**Review** in the second half of class"
       - {key: worksheet-10, show: false}
     lab:
@@ -339,7 +339,6 @@ weeks:
       - "[Lab 8][lab8]: relations as lists of pairs, with [inverses and composition of relations][relcomp]"
     fri:
       - "[Graph search][gsearch]: breadth-first and depth-first [graphs]{.module}"
-      - {text: "**Homework 5 due**", key: homework-5-due}
       - {text: "**Homework 6 released**", key: homework-6-release}
       - {key: worksheet-19, show: false}
 
@@ -355,6 +354,7 @@ weeks:
       - "[Lab 9][lab9]: walks in graphs"
     fri:
       - "[Tree traversal][ttrav] [trees]{.module}"
+      - {text: "**Homework 5 due**", key: homework-5-due}
       - {key: worksheet-24, show: false}
       - {text: "**Worksheet 25** given out (optional practice on binary trees and [expression trees][etree], not graded)", key: worksheet-25}
 
