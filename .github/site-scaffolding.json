@@ -5,9 +5,9 @@
     {
       "path": ".gitattributes",
       "source_path": ".gitattributes",
-      "commit": "cb0204e2f810812cd34b921094e72a307b368311",
-      "sha256": "44c46cdb021f181c990f8ed56279e2a81b2328f1c9be3664b10327fc44c7871e",
-      "source_url": "https://github.com/Morrison-Lab/qwt/blob/cb0204e2f810812cd34b921094e72a307b368311/.gitattributes"
+      "commit": "2ccbf93b6bcfe205a7145f318d25dc5cfd595a34",
+      "sha256": "213d808c457564dd69575fa259d650863cb9fb3cb564fbb12763d30b6993ebef",
+      "source_url": "https://github.com/Morrison-Lab/qwt/blob/2ccbf93b6bcfe205a7145f318d25dc5cfd595a34/.gitattributes"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/report-an-error.yml",
