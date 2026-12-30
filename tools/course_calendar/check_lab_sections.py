@@ -16,6 +16,7 @@ def check_lab_sections(data, dates, taught):
     Lab time is help from a teaching assistant, so a homework whose topics end
     on a Friday and that is due before the next Thursday helps only the Friday section.
     The Friday lab meets after that day's classes, so it counts on the day a topic is taught.
+    A topic that only a lab teaches is skipped, because each section learns it in its own lab.
     """
     links = data.get("links") or {}
     weeks = [as_date(w["start"], "weeks") for w in data["weeks"] if w.get("lab")]

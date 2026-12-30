@@ -9,6 +9,9 @@ Canvas lists every due date.
 - These extensions are automatic,
   so you do not need to ask for them.
   I will not be available for help on weekends.
+
+{{< slidebreak >}}
+
 - The last homework, Homework 6, is due on {{< var dates.homework-6-due.long >}}, at 10pm,
   before finals week,
   and has no extension.
