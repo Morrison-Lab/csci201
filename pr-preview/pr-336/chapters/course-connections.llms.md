@@ -6,7 +6,7 @@ Its topics build on earlier courses and feed later ones
 
 Published
 
-Last modified: 2026-12-29 16:09:04 (PST)
+Last modified: 2026-12-30 13:21:19 (PST)
 
 This page shows where the topics of CSCI 201 come from and where you will use them again. Starting in Summer 2026, CSCI 201 and the revised CSCI 305 replaced CSCI 241 and CSCI 301 in the computer science and data science pre-majors, and CSCI 401 took over the automata and formal languages of CSCI 301 ([curriculum transition guide](https://cs.wwu.edu/computer-science-data-science-curriculum-transition-guide-students)). CSCI 301 was last offered in Fall 2026, so the catalog still accepts it in place of CSCI 201 for now.
 
@@ -501,8 +501,8 @@ Figure 5: The topics of CSCI 201 that other courses after CSCI 305 name.
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | inferred | a proof is a chain of inference rules and logical equivalences applied to propositions |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | inferred | a proof is a chain of inference rules and logical equivalences applied to propositions |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: proofs by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) | inferred | a proof is a chain of inference rules and logical equivalences applied to propositions |
-| [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | inferred | union, intersection and complement are defined by or, and and not |
-| [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | inferred | set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional |
+| [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | inferred | the domain of a predicate is a set, and a quantifier ranges over that set |
+| [CSCI 201: predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | inferred | a subset claim is a quantified conditional about the elements of the two sets |
 | [CSCI 201: sets](https://morrison-lab.github.io/mcs/chapters/sets.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | sequence |  |
 | [CSCI 201: propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | inferred | a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional |
 | [CSCI 201: direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) | [CSCI 201: proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html) | inferred | a set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional |
