@@ -245,7 +245,6 @@ weeks:
       - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt], using [base cases and recursive calls][rfun]"
     fri:
       - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
-      - {text: "**Homework 1 due**", key: homework-1-due}
       - {text: "**Homework 2 released**", key: homework-2-release}
       - {key: worksheet-5, show: false}
 
@@ -256,13 +255,13 @@ weeks:
       - "[Contrapositive and contradiction][cc] [proofs]{.module}"
       - "[Proving non-conditional statements][ncs] [proofs]{.module}"
       - {text: "**Lab 2 due**", key: lab-2-due}
+      - {text: "**Homework 1 due**", key: homework-1-due}
       - {key: worksheet-6, show: false}
     lab:
       - "[Lab 3][lab3]: power sets"
     fri:
       - "[Truth sets][tset]; [proofs with sets][setproof] [proofs]{.module}"
       - "[Functions][fun] [functions]{.module}"
-      - {text: "**Homework 2 due**", key: homework-2-due}
       - {key: worksheet-7, show: false}
 
   - start: 2027-01-24
@@ -272,6 +271,7 @@ weeks:
       - {key: worksheet-8, show: false}
     wed:
       - "[Mathematical induction][ind], continued [induction]{.module}"
+      - {text: "**Homework 2 due**", key: homework-2-due}
       - "**Review** in the second half of class"
       - {key: worksheet-10, show: false}
     lab:
@@ -339,7 +339,6 @@ weeks:
       - "[Lab 8][lab8]: relations as lists of pairs, with [inverses and composition of relations][relcomp]"
     fri:
       - "[Graph search][gsearch]: breadth-first and depth-first [graphs]{.module}"
-      - {text: "**Homework 5 due**", key: homework-5-due}
       - {text: "**Homework 6 released**", key: homework-6-release}
       - {key: worksheet-19, show: false}
 
@@ -355,6 +354,7 @@ weeks:
       - "[Lab 9][lab9]: walks in graphs"
     fri:
       - "[Tree traversal][ttrav] [trees]{.module}"
+      - {text: "**Homework 5 due**", key: homework-5-due}
       - {key: worksheet-24, show: false}
       - {text: "**Worksheet 25** given out (optional practice on binary trees and [expression trees][etree], not graded)", key: worksheet-25}
 

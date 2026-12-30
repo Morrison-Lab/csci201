@@ -45,9 +45,6 @@ dates:
   worksheet-4:
     long: "Wednesday, January 13"
     short: "Wednesday, Jan 13"
-  homework-1-due:
-    long: "Friday, January 15"
-    short: "Friday, Jan 15"
   homework-2-release:
     long: "Friday, January 15"
     short: "Friday, Jan 15"
@@ -60,15 +57,15 @@ dates:
   mlk-day:
     long: "Monday, January 18"
     short: "Monday, Jan 18"
+  homework-1-due:
+    long: "Wednesday, January 20"
+    short: "Wednesday, Jan 20"
   lab-2-due:
     long: "Wednesday, January 20"
     short: "Wednesday, Jan 20"
   worksheet-6:
     long: "Wednesday, January 20"
     short: "Wednesday, Jan 20"
-  homework-2-due:
-    long: "Friday, January 22"
-    short: "Friday, Jan 22"
   worksheet-7:
     long: "Friday, January 22"
     short: "Friday, Jan 22"
@@ -78,6 +75,9 @@ dates:
   worksheet-8:
     long: "Monday, January 25"
     short: "Monday, Jan 25"
+  homework-2-due:
+    long: "Wednesday, January 27"
+    short: "Wednesday, Jan 27"
   worksheet-10:
     long: "Wednesday, January 27"
     short: "Wednesday, Jan 27"
@@ -153,9 +153,6 @@ dates:
   worksheet-18:
     long: "Wednesday, February 24"
     short: "Wednesday, Feb 24"
-  homework-5-due:
-    long: "Friday, February 26"
-    short: "Friday, Feb 26"
   homework-6-release:
     long: "Friday, February 26"
     short: "Friday, Feb 26"
@@ -171,6 +168,9 @@ dates:
   worksheet-23:
     long: "Wednesday, March 3"
     short: "Wednesday, Mar 3"
+  homework-5-due:
+    long: "Friday, March 5"
+    short: "Friday, Mar 5"
   worksheet-24:
     long: "Friday, March 5"
     short: "Friday, Mar 5"
