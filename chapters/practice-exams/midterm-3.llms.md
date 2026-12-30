@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees, with solutions
 
 Published
 
-Last modified: 2026-12-30 01:17:47 (PST)
+Last modified: 2026-12-30 10:54:11 (PST)
 
 This practice exam has the length and point total of Midterm 3: 23 exercises worth 52 points, to finish in 50 minutes. It covers the same topics, and its exercises are new ones of the same kinds. It is not graded.
 
@@ -22,16 +22,16 @@ Exercises 1 to 6 are worth 2 points each. Circle one answer for each.
 >
 > **Exercise 1 (Symmetric but not transitive (2 points))**  
 >
-> Which [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) $R$ on the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\mathbb{Z}$ of [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation) but not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive)?
+> Which [relation](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation) $R$ on the [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) $\mathbb{Z}$ of [integers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation) but not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive)?
 >
 > 1.  $a \mathrel{R} b$ if $a \le b$
-> 2.  $a \mathrel{R} b$ if $a + b$ is [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd)
+> 2.  $a \mathrel{R} b$ if $a + b$ is [odd](https://morrison-lab.github.io/mcs/chapters/sets.html#def-odd)
 > 3.  $a \mathrel{R} b$ if $a - b$ is even
 > 4.  $a \mathrel{R} b$ if $a$ [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) $b$
 
 > **NOTE:**
 >
-> *Solution 1*. (b). It is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation), since $a + b = b + a$. It is not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive): $0 + 1$ and $1 + 2$ are [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd), but $0 + 2$ is even, so $0 \mathrel{R} 1$ and $1 \mathrel{R} 2$ but not $0 \mathrel{R} 2$. The other options fail:
+> *Solution 1*. (b). It is [symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation), since $a + b = b + a$. It is not [transitive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-transitive): $0 + 1$ and $1 + 2$ are [odd](https://morrison-lab.github.io/mcs/chapters/sets.html#def-odd), but $0 + 2$ is even, so $0 \mathrel{R} 1$ and $1 \mathrel{R} 2$ but not $0 \mathrel{R} 2$. The other options fail:
 >
 > - **(a)** It is transitive but not symmetric: $1 \le 2$ but $2 \not\le 1$.
 > - **(c)** It is symmetric and transitive (it is an [equivalence relation](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html#def-equivalence-relation)).
@@ -52,7 +52,7 @@ Exercises 1 to 6 are worth 2 points each. Circle one answer for each.
 
 > **NOTE:**
 >
-> *Solution 2*. (c). It is [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective): $7 - n = 7 - m$ gives $n = m$. It is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective): for any [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $k$, $f(7 - k) = 7 - (7 - k) = k$. The other options fail:
+> *Solution 2*. (c). It is [injective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-injective): $7 - n = 7 - m$ gives $n = m$. It is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective): for any [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) $k$, $f(7 - k) = 7 - (7 - k) = k$. The other options fail:
 >
 > - **(a)** It is injective but not surjective: no integer $n$ has $2 n = 1$.
 > - **(b)** It is neither: $f(1) = f(-1)$, and no integer $n$ has $n^2 = -1$.
@@ -174,7 +174,7 @@ Show your work and give reasons for each answer.
 >
 > **[Reflexive](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-reflexive).** Let $a \in \mathbb{Z}$. Then $a + 2 a = 3 a$, which $3$ [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides), so $a \sim a$.
 >
-> **[Symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation).** Let $a, b \in \mathbb{Z}$ with $a \sim b$, so $a + 2 b = 3 k$ for some [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $k$. Then
+> **[Symmetric](https://morrison-lab.github.io/dsc/chapters/relation-properties.html#def-symmetric-relation).** Let $a, b \in \mathbb{Z}$ with $a \sim b$, so $a + 2 b = 3 k$ for some [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) $k$. Then
 >
 > $$b + 2 a = 3 (a + b) - (a + 2 b) = 3 (a + b) - 3 k = 3 (a + b - k),$$
 >
@@ -200,7 +200,7 @@ Show your work and give reasons for each answer.
 >
 > *Solution 8*. $-5, -2, 1, 4, 7, 10$.
 >
-> $b \in [1]$ when $1 \sim b$, that is, when $3$ [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) $1 + 2 b$. Since $1 + 2 b = 3 b - (b - 1)$, that happens exactly when $3$ divides $b - 1$: the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $[1]$ are the [integers](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $3 k + 1$.
+> $b \in [1]$ when $1 \sim b$, that is, when $3$ [divides](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides) $1 + 2 b$. Since $1 + 2 b = 3 b - (b - 1)$, that happens exactly when $3$ divides $b - 1$: the [elements](https://morrison-lab.github.io/mcs/chapters/sets.html#def-element) of $[1]$ are the [integers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) $3 k + 1$.
 >
 > Full credit needs all six elements and no others.
 >
@@ -232,7 +232,7 @@ Show your work and give reasons for each answer.
 >
 > $$g(-n, n) = 2 (-n) + 3 n = n.$$
 >
-> So every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) is a value of $g$, and $g$ is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective).
+> So every [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) is a value of $g$, and $g$ is [surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective).
 >
 > Full credit needs an arbitrary integer $n$, a pair of integers that $g$ sends to $n$, and the check. Any other pair $(a, b)$ of integers with $2 a + 3 b = n$ is fine, such as $(2 n, -n)$.
 >
@@ -326,11 +326,11 @@ Show your work and give reasons for each answer.
 
 > **NOTE:**
 >
-> **Exercise 16 (Bipartite or not (2 points))** Is the [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ above [bipartite](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-bipartite)? If it is, give the two [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices. If it is not, give a [cycle](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) of [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) length.
+> **Exercise 16 (Bipartite or not (2 points))** Is the [graph](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) $G$ above [bipartite](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-bipartite)? If it is, give the two [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) of vertices. If it is not, give a [cycle](https://morrison-lab.github.io/dsc/chapters/walks.html#def-graph-cycle) of [odd](https://morrison-lab.github.io/mcs/chapters/sets.html#def-odd) length.
 
 > **NOTE:**
 >
-> *Solution 16*. Yes: $V_1 = {\mathopen{}\left\{b, c, d, g\right\}\mathclose{}}$ and $V_2 = {\mathopen{}\left\{a, e, f\right\}\mathclose{}}$. Every edge, $df$, $da$, $fb$, $fg$, $ac$, $be$, $ce$ and $ge$, has one end in each [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). These are the vertices at even and at [odd](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-odd) [distance](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-graph-distance) from $d$ in the [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs).
+> *Solution 16*. Yes: $V_1 = {\mathopen{}\left\{b, c, d, g\right\}\mathclose{}}$ and $V_2 = {\mathopen{}\left\{a, e, f\right\}\mathclose{}}$. Every edge, $df$, $da$, $fb$, $fg$, $ac$, $be$, $ce$ and $ge$, has one end in each [set](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set). These are the vertices at even and at [odd](https://morrison-lab.github.io/mcs/chapters/sets.html#def-odd) [distance](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-graph-distance) from $d$ in the [breadth-first search](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-bfs).
 >
 > Full credit needs the two sets, and a check of every edge or the reason they work.
 >

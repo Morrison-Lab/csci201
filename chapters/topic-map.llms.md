@@ -6,7 +6,7 @@ The topics of CSCI 201 build on each other
 
 Published
 
-Last modified: 2026-12-30 01:17:47 (PST)
+Last modified: 2026-12-30 10:54:11 (PST)
 
 This page shows how the topics of CSCI 201 build on each other. Its topics fall into a few threads, each drawn below: logic and proof, the discrete structures ([sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [relations](https://morrison-lab.github.io/dsc/chapters/relations.html#def-binary-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) and automata), and recursion, which runs from [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) to [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) in Racket. The diagrams show where the threads meet. [Connecting CSCI 201 to Other Courses](../chapters/course-connections.llms.md) shows how the same topics build on earlier courses and feed later ones. For the finest detail, the [dependency tree](https://morrison-lab.github.io/mcs/dependency-tree.html) of the [Math for Computer Science](https://morrison-lab.github.io/mcs/) notes draws every definition and [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in those notes and the results each one uses.
 
@@ -25,9 +25,9 @@ Click a module to open its notes.
 %%{init: {"flowchart": {"curve": "linear"}}}%%
 flowchart TB
   m_fp["1. Functional Programming"]
-  m_logic["2. Logic"]
-  m_proofs["3. Proofs"]
-  m_sets["4. Sets"]
+  m_sets["2. Sets"]
+  m_logic["3. Logic"]
+  m_proofs["4. Proofs"]
   m_functions["5. Functions"]
   m_induction["6. Induction and Recursion"]
   m_growth["7. Recurrences and Growth"]
@@ -37,12 +37,12 @@ flowchart TB
   m_automata["11. State Machines and Automata"]
   m_fp --> m_induction
   m_fp --> m_trees
-  m_logic --> m_proofs
-  m_logic --> m_sets
-  m_proofs --> m_sets
-  m_proofs --> m_induction
+  m_sets --> m_logic
+  m_sets --> m_proofs
   m_sets --> m_functions
   m_sets --> m_relations
+  m_logic --> m_proofs
+  m_proofs --> m_induction
   m_functions --> m_induction
   m_functions --> m_growth
   m_functions --> m_relations
@@ -52,11 +52,13 @@ flowchart TB
   m_relations --> m_graphs
   m_graphs --> m_trees
   m_graphs --> m_automata
+  m_fp ~~~ m_logic
   m_fp ~~~ m_proofs
-  m_fp ~~~ m_sets
+  m_fp ~~~ m_functions
+  m_fp ~~~ m_relations
+  style m_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_logic fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_proofs fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
-  style m_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_functions fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_induction fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style m_growth fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
@@ -65,9 +67,9 @@ flowchart TB
   style m_graphs fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   style m_trees fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   style m_automata fill:#FCE6CF,stroke:#E65100,stroke-width:2px
+  click m_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
   click m_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
   click m_proofs "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
-  click m_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
   click m_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click m_induction "https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction" "Open the notes" _blank
   click m_growth "https://morrison-lab.github.io/mcs/chapters/recurrences-growth.html#sec-recurrence-relations" "Open the notes" _blank
@@ -99,6 +101,7 @@ flowchart TB
   t_proof_direct["direct proofs"]
   t_proof_contrapositive["contrapositive proofs"]
   t_proof_contradiction["proofs by contradiction"]
+  t_set_proofs["proofs with sets"]
   t_logic --> t_predicates
   t_predicates --> t_proof_direct
   t_proof_direct --> t_proof_contrapositive
@@ -106,16 +109,21 @@ flowchart TB
   t_logic -.-> t_proof_direct
   t_logic -.-> t_proof_contrapositive
   t_logic -.-> t_proof_contradiction
+  t_predicates -.-> t_set_proofs
+  t_logic -.-> t_set_proofs
+  t_proof_direct -.-> t_set_proofs
   style t_logic fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_predicates fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_proof_direct fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_proof_contrapositive fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_proof_contradiction fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
+  style t_set_proofs fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   click t_logic "https://morrison-lab.github.io/mcs/chapters/propositional-logic.html" "Open the notes" _blank
   click t_predicates "https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html" "Open the notes" _blank
   click t_proof_direct "https://morrison-lab.github.io/mcs/chapters/direct-proof.html" "Open the notes" _blank
   click t_proof_contrapositive "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
   click t_proof_contradiction "https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html" "Open the notes" _blank
+  click t_set_proofs "https://morrison-lab.github.io/mcs/chapters/set-proofs.html" "Open the notes" _blank
 ```
 
 Figure 2: The topics of the logic and proof thread, with an arrow from each topic to the topics that build on it.
@@ -126,19 +134,15 @@ Figure 2: The topics of the logic and proof thread, with an arrow from each top
 %% generated by tools/course_connections.py from data/course-connections.yml; do not edit
 flowchart TB
   t_sets["sets"]
-  t_set_proofs["proofs with sets"]
   t_functions["functions"]
   t_relations["relations"]
   t_sets --> t_functions
   t_functions --> t_relations
-  t_sets --> t_set_proofs
   t_sets -.-> t_relations
   style t_sets fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
-  style t_set_proofs fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_functions fill:#DCEAF9,stroke:#1565C0,stroke-width:2px
   style t_relations fill:#FCE6CF,stroke:#E65100,stroke-width:2px
   click t_sets "https://morrison-lab.github.io/mcs/chapters/sets.html" "Open the notes" _blank
-  click t_set_proofs "https://morrison-lab.github.io/mcs/chapters/set-proofs.html" "Open the notes" _blank
   click t_functions "https://morrison-lab.github.io/mcs/chapters/functions.html" "Open the notes" _blank
   click t_relations "https://morrison-lab.github.io/dsc/chapters/relations.html" "Open the notes" _blank
 ```
@@ -245,8 +249,7 @@ Each item says how the later topic uses the earlier one.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html): A predicate becomes a proposition once each of its variables is given a value or quantified.
 - [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html): Most theorems are quantified conditionals, and a direct proof assumes the hypothesis about an arbitrary element.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [contrapositive proofs](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html) and [proofs by contradiction](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html): A proof is a chain of inference rules and logical equivalences applied to propositions.
-- [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Union, intersection and complement are defined by or, and and not.
-- [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [sets](https://morrison-lab.github.io/mcs/chapters/sets.html): Set-builder notation defines a set by a predicate, and a subset is defined by a quantified conditional.
+- [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html) to [proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html): A subset claim is a quantified conditional about the elements of the two sets.
 - [propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html) and [direct proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html) to [proofs with sets](https://morrison-lab.github.io/mcs/chapters/set-proofs.html): A set identity is proved by turning it into the matching logical equivalence, and a subset claim by a direct proof of its conditional.
 
 #### From Proofs
@@ -258,6 +261,7 @@ Each item says how the later topic uses the earlier one.
 #### From Sets
 
 - [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [functions](https://morrison-lab.github.io/mcs/chapters/functions.html): A function assigns to each element of one set, its domain, one element of another set, its codomain.
+- [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [predicates and quantifiers](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html): The domain of a predicate is a set, and a quantifier ranges over that set.
 - [sets](https://morrison-lab.github.io/mcs/chapters/sets.html) to [relations](https://morrison-lab.github.io/dsc/chapters/relations.html): A relation is a set of ordered pairs, a subset of a Cartesian product.
 
 #### From Functions
