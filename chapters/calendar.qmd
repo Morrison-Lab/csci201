@@ -29,7 +29,7 @@ with the topics they build on.
 <!-- removed-content-ok: the sentence saying a week can build on a topic from a later week was false; no week in _week-topics.qmd does (csci201#189) -->
 Each diagram's caption says what that diagram's arrow styles and box colors mean,
 and the [Mapping the Topics](topic-map.qmd) page shows all the topics at once.
-Each week's label in the table above links to that week's entry here.
+In the calendar table, each week's label links to that week's entry here.
 A week has no diagram when its topics build on no other topic.
 
 {{< include _subfiles/calendar/_week-topics.qmd >}}
