@@ -40,12 +40,12 @@ Authoritative style guides:
   vendored from [`d-morrison/code-language-labels`](https://github.com/d-morrison/code-language-labels)),
   and `Morrison-Lab/rainbow-parens`, which colors matching brackets by nesting depth in HTML math and code
   (from [`Morrison-Lab/rainbow-parens`](https://github.com/Morrison-Lab/rainbow-parens);
-  update it with `quarto add Morrison-Lab/rainbow-parens`, not by hand),
+  the weekly file sync updates it here),
   and `Morrison-Lab/racket-doc-links`, which links Racket names to their definitions in the [Racket documentation](https://docs.racket-lang.org/), as `code-link` does for R:
   names in inline code in every format, and names in racket code blocks in HTML and revealjs only;
   a name the page binds with one of the forms listed in [its README](https://github.com/Morrison-Lab/racket-doc-links#readme) is not linked (it expands no macros)
   (from [`Morrison-Lab/racket-doc-links`](https://github.com/Morrison-Lab/racket-doc-links);
-  update it with `quarto add Morrison-Lab/racket-doc-links`, not by hand).
+  the weekly file sync updates it here).
   Since v0.2.0 it also links Python library names in python code blocks to the [Python documentation](https://docs.python.org/3/) the same way
 - `tools/install-extensions.py`, `tools/install_extensions/` --- `pre-render` step that fetches `coatless-quarto/custom-callout` at a pinned commit, which is [under the AGPL 3.0 (csci201#32)](https://github.com/Morrison-Lab/csci201/issues/32), so it is not vendored.
   Vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit them here; edit them in qwt).
@@ -56,13 +56,19 @@ Authoritative style guides:
 - `references.bib` --- BibTeX bibliography
 - `agent-notes/` --- the CSCI 201 Claude project's memory notes and saved reference extracts (Markdown, not rendered);
   working notes to verify before acting on them
-- `offwhite.scss`, `theme-picker.html` --- the website's Light / Off-white / Parchment / Dark theme dropdown (`theme-picker.html` builds it, `offwhite.scss` styles the two tinted palettes); the choice is saved under `mln-theme`, shared with the slides and with the other sites on this origin
+- `offwhite.scss`, `theme-picker.html` --- the website's Light / Off-white / Parchment / Dark theme dropdown (`theme-picker.html` builds it, `offwhite.scss` styles the two tinted palettes);
+  the choice is saved under `lds-theme` (reading the older `mln-theme` as a fallback).
+  The slides and the other sites on this origin share it.
+  The weekly file sync (`.github/workflows/sync-site-scaffolding.yml`)
+  copies both from qwt, with `anchor-landing.html`, `anchor-index.py`, `revealjs-html-links.lua`, and `qwt-reveal-toggle.html`:
+  edit them in [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt), not here
 - `page-navigation.html` --- HTML include (`format.html.include-after-body`) that adds floating previous/next arrows in the page margins and fixes navbar highlighting now that Home is in the sidebar; vendored from `Morrison-Lab/lbt` (a private repo, so not linked)
 - `anchor-landing.html` --- HTML include (`format.html.include-after-body`) that keeps the reader's place while equations and images change the page height
-  (the same file as in `Morrison-Lab/lds`)
+  (the same file as in `Morrison-Lab/lds`).
+  It also sends a link to an id that moved to another page on to that page, by looking the id up in `anchor-index.json`
 - `anchor-index.py` --- vendored from [`Morrison-Lab/qwt`](https://github.com/Morrison-Lab/qwt) by `.github/workflows/sync-site-scaffolding.yml` (do not edit it here).
 - `_extensions/Morrison-Lab/qwx/` --- the lab's shared filters, from [`Morrison-Lab/qwx`](https://github.com/Morrison-Lab/qwx) (do not edit them here;
-  fix them in qwx and run `quarto update Morrison-Lab/qwx`).
+  fix them in qwx, and the weekly file sync brings the change here).
   This site lists three of them by path in `_quarto.yml`.
   `slide-room.lua` leaves room below the last line of a scrolling slide.
   `a11y.lua` adds the fixes of the [WCAG 2.1 AA audit](https://github.com/Morrison-Lab/csci201/issues/203) to HTML pages.
