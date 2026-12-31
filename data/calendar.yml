@@ -194,6 +194,8 @@ readings:
 # The notes chapters each homework covers, by link name.
 # Each must be linked by a class on or before the homework's `due` date;
 # data/readings.json lists them, with their book sections, for the homework in mcsg.
+# A homework is due at least 4 days after the first class on its last new topic (csci201#335);
+# `short-gap` gives the reason when one is not.
 homework:
   - {name: Homework 1, id: homework-1, due: homework-1-due,
      covers: [sets, card, setops, subs, setprod, prop, pq, eqv, wf]}
@@ -381,7 +383,6 @@ weeks:
       - {key: worksheet-21, show: false}
     wed:
       - "[Finite automata][dfa] and [state-transition tables][tt] [automata]{.module}"
-      - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - "**Review** (second half)"
       - {key: worksheet-22, show: false}
     lab:
@@ -396,3 +397,4 @@ finals:
     - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
     - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
     - {text: "**Lab 10 due** {day} (Thursday lab) or {day:lab-10-due-13746} (Friday lab)", key: lab-10-due, date: 2027-03-15}
+    - {text: "**Homework 6 due** {day} (no extension)", key: homework-6-due, date: 2027-03-15}

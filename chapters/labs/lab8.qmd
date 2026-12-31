@@ -19,7 +19,7 @@ In this lab you store a [relation](@mcs:def-relation) in Racket as a [list](@mcs
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- Mathematical definitions: relations stored as lists of pairs.
+- Mathematical [definitions](@mcs:def-definition): relations stored as lists of pairs.
 - [Functional style](@ifp:def-functional-programming): Racket functions on relations.
 
 ## Before you start

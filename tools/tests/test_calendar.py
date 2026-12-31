@@ -118,6 +118,46 @@ class TestCheckLabSections(unittest.TestCase):
         self.check("wed", "wed")
 
 
+class TestCheckHomeworkGap(unittest.TestCase):
+    """Homework comes at least 4 days after its last topic, or says why not."""
+
+    LINKS = {"first": "https://example.org/first.html",
+             "last": "https://example.org/last.html",
+             "last-section": "https://example.org/last.html#sec-part"}
+    DUE = dt.date(2027, 2, 12)
+
+    def check(self, gap, covers=("first", "last"), **fields):
+        """Teach the last topic `gap` days before the homework is due."""
+        last = self.DUE - dt.timedelta(days=gap)
+        taught = [(dt.date(2027, 1, 6), "first"), (last, "last")]
+        homework = {"name": "Homework 4", "due": "due",
+                    "covers": list(covers), **fields}
+        course_calendar.check_homework_gap(
+            {"links": self.LINKS, "homework": [homework]},
+            {"due": self.DUE}, taught)
+
+    def test_three_days_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "Homework 4.*3 days later"):
+            self.check(3)
+
+    def test_four_days_pass(self):
+        self.check(4)
+
+    def test_a_reason_allows_a_short_gap(self):
+        self.check(0, **{"short-gap": "the midterm comes next"})
+
+    def test_a_reason_with_a_long_gap_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "remove its `short-gap`"):
+            self.check(4, **{"short-gap": "the midterm comes next"})
+
+    def test_a_section_link_counts_for_its_page(self):
+        with self.assertRaisesRegex(ValueError, "0 days later"):
+            self.check(0, covers=["last-section"])
+
+    def test_a_topic_the_homework_does_not_cover_is_ignored(self):
+        self.check(0, covers=["first"])
+
+
 class TestCheckLabDue(unittest.TestCase):
     """Each lab's due dates give both sections the same time."""
 
