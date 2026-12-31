@@ -42,7 +42,13 @@ Prerequisites
 #### Sections {.unnumbered #sections}
 
 Each section pairs a lecture time with a lab time.
-Attend the lecture and the lab of the section you registered for.
+You are welcome to attend either section's lecture,
+but students registered in that section get seats first.
+If the room is full, go to your own section's lecture.
+Take [Quiz 0](#quiz-0) and every [exam](#exams) with your own section.
+Go to your own section's lab.
+Attending the other lab [requires permission](#labs).
+<!-- removed-content-ok: the old rule, one lecture per section, is replaced (csci201#358); the lab rule is kept above -->
 
 {{< slidebreak >}}
 
