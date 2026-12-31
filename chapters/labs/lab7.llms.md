@@ -6,7 +6,7 @@ Multiplication in the Natural Number Game
 
 Published
 
-Last modified: 2026-12-30 19:59:28 (PST)
+Last modified: 2026-12-30 20:18:07 (PST)
 
 CSCI 201, Winter 2027. Week 7 lab.
 
