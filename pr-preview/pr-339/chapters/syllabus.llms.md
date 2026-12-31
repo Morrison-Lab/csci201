@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-30 16:02:14 (PST)
+Last modified: 2026-12-30 18:47:58 (PST)
 
 > **NOTE:**
 >
@@ -302,8 +302,8 @@ The topics and dates of future lectures may change. The [course calendar](../cha
 | [7](../chapters/calendar.llms.md#week-7) | Feb 15–19 | [Relations](https://morrison-lab.github.io/dsc/chapters/relations.html) and [their properties](https://morrison-lab.github.io/dsc/chapters/relation-properties.html) | **Midterm 2**, Wednesday, Feb 17; Lab 7 (the Natural Number Game, in [Lean](https://lean-lang.org/)) | Epp sections 1.3 and 8.1–8.3; Fleck chapter 6; Rosen sections 9.1, 9.3, and 9.5 |
 | [8](../chapters/calendar.llms.md#week-8) | Feb 22–26 | [Equivalence relations](https://morrison-lab.github.io/dsc/chapters/equivalence-relations.html); [functions](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html), [their inverses and composition](https://morrison-lab.github.io/dsc/chapters/inverse-functions.html), and [counting](https://morrison-lab.github.io/mcs/chapters/counting.html); [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html), [their representations](https://morrison-lab.github.io/dsc/chapters/special-graphs.html), [connectivity](https://morrison-lab.github.io/dsc/chapters/walks.html#sec-connected) , and [graph search](https://morrison-lab.github.io/dsc/chapters/graph-search.html) | Lab 8 | Epp sections 1.4, 4.9, 9.1–9.2, 9.4, and 10.1–10.3; Fleck chapter 9; Rosen sections 6.1–6.2 and 10.1–10.4 |
 | [9](../chapters/calendar.llms.md#week-9) | Mar 1–5 | [Graph search](https://morrison-lab.github.io/dsc/chapters/graph-search.html), continued; [Euler circuits and Hamiltonian cycles](https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html); [trees](https://morrison-lab.github.io/dsc/chapters/trees.html), [rooted trees](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html), [binary trees](https://morrison-lab.github.io/dsc/chapters/binary-trees.html), and [tree traversal](https://morrison-lab.github.io/dsc/chapters/tree-traversals.html); optionally, [expression trees](https://morrison-lab.github.io/dsc/chapters/expression-trees.html) | Lab 9; Homework 5 | Epp sections 10.4–10.6; Fleck chapter 14; Rosen sections 11.1–11.3 |
-| [10](../chapters/calendar.llms.md#week-10) | Mar 8–12 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with their [state-transition tables](https://morrison-lab.github.io/dsc/chapters/transition-tables.html) | Lab 10; Homework 6; **Midterm 3**, Friday, Mar 12 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
-| Finals | Mar 15–19 |  | **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
+| [10](../chapters/calendar.llms.md#week-10) | Mar 8–12 | [State machines](https://morrison-lab.github.io/dsc/chapters/automata.html) and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html), with their [state-transition tables](https://morrison-lab.github.io/dsc/chapters/transition-tables.html) | Lab 10; **Midterm 3**, Friday, Mar 12 | Epp section 12.2; Fleck chapter 19; Rosen sections 13.2–13.3 |
+| Finals | Mar 15–19 |  | Homework 6; **Final exam** (optional): Tuesday, Mar 16 (CRN 13746) or Thursday, Mar 18 (CRN 13748), 10:30am–12:30pm |  |
 
 If a midterm’s date changes, I will announce the change at least two weeks before that exam is given.
 
@@ -572,7 +572,7 @@ Canvas lists every due date.
 
 &nbsp;
 
-- The last homework, Homework 6, is due on Wednesday, March 10, at 10pm, before finals week, and has no extension.
+- The last homework, Homework 6, is due on Monday, March 15, at 10pm, the first day of finals week, and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
 
 Please talk to me *in advance* if you need an accommodation or an extension; the day an assignment is due is too late. If you miss a deadline or an exam because of a medical emergency, contact me as soon as possible to discuss arrangements.
