@@ -13,7 +13,7 @@ Canvas lists every due date.
 {{< slidebreak >}}
 
 - The last homework, Homework 6, is due on {{< var dates.homework-6-due.long >}}, at 10pm,
-  before finals week,
+  the first day of finals week,
   and has no extension.
 - Lab deliverables are due as described under [Labs](#labs).
 

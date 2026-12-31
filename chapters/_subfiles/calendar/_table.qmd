@@ -94,10 +94,8 @@
 | Mar 7 -- Mar 13          |                              | tables][tt]                  | 3                            |                              |
 |                          | **Lab 9 due** (Friday lab    | [automata]{.module}          |                              |                              |
 |                          | section: Tuesday, Mar 9)     |                              | Optional, ungraded practice: |                              |
-|                          |                              | **Homework 6 due** (no       | [Lab 10][lab10], binary      |                              |
-|                          |                              | extension)                   | search trees                 |                              |
-|                          |                              |                              |                              |                              |
-|                          |                              | **Review** (second half)     |                              |                              |
+|                          |                              | **Review** (second half)     | [Lab 10][lab10], binary      |                              |
+|                          |                              |                              | search trees                 |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
 |                          | schedule](https://registrar.wwu.edu/calendars/finals):                                                                    |
@@ -105,6 +103,8 @@
 |                          | Section 13746 (11:00 lecture): **Tuesday, Mar 16**                                                                        |
 |                          |                                                                                                                           |
 |                          | Section 13748 (9:00 lecture): **Thursday, Mar 18**                                                                        |
+|                          |                                                                                                                           |
+|                          | **Homework 6 due** Monday, Mar 15 (no extension)                                                                          |
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
