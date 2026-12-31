@@ -397,4 +397,5 @@ finals:
     - "[**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals schedule](https://registrar.wwu.edu/calendars/finals):"
     - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
     - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
+    # No Lab 10 due line: Lab 10 is optional, ungraded practice (csci201#337).
     - {text: "**Homework 6 due** {day} (no extension)", key: homework-6-due, date: 2027-03-15}
