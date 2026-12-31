@@ -183,9 +183,6 @@ dates:
   worksheet-21:
     long: "Monday, March 8"
     short: "Monday, Mar 8"
-  homework-6-due:
-    long: "Wednesday, March 10"
-    short: "Wednesday, Mar 10"
   worksheet-22:
     long: "Wednesday, March 10"
     short: "Wednesday, Mar 10"
@@ -193,6 +190,9 @@ dates:
     long: "Friday, March 12"
     short: "Friday, Mar 12"
   finals-start:
+    long: "Monday, March 15"
+    short: "Monday, Mar 15"
+  homework-6-due:
     long: "Monday, March 15"
     short: "Monday, Mar 15"
   lab-10-due:
