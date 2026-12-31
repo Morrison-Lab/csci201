@@ -201,11 +201,13 @@ homework:
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs, recrkt]}
   - {name: Homework 3, id: homework-3, due: homework-3-due,
      covers: [tset, setproof, ind, li]}
-  - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy],
-     short-gap: "Midterm 2 on Feb 17 tests growth rates, taught Feb 10, so the homework must come before it; the extension to Feb 14 makes 4 days"}
+  # Homework 4 needs no short-gap reason: growth rates and big-O are taught on
+  # Monday of week 6, four days before it is due (csci201#335).
+  - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
-  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt]}
+  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt],
+     short-gap: "automata are taught Mar 8 and 10; PR 342 moves Homework 6 to Euler circuits and trees instead (csci201#335)"}
 
 # What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
 exams:
@@ -315,21 +317,24 @@ weeks:
       - {key: worksheet-12, show: false}
 
   - start: 2027-02-07
+    # Growth rates come Monday, not Wednesday, so that Homework 4 gives at least
+    # four days between a class and its homework (csci201#335);
+    # the recurrences class moves to Friday, a week after the first one.
     mon:
-      - "[Recurrence relations][rr], continued [growth]{.module}"
-      - {text: "**Lab 5 due** (Friday lab section: {day:lab-5-due-13746})", key: lab-5-due}
-      - {key: worksheet-13, show: false}
-    wed:
       - "[Growth rates of functions][gro]: [big-O][asy] [growth]{.module}"
-      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
+      - {text: "**Lab 5 due** (Friday lab section: {day:lab-5-due-13746})", key: lab-5-due}
       - {key: worksheet-14, show: false}
+    wed:
+      - "[Asymptotic notation][asy] [growth]{.module}"
+      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
+      - {key: worksheet-15, show: false}
     lab:
       - "[Lab 6][lab6]: counting the work recursion does"
     fri:
-      - "[Asymptotic notation][asy] [growth]{.module}"
+      - "[Recurrence relations][rr], continued [growth]{.module}"
       - {text: "**Homework 4 due**", key: homework-4-due}
       - "**Review** (second half)"
-      - {key: worksheet-15, show: false}
+      - {key: worksheet-13, show: false}
 
   - start: 2027-02-14
     mon:
@@ -382,6 +387,7 @@ weeks:
       - {key: worksheet-21, show: false}
     wed:
       - "[Finite automata][dfa] and [state-transition tables][tt] [automata]{.module}"
+      - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - "**Review** (second half)"
       - {key: worksheet-22, show: false}
     lab:
@@ -399,4 +405,3 @@ finals:
     - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
     - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
     # No Lab 10 due line: Lab 10 is optional, ungraded practice (csci201#337).
-    - {text: "**Homework 6 due** {day} (no extension)", key: homework-6-due, date: 2027-03-15}
