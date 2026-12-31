@@ -246,10 +246,10 @@ so that `(nonzero? 5)` returns `#t` and `(nonzero? 0)` returns `#f`.
 
 ::: {#exr-lab1-8}
 
-Racket's `even?` tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) is even.
+Racket's `even?` tells you whether an [integer](@mcs:def-integers) is even.
 
 Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`,
-which takes an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $x$
+which takes an [integer](@mcs:def-integers) $x$
 and returns true
 when $x$ is both even and positive,
 so that `(even-and-positive? 8)` returns `#t` and `(even-and-positive? -4)` returns `#f`.

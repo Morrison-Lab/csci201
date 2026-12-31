@@ -1,14 +1,14 @@
 #lang racket
 
 ;; ------------------------------------------------------------
-;; Tests for Lab 5: recursion on lists
+;; Tests for Lab 4: recursion on lists
 ;; CSCI 201, Winter 2027
 ;;
-;; Put this file in the same folder as your lab5.rkt,
+;; Put this file in the same folder as your lab4.rkt,
 ;; open it in DrRacket and click Run.
 ;; If every test passes, nothing is printed;
 ;; otherwise each failing test is named.
-;; From a terminal, `raco test lab5-test.rkt` does the same
+;; From a terminal, `raco test lab4-test.rkt` does the same
 ;; and prints a count.
 ;;
 ;; A function you have not defined yet fails its own tests
@@ -17,19 +17,19 @@
 
 (require rackunit racket/runtime-path)
 
-(define-runtime-path submission-path "lab5.rkt")
+(define-runtime-path submission-path "lab4.rkt")
 
 (dynamic-require submission-path #f)
 (define submission-ns (module->namespace submission-path))
 
-;; Look up a definition in lab5.rkt.
+;; Look up a definition in lab4.rkt.
 ;; If it is missing, return a function that fails the test calling it.
 (define (lookup name)
   (namespace-variable-value
    name #t
    (lambda ()
      (lambda args
-       (fail (format "~a is not defined in lab5.rkt" name))))
+       (fail (format "~a is not defined in lab4.rkt" name))))
    submission-ns))
 
 (define sum-list (lookup 'sum-list))
