@@ -11,8 +11,12 @@ together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/d
 both submitted on Canvas.
 Each counts as one of the programming labs in the 30% above.
 To get full credit, **you must both attend lab and submit the deliverable by its deadline**,
-which will typically be 10pm on the Monday after the lab
-(or the next class day, when that Monday is a holiday).
+which is 10pm on the Monday after the lab for the Thursday lab section,
+and 10pm on that Tuesday for the Friday lab section.
+When that Monday is a holiday,
+the deadlines are Wednesday and Thursday instead.
+Both sections get the same number of days for each lab,
+and the [calendar](calendar.qmd) gives every date.
 
 - If you do not attend lab but submit the deliverable on time,
   your score is multiplied by 0.5.
