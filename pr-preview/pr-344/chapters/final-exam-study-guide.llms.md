@@ -6,7 +6,7 @@ What to be able to do, what to reread and what to practice
 
 Published
 
-Last modified: 2026-12-30 19:45:37 (PST)
+Last modified: 2026-12-30 19:51:51 (PST)
 
 The [final exam](../chapters/syllabus.llms.md#exams) is optional, and its questions come from the whole course. It is 120 minutes long, from 10:30am to 12:30pm. The 11:00 section takes it on Tuesday, March 16, and the 9:00 section takes it on Thursday, March 18. If your grade on the final is higher than the average of your three midterm grades, it replaces all three of them.
 
