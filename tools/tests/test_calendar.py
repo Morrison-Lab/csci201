@@ -119,7 +119,7 @@ class TestCheckLabSections(unittest.TestCase):
 
 
 class TestCheckHomeworkGap(unittest.TestCase):
-    """A homework comes at least 4 days after its last topic, or says why not."""
+    """Homework comes at least 4 days after its last topic, or says why not."""
 
     LINKS = {"first": "https://example.org/first.html",
              "last": "https://example.org/last.html",
