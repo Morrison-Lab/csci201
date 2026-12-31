@@ -6,7 +6,7 @@ Binary search trees
 
 Published
 
-Last modified: 2026-12-30 23:38:41 (PST)
+Last modified: 2026-12-31 01:46:58 (PST)
 
 CSCI 201, Winter 2027. Optional, ungraded practice for week 10, when the lab period is open help for any lab and for Midterm 3.
 
