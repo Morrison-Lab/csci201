@@ -197,9 +197,9 @@ why is it this way, and not some other way?
   [divides](@mcs:def-divides)
   require $c$ to be an [integer](@mcs:def-integers)?
   (What would divide what if $c$ could be any fraction?
-  Try [the exercise](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#exr-divides-fraction).)
+  Try [the exercise](@mcs:exr-divides-fraction).)
 - Why does the definition of
-  [prime](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime)
+  [prime](@mcs:def-prime)
   leave out $1$?
   (Try [the exercise](https://morrison-lab.github.io/mcs/chapters/induction.html#exr-one-not-prime).)
 - Why is the

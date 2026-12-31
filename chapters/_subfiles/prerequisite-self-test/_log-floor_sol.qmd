@@ -12,6 +12,6 @@ That count is why [logarithms](https://morrison-lab.github.io/mcs/chapters/growt
 for example as the number of steps of binary search.
 To review,
 read the definitions of [a logarithm](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm)
-and [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor).
+and [the floor](@mcs:def-floor).
 
 :::
