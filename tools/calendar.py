@@ -37,6 +37,7 @@ import yaml
 
 from course_calendar.config import (
     COVERAGE, DATA, DATES, READINGS, ROOT, SCHEDULE, TABLE, VARIABLES, WEEK_TOPICS)
+from course_calendar.check_homework_gap import check_homework_gap
 from course_calendar.check_lab_sections import check_lab_sections
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
@@ -60,6 +61,7 @@ def main(argv=None):
     dates, rows, spans, taught, weekly, labs = collect(data)
     check_readings(data)
     check_lab_sections(data, dates, taught)
+    check_homework_gap(data, dates, taught)
     exam_links = {e["id"]: f"syllabus.qmd#{e['id']}" for e in data.get("exams") or []}
     links = {**(data.get("links") or {}), **exam_links}
     calendar = table(rows, links)

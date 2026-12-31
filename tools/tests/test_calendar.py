@@ -118,5 +118,36 @@ class TestCheckLabSections(unittest.TestCase):
         self.check("wed", "wed")
 
 
+class TestCheckHomeworkGap(unittest.TestCase):
+    """A homework is due at least four days after the class on its last new topic."""
+
+    TOPIC = "https://morrison-lab.github.io/dsc/chapters/graph-search.html"
+
+    def check(self, topic_day, due_day, due_week=2):
+        """Teach one topic in week 1 on `topic_day`, and set the homework due in week `due_week` on `due_day`."""
+        weeks = [{"start": dt.date(2027, 2, 21), topic_day: ["[Search][gsearch]"]},
+                 {"start": dt.date(2027, 2, 28)}]
+        weeks[due_week - 1].setdefault(due_day, []).append({"text": "Due", "key": "due"})
+        data = {"term": {"first-day": dt.date(2027, 1, 5), "last-day": dt.date(2027, 3, 19)},
+                "links": {"gsearch": self.TOPIC}, "weeks": weeks,
+                "homework": [{"name": "Homework 5", "id": "hw", "due": "due", "covers": ["gsearch"]}]}
+        dates, _, _, taught, _, _ = course_calendar.collect(data)
+        course_calendar.check_homework_gap(data, dates, taught)
+
+    def test_friday_topic_due_monday_fails(self):
+        with self.assertRaisesRegex(ValueError, "Homework 5.*only 3 day"):
+            self.check("fri", "mon")
+
+    def test_monday_topic_due_friday_passes(self):
+        self.check("mon", "fri", due_week=1)
+
+    def test_monday_topic_due_wednesday_same_week_fails(self):
+        with self.assertRaisesRegex(ValueError, "only 2 day"):
+            self.check("mon", "wed", due_week=1)
+
+    def test_friday_topic_due_next_friday_passes(self):
+        self.check("fri", "fri")
+
+
 if __name__ == "__main__":
     unittest.main()
