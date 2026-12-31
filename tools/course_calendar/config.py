@@ -27,3 +27,4 @@ COLUMNS = [
 ]
 FIRST_WIDTH = 26  # characters between the pipes of the week column
 DAY_WIDTH = 30  # characters between the pipes of each day column
+MIN_HOMEWORK_GAP = 4  # days from a homework's last new topic to its due date (csci201#335)

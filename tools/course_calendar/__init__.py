@@ -23,7 +23,9 @@ from .cell_lines import cell_lines
 from .row_text import row_text
 from .table import table
 from .check_links import check_links
+from .last_new_topic import last_new_topic
 from .check_lab_sections import check_lab_sections
+from .check_homework_gap import check_homework_gap
 from .check_schedule import check_schedule
 from .dates_yaml import dates_yaml
 from .variables_yaml import variables_yaml
@@ -52,7 +54,9 @@ __all__ = [
     "row_text",
     "table",
     "check_links",
+    "last_new_topic",
     "check_lab_sections",
+    "check_homework_gap",
     "check_schedule",
     "dates_yaml",
     "variables_yaml",
