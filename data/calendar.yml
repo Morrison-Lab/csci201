@@ -206,7 +206,8 @@ homework:
      short-gap: "Midterm 2 on Feb 17 tests growth rates, taught Feb 10, so the homework must come before it; the extension to Feb 14 makes 4 days"}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
-  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt]}
+  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt],
+     short-gap: "automata are taught Mar 8 and 10; PR 342 moves Homework 6 to Euler circuits and trees instead (csci201#335)"}
 
 # What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
 exams:
@@ -381,6 +382,7 @@ weeks:
       - {key: worksheet-21, show: false}
     wed:
       - "[Finite automata][dfa] and [state-transition tables][tt] [automata]{.module}"
+      - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - "**Review** (second half)"
       - {key: worksheet-22, show: false}
     lab:
@@ -395,4 +397,3 @@ finals:
     - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
     - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
     - {text: "**Lab 10 due** {day} (Thursday lab) or {day:lab-10-due-13746} (Friday lab)", key: lab-10-due, date: 2027-03-15}
-    - {text: "**Homework 6 due** {day} (no extension)", key: homework-6-due, date: 2027-03-15}
