@@ -2,7 +2,7 @@
 
 Weekly labs give hands-on programming practice,
 with a TA available to answer questions during the lab period.
-Labs 4 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4),
+Labs 5 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4),
 which runs in a web browser;
 the other labs use Racket.
 The deliverable for each of those two labs is the game's progress file,

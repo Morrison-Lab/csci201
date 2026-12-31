@@ -21,5 +21,5 @@ Each Racket lab's page links its starter file,
 which you complete and submit on Canvas,
 and its test file,
 which checks your work in DrRacket.
-Labs [4](labs/lab4.qmd) and [7](labs/lab7.qmd) use a game that runs in a web browser instead,
+Labs [5](labs/lab5.qmd) and [7](labs/lab7.qmd) use a game that runs in a web browser instead,
 and their pages say what to submit.

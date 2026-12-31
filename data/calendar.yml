@@ -275,7 +275,8 @@ weeks:
       - "**Review** in the second half of class"
       - {key: worksheet-10, show: false}
     lab:
-      - "[Lab 4][lab4]: induction in the Natural Number Game"
+      # Labs 4 and 5 traded places (csci201#337), so the lab before Midterm 1 practices one of its topics.
+      - "[Lab 4][lab4]: recursion on [lists][lst]"
     fri:
       - {text: "**Midterm 1**", key: midterm-1}
       - {text: "**Homework 3 released**", key: homework-3-release}
@@ -290,7 +291,7 @@ weeks:
       - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
-      - "[Lab 5][lab5]: recursion on [lists][lst]"
+      - "[Lab 5][lab5]: induction in the Natural Number Game"
     fri:
       - "[Recurrence relations][rr] [growth]{.module}"
       - {text: "**Homework 3 due**", key: homework-3-due}
