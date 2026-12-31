@@ -40,8 +40,8 @@
 |                          |                              |                              |                              |                              |
 |                          |                              | **Homework 1 due**           |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| [**Week 4**](#week-4)    | [Mathematical                | [Mathematical                | [Lab 4][lab4]: induction in  | [**Midterm                   |
-|                          | induction][ind]              | induction][ind], continued   | the Natural Number Game      | 1**][exam-midterm-1]         |
+| [**Week 4**](#week-4)    | [Mathematical                | [Mathematical                | [Lab 4][lab4]: recursion on  | [**Midterm                   |
+|                          | induction][ind]              | induction][ind], continued   | [lists][lst]                 | 1**][exam-midterm-1]         |
 | Jan 24 -- Jan 30         | [induction]{.module}         | [induction]{.module}         |                              |                              |
 |                          |                              |                              |                              | **Homework 3 released**      |
 |                          | **Lab 3 due** (Friday lab    | **Homework 2 due**           |                              |                              |
@@ -49,8 +49,8 @@
 |                          |                              | **Review** in the second     |                              |                              |
 |                          |                              | half of class                |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| [**Week 5**](#week-5)    | [Loop invariants][li]        | [Recursive functions][rec]   | [Lab 5][lab5]: recursion on  | [Recurrence relations][rr]   |
-|                          | [induction]{.module}         | [induction]{.module}         | [lists][lst]                 | [growth]{.module}            |
+| [**Week 5**](#week-5)    | [Loop invariants][li]        | [Recursive functions][rec]   | [Lab 5][lab5]: induction in  | [Recurrence relations][rr]   |
+|                          | [induction]{.module}         | [induction]{.module}         | the Natural Number Game      | [growth]{.module}            |
 | Jan 31 -- Feb 6          |                              |                              |                              |                              |
 |                          | **Lab 4 due** (Friday lab    | Mid-quarter survey opens     |                              | **Homework 3 due**           |
 |                          | section: Tuesday, Feb 2)     |                              |                              |                              |
