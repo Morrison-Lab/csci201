@@ -206,8 +206,11 @@ homework:
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
-  - {name: Homework 6, id: homework-6, due: homework-6-due, covers: [aut, dfa, tt],
-     short-gap: "automata are taught Mar 8 and 10; PR 342 moves Homework 6 to Euler circuits and trees instead (csci201#335)"}
+  # Automata are taught March 8 and 10, too late for Homework 6, so it covers
+  # Euler circuits and trees, and the automata get an optional practice sheet (csci201#335).
+  # Tree traversals (Friday, March 5) stay out, so that both lab sections meet before it is due.
+  - {name: Homework 6, id: homework-6, due: homework-6-due,
+     covers: [euler, tr, rtree, bintree]}
 
 # What each exam covers. `keys` are the exam's dated items; `covers` is Markdown.
 exams:
