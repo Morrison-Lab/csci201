@@ -6,6 +6,8 @@ Every question is optional.
 A few more optional questions need your name, so they are not on the form;
 answer them in a Canvas message to me instead.
 
+{{< slidebreak >}}
+
 In class on {{< var dates.survey-summary.long >}},
 I will show a summary of the class's answers:
 who is in the room, the goals you named,

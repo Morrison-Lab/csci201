@@ -1,3 +1,5 @@
+{{< slidebreak >}}
+
 #### Exams {.unnumbered #exams}
 
 The course has three in-class midterm exams,
@@ -12,11 +14,15 @@ which is set by the lecture time:
 and {{< var dates.final-13748.long >}} for the 9:00 section (CRN 13748),
 both 10:30am--12:30pm.
 
+{{< slidebreak >}}
+
 {{< include _subfiles/syllabus/_exam-coverage.qmd >}}
 - Each midterm lasts 50 minutes.
   Each midterm is worth 15% of the course grade,
   unless your final exam grade replaces them.
 - The final exam lasts 120 minutes.
+
+{{< slidebreak >}}
 
 The final exam is optional.
 If your grade on the final is higher than the average of your three midterm grades,
@@ -34,6 +40,8 @@ so your exam grade, worth 45% of the course grade, is 85%.
 If you score 65% on the final, or skip it,
 your midterm grades stand.
 
+{{< slidebreak >}}
+
 This rule borrows the main idea of standards-based grading
 [@buckmiller2017questioning; @elsinger2020standards]:
 your exam grade should measure how well you have mastered the course's skills
@@ -45,6 +53,8 @@ The final exam is a second chance to show your mastery of the whole course,
 after you have had time to learn from your midterms.
 Unlike full standards-based grading,
 the final replaces your midterm grades together, not one topic at a time.
+
+{{< slidebreak >}}
 
 When Midterms 1 and 2 come back,
 you will fill in a short, ungraded reflection in class,
@@ -63,6 +73,8 @@ The midterm reflections and the review sheet are adapted from the Assessment for
 (Building Educational Theory Through Enacting Reforms in STEM,
 [NSF award 2111613](https://smate.wwu.edu/better-stem-nsf-2111613)).
 :::
+
+{{< slidebreak >}}
 
 You do not bring your own notes to an exam.
 Instead, I hand out a printed note sheet with each exam,

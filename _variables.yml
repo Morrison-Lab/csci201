@@ -123,7 +123,7 @@ dates:
   lab-5-due:
     long: "Monday, February 8"
     short: "Monday, Feb 8"
-  worksheet-13:
+  worksheet-14:
     long: "Monday, February 8"
     short: "Monday, Feb 8"
   lab-5-due-13746:
@@ -132,13 +132,13 @@ dates:
   mid-quarter-survey-close:
     long: "Wednesday, February 10"
     short: "Wednesday, Feb 10"
-  worksheet-14:
+  worksheet-15:
     long: "Wednesday, February 10"
     short: "Wednesday, Feb 10"
   homework-4-due:
     long: "Friday, February 12"
     short: "Friday, Feb 12"
-  worksheet-15:
+  worksheet-13:
     long: "Friday, February 12"
     short: "Friday, Feb 12"
   presidents-day:
@@ -210,6 +210,9 @@ dates:
   lab-9-due-13746:
     long: "Tuesday, March 9"
     short: "Tuesday, Mar 9"
+  homework-6-due:
+    long: "Wednesday, March 10"
+    short: "Wednesday, Mar 10"
   worksheet-22:
     long: "Wednesday, March 10"
     short: "Wednesday, Mar 10"
@@ -219,16 +222,7 @@ dates:
   finals-start:
     long: "Monday, March 15"
     short: "Monday, Mar 15"
-  homework-6-due:
-    long: "Monday, March 15"
-    short: "Monday, Mar 15"
-  lab-10-due:
-    long: "Monday, March 15"
-    short: "Monday, Mar 15"
   final-13746:
-    long: "Tuesday, March 16"
-    short: "Tuesday, Mar 16"
-  lab-10-due-13746:
     long: "Tuesday, March 16"
     short: "Tuesday, Mar 16"
   final-13748:

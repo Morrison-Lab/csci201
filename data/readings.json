@@ -187,22 +187,26 @@
       "name": "Homework 6",
       "notes": [
         {
-          "title": "State machines",
-          "url": "https://morrison-lab.github.io/dsc/chapters/automata.html"
+          "title": "Euler circuits and Hamiltonian cycles",
+          "url": "https://morrison-lab.github.io/dsc/chapters/euler-hamiltonian.html"
         },
         {
-          "title": "Finite automata",
-          "url": "https://morrison-lab.github.io/dsc/chapters/dfa.html"
+          "title": "Trees",
+          "url": "https://morrison-lab.github.io/dsc/chapters/trees.html"
         },
         {
-          "title": "State-transition tables",
-          "url": "https://morrison-lab.github.io/dsc/chapters/transition-tables.html"
+          "title": "Rooted trees",
+          "url": "https://morrison-lab.github.io/dsc/chapters/rooted-trees.html"
+        },
+        {
+          "title": "Binary trees",
+          "url": "https://morrison-lab.github.io/dsc/chapters/binary-trees.html"
         }
       ],
       "books": {
-        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: section 12.2",
-        "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapter 19",
-        "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 13.2--13.3"
+        "epp": "Epp, *Discrete Mathematics with Applications*, 5th edition: sections 10.4--10.6",
+        "fleck": "Fleck, *Building Blocks for Theoretical Computer Science*, version 1.4: chapter 14",
+        "rosen": "Rosen, *Discrete Mathematics and Its Applications*, 8th edition: sections 11.1--11.3"
       }
     }
   }
