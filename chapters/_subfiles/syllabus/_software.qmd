@@ -15,4 +15,4 @@ use [Lean](https://lean-lang.org/), a language that checks [proofs](https://morr
 through [a game that runs in a web browser](https://adam.math.hhu.de/g/leanprover-community/nng4), with nothing to install.
 For optional, ungraded practice with proofs about [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set),
 the [Set Theory Game](https://adam.math.hhu.de/g/djvelleman/stg4) runs the same way.
-The [set proofs chapter](https://morrison-lab.github.io/mcs/chapters/set-proofs.html#rem-set-theory-game) says which of its worlds go with which sections of the notes.
+The [set proofs chapter](@mcs:rem-set-theory-game) says which of its worlds go with which sections of the notes.
