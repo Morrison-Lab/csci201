@@ -4,9 +4,10 @@
 
 
 def last_new_topic(hw, links, taught, due):
-    """Return the latest day on which a class first links one of the homework's pages.
+    """Return the latest day a class first links one of the homework's pages.
 
-    `taught` holds (day, link name) pairs, and a link to a section counts for its page.
+    `taught` holds (day, link name) pairs,
+    and a link to a section counts for its page.
     A class after `due` does not count.
     Return None when only labs teach the homework's topics.
     """

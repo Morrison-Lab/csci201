@@ -7,10 +7,13 @@ from .last_new_topic import last_new_topic
 
 
 def check_homework_gap(data, dates, taught):
-    """Fail when a homework is due fewer than MIN_HOMEWORK_GAP days after its last new topic.
+    """Fail when a homework is due too few days after its last new topic.
 
-    A homework's `short-gap` in the YAML gives the reason for a shorter gap, and allows it.
-    A `short-gap` on a homework whose gap is long enough fails too, so no reason outlives its cause.
+    MIN_HOMEWORK_GAP is the fewest days allowed.
+    A homework's `short-gap` in the YAML gives the reason for a shorter gap,
+    and allows it.
+    A `short-gap` on a homework whose gap is long enough fails too,
+    so no reason outlives its cause.
     """
     links = data.get("links") or {}
     for hw in data.get("homework") or []:
@@ -23,9 +26,11 @@ def check_homework_gap(data, dates, taught):
         reason = hw.get("short-gap")
         if short and not reason:
             raise ValueError(
-                f"homework: {hw['name']}: its last new topic is taught on {last} and it is due on {due}, "
-                f"{gap} days later; allow at least {MIN_HOMEWORK_GAP} days, or give the reason in `short-gap`")
+                f"homework: {hw['name']}: its last new topic is taught "
+                f"on {last} and it is due on {due}, {gap} days later; "
+                f"allow at least {MIN_HOMEWORK_GAP} days, "
+                "or give the reason in `short-gap`")
         if reason and not short:
             raise ValueError(
-                f"homework: {hw['name']}: it is due {gap} days after its last new topic, "
-                "so remove its `short-gap`")
+                f"homework: {hw['name']}: it is due {gap} days "
+                "after its last new topic, so remove its `short-gap`")

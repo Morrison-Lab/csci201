@@ -119,18 +119,22 @@ class TestCheckLabSections(unittest.TestCase):
 
 
 class TestCheckHomeworkGap(unittest.TestCase):
-    """A homework is due at least 4 days after its last new topic, or says why not."""
+    """A homework comes at least 4 days after its last topic, or says why not."""
 
-    LINKS = {"first": "https://example.org/first.html", "last": "https://example.org/last.html",
+    LINKS = {"first": "https://example.org/first.html",
+             "last": "https://example.org/last.html",
              "last-section": "https://example.org/last.html#sec-part"}
     DUE = dt.date(2027, 2, 12)
 
     def check(self, gap, covers=("first", "last"), **fields):
-        """Teach the last topic `gap` days before the homework is due, and an earlier one long before."""
-        taught = [(dt.date(2027, 1, 6), "first"), (self.DUE - dt.timedelta(days=gap), "last")]
-        homework = {"name": "Homework 4", "due": "due", "covers": list(covers), **fields}
+        """Teach the last topic `gap` days before the homework is due."""
+        last = self.DUE - dt.timedelta(days=gap)
+        taught = [(dt.date(2027, 1, 6), "first"), (last, "last")]
+        homework = {"name": "Homework 4", "due": "due",
+                    "covers": list(covers), **fields}
         course_calendar.check_homework_gap(
-            {"links": self.LINKS, "homework": [homework]}, {"due": self.DUE}, taught)
+            {"links": self.LINKS, "homework": [homework]},
+            {"due": self.DUE}, taught)
 
     def test_three_days_is_an_error(self):
         with self.assertRaisesRegex(ValueError, "Homework 4.*3 days later"):

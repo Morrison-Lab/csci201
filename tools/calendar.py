@@ -23,8 +23,8 @@ It also fails when a week of the syllabus's schedule, which is written by hand,
 and the same week here link different notes pages,
 and when only one of the two lab sections meets between a homework's
 last new topic and its due date,
-and when a homework is due fewer than MIN_HOMEWORK_GAP days after its last new topic
-and gives no `short-gap` reason.
+and when a homework is due fewer than MIN_HOMEWORK_GAP days
+after its last new topic and gives no `short-gap` reason.
 
 Run from the repository root:
 
@@ -36,15 +36,23 @@ import argparse
 import sys
 
 import yaml
-
-from course_calendar.config import (
-    COVERAGE, DATA, DATES, READINGS, ROOT, SCHEDULE, TABLE, VARIABLES, WEEK_TOPICS)
 from course_calendar.check_homework_gap import check_homework_gap
 from course_calendar.check_lab_sections import check_lab_sections
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
 from course_calendar.check_schedule import check_schedule
 from course_calendar.collect import collect
+from course_calendar.config import (
+    COVERAGE,
+    DATA,
+    DATES,
+    READINGS,
+    ROOT,
+    SCHEDULE,
+    TABLE,
+    VARIABLES,
+    WEEK_TOPICS,
+)
 from course_calendar.coverage import coverage
 from course_calendar.dates_yaml import dates_yaml
 from course_calendar.homework_readings import homework_readings
