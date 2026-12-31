@@ -6,7 +6,7 @@ Power sets
 
 Published
 
-Last modified: 2026-12-30 19:44:22 (PST)
+Last modified: 2026-12-30 20:34:07 (PST)
 
 CSCI 201, Winter 2027. Week 3 lab.
 
@@ -16,7 +16,7 @@ In this lab you store a [set](https://morrison-lab.github.io/mcs/chapters/sets.h
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward, here is the part this lab practices:
 
-- Mathematical definitions: sets and power sets.
+- Mathematical [definitions](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-definition): sets and power sets.
 - [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): recursive Racket functions on lists.
 
 ## Before you start
