@@ -1,3 +1,5 @@
+{{< slidebreak >}}
+
 #### Standards for a Proof {.unnumbered #proof-standards}
 
 A proof is written for a reader,
@@ -15,6 +17,9 @@ I read it as that reader and ask:
   the hypotheses, a definition or a result from class,
   and it should be clear which one
   ([annotate each step](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-annotate-each-step)).
+
+{{< slidebreak >}}
+
 - **Are any steps missing?**
   Words like "clearly" and "obviously" often stand in for a step;
   write the step instead
@@ -26,6 +31,9 @@ I read it as that reader and ask:
   or "We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$".
   Introduce each variable
   before you use it.
+
+{{< slidebreak >}}
+
 - **Is it written in sentences?**
   Symbols are welcome inside sentences,
   but a proof made only of symbols and arrows,
