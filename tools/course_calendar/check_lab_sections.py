@@ -5,6 +5,7 @@
 import datetime as dt
 
 from .as_date import as_date
+from .last_new_topic import last_new_topic
 
 # Days after the week's Sunday on which each section's lab meets.
 LAB_DAYS = {"Thursday": 4, "Friday": 5}
@@ -22,15 +23,9 @@ def check_lab_sections(data, dates, taught):
     weeks = [as_date(w["start"], "weeks") for w in data["weeks"] if w.get("lab")]
     for hw in data.get("homework") or []:
         due = dates[hw["due"]]
-        pages = {links[name].split("#")[0] for name in hw["covers"]}
-        first = {}
-        for day, name in sorted(taught):
-            page = links[name].split("#")[0]
-            if page in pages and day <= due:
-                first.setdefault(page, day)
-        if not first:
+        last = last_new_topic(hw, links, taught, due)
+        if last is None:
             continue
-        last = max(first.values())
         helped = [section for section, offset in LAB_DAYS.items()
                   if any(last <= week + dt.timedelta(days=offset) <= due for week in weeks)]
         if len(helped) == 1:
