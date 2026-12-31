@@ -202,6 +202,8 @@ homework:
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs, recrkt]}
   - {name: Homework 3, id: homework-3, due: homework-3-due,
      covers: [tset, setproof, ind, li]}
+  # Homework 4 needs no short-gap reason: growth rates and big-O are taught on
+  # Monday of week 6, four days before it is due (csci201#335).
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
