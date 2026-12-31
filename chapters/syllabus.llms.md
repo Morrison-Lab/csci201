@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-31 00:32:12 (PST)
+Last modified: 2026-12-31 01:42:25 (PST)
 
 > **NOTE:**
 >
@@ -481,14 +481,14 @@ Unlike the start-of-quarter survey, the [anonymous feedback form](https://docs.g
 
 Course grades are letter grades, based on:
 
-| Category                       | Weight                                  |
-|:-------------------------------|:----------------------------------------|
-| Homework                       | 10%                                     |
-| Programming labs               | 30%                                     |
-| Worksheets                     | 14%                                     |
-| Syllabus quiz                  | 1%                                      |
-| Three midterm exams (15% each) | 45%                                     |
-| Final exam (optional)          | replaces the midterm average, if higher |
+| Category              | Weight                                  |
+|:----------------------|:----------------------------------------|
+| Homework              | 10%                                     |
+| Programming labs      | 30%                                     |
+| Worksheets            | 14%                                     |
+| Syllabus quiz         | 1%                                      |
+| Three midterm exams   | 45% (15% each)                          |
+| Final exam (optional) | replaces the midterm average, if higher |
 
 I will assign final letter grades based on the weighted average of the categories above, by the standard scale:
 
@@ -528,8 +528,14 @@ Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145]
 When writing up your work:
 
 - Type all written work, in any tool you like. I recommend [Markdown](https://commonmark.org/) with [LaTeX](https://www.latex-project.org/) math (`$x^2$` for $x^2$), for example in a [Quarto](https://quarto.org/) document or a [Jupyter](https://jupyter.org/) notebook, which you can then render to PDF. The simplest route is a Markdown editor such as [Obsidian](https://obsidian.md/), which exports to PDF by itself. A full LaTeX document or the equation editor in Word or Google Docs also works. [Typesetting Your Homework](../chapters/typesetting.llms.md) shows how to set each of these up, with a cheat sheet of the math notation this course uses.
+
+&nbsp;
+
 - If a disability makes typing hard, arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)). If your tools break before a deadline, submit a clear scan of handwritten work, and say so in the submission comment. Exams are written by hand, in class.
 - Hand-drawn diagrams are welcome when they help illustrate a concept, as long as they are legible.
+
+&nbsp;
+
 - Format code and pseudocode in a fixed-width font. Do not submit screenshots of your editor or terminal.
 - Show your work. An answer alone will not get full credit, on homework or on exams. Clarity and organization count, and an answer I cannot read cannot earn credit.
 
@@ -539,10 +545,15 @@ When writing up your work:
 
 #### Labs
 
-Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 5 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser. The other labs use Racket. The deliverable for Lab 5 and for Lab 7 is the game’s progress file, downloaded from the game’s menu, together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), both submitted on Canvas. Each counts as one of the programming labs in the 30% above. To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which is 10pm on the Monday after the lab for the Thursday lab section, and 10pm on that Tuesday for the Friday lab section. When that Monday is a holiday, the deadlines are Wednesday and Thursday instead. Both sections get the same number of days for each lab, and the [calendar](../chapters/calendar.llms.md) gives every date. Labs 1 to 9 are graded. The week-10 lab period is open help for any lab and for Midterm 3, and [Lab 10](../chapters/labs/lab10.llms.md), on [binary search trees](../chapters/labs/lab10.llms.md#def-binary-search-tree), is optional, ungraded practice.
+Weekly labs give hands-on programming practice, with a TA available to answer questions during the lab period. Labs 5 and 7 practice [proof by induction](https://morrison-lab.github.io/mcs/chapters/induction.html) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), which runs in a web browser. The other labs use Racket. The deliverable for Lab 5 and for Lab 7 is the game’s progress file, downloaded from the game’s menu, together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), both submitted on Canvas. Each counts as one of the programming labs in the 30% above.
+
+To get full credit, **you must both attend lab and submit the deliverable by its deadline**, which is 10pm on the Monday after the lab for the Thursday lab section, and 10pm on that Tuesday for the Friday lab section. When that Monday is a holiday, the deadlines are Wednesday and Thursday instead. Both sections get the same number of days for each lab, and the [calendar](../chapters/calendar.llms.md) gives every date. Labs 1 to 9 are graded. The week-10 lab period is open help for any lab and for Midterm 3, and [Lab 10](../chapters/labs/lab10.llms.md), on [binary search trees](../chapters/labs/lab10.llms.md#def-binary-search-tree), is optional, ungraded practice.
 
 - If you do not attend lab but submit the deliverable on time, your score is multiplied by 0.5. This penalty is waived automatically for one lab. If you have a legitimate reason to miss more, contact me and the TA ahead of time, and we may waive the penalty for that lab too.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
+
+&nbsp;
+
 - Late lab submissions are not accepted, so a lab deliverable submitted after its deadline scores 0.
 
 > **NOTE:**
@@ -587,8 +598,14 @@ A proof is written for a reader, so when I grade a proof on an exam, or comment 
 
 - **Does it prove the [statement](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-proposition) asked?** A proof of a different statement, such as the [converse](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-converse) or one special case, does not count as a proof of the one asked, even if every step is right.
 - **Does each step follow?** Every line should follow from earlier lines, the hypotheses, a definition or a result from class, and it should be clear which one ([annotate each step](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-annotate-each-step)).
+
+&nbsp;
+
 - **Are any steps missing?** Words like “clearly” and “obviously” often stand in for a step; write the step instead ([don’t skip steps](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-dont-skip-steps)).
 - **Can I follow the plan?** Say at the start what you will show and how, for example “We prove the [contrapositive](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-contrapositive)” or “We use [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) on $n$”. Introduce each variable before you use it.
+
+&nbsp;
+
 - **Is it written in sentences?** Symbols are welcome inside sentences, but a proof made only of symbols and arrows, or of private shorthand, leaves the reader to guess how the lines connect. Extra material that the proof does not need makes it harder to follow, too.
 
 The course notes treat these points in more depth, under [following the golden rule](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#sec-golden-rule). (The idea of listing these points is adapted from the [“How We Grade” section](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#how-we-grade) of the Fall 2026 CS 103 syllabus, Stanford University.)
