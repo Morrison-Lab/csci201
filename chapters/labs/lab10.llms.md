@@ -6,9 +6,9 @@ Binary search trees
 
 Published
 
-Last modified: 2026-12-31 11:33:19 (PST)
+Last modified: 2026-12-31 12:26:22 (PST)
 
-CSCI 201, Winter 2027. Week 10 lab.
+CSCI 201, Winter 2027. Optional, ungraded practice for week 10, when the lab period is open help for any lab and for Midterm 3.
 
 ## Purpose
 
@@ -25,9 +25,9 @@ For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllab
 
 A [binary search tree](#def-binary-search-tree) keeps its [labels](https://morrison-lab.github.io/mcs/chapters/subsets.html#def-label) in order, so a search can go down one side of the tree and skip the other. In this lab you search a binary search tree, insert labels into one, sort a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) by building a tree from it, and see how the order of the insertions [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) the tree’s [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height), and so how long a search takes.
 
-### Submission
+### Getting started
 
-Submit one file, `lab10.rkt`, on Canvas by the deadline. Start from [`lab10.rkt`](lab10/lab10.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
+This lab is optional and ungraded, so you submit nothing. Start from [`lab10.rkt`](lab10/lab10.rkt), put your name on its `Name:` line, and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. Give each [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) you write a comment that starts with `;;` and says what it takes and what it returns.
 
 The syllabus’s rules on [collaboration and AI tools](https://morrison-lab.github.io/csci201/chapters/syllabus.html#collaboration-and-ai-tools) apply. You may use AI tools on this assignment, including for writing answers and code. AI tools are not allowed on exams, and students who rely heavily on them often struggle there. My advice is to use them like a tutor: ask for hints, not for answers. Naming the AI tools that you used is a request, not a graded rule.
 
@@ -190,7 +190,7 @@ To check that a tree is a binary search tree, it is not enough to compare each v
 
 ## Wrapping up
 
-### Before you submit
+### Checking your work
 
 Check that your `lab10.rkt`:
 

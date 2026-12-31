@@ -6,7 +6,7 @@ Racket basics and functions
 
 Published
 
-Last modified: 2026-12-31 11:33:19 (PST)
+Last modified: 2026-12-31 12:26:22 (PST)
 
 CSCI 201, Winter 2027. Week 1 lab.
 
@@ -180,9 +180,9 @@ Racket combines true-or-false values with [`and`](https://docs.racket-lang.org/r
 
 > **NOTE:**
 >
-> **Exercise 8** Racket’s [`even?`](https://docs.racket-lang.org/reference/number-types.html#%28def._%28%28quote._~23~25kernel%29._even~3f%29%29 "even? in the Racket documentation") tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) is even.
+> **Exercise 8** Racket’s [`even?`](https://docs.racket-lang.org/reference/number-types.html#%28def._%28%28quote._~23~25kernel%29._even~3f%29%29 "even? in the Racket documentation") tells you whether an [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) is even.
 >
-> Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $x$ and returns true when $x$ is both even and positive, so that `(even-and-positive? 8)` returns `#t` and `(even-and-positive? -4)` returns `#f`.
+> Define a [predicate](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html#def-predicate) `even-and-positive?`, which takes an [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) $x$ and returns true when $x$ is both even and positive, so that `(even-and-positive? 8)` returns `#t` and `(even-and-positive? -4)` returns `#f`.
 
 > **NOTE:**
 >
