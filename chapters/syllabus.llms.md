@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-31 12:26:22 (PST)
+Last modified: 2026-12-31 14:08:17 (PST)
 
 > **NOTE:**
 >
@@ -20,7 +20,7 @@ Number
 [CSCI 201](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20201)
 
 Name  
-Discrete Math and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for Computer Scientists
+[Discrete Math](https://morrison-lab.github.io/mcs/index.html#def-discrete-mathematics) and [Functional Programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) for [Computer Scientists](https://morrison-lab.github.io/mcs/index.html#def-computer-science)
 
 Websites  
 [CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/), with this syllabus, the calendar, and the labs, and the three sites of [course notes](#textbooks-and-readings)
@@ -112,9 +112,9 @@ Homework, labs, and exams test and measure the outcomes below. On completion of 
 
 CSCI 201 has three websites of course notes:
 
-- [*Math for Computer Science*](https://morrison-lab.github.io/mcs/): logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), recursion, and growth rates.
-- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/): functional programming in Racket.
-- [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/): [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and automata.
+- [*Math for Computer Science*](https://morrison-lab.github.io/mcs/): [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), and [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html).
+- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/): [functional programming](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) in [Racket](https://racket-lang.org/).
+- [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/): [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and [automata](https://morrison-lab.github.io/dsc/chapters/automata.html).
 
 Some pages link to [*Math for Data Science*](https://morrison-lab.github.io/mds/) for background mathematics this course builds on.
 
