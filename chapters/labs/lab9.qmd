@@ -196,7 +196,7 @@ and justify it by saying how many walks of length 0 there are from `u` to `v`.
 
 ::: {#exr-lab9-7}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `count-walks` takes an [adjacency list](https://morrison-lab.github.io/dsc/chapters/special-graphs.html#def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) `k` $\ge 0$,
+The [function](@mcs:def-function) `count-walks` takes an [adjacency list](@dsc:def-adjacency-list) `G`, two vertices `u` and `v` of `G`, and an [integer](@mcs:def-integers) `k` $\ge 0$,
 and returns the number of [walks](https://morrison-lab.github.io/dsc/chapters/walks.html#def-walk) of length `k` from `u` to `v`.
 
 ```racket

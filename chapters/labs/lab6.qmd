@@ -70,12 +70,12 @@ and do not use mutation such as `set!`.
 ### The Fibonacci numbers
 
 The [Fibonacci sequence](https://morrison-lab.github.io/mcs/chapters/induction.html#def-fibonacci-sequence) has $\fibf{1} = 1$, $\fibf{2} = 1$,
-and $\fibf{n} = \fibf{n-1} + \fibf{n-2}$ for every [integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-integers) $n \ge 3$,
+and $\fibf{n} = \fibf{n-1} + \fibf{n-2}$ for every [integer](@mcs:def-integers) $n \ge 3$,
 so it begins $1, 1, 2, 3, 5, 8, 13, \ldots$
 
 ::: {#exr-lab6-1}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
+The [function](@mcs:def-function) `fib` takes a [positive integer](@mcs:def-positive-integer) `n` and returns $\fibf{n}$,
 by following the definition directly:
 it answers `n` of 1 or 2 with 1,
 and otherwise adds `(fib (- n 1))` and `(fib (- n 2))`.
@@ -98,7 +98,7 @@ so `(fib n)` makes many calls of `fib` in all.
 
 ::: {#exr-lab6-2}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-calls` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n`
+The [function](@mcs:def-function) `fib-calls` takes a [positive integer](@mcs:def-positive-integer) `n`
 and returns the number of calls of `fib` that evaluating `(fib n)` makes,
 counting the call `(fib n)` itself.
 For example, `(fib 3)` calls `(fib 2)` and `(fib 1)`,
@@ -143,7 +143,7 @@ from $\fibf{i}$ and $\fibf{i+1}$, the next pair is $\fibf{i+1}$ and $\fibf{i} + 
 
 ::: {#exr-lab6-6}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `k`.
+The [function](@mcs:def-function) `fib-iter` takes two numbers `a` and `b` and a [positive integer](@mcs:def-positive-integer) `k`.
 If `k` is 1, it returns `a`.
 Otherwise it calls itself once, with the next pair, `b` and `(+ a b)`, and with `k` one less.
 
@@ -158,7 +158,7 @@ Define `fib-iter`.
 
 ::: {#exr-lab6-7}
 
-The [function](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function) `fast-fib` takes a [positive integer](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-positive-integer) `n` and returns $\fibf{n}$,
+The [function](@mcs:def-function) `fast-fib` takes a [positive integer](@mcs:def-positive-integer) `n` and returns $\fibf{n}$,
 by calling your `fib-iter` from @exr-lab6-6 with `a` and `b` both 1,
 which are $\fibf{1}$ and $\fibf{2}$,
 and with `k` equal to `n`.

@@ -27,7 +27,7 @@ here is the part this lab practices:
 ### The big idea
 
 A [finite](https://morrison-lab.github.io/mcs/chapters/cardinality.html#def-finite-set) [relation](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation) is a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-list) of pairs,
-so the recursion you used on lists in [Lab 5](lab5.qmd) works on relations too.
+so the recursion you used on lists in [Lab 4](lab4.qmd) works on relations too. 
 In this lab you write the [inverse](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-inverse-relation) and the [composition of relations](https://morrison-lab.github.io/dsc/chapters/relation-composition.html#def-relation-composition),
 then use them to test a relation for transitivity,
 as a [theorem](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) in the notes says you can.

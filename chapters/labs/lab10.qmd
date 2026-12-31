@@ -7,7 +7,8 @@ subtitle: "Binary search trees"
 \def\treesize{n}
 
 CSCI 201, Winter 2027.
-Week 10 lab.
+Optional, ungraded practice for week 10,
+when the lab period is open help for any lab and for Midterm 3.
 
 ## Purpose
 
@@ -31,9 +32,9 @@ sort a [list](https://morrison-lab.github.io/mcs/chapters/recursion.html#def-lis
 and see how the order of the insertions [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set) the tree's [height](https://morrison-lab.github.io/dsc/chapters/rooted-trees.html#def-tree-height),
 and so how long a search takes.
 
-### Submission
+### Getting started
 
-Submit one file, `lab10.rkt`, on Canvas by the deadline.
+This lab is optional and ungraded, so you submit nothing.
 Start from [`lab10.rkt`](lab10/lab10.rkt),
 put your name on its `Name:` line,
 and write your answers that are not code as comments under its label for each exercise, such as `;; Exercise 1`. 
@@ -308,7 +309,7 @@ and say in one sentence why.
 
 ## Wrapping up
 
-### Before you submit
+### Checking your work
 
 Check that your `lab10.rkt`:
 

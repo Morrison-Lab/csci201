@@ -15,7 +15,7 @@ Week 7 lab.
 
 ## Purpose
 
-In this lab you prove the laws of multiplication by [induction](@mcs:def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), a game played in the Lean [proof assistant](lab4.qmd#def-proof-assistant).
+In this lab you prove the laws of multiplication by [induction](@mcs:def-proof-by-induction) in the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4), a game played in the Lean [proof assistant](lab5.qmd#def-proof-assistant).
 You then write three of the [proofs](@mcs:def-proof) on paper and compare the paper proof that multiplication is commutative with its Lean version.
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
@@ -27,13 +27,13 @@ here is the part this lab practices:
 
 ### The big idea
 
-In [Lab 4](lab4.qmd) you proved facts about addition in [Lean](https://lean-lang.org/)
+In [Lab 5](lab5.qmd) you proved facts about addition in [Lean](https://lean-lang.org/) 
 by playing the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4).
 Multiplication is defined by recursion on its second [input](https://morrison-lab.github.io/mcs/chapters/functions.html#def-argument),
 just as addition is.
 In this lab you prove facts about multiplication in the game,
 then write the same [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) on paper,
-as proofs by induction in the style of the course notes.
+as proofs by [induction](@mcs:def-proof-by-induction) in the style of the course notes.
 
 ### Submission
 
@@ -67,14 +67,14 @@ At the top of `lab7.pdf`, please write "AI tools used:" followed by the name of 
 Open the [Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4) in a web browser.
 Multiplication World opens
 once Addition World is finished,
-so start from your [Lab 4](lab4.qmd) progress:
+so start from your [Lab 5](lab5.qmd) progress: 
 open the game's menu (the three lines at the top right),
 choose **Upload**,
-and pick the `nng-progress.json` you saved in Lab 4.
+and pick the `nng-progress.json` you saved in Lab 5.
 The game keeps your progress only in the browser you play in,
 so download it again from the same menu
 before you leave the lab,
-as in [Lab 4](lab4.qmd#saving-your-progress).
+as in [Lab 5](lab5.qmd#saving-your-progress).
 
 ::: {#exr-lab7-1}
 
@@ -104,8 +104,8 @@ In Exercises [-@exr-lab7-2], [-@exr-lab7-3], and [-@exr-lab7-4], prove the [stat
 You may use:
 
 - (M1) and (M2);
-- the addition rules (A1) $a + 0 = a$ and (A2) $a + \successorf{b} = \successorf{a + b}$ from [Lab 4](lab4.qmd#writing-the-proofs-on-paper);
-- the facts you proved in Lab 4's Exercises 3 to 5:
+- the addition rules (A1) $a + 0 = a$ and (A2) $a + \successorf{b} = \successorf{a + b}$ from [Lab 5](lab5.qmd#writing-the-proofs-on-paper);
+- the facts you proved in Lab 5's Exercises 3 to 5:
   - $0 + n = n$;
   - $\successorf{a} + b = \successorf{a + b}$;
   - $a + b = b + a$;
@@ -116,7 +116,7 @@ You may use:
 Each rule and fact holds for all its variables in $\nonnegints$,
 so you may apply it with any [expression](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression) in place of a variable,
 and to any part of an expression, such as a term inside $\successorf{\ldots}$.
-Write each proof in the shape you used in Lab 4:
+Write each [proof](@mcs:def-proof) in the shape you used in Lab 5:
 the statement $P$ and the variable you induct on,
 a [base case](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) that proves $P(0)$,
 and an inductive step that supposes $P(k)$ and proves $P(\successorf{k})$.
@@ -179,7 +179,7 @@ Check that:
 ### Resources
 
 - [The Natural Number Game](https://adam.math.hhu.de/g/leanprover-community/nng4)
-- [Lab 4](lab4.qmd), for the addition rules and the shape of a proof
+- [Lab 5](lab5.qmd), for the addition rules and the shape of a [proof](@mcs:def-proof) 
 - [Proof by induction, in the course notes](https://morrison-lab.github.io/mcs/chapters/induction.html#sec-induction)
 - [Recursive definitions, in the course notes](https://morrison-lab.github.io/mcs/chapters/recursion.html#sec-recursive-definitions)
 - [Proofs about recursive definitions, in the course notes](https://morrison-lab.github.io/mcs/chapters/recursion.html#sec-recursive-proofs)
