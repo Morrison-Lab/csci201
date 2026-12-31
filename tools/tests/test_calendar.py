@@ -119,18 +119,36 @@ class TestCheckLabSections(unittest.TestCase):
 
 
 class TestCheckHomeworkGap(unittest.TestCase):
-    """A homework is due at least four days after the class on its last new topic."""
+    """A homework is due at least four days after its last new topic."""
 
     TOPIC = "https://morrison-lab.github.io/dsc/chapters/graph-search.html"
 
     def check(self, topic_day, due_day, due_week=2):
-        """Teach one topic in week 1 on `topic_day`, and set the homework due in week `due_week` on `due_day`."""
-        weeks = [{"start": dt.date(2027, 2, 21), topic_day: ["[Search][gsearch]"]},
-                 {"start": dt.date(2027, 2, 28)}]
-        weeks[due_week - 1].setdefault(due_day, []).append({"text": "Due", "key": "due"})
-        data = {"term": {"first-day": dt.date(2027, 1, 5), "last-day": dt.date(2027, 3, 19)},
-                "links": {"gsearch": self.TOPIC}, "weeks": weeks,
-                "homework": [{"name": "Homework 5", "id": "hw", "due": "due", "covers": ["gsearch"]}]}
+        """Teach one topic in week 1 on `topic_day`.
+
+        Set the homework due in week `due_week` on `due_day`.
+        """
+        weeks = [
+            {"start": dt.date(2027, 2, 21), topic_day: ["[Search][gsearch]"]},
+            {"start": dt.date(2027, 2, 28)},
+        ]
+        due = {"text": "Due", "key": "due"}
+        weeks[due_week - 1].setdefault(due_day, []).append(due)
+        homework = {
+            "name": "Homework 5",
+            "id": "hw",
+            "due": "due",
+            "covers": ["gsearch"],
+        }
+        data = {
+            "term": {
+                "first-day": dt.date(2027, 1, 5),
+                "last-day": dt.date(2027, 3, 19),
+            },
+            "links": {"gsearch": self.TOPIC},
+            "weeks": weeks,
+            "homework": [homework],
+        }
         dates, _, _, taught, _, _ = course_calendar.collect(data)
         course_calendar.check_homework_gap(data, dates, taught)
 
