@@ -19,7 +19,7 @@ Both sections get the same number of days for each lab,
 and the [calendar](calendar.qmd) gives every date.
 Labs 1 to 9 are graded.
 The week-10 lab period is open help for any lab and for Midterm 3,
-and Lab 10, on binary search trees, is optional, ungraded practice.
+and [Lab 10](labs/lab10.qmd), on [binary search trees](labs/lab10.qmd#def-binary-search-tree), is optional, ungraded practice.
 
 - If you do not attend lab but submit the deliverable on time,
   your score is multiplied by 0.5.
