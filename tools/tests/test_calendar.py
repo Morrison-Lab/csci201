@@ -158,5 +158,28 @@ class TestCheckHomeworkGap(unittest.TestCase):
         self.check(0, covers=["first"])
 
 
+class TestCheckLabDue(unittest.TestCase):
+    """Each lab's due dates give both sections the same time."""
+
+    def check(self, **friday):
+        """Check Lab 1, due Monday, with the Friday section's date if given."""
+        dates = {"lab-1-due": dt.date(2027, 1, 11),
+                 "homework-1-due": dt.date(2027, 1, 20)}
+        if "day" in friday:
+            dates["lab-1-due-13746"] = dt.date(2027, 1, friday["day"])
+        course_calendar.check_lab_due(dates)
+
+    def test_one_day_later_passes(self):
+        self.check(day=12)
+
+    def test_same_day_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "lab-1-due.*0 days after"):
+            self.check(day=11)
+
+    def test_missing_friday_date_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "no lab-1-due-13746"):
+            self.check()
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -42,6 +42,9 @@ dates:
   worksheet-3:
     long: "Monday, January 11"
     short: "Monday, Jan 11"
+  lab-1-due-13746:
+    long: "Tuesday, January 12"
+    short: "Tuesday, Jan 12"
   worksheet-4:
     long: "Wednesday, January 13"
     short: "Wednesday, Jan 13"
@@ -66,6 +69,9 @@ dates:
   worksheet-6:
     long: "Wednesday, January 20"
     short: "Wednesday, Jan 20"
+  lab-2-due-13746:
+    long: "Thursday, January 21"
+    short: "Thursday, Jan 21"
   worksheet-7:
     long: "Friday, January 22"
     short: "Friday, Jan 22"
@@ -75,6 +81,9 @@ dates:
   worksheet-8:
     long: "Monday, January 25"
     short: "Monday, Jan 25"
+  lab-3-due-13746:
+    long: "Tuesday, January 26"
+    short: "Tuesday, Jan 26"
   homework-2-due:
     long: "Wednesday, January 27"
     short: "Wednesday, Jan 27"
@@ -93,6 +102,9 @@ dates:
   worksheet-9:
     long: "Monday, February 1"
     short: "Monday, Feb 1"
+  lab-4-due-13746:
+    long: "Tuesday, February 2"
+    short: "Tuesday, Feb 2"
   mid-quarter-survey-open:
     long: "Wednesday, February 3"
     short: "Wednesday, Feb 3"
@@ -114,6 +126,9 @@ dates:
   worksheet-13:
     long: "Monday, February 8"
     short: "Monday, Feb 8"
+  lab-5-due-13746:
+    long: "Tuesday, February 9"
+    short: "Tuesday, Feb 9"
   mid-quarter-survey-close:
     long: "Wednesday, February 10"
     short: "Wednesday, Feb 10"
@@ -135,6 +150,9 @@ dates:
   midterm-2:
     long: "Wednesday, February 17"
     short: "Wednesday, Feb 17"
+  lab-6-due-13746:
+    long: "Thursday, February 18"
+    short: "Thursday, Feb 18"
   homework-5-release:
     long: "Friday, February 19"
     short: "Friday, Feb 19"
@@ -150,6 +168,9 @@ dates:
   worksheet-17:
     long: "Monday, February 22"
     short: "Monday, Feb 22"
+  lab-7-due-13746:
+    long: "Tuesday, February 23"
+    short: "Tuesday, Feb 23"
   worksheet-18:
     long: "Wednesday, February 24"
     short: "Wednesday, Feb 24"
@@ -165,6 +186,9 @@ dates:
   worksheet-20:
     long: "Monday, March 1"
     short: "Monday, Mar 1"
+  lab-8-due-13746:
+    long: "Tuesday, March 2"
+    short: "Tuesday, Mar 2"
   worksheet-23:
     long: "Wednesday, March 3"
     short: "Wednesday, Mar 3"
@@ -183,6 +207,9 @@ dates:
   worksheet-21:
     long: "Monday, March 8"
     short: "Monday, Mar 8"
+  lab-9-due-13746:
+    long: "Tuesday, March 9"
+    short: "Tuesday, Mar 9"
   worksheet-22:
     long: "Wednesday, March 10"
     short: "Wednesday, Mar 10"
@@ -199,6 +226,9 @@ dates:
     long: "Monday, March 15"
     short: "Monday, Mar 15"
   final-13746:
+    long: "Tuesday, March 16"
+    short: "Tuesday, Mar 16"
+  lab-10-due-13746:
     long: "Tuesday, March 16"
     short: "Tuesday, Mar 16"
   final-13748:

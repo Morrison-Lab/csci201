@@ -62,8 +62,11 @@ Canvas lists every due date and is the place to submit work.
 - Homework 6 is due on {{< var dates.homework-6-due.long >}}, at 10pm,
   with no extension.
   It is released on {{< var dates.homework-6-release.long >}}.
-- Each lab is due at 10pm on the Monday after the lab,
-  or on the next class day when that Monday is a holiday.
+- Each lab is due at 10pm on the Monday after the lab for the Thursday lab section,
+  and on that Tuesday for the Friday lab section,
+  so both sections have four days.
+  When that Monday is a holiday,
+  the lab is due on Wednesday for the Thursday section and on Thursday for the Friday section.
 - [Quiz 0](syllabus.qmd#quiz-0) is given in class on {{< var dates.quiz-0.long >}}.
 - The syllabus quiz, on Canvas, is due {{< var dates.syllabus-quiz.long >}}, at 10pm.
 
