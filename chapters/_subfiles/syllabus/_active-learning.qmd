@@ -16,9 +16,10 @@ Please give me feedback about the structure of the class, the activities, or gro
 ::: {.callout-note collapse="true"}
 #### Source
 
-My goal that every student succeeds, and how class time works, are adapted from the "Culture and Environment" section of
+Adapted from the "Culture and Environment" section of
 the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
-[Western Washington University](https://www.wwu.edu/).
+[Western Washington University](https://www.wwu.edu/):
+the text from "You are all on your way" through the request for feedback.
 :::
 
 {{< slidebreak >}}
@@ -74,6 +75,8 @@ I commit to:
   and reviewing common mistakes at the start of the next class;
 
 {{< slidebreak >}}
+
+I also commit to:
 
 - reading your answers to the ungraded question on each worksheet:
   which topic you would like more practice with,

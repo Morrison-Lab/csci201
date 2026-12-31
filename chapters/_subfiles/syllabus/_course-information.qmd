@@ -53,7 +53,7 @@ Attend the lecture and the lab of the section you registered for.
 
 {{< slidebreak >}}
 
-The times and rooms are from
+The section times and rooms are from
 [WWU's class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C),
 read on 2026-12-22.
 Check there for any change.

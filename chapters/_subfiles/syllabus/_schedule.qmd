@@ -3,6 +3,11 @@
 The topics and dates of future lectures may change.
 The [course calendar](calendar.qmd) gives the day-by-day agenda,
 including every deadline.
+
+{{< include _subfiles/syllabus/_schedule-table-link.qmd >}}
+
+{{< slidebreak >}}
+
 The schedule table gives the topics and readings week by week.
 Each week's number links to the calendar's diagram of that week's topics
 and the topics they build on.
@@ -22,8 +27,6 @@ are university holidays, with no class.
 
 If a midterm's date changes, I will announce the change
 at least two weeks before that exam is given.
-
-{{< include _subfiles/syllabus/_schedule-table-link.qmd >}}
 
 :::: {.content-hidden when-format="revealjs"}
 <!-- check-table-captions: allow: the section heading, Schedule, names this one table -->

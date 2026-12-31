@@ -44,7 +44,7 @@ where the tools are not available.
 
 {{< slidebreak >}}
 
-My advice is to use them like a tutor, not as a source of answers:
+My advice is to use AI tools like a tutor, not as a source of answers:
 ask for hints and general guidance,
 such as what an error message means or how a concept works,
 rather than for a complete solution.
