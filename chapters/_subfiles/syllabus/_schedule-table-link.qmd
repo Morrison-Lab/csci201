@@ -1,0 +1,4 @@
+::: {.content-visible when-format="revealjs"}
+Read the schedule table [on the syllabus page](syllabus.html#schedule),
+since it is too long for a slide.
+:::

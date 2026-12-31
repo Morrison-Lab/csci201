@@ -8,7 +8,10 @@ and closes on {{< var dates.mid-quarter-survey-close.long >}};
 Canvas gives the closing time.
 Every question is optional,
 and it is not graded.
-In the class after it closes,
+
+{{< slidebreak >}}
+
+In the class after the survey closes,
 I will summarize the responses,
 with what I will change, and what I will keep and why.
 

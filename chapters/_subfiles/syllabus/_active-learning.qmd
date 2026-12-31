@@ -4,6 +4,9 @@ You are all on your way to becoming professional computer scientists,
 and I want every one of you to succeed.
 
 Class time is for working on problems, not only for listening.
+
+{{< slidebreak >}}
+
 You will be asked to think about questions on your own, write down answers,
 discuss them in small groups, and share your answers with the class.
 Sometimes you may be asked to write on the board.
@@ -13,10 +16,13 @@ Please give me feedback about the structure of the class, the activities, or gro
 ::: {.callout-note collapse="true"}
 #### Source
 
-The two paragraphs above are adapted from the "Culture and Environment" section of
+Adapted from the "Culture and Environment" section of
 the Fall 2026 CSCI 201 syllabus by [Kameron Decker Harris](https://cs.wwu.edu/harri267),
-[Western Washington University](https://www.wwu.edu/).
+[Western Washington University](https://www.wwu.edu/):
+the text from "You are all on your way" through the request for feedback.
 :::
+
+{{< slidebreak >}}
 
 The course notes are written
 so that you can read them on your own,
@@ -26,6 +32,8 @@ so please plan to attend every session.
 (This advice is adapted from John Martin's
 [Symbolic Logic I syllabus](https://homepages.uc.edu/~martinj/Symbolic_Logic/341%20Syllabus,%20Textbook,%20Handouts,%20Notes/341_Syl_Fall_2011.doc),
 University of Cincinnati, Fall 2011.)
+
+{{< slidebreak >}}
 
 Class is also
 where you meet the people you will learn [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof) with.
@@ -37,6 +45,8 @@ is a good way to learn to write proofs.
 the ["Recitations" section](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#recitations)
 of the Fall 2026 CS 103 syllabus, Stanford University.)
 
+{{< slidebreak >}}
+
 #### Accountability Partners {.unnumbered}
 
 You and I are accountability partners in this course:
@@ -45,6 +55,9 @@ each of us makes commitments the other can check.
 This is not a model where you are a candidate and I am a judge.
 In that model, you try to persuade me that you deserve a grade,
 and I look for reasons to take points off.
+
+{{< slidebreak >}}
+
 In this course, we have the same goal: your learning.
 Homework, worksheets and exams measure what you have learned so far,
 so that both of us know what to work on next.
@@ -53,11 +66,18 @@ and why you never lose points for asking about a grade.
 I still grade honestly,
 because a grade that overstates what you can do does not help you.
 
+{{< slidebreak >}}
+
 I commit to:
 
 - giving you time to think before you are put on the spot;
 - posting selected worksheet solutions after each deadline,
   and reviewing common mistakes at the start of the next class;
+
+{{< slidebreak >}}
+
+I also commit to:
+
 - reading your answers to the ungraded question on each worksheet:
   which topic you would like more practice with,
   and starting the next class with the most common ones;
@@ -67,6 +87,8 @@ I commit to:
 - summarizing the mid-quarter survey in class,
   with what I will change, and what I will keep and why.
 
+{{< slidebreak >}}
+
 You commit to:
 
 - coming to every class, with your ABCD card and your earlier worksheets;
@@ -75,6 +97,8 @@ You commit to:
 - filling in the reflection when a midterm comes back;
 - telling me when something is not working,
   in person, in a Canvas message or on the anonymous form.
+
+{{< slidebreak >}}
 
 #### ABCD Cards {.unnumbered}
 

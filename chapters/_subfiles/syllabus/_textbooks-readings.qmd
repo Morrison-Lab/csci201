@@ -129,6 +129,9 @@ To buy or borrow:
   and shows the scratch work behind each proof about numbers, sets, relations and functions.
   Its free companion, [*How To Prove It with Lean*](https://djvelleman.github.io/HTPIwL/),
   checks the same proofs in the proof assistant [Lean](https://lean-lang.org/).
+
+{{< slidebreak >}}
+
 - [*Language, Proof and Logic*](https://www.gradegrinder.net/Products/lpl-index.html) (2nd ed.),
   by Dave Barker-Plummer, Jon Barwise and John Etchemendy (CSLI Publications),
   an optional reading for the logic weeks,

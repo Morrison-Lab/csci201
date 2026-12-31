@@ -1,3 +1,5 @@
+{{< slidebreak >}}
+
 #### Worksheets {.unnumbered}
 
 Most classes include a worksheet:
@@ -5,6 +7,9 @@ guided practice that reinforces the day's concepts and prepares you for the exam
 Please keep your worksheets organized and bring them to later classes.
 You are encouraged to work on worksheet problems with classmates,
 but each student submits their own work and should be able to explain it.
+
+{{< slidebreak >}}
+
 I will post selected worksheet solutions after the submission deadline,
 and review common mistakes at the start of the next class.
 Most midterm and final exam questions will be adapted from worksheet problems.
