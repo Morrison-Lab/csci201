@@ -89,13 +89,13 @@
 |                          | section: Tuesday, Mar 2)     |                              |                              | trees and [expression        |
 |                          |                              |                              |                              | trees][etree], not graded)   |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| [**Week 10**](#week-10)  | [State machines][aut]        | [Finite automata][dfa] and   | [Lab 10][lab10]: binary      | [**Midterm                   |
-|                          | [automata]{.module}          | [state-transition            | search trees                 | 3**][exam-midterm-3]         |
-| Mar 7 -- Mar 13          |                              | tables][tt]                  |                              |                              |
+| [**Week 10**](#week-10)  | [State machines][aut]        | [Finite automata][dfa] and   | **Open lab**: help with any  | [**Midterm                   |
+|                          | [automata]{.module}          | [state-transition            | lab, and review for Midterm  | 3**][exam-midterm-3]         |
+| Mar 7 -- Mar 13          |                              | tables][tt]                  | 3                            |                              |
 |                          | **Lab 9 due** (Friday lab    | [automata]{.module}          |                              |                              |
-|                          | section: Tuesday, Mar 9)     |                              |                              |                              |
-|                          |                              | **Homework 6 due** (no       |                              |                              |
-|                          |                              | extension)                   |                              |                              |
+|                          | section: Tuesday, Mar 9)     |                              | Optional, ungraded practice: |                              |
+|                          |                              | **Homework 6 due** (no       | [Lab 10][lab10], binary      |                              |
+|                          |                              | extension)                   | search trees                 |                              |
 |                          |                              |                              |                              |                              |
 |                          |                              | **Review** (second half)     |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
@@ -105,8 +105,6 @@
 |                          | Section 13746 (11:00 lecture): **Tuesday, Mar 16**                                                                        |
 |                          |                                                                                                                           |
 |                          | Section 13748 (9:00 lecture): **Thursday, Mar 18**                                                                        |
-|                          |                                                                                                                           |
-|                          | **Lab 10 due** Monday, Mar 15 (Thursday lab) or Tuesday, Mar 16 (Friday lab)                                              |
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
