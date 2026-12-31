@@ -23,7 +23,7 @@ You sort the sublists with them.
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward,
 here is the part this lab practices:
 
-- Mathematical definitions: sets and power sets.
+- Mathematical [definitions](@mcs:def-definition): sets and power sets.
 - [Functional style](@ifp:def-functional-programming): recursive Racket functions on lists.
 
 ## Before you start

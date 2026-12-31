@@ -194,6 +194,8 @@ readings:
 # The notes chapters each homework covers, by link name.
 # Each must be linked by a class on or before the homework's `due` date;
 # data/readings.json lists them, with their book sections, for the homework in mcsg.
+# A homework is due at least 4 days after the first class on its last new topic (csci201#335);
+# `short-gap` gives the reason when one is not.
 homework:
   - {name: Homework 1, id: homework-1, due: homework-1-due,
      covers: [sets, card, setops, subs, setprod, prop, pq, eqv, wf]}

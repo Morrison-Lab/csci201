@@ -2,6 +2,7 @@
 
 from .as_date import as_date
 from .cell_lines import cell_lines
+from .check_homework_gap import check_homework_gap
 from .check_lab_due import check_lab_due
 from .check_lab_sections import check_lab_sections
 from .check_links import check_links
@@ -16,6 +17,7 @@ from .fill import fill
 from .homework_readings import homework_readings
 from .items_of import items_of
 from .join_and import join_and
+from .last_new_topic import last_new_topic
 from .link_exam import link_exam
 from .long_day import long_day
 from .merged_sections import merged_sections
@@ -53,7 +55,9 @@ __all__ = [
     "row_text",
     "table",
     "check_links",
+    "last_new_topic",
     "check_lab_sections",
+    "check_homework_gap",
     "check_schedule",
     "check_lab_due",
     "dates_yaml",
