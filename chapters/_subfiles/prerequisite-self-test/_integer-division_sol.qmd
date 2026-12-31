@@ -5,6 +5,6 @@ Dividing a nonnegative [integer](@mcs:def-integers) by 10 with `//`
 drops its last decimal digit.
 
 For nonnegative integers,
-`n // d` is the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) of $n / d$.
+`n // d` is the [floor](@mcs:def-floor) of $n / d$.
 
 :::
