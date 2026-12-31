@@ -186,7 +186,7 @@ homework:
      covers: [sets, card, setops, subs, setprod, prop, pq, eqv, wf]}
   - {name: Homework 2, id: homework-2, due: homework-2-due, covers: [roi, dvs, dp, cc, ncs, recrkt]}
   - {name: Homework 3, id: homework-3, due: homework-3-due,
-     covers: [tset, setproof, ind, li, rec]}
+     covers: [tset, setproof, ind, li]}
   - {name: Homework 4, id: homework-4, due: homework-4-due, covers: [rec, rr, gro, asy]}
   - {name: Homework 5, id: homework-5, due: homework-5-due,
      covers: [rel, relprop, eqrel, fr, invf, cnt, gr, sgr, walks, gsearch]}
@@ -298,21 +298,24 @@ weeks:
       - {key: worksheet-12, show: false}
 
   - start: 2027-02-07
+    # Growth rates come Monday, not Wednesday, so that Homework 4 gives at least
+    # four days between a class and its homework (csci201#335);
+    # the recurrences class moves to Friday, a week after the first one.
     mon:
-      - "[Recurrence relations][rr], continued [growth]{.module}"
-      - {text: "**Lab 5 due**", key: lab-5-due}
-      - {key: worksheet-13, show: false}
-    wed:
       - "[Growth rates of functions][gro]: [big-O][asy] [growth]{.module}"
-      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
+      - {text: "**Lab 5 due**", key: lab-5-due}
       - {key: worksheet-14, show: false}
+    wed:
+      - "[Asymptotic notation][asy] [growth]{.module}"
+      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
+      - {key: worksheet-15, show: false}
     lab:
       - "[Lab 6][lab6]: counting the work recursion does"
     fri:
-      - "[Asymptotic notation][asy] [growth]{.module}"
+      - "[Recurrence relations][rr], continued [growth]{.module}"
       - {text: "**Homework 4 due**", key: homework-4-due}
       - "**Review** (second half)"
-      - {key: worksheet-15, show: false}
+      - {key: worksheet-13, show: false}
 
   - start: 2027-02-14
     mon:
