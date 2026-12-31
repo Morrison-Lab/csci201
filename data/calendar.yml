@@ -405,3 +405,4 @@ finals:
     - {text: "Section 13746 (11:00 lecture): **{day}**", key: final-13746, date: 2027-03-16}
     - {text: "Section 13748 (9:00 lecture): **{day}**", key: final-13748, date: 2027-03-18}
     # No Lab 10 due line: Lab 10 is optional, ungraded practice (csci201#337).
+    # No Homework 6 line either: it is due Wed Mar 10, in week 10 (csci201#347).
