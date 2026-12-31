@@ -56,12 +56,13 @@
 |                          | section: Tuesday, Feb 2)     |                              |                              |                              |
 |                          |                              |                              |                              | **Homework 4 released**      |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
-| [**Week 6**](#week-6)    | [Recurrence relations][rr],  | [Growth rates of             | [Lab 6][lab6]: counting the  | [Asymptotic notation][asy]   |
-|                          | continued [growth]{.module}  | functions][gro]:             | work recursion does          | [growth]{.module}            |
-| Feb 7 -- Feb 13          |                              | [big-O][asy]                 |                              |                              |
-|                          | **Lab 5 due** (Friday lab    | [growth]{.module}            |                              | **Homework 4 due**           |
+| [**Week 6**](#week-6)    | [Growth rates of             | [Asymptotic notation][asy]   | [Lab 6][lab6]: counting the  | [Recurrence relations][rr],  |
+|                          | functions][gro]:             | [growth]{.module}            | work recursion does          | continued [growth]{.module}  |
+| Feb 7 -- Feb 13          | [big-O][asy]                 |                              |                              |                              |
+|                          | [growth]{.module}            | Mid-quarter survey closes    |                              | **Homework 4 due**           |
+|                          |                              |                              |                              |                              |
+|                          | **Lab 5 due** (Friday lab    |                              |                              | **Review** (second half)     |
 |                          | section: Tuesday, Feb 9)     |                              |                              |                              |
-|                          |                              | Mid-quarter survey closes    |                              | **Review** (second half)     |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 7**](#week-7)    | **No class: Presidents'      | [**Midterm                   | [Lab 7][lab7]:               | [Relations][rel] and [their  |
 |                          | Day**                        | 2**][exam-midterm-2]         | multiplication in the        | properties][relprop]         |
