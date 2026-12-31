@@ -6,7 +6,7 @@ Counting the work recursion does
 
 Published
 
-Last modified: 2026-12-30 23:04:04 (PST)
+Last modified: 2026-12-30 23:38:41 (PST)
 
 CSCI 201, Winter 2027. Week 6 lab.
 
