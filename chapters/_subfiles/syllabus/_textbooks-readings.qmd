@@ -3,10 +3,10 @@
 CSCI 201 has three websites of course notes:
 
 - [*Math for Computer Science*](https://morrison-lab.github.io/mcs/):
-  logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), recursion, and growth rates.
-- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/): functional programming in Racket.
+  [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](@mcs:def-proof), [sets](@mcs:def-set), [functions](@mcs:def-function), [induction](@mcs:def-proof-by-induction), [recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), and [growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html).
+- [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/): [functional programming](@ifp:def-functional-programming) in [Racket](https://racket-lang.org/).
 - [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/):
-  [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and automata.
+  [relations](https://morrison-lab.github.io/dsc/chapters/relations.html), [graphs](@dsc:def-graph-vertices-edges), [trees](@dsc:def-tree), and [automata](https://morrison-lab.github.io/dsc/chapters/automata.html).
 
 Some pages link to [*Math for Data Science*](https://morrison-lab.github.io/mds/)
 for background mathematics this course builds on.
