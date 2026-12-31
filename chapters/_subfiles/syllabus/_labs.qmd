@@ -1,3 +1,5 @@
+{{< slidebreak >}}
+
 #### Labs {.unnumbered}
 
 Weekly labs give hands-on programming practice,
@@ -10,6 +12,9 @@ downloaded from the game's menu,
 together with typed paper [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof),
 both submitted on Canvas.
 Each counts as one of the programming labs in the 30% above.
+
+{{< slidebreak >}}
+
 To get full credit, **you must both attend lab and submit the deliverable by its deadline**,
 which is 10pm on the Monday after the lab for the Thursday lab section,
 and 10pm on that Tuesday for the Friday lab section.
@@ -18,6 +23,8 @@ the deadlines are Wednesday and Thursday instead.
 Both sections get the same number of days for each lab,
 and the [calendar](calendar.qmd) gives every date.
 
+{{< slidebreak >}}
+
 - If you do not attend lab but submit the deliverable on time,
   your score is multiplied by 0.5.
   This penalty is waived automatically for one lab.
@@ -25,6 +32,9 @@ and the [calendar](calendar.qmd) gives every date.
   contact me and the TA ahead of time,
   and we may waive the penalty for that lab too.
 - Attending a lab section other than your own requires permission from both me and the TA(s).
+
+{{< slidebreak >}}
+
 - Late lab submissions are not accepted,
   so a lab deliverable submitted after its deadline scores 0.
 

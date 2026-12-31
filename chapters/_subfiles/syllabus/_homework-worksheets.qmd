@@ -1,3 +1,5 @@
+{{< slidebreak >}}
+
 #### Homework and Worksheets {.unnumbered}
 
 Homework assignments combine written work and programming.
@@ -8,6 +10,8 @@ meaning whether you made a solid effort to solve each problem that counts:
 - Substantial effort: 80%
 - Minimal effort: 40%
 - Missing: 0%
+
+{{< slidebreak >}}
 
 Some worksheets mark a few *core exercises*,
 which we work on in class
@@ -23,6 +27,8 @@ The idea of a few free misses is adapted from
 the [participation score](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#grading)
 in the Fall 2026 CS 103 syllabus, Stanford University.
 
+{{< slidebreak >}}
+
 []{#quiz-0}
 Quiz 0 is a short quiz in class on {{< var dates.quiz-0.long >}},
 that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes.
@@ -33,6 +39,8 @@ no books, notes, calculators, phones, laptops or AI tools.
 To prepare for it,
 take the [prerequisite self-test](prerequisite-self-test.qmd),
 which is ungraded and covers the same background.
+
+{{< slidebreak >}}
 
 When writing up your work:
 
@@ -45,6 +53,9 @@ When writing up your work:
   A full LaTeX document or the equation editor in Word or Google Docs also works.
   [Typesetting Your Homework](typesetting.qmd) shows how to set each of these up,
   with a cheat sheet of the math notation this course uses.
+
+{{< slidebreak >}}
+
 - If a disability makes typing hard,
   arrange an accommodation through the Disability Access Center (see [Disabilities](#disabilities)).
   If your tools break before a deadline,
@@ -53,6 +64,9 @@ When writing up your work:
   Exams are written by hand, in class.
 - Hand-drawn diagrams are welcome when they help illustrate a concept,
   as long as they are legible.
+
+{{< slidebreak >}}
+
 - Format code and pseudocode in a fixed-width font.
   Do not submit screenshots of your editor or terminal.
 - Show your work.
