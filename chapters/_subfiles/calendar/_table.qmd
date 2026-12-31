@@ -94,9 +94,6 @@
 | Mar 7 -- Mar 13          |                              | tables][tt]                  |                              |                              |
 |                          | **Lab 9 due** (Friday lab    | [automata]{.module}          |                              |                              |
 |                          | section: Tuesday, Mar 9)     |                              |                              |                              |
-|                          |                              | **Homework 6 due** (no       |                              |                              |
-|                          |                              | extension)                   |                              |                              |
-|                          |                              |                              |                              |                              |
 |                          |                              | **Review** (second half)     |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | **Finals week**          | [**Final exam**][exam-final] (optional), 10:30am -- 12:30pm, in your lecture classroom, per the [WWU finals               |
@@ -107,6 +104,8 @@
 |                          | Section 13748 (9:00 lecture): **Thursday, Mar 18**                                                                        |
 |                          |                                                                                                                           |
 |                          | **Lab 10 due** Monday, Mar 15 (Thursday lab) or Tuesday, Mar 16 (Friday lab)                                              |
+|                          |                                                                                                                           |
+|                          | **Homework 6 due** Monday, Mar 15 (no extension)                                                                          |
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [syl]: syllabus.qmd
