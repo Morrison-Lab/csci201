@@ -3,6 +3,7 @@
 from .as_date import as_date
 from .cell_lines import cell_lines
 from .check_homework_gap import check_homework_gap
+from .check_lab_due import check_lab_due
 from .check_lab_sections import check_lab_sections
 from .check_links import check_links
 from .check_readings import check_readings
@@ -58,6 +59,7 @@ __all__ = [
     "check_lab_sections",
     "check_homework_gap",
     "check_schedule",
+    "check_lab_due",
     "dates_yaml",
     "variables_yaml",
 ]

@@ -22,7 +22,8 @@ This script writes:
 It also fails when a week of the syllabus's schedule, which is written by hand,
 and the same week here link different notes pages,
 and when only one of the two lab sections meets between a homework's
-last new topic and its due date.
+last new topic and its due date,
+and when a lab's two due dates give the sections different amounts of time.
 
 Run from the repository root:
 
@@ -35,6 +36,7 @@ import sys
 
 import yaml
 from course_calendar.check_homework_gap import check_homework_gap
+from course_calendar.check_lab_due import check_lab_due
 from course_calendar.check_lab_sections import check_lab_sections
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
@@ -74,6 +76,7 @@ def main(argv=None):
     links = {**(data.get("links") or {}), **exam_links}
     calendar = table(rows, links)
     check_links(calendar, links, exam_links)
+    check_lab_due(dates)
     check_schedule(SCHEDULE.read_text(), links, weekly)
     outputs = {
         TABLE: calendar,
