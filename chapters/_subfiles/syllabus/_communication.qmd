@@ -7,6 +7,8 @@ so you do not miss important information:
 in the course's Canvas notification settings,
 set the **Announcement** row's **Email** column to **Notify immediately**.
 
+{{< slidebreak >}}
+
 **Inbound.**
 All course-related correspondence goes through Canvas.
 Post nearly all questions and comments for me or the TAs
@@ -17,6 +19,8 @@ goes in a Canvas message to me.
 
 Confidential matters, such as information about your health,
 also go in a Canvas message to me, not to my email.
+
+{{< slidebreak >}}
 
 Neither I nor the TAs will answer course-related messages
 sent any other way, such as by email or Teams chat.
@@ -58,6 +62,8 @@ each with its own GitHub
 [repository](https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories)
 and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues) tracker:
 
+{{< slidebreak >}}
+
 - [CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/),
   this syllabus and the calendar:
   [issues](https://github.com/Morrison-Lab/csci201/issues)
@@ -76,6 +82,8 @@ and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/abo
   [data structures issues](https://github.com/Morrison-Lab/dsa/issues)
   and [automata issues](https://github.com/Morrison-Lab/afl/issues)
 
+{{< slidebreak >}}
+
 Every page of these sites has a "Report an issue" link,
 under the page's table of contents,
 which opens a new issue in the right repository.
@@ -86,6 +94,8 @@ where you can propose the change as a
 [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 Either way, I read every report,
 and a report that improves the materials helps every later student.
+
+{{< slidebreak >}}
 
 GitHub issues are the one exception to sending course matters through Canvas
 ([Communication](#communication)).

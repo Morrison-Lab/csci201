@@ -10,6 +10,8 @@ Websites
 : [CSCI 201 Course Logistics](https://morrison-lab.github.io/csci201/), with this syllabus, the calendar, and the labs,
   and the three sites of [course notes](#textbooks-and-readings)
 
+{{< slidebreak >}}
+
 Term
 : Winter 2027 ({{< var dates.term-start.long >}} to {{< var dates.term-end.long >}}, 2027)
 
@@ -24,6 +26,8 @@ Lab
 : One two-hour lab each week, on Thursday or Friday
   (see [Sections](#sections))
 
+{{< slidebreak >}}
+
 Office hours
 : **TBD**, in my office (Communication Facility 463) unless otherwise noted
 
@@ -33,15 +37,21 @@ Prerequisites
   (or a score of 3 or higher on the AP Calculus AB or BC exam),
   each with a grade of C- or better.
 
+{{< slidebreak >}}
+
 #### Sections {.unnumbered #sections}
 
 Each section pairs a lecture time with a lab time.
 Attend the lecture and the lab of the section you registered for.
 
+{{< slidebreak >}}
+
 | CRN   | Lecture (Monday, Wednesday, Friday)              | Lab                                                | Lab TA          |
 |:------|:-------------------------------------------------|:---------------------------------------------------|:----------------|
 | 13746 | 11:00--11:50am, Environmental Studies Center 313 | Friday 12:00--1:50pm, Communication Facility 164   | Bryce Richmond  |
 | 13748 | 9:00--9:50am, Communication Facility 023         | Thursday 12:00--1:50pm, Communication Facility 026 | Maria Iliescu   |
+
+{{< slidebreak >}}
 
 The times and rooms are from
 [WWU's class schedule for CSCI 201 in Winter 2027](https://web4u.banner.wwu.edu/pls/wwis/bwckctlg.p_disp_listcrse?term_in=202710&subj_in=CSCI&crse_in=201&schd_in=C),
@@ -52,6 +62,8 @@ and each leads the lab of the section in the table.
 Both also help me grade.
 Message a TA through Canvas, like all course messages.
 The TAs' office hours are **TBD**.
+
+{{< slidebreak >}}
 
 My office hours and the TAs' office hours add to lecture and lab.
 They do not replace them.
