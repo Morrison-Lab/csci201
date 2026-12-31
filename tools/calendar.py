@@ -34,15 +34,23 @@ import argparse
 import sys
 
 import yaml
-
-from course_calendar.config import (
-    COVERAGE, DATA, DATES, READINGS, ROOT, SCHEDULE, TABLE, VARIABLES, WEEK_TOPICS)
 from course_calendar.check_homework_gap import check_homework_gap
 from course_calendar.check_lab_sections import check_lab_sections
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
 from course_calendar.check_schedule import check_schedule
 from course_calendar.collect import collect
+from course_calendar.config import (
+    COVERAGE,
+    DATA,
+    DATES,
+    READINGS,
+    ROOT,
+    SCHEDULE,
+    TABLE,
+    VARIABLES,
+    WEEK_TOPICS,
+)
 from course_calendar.coverage import coverage
 from course_calendar.dates_yaml import dates_yaml
 from course_calendar.homework_readings import homework_readings
