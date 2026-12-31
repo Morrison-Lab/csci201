@@ -6,7 +6,7 @@ Relations as lists of pairs
 
 Published
 
-Last modified: 2026-12-30 19:53:02 (PST)
+Last modified: 2026-12-30 20:19:44 (PST)
 
 CSCI 201, Winter 2027. Week 8 lab.
 
@@ -16,7 +16,7 @@ In this lab you store a [relation](https://morrison-lab.github.io/mcs/chapters/f
 
 For each [course outcome](https://morrison-lab.github.io/csci201/chapters/syllabus.html#course-outcomes) this lab counts toward, here is the part this lab practices:
 
-- Mathematical definitions: relations stored as lists of pairs.
+- Mathematical [definitions](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-definition): relations stored as lists of pairs.
 - [Functional style](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming): Racket functions on relations.
 
 ## Before you start
