@@ -75,7 +75,7 @@ Each course's page linked here gives its catalog description.
   with recorded lectures, readings and problem sets.
   Its [Fall 2010 run](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/)
   posts 25 full lectures by Tom Leighton and Marten van Dijk,
-  on proofs, [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), [graphs](@dsc:def-graph-vertices-edges), [relations](@dsc:def-binary-relation), [recurrences](@mcs:def-recurrence-relation), counting and probability.
+  on proofs, [induction](@mcs:def-proof-by-induction), [graphs](@dsc:def-graph-vertices-edges), [relations](@dsc:def-binary-relation), [recurrences](@mcs:def-recurrence-relation), counting and probability.
 
 {{< slidebreak >}}
 
