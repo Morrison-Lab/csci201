@@ -257,13 +257,13 @@ weeks:
     fri:
       - title: "How do we build new sets?"
         agenda:
-          - "[Quiz 0][q0]"
           - "Puzzle: which lamps could be on?"
           - "[Subsets and power sets][subs]"
           - "[Cartesian products][setprod]"
+          - "[Propositions, connectives, and truth tables][prop]"
       - "[Subsets and power sets][subs]; [Cartesian products][setprod] [sets]{.module}"
+      - "[Propositional logic][prop] [logic]{.module}"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
-      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
       - {text: "**Homework 1 released**", key: homework-1-release}
       - {key: worksheet-2, show: false}
       - {key: survey-due, show: false}
@@ -272,11 +272,12 @@ weeks:
     mon:
       - title: 'When is an "if" false?'
         agenda:
+          - "[Quiz 0][q0]"
           - "Puzzle: four cards and a rule"
-          - "[Propositions, connectives, and truth tables][prop]"
-          - 'Promises: when is an "if, then" sentence false?'
+          - '[Promises][prop]: when is an "if, then" sentence false?'
           - 'Converses, and what "only if" means'
-      - "[Propositional logic][prop] [logic]{.module}"
+      - "[Propositional logic][prop], continued [logic]{.module}"
+      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
       - {text: "Start-of-quarter survey summary", key: survey-summary}
       - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}

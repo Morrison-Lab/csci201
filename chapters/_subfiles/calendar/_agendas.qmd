@@ -13,18 +13,18 @@
 
 **How do we build new sets?**
 
-1. [Quiz 0](syllabus.qmd#quiz-0)
-2. Puzzle: which lamps could be on?
-3. [Subsets and power sets](https://morrison-lab.github.io/mcs/chapters/subsets.html)
-4. [Cartesian products](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html)
+1. Puzzle: which lamps could be on?
+2. [Subsets and power sets](https://morrison-lab.github.io/mcs/chapters/subsets.html)
+3. [Cartesian products](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html)
+4. [Propositions, connectives, and truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)
 
 # Monday, January 11 {#january-11}
 
 **When is an "if" false?**
 
-1. Puzzle: four cards and a rule
-2. [Propositions, connectives, and truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)
-3. Promises: when is an "if, then" sentence false?
+1. [Quiz 0](syllabus.qmd#quiz-0)
+2. Puzzle: four cards and a rule
+3. [Promises](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html): when is an "if, then" sentence false?
 4. Converses, and what "only if" means
 
 # Wednesday, January 13 {#january-13}

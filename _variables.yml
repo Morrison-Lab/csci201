@@ -18,9 +18,6 @@ dates:
   lab-1-13746:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
-  quiz-0:
-    long: "Friday, January 8"
-    short: "Friday, Jan 8"
   survey-due:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
@@ -34,6 +31,9 @@ dates:
     long: "Monday, January 11"
     short: "Monday, Jan 11"
   lab-1-due:
+    long: "Monday, January 11"
+    short: "Monday, Jan 11"
+  quiz-0:
     long: "Monday, January 11"
     short: "Monday, Jan 11"
   survey-summary:
@@ -255,8 +255,8 @@ weeks:  # each week's class days, as {{< var weeks.w4.days >}}
   finals:
     days: "Mar 15--19"
 readings:  # each week's optional book sections, as {{< var readings.w4 >}}
-  w1: "Epp sections 1.2 and 6.1; Fleck chapter 5; Rosen section 2.1"
-  w2: "Epp sections 1.1, 2.1--2.3, 3.1--3.4, 4.1--4.2, and 4.4; Fleck chapters 2--3; Rosen sections 1.1--1.7"
+  w1: "Epp sections 1.1--1.2, 2.1--2.2, and 6.1; Fleck chapters 2 and 5; Rosen sections 1.1--1.2 and 2.1"
+  w2: "Epp sections 2.3, 3.1--3.4, 4.1--4.2, and 4.4; Fleck chapter 3; Rosen sections 1.3--1.7"
   w3: "Epp sections 4.5, 4.7--4.8, 6.2--6.3, and 7.1--7.3; Fleck chapters 7--8 and 18; Rosen sections 1.8 and 2.2--2.3"
   w4: "Epp sections 5.1--5.4; Fleck chapter 12; Rosen sections 5.1--5.2"
   w5: "Epp sections 5.5--5.9; Fleck chapter 13; Rosen sections 5.3--5.5 and 8.1--8.2"

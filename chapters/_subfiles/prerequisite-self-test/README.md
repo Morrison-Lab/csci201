@@ -5,7 +5,7 @@ one exercise or solution div per file.
 
 The self-test is ungraded, so its answers are public
 ([mcs#167](https://github.com/Morrison-Lab/mcs/issues/167)).
-Keep its items different from the graded week-1 Quiz 0,
+Keep its items different from the graded week-2 Quiz 0,
 which covers the same topics,
 so that publishing these answers gives none of that quiz away.
 
