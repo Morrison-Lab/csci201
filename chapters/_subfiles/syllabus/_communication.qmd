@@ -69,16 +69,16 @@ and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/abo
   this syllabus and the calendar:
   [issues](https://github.com/Morrison-Lab/csci201/issues)
 - [*Math for Computer Science*](https://morrison-lab.github.io/mcs/),
-  the notes on logic, [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction) and recursion:
+  the notes on [logic](@mcs:def-propositional-logic), [proofs](@mcs:def-proof), [sets](@mcs:def-set), [functions](@mcs:def-function), [induction](@mcs:def-proof-by-induction) and [recursion](@mcs:def-recursive-definition):
   [issues](https://github.com/Morrison-Lab/mcs/issues)
 - [*Introduction to Functional Programming*](https://morrison-lab.github.io/ifp/),
-  the notes on functional programming in Racket:
+  the notes on [functional programming](@ifp:def-functional-programming) in [Racket](https://racket-lang.org/):
   [issues](https://github.com/Morrison-Lab/ifp/issues)
 
 {{< slidebreak >}}
 
 - [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/),
-  the notes on [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), automata and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree):
+  the notes on [relations](@dsc:def-binary-relation), [graphs](@dsc:def-graph-vertices-edges), [automata](@dsc:def-dfa) and [trees](@dsc:def-tree):
   [issues](https://github.com/Morrison-Lab/dsc/issues)
 - [*Data Structures and Algorithms*](https://morrison-lab.github.io/dsa/)
   and [*Automata and Formal Languages*](https://morrison-lab.github.io/afl/),

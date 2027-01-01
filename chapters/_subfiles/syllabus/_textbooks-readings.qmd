@@ -64,18 +64,18 @@ but nothing graded depends on them.
 Free online:
 
 - [*Discrete Mathematics: An Open Introduction*](https://discrete.openmathbooks.org/dmoi4.html) (4th ed.),
-  by Oscar Levin, a free textbook covering logic, [proofs](@mcs:def-proof), graphs, counting, [sequences](@mcs:def-sequence), recurrences and induction.
+  by Oscar Levin, a free textbook covering [logic](@mcs:def-propositional-logic), [proofs](@mcs:def-proof), [graphs](@dsc:def-graph-vertices-edges), counting, [sequences](@mcs:def-sequence), [recurrences](@mcs:def-recurrence-relation) and [induction](@mcs:def-proof-by-induction).
 - [*Discrete Mathematics for Computer Science*](https://icsatkcc.github.io/DM4CS/dm4cs.html),
   compiled by Miller (2019),
   a free textbook that remixes [*Applied Discrete Structures*](https://discretemath.org/) and other open texts.
-  It [covers](https://en.wiktionary.org/wiki/covers) logic, proofs, [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), counting, recursion, recurrences, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges), [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree), and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa),
+  It [covers](https://en.wiktionary.org/wiki/covers) [logic](@mcs:def-propositional-logic), [proofs](@mcs:def-proof), [sets](@mcs:def-set), counting, [recursion](@mcs:def-recursive-definition), [recurrences](@mcs:def-recurrence-relation), [graphs](@dsc:def-graph-vertices-edges), [trees](@dsc:def-tree), and [finite automata](@dsc:def-dfa),
   with examples in [SageMath](https://www.sagemath.org/).
 
 {{< slidebreak >}}
 
 - [*Mathematics for Computer Science*](https://courses.csail.mit.edu/6.042/spring18/mcs.pdf),
   by Eric Lehman, Tom Leighton and Albert Meyer (MIT, 2018),
-  a free and more advanced textbook, which also covers asymptotics and probability.
+  a free and more advanced textbook, which also covers [asymptotics](@mcs:sec-asymptotic-notation) and probability.
 - [*Mathematics for Computer Science*](https://ocw.mit.edu/courses/6-1200j-mathematics-for-computer-science-spring-2024/) is the spring 2024 MIT course on MIT OpenCourseWare.
   It uses the Lehman, Leighton, and Meyer textbook.
   Its free materials include lecture notes, problem sets, and solutions.
@@ -84,9 +84,9 @@ Free online:
 
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf),
   by Vladlen Koltun (Stanford University, 2008),
-  free notes on [sets](https://morrison-lab.github.io/mcs/chapters/sets.html#def-set), [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), number theory, [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation), functions and logic.
+  free notes on [sets](@mcs:def-set), [induction](@mcs:def-proof-by-induction), number theory, [relations](@dsc:def-binary-relation), [functions](@mcs:def-function) and [logic](@mcs:def-propositional-logic).
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter.
-  It covers counting, recurrences, and graphs.
+  It covers counting, [recurrences](@mcs:def-recurrence-relation), and [graphs](@dsc:def-graph-vertices-edges).
 
 {{< slidebreak >}}
 
@@ -94,10 +94,10 @@ To buy or borrow:
 
 - [*Discrete Mathematics for Data Science*](https://www.routledge.com/Discrete-Mathematics-for-Data-Science/Pope/p/book/9781032687735),
   by Jack Pope (Chapman & Hall/CRC, 2026),
-  which presents logic, sets, functions, counting and probability with data science applications.
+  which presents [logic](@mcs:def-propositional-logic), [sets](@mcs:def-set), [functions](@mcs:def-function), counting and probability with data science applications.
 - *Practical Discrete Mathematics*,
   by Ryan White and Archana Tikayat Ray (Packt, 2021),
-  which works through sets, logic, counting, [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges) and [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree) in [Python](https://www.python.org/);
+  which works through [sets](@mcs:def-set), [logic](@mcs:def-propositional-logic), counting, [graphs](@dsc:def-graph-vertices-edges) and [trees](@dsc:def-tree) in [Python](https://www.python.org/);
   its code is [on GitHub](https://github.com/PacktPublishing/Practical-Discrete-Mathematics).
 
 {{< slidebreak >}}
@@ -125,8 +125,8 @@ To buy or borrow:
 
 - [*How to Prove It: A Structured Approach*](https://www.cambridge.org/highereducation/books/how-to-prove-it/6D2965D625C6836CD4A785A2C843B3DA) (3rd ed.),
   by Daniel Velleman (Cambridge University Press, 2019),
-  which starts from logic and sets
-  and shows the scratch work behind each proof about numbers, sets, relations and functions.
+  which starts from [logic](@mcs:def-propositional-logic) and [sets](@mcs:def-set)
+  and shows the scratch work behind each proof about numbers, sets, [relations](@dsc:def-binary-relation) and [functions](@mcs:def-function).
   Its free companion, [*How To Prove It with Lean*](https://djvelleman.github.io/HTPIwL/),
   checks the same proofs in the proof assistant [Lean](https://lean-lang.org/).
 
