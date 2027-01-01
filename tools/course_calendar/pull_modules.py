@@ -8,8 +8,8 @@ MODULE_TAG = re.compile(r"\s*(\[[a-z-]+\]\{\.module\})")
 def pull_modules(cells):
     """Return (the cells without their module tags, the week's tags in order).
 
-    The week's first column shows each tag once,
-    so the day cells stay short (csci201#369).
+    The week's own line shows each tag once,
+    so the day rows stay short (csci201#369).
     """
     found = [tag for items in cells for text in items
              for tag in MODULE_TAG.findall(text)]
