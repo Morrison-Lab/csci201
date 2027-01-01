@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-31 14:57:28 (PST)
+Last modified: 2026-12-31 16:14:19 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 

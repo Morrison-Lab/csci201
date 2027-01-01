@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-31 14:57:28 (PST)
+Last modified: 2026-12-31 16:14:19 (PST)
 
 > **NOTE:**
 >
@@ -49,7 +49,7 @@ Prerequisites
 
 #### Sections
 
-Each section pairs a lecture time with a lab time. Attend the lecture and the lab of the section you registered for.
+Each section pairs a lecture time with a lab time. You are welcome to attend either section’s lecture, but students registered in that section get seats first. If the room is full, go to your own section’s lecture. Take [Quiz 0](#quiz-0) and every [exam](#exams) with your own section. Go to your own section’s lab. Attending the other lab [requires permission](#labs).
 
 | CRN | Lecture (Monday, Wednesday, Friday) | Lab | Lab TA |
 |:---|:---|:---|:---|
@@ -562,7 +562,7 @@ To get full credit, **you must both attend lab and submit the deliverable by its
 
 #### Exams
 
-The course has three in-class midterm exams, on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in our classroom at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
+The course has three in-class midterm exams, on Friday, January 29 (week 4), Wednesday, February 17 (week 7) and Friday, March 12 (week 10), and an optional final exam during finals week, in your own section’s lecture classroom, at the time WWU’s [finals schedule](https://registrar.wwu.edu/calendars/finals) assigns, which is set by the lecture time: Tuesday, March 16 for the 11:00 section (CRN 13746) and Thursday, March 18 for the 9:00 section (CRN 13748), both 10:30am–12:30pm.
 
 - Midterm 1 covers [logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html), [sets](https://morrison-lab.github.io/mcs/chapters/sets.html), and [induction](https://morrison-lab.github.io/mcs/chapters/induction.html).
 
