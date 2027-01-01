@@ -6,7 +6,7 @@ Relations and functions, graphs, finite automata and trees
 
 Published
 
-Last modified: 2026-12-31 23:37:08 (PST)
+Last modified: 2027-01-01 02:27:55 (PST)
 
 This sheet comes printed with Midterm 3. You may not bring your own notes, so study with this sheet. It leaves out some results; the full definitions are in the [notes](https://morrison-lab.github.io/mcs/). [Download the PDF](midterm-3.pdf) to print it.
 
@@ -25,7 +25,7 @@ This sheet comes printed with Midterm 3. You may not bring your own notes, so st
 | [Surjective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-surjective) | $\forall b \in B, \exists a \in A, f(a) = b$ |
 | [Bijective](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | injective and surjective |
 | [Inverse](https://morrison-lab.github.io/mcs/chapters/functions.html#def-inverse-function) of a [bijection](https://morrison-lab.github.io/dsc/chapters/functions-as-relations.html#def-bijective) | $f^{-1} : B \to A$ with $(f^{-1}(b) = a) \Leftrightarrow (f(a) = b)$ |
-| [Floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) | $\mathopen{}\left\lfloor x\right\rfloor\mathclose{} = \max {\mathopen{}\left\{n \in \mathbb{Z}: n \le x\right\}\mathclose{}}$ |
+| [Floor](https://morrison-lab.github.io/mcs/chapters/functions.html#def-floor) | $\mathopen{}\left\lfloor x\right\rfloor\mathclose{} = \max {\mathopen{}\left\{n \in \mathbb{Z}: n \le x\right\}\mathclose{}}$ |
 | [Pigeonhole principle](https://morrison-lab.github.io/mcs/chapters/counting.html#thm-pigeonhole) for $f : A \to B$ | $({\mathopen{}\left|A\right|\mathclose{}} > {\mathopen{}\left|B\right|\mathclose{}}) \Rightarrow (\exists a, a' \in A, ((a \neq a') \land (f(a) = f(a'))))$ |
 
 Table 1: Relations and [functions](https://morrison-lab.github.io/mcs/chapters/functions.html#def-function).

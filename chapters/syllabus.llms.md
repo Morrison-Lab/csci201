@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2026-12-31 23:37:08 (PST)
+Last modified: 2027-01-01 02:27:55 (PST)
 
 > **NOTE:**
 >
@@ -227,7 +227,7 @@ Other courses, at Western Washington University and elsewhere, are much like thi
 
 Logic and [proofs](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-proof):
 
-- Western Washington University’s [MATH 302 *Introduction to Proofs Via Number Theory*](https://morrison-lab.github.io/swc/course/MATH-302.html) teaches proof writing through the [integers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers), [primes](https://morrison-lab.github.io/mcs/chapters/contrapositive-contradiction.html#def-prime) and [congruences](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence). Amites Sarkar’s [Winter 2025 syllabus](https://faculty.sarkara.wwu.edu/302%28Winter2025%29syll.pdf) has students invent proofs of [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on problem sheets and present them in class.
+- Western Washington University’s [MATH 302 *Introduction to Proofs Via Number Theory*](https://morrison-lab.github.io/swc/course/MATH-302.html) teaches proof writing through the [integers](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers), [primes](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-prime) and [congruences](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-congruence). Amites Sarkar’s [Winter 2025 syllabus](https://faculty.sarkara.wwu.edu/302%28Winter2025%29syll.pdf) has students invent proofs of [theorems](https://morrison-lab.github.io/mcs/chapters/direct-proof.html#def-theorem) on problem sheets and present them in class.
 
 &nbsp;
 

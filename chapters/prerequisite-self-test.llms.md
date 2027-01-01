@@ -6,7 +6,7 @@ Check the background that CSCI 201 assumes, before the course starts
 
 Published
 
-Last modified: 2026-12-31 23:37:08 (PST)
+Last modified: 2027-01-01 02:27:55 (PST)
 
 This self-test checks the background that CSCI 201 assumes from its first week: programming from CSCI 141 and 145, and the algebra from your math prerequisite. It is not graded, and nobody sees your answers.
 
@@ -50,7 +50,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > *Solution 2*. The value is 202. Dividing a nonnegative [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) by 10 with `//` drops its last decimal digit.
 >
-> For nonnegative integers, `n // d` is the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) of $n / d$.
+> For nonnegative integers, `n // d` is the [floor](https://morrison-lab.github.io/mcs/chapters/functions.html#def-floor) of $n / d$.
 
 > **NOTE:**
 >
@@ -226,7 +226,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 
 > **NOTE:**
 >
-> **Exercise 13 (Rounding a logarithm down)** For a [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $x$, the [floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor) $\mathopen{}\left\lfloor x\right\rfloor\mathclose{}$ is the largest [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) that is at most $x$.
+> **Exercise 13 (Rounding a logarithm down)** For a [real number](https://morrison-lab.github.io/mcs/chapters/sets.html#def-real-numbers) $x$, the [floor](https://morrison-lab.github.io/mcs/chapters/functions.html#def-floor) $\mathopen{}\left\lfloor x\right\rfloor\mathclose{}$ is the largest [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) that is at most $x$.
 >
 > Find $\mathopen{}\left\lfloor\log_2 100\right\rfloor\mathclose{}$ without a calculator.
 
@@ -234,7 +234,7 @@ The [scoring guide](#sec-prereq-scoring) at the end of this page maps each group
 >
 > *Solution 13*. The value is 6. Since $2^6 = 64 \le 100 < 128 = 2^7$, $\log_2 100$ is between 6 and 7.
 >
-> The value is also the number of times that 100 can be halved before reaching 1, rounding down each time: 100, 50, 25, 12, 6, 3, 1. That count is why [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) come up so often in [computer science](https://morrison-lab.github.io/mcs/#def-computer-science), for example as the number of steps of binary search. To review, read the definitions of [a logarithm](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) and [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor).
+> The value is also the number of times that 100 can be halved before reaching 1, rounding down each time: 100, 50, 25, 12, 6, 3, 1. That count is why [logarithms](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) come up so often in [computer science](https://morrison-lab.github.io/mcs/#def-computer-science), for example as the number of steps of binary search. To review, read the definitions of [a logarithm](https://morrison-lab.github.io/mcs/chapters/growth-rates.html#def-logarithm) and [the floor](https://morrison-lab.github.io/mcs/chapters/functions.html#def-floor).
 
 > **NOTE:**
 >
@@ -334,7 +334,7 @@ The table groups the exercises by topic. If you missed most of a group, start wi
 
 | Group | Exercise numbers | Where to review |
 |:---|:---|:---|
-| Boolean [expressions](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression), [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/loop-invariants.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides); CSCI 141 or 145 notes on loops and [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator) |
+| Boolean [expressions](https://morrison-lab.github.io/mcs/chapters/expressions-algorithms.html#def-expression), [integer](https://morrison-lab.github.io/mcs/chapters/sets.html#def-integers) division and remainders | 1 to 3 | [Propositional logic](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html), [the floor](https://morrison-lab.github.io/mcs/chapters/functions.html#def-floor), [divisibility](https://morrison-lab.github.io/mcs/chapters/divisibility.html#def-divides); CSCI 141 or 145 notes on loops and [operators](https://morrison-lab.github.io/mcs/chapters/functions.html#def-operator) |
 | Loops and counting | 4 | [Growth rates](https://morrison-lab.github.io/mcs/chapters/growth-rates.html) |
 | Recursion | 5 to 7 | [Recursion](https://morrison-lab.github.io/mcs/chapters/recursion.html), [Functional programming](https://morrison-lab.github.io/ifp/chapters/functional-programming.html) |
 | [Stacks](https://morrison-lab.github.io/dsc/chapters/expression-trees.html#def-stack) and [queues](https://morrison-lab.github.io/dsc/chapters/graph-search.html#def-queue) | 8 and 9 | CSCI 145 notes; [Graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html) for queues |
