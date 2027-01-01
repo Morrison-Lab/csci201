@@ -15,9 +15,13 @@ The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week
 This calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
 [Mapping the Topics](topic-map.qmd) shows how each topic builds on earlier ones.
-Each topic below names its module,
-numbered in the order the course first teaches it.
-The module's link opens the [module diagram](topic-map.qmd#module-by-module),
+Each class day below starts with the question that the class answers,
+which links to that day's [agenda](agendas.qmd) once it has one.
+Each lab's due date below is for the Thursday lab section.
+The Friday lab section's is [one day later](#sec-due-dates).
+Each week below names the modules that its classes teach,
+numbered in the order the course first teaches them.
+Each module's link opens the [module diagram](topic-map.qmd#module-by-module),
 which shows the same numbers.
 
 {{< include _subfiles/calendar/_table.qmd >}}
@@ -68,7 +72,9 @@ Canvas lists every due date and is the place to submit work.
   so both sections have four days.
   When that Monday is a holiday,
   the lab is due on Wednesday for the Thursday section and on Thursday for the Friday section.
-- [Quiz 0](syllabus.qmd#quiz-0) is given in class on {{< var dates.quiz-0.long >}}.
+- The [prerequisite self-test](prerequisite-self-test.qmd) is due {{< var dates.prereq-self-test-due.long >}}, before class.
+  It is worth no points.
+- [Quiz 0](syllabus.qmd#quiz-0) is given at the end of class on {{< var dates.quiz-0.long >}}.
 - The syllabus quiz, on Canvas, is due {{< var dates.syllabus-quiz.long >}}, at 10pm.
 
 ## Midterms {#sec-midterms}

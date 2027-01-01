@@ -2,12 +2,13 @@
 
 import datetime as dt
 
-from .config import COLUMNS, LINK_REF
 from .as_date import as_date
 from .class_days import class_days
+from .config import COLUMNS, LINK_REF
 from .fill import fill
 from .items_of import items_of
 from .link_exam import link_exam
+from .title_item import title_item
 from .week_range import week_range
 
 
@@ -45,6 +46,8 @@ def collect(data):
             where = f"week {n} {field}"
             items = items_of(week.get(field), where)
             day = None if offset is None else start + dt.timedelta(days=offset)
+            items = [title_item(i, day) if "title" in i else i
+                     for i in items]
             for item in items:
                 if "date" in item:
                     raise ValueError(f"{where}: a day column's items take its date")
@@ -53,7 +56,8 @@ def collect(data):
                         raise ValueError(f"{where}: lab items have no single date, so no key")
                     add(item["key"], day, where)
             shown = [i for i in items if i.get("show", True)]
-            names = [name for i in shown for name in LINK_REF.findall(i["text"])]
+            names = [name for i in shown if "title" not in i
+                     for name in LINK_REF.findall(i["text"])]
             if day is None:
                 labs += [(start + dt.timedelta(days=5), name) for name in names]
             else:

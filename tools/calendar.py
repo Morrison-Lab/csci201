@@ -5,6 +5,8 @@ data/calendar.yml is the one place the course's dates are written.
 This script writes:
 
 - chapters/_subfiles/calendar/_table.qmd: the table on the Calendar page
+- chapters/_subfiles/calendar/_agendas.qmd: each class's agenda,
+  on the Agendas page; a day's title in the table links to its agenda
 - data/dates.yml: every keyed date, which the Canvas setup reads
 - chapters/_subfiles/syllabus/_exam-coverage.qmd: what each exam covers,
   in the syllabus's Exams section; each exam's calendar cell links to its line
@@ -37,14 +39,18 @@ import argparse
 import sys
 
 import yaml
+from course_calendar.agenda_id import agenda_id
+from course_calendar.agendas import agendas
 from course_calendar.check_homework_gap import check_homework_gap
 from course_calendar.check_lab_due import check_lab_due
 from course_calendar.check_lab_sections import check_lab_sections
 from course_calendar.check_links import check_links
 from course_calendar.check_readings import check_readings
 from course_calendar.check_schedule import check_schedule
+from course_calendar.class_titles import class_titles
 from course_calendar.collect import collect
 from course_calendar.config import (
+    AGENDAS,
     COVERAGE,
     DATA,
     DATES,
@@ -75,13 +81,17 @@ def main(argv=None):
     check_lab_sections(data, dates, taught)
     check_homework_gap(data, dates, taught)
     exam_links = {e["id"]: f"syllabus.qmd#{e['id']}" for e in data.get("exams") or []}
-    links = {**(data.get("links") or {}), **exam_links}
+    titles = class_titles(data)
+    agenda_links = {agenda_id(day): f"agendas.qmd#{agenda_id(day)}"
+                    for day, _, agenda in titles if agenda}
+    links = {**(data.get("links") or {}), **exam_links, **agenda_links}
     calendar = table(rows, links)
     check_links(calendar, links, exam_links)
     check_lab_due(dates)
     check_schedule(SCHEDULE.read_text(), links, weekly)
     outputs = {
         TABLE: calendar,
+        AGENDAS: agendas(titles, links),
         COVERAGE: coverage(data, dates, taught),
         DATES: dates_yaml(dates),
         READINGS: homework_readings(data, dates, taught, labs),

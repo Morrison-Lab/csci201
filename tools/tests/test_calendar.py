@@ -38,6 +38,53 @@ class TestCompress(unittest.TestCase):
 
 
 
+class TestTitles(unittest.TestCase):
+    """A day's title heads its cell, and links to its agenda when it has one."""
+
+    def data(self, **fields):
+        return {
+            "term": {"first-day": dt.date(2027, 1, 5),
+                     "last-day": dt.date(2027, 3, 19)},
+            "links": {"sets": "https://example.org/sets.html"},
+            "weeks": [{"start": dt.date(2027, 1, 3),
+                       "wed": [{"title": "Why sets?", **fields},
+                               "[Sets][sets]"]}],
+        }
+
+    def first_item(self, data):
+        _, rows, _, taught, _, _ = course_calendar.collect(data)
+        self.assertEqual([name for _, name in taught], ["sets"])
+        return rows[0][2][1][0]
+
+    def test_title_alone_is_not_a_link(self):
+        self.assertEqual(self.first_item(self.data()), "***Why sets?***")
+
+    def test_title_with_agenda_links_to_it(self):
+        self.assertEqual(self.first_item(self.data(agenda=["Vote"])),
+                         "***[Why sets?][january-6]***")
+
+    def test_agenda_page(self):
+        data = self.data(agenda=["Vote", "[Sets][sets]"])
+        got = course_calendar.agendas(
+            course_calendar.class_titles(data), data["links"])
+        self.assertIn("# Wednesday, January 6 {#january-6}", got)
+        self.assertIn("**Why sets?**", got)
+        self.assertIn("2. [Sets](https://example.org/sets.html)", got)
+
+    def test_day_without_agenda_is_left_out(self):
+        titles = course_calendar.class_titles(self.data())
+        self.assertNotIn("Why sets?", course_calendar.agendas(titles, {}))
+
+    def test_unknown_link_is_an_error(self):
+        titles = course_calendar.class_titles(self.data(agenda=["[X][x]"]))
+        with self.assertRaisesRegex(ValueError, "no link named"):
+            course_calendar.agendas(titles, {})
+
+    def test_misspelled_agenda_is_an_error(self):
+        with self.assertRaisesRegex(ValueError, "unknown title fields"):
+            course_calendar.collect(self.data(agena=["Vote"]))
+
+
 class TestCheckSchedule(unittest.TestCase):
     """The syllabus's hand-written schedule against the calendar's weeks."""
 
@@ -179,6 +226,25 @@ class TestCheckLabDue(unittest.TestCase):
     def test_missing_friday_date_is_an_error(self):
         with self.assertRaisesRegex(ValueError, "no lab-1-due-13746"):
             self.check()
+
+
+class TestPullModules(unittest.TestCase):
+    """A week's module tags leave its cells, and each is listed once."""
+
+    def test_tags_are_pulled_once_in_order(self):
+        cells = [["[Sets][sets] [sets]{.module}", "**Lab 1 due**"],
+                 [],
+                 ["[Logic][prop] [logic]{.module}",
+                  "[Subsets][subs] [sets]{.module}"]]
+        bare, modules = course_calendar.pull_modules(cells)
+        self.assertEqual(
+            bare, [["[Sets][sets]", "**Lab 1 due**"], [],
+                   ["[Logic][prop]", "[Subsets][subs]"]])
+        self.assertEqual(modules, ["[sets]{.module}", "[logic]{.module}"])
+
+    def test_no_tags_leaves_cells_alone(self):
+        cells = [["**Midterm 1**"]]
+        self.assertEqual(course_calendar.pull_modules(cells), (cells, []))
 
 
 if __name__ == "__main__":

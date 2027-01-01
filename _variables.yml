@@ -6,7 +6,10 @@ dates:
   first-lecture:
     long: "Wednesday, January 6"
     short: "Wednesday, Jan 6"
-  worksheet-1:
+  prereq-self-test-due:
+    long: "Wednesday, January 6"
+    short: "Wednesday, Jan 6"
+  quiz-0:
     long: "Wednesday, January 6"
     short: "Wednesday, Jan 6"
   lab-1-13748:
@@ -18,13 +21,13 @@ dates:
   lab-1-13746:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
-  quiz-0:
-    long: "Friday, January 8"
-    short: "Friday, Jan 8"
   survey-due:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
   syllabus-quiz:
+    long: "Friday, January 8"
+    short: "Friday, Jan 8"
+  worksheet-1:
     long: "Friday, January 8"
     short: "Friday, Jan 8"
   worksheet-2:
