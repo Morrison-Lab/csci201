@@ -217,8 +217,8 @@ Numbers such as "mcs PR 262" are pull requests in the named Morrison-Lab reposit
   PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2 (counting to graphs),
   and PLDDGPdw7e6Aj1mcWm3pcUo41PbmpbaRZD (theory of computation).
   Link one only where a page has no video.
-  Linked so far: uBI6ZHyFq_Y and d-n92Ml1iu0 on mcs divisibility,
-  and J7g5HMZgKMU, miAyelTI5sQ and ETtXKpfBWNI on dsc coloring and planar graphs.
+  Linked so far on mcs divisibility: uBI6ZHyFq_Y and d-n92Ml1iu0.
+  Linked so far on dsc coloring and planar graphs: J7g5HMZgKMU, miAyelTI5sQ, and ETtXKpfBWNI.
   Candidates for pages with no video, not reviewed because their captions could not be fetched:
   tree traversals (z_OwSnFY_5s), DFAs (zF3RjLpYMUE, njzrUYrCK0w), formal languages (7MBpk4gJRkk),
   and inverse functions (1cvQhfZGF7Q).
