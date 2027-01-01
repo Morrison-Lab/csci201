@@ -42,7 +42,7 @@ The two kinds of course share [logic](https://morrison-lab.github.io/mcs/chapter
 and [graphs](https://morrison-lab.github.io/dsc/chapters/graphs.html#def-graph-vertices-edges).
 A discrete mathematics course such as [MATH 309](https://morrison-lab.github.io/swc/course/MATH-309.html) adds [sequences](@mcs:def-sequence) and counting,
 and its main goal is writing proofs.
-A discrete structures course such as [CISS 301](https://morrison-lab.github.io/swc/course/CISS-301.html) adds [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation),
+A discrete structures course such as [CISS 301](https://morrison-lab.github.io/swc/course/CISS-301.html) adds [relations](@dsc:def-binary-relation),
 [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree)
 and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa),
 the structures that computing uses.
@@ -111,7 +111,7 @@ Each course's page linked here gives its catalog description.
 
 - Western Washington University's [CSCI 301 *Formal Languages and Functional Programming*](https://morrison-lab.github.io/swc/course/CSCI-301.html),
   last offered in Fall 2026,
-  taught [relations](https://morrison-lab.github.io/mcs/chapters/functions.html#def-relation),
+  taught [relations](@dsc:def-binary-relation),
   [trees](https://morrison-lab.github.io/dsc/chapters/trees.html#def-tree),
   proof techniques
   and [finite automata](https://morrison-lab.github.io/dsc/chapters/dfa.html#def-dfa) with a [functional](https://morrison-lab.github.io/ifp/chapters/pure-functions.html#def-functional-programming) language.
