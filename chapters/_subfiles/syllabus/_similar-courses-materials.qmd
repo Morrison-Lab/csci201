@@ -65,7 +65,7 @@ Each course's page linked here gives its catalog description.
   Branko Ćurgus's [Winter 2019 course site](https://faculty.curgus.wwu.edu/Courses/309_201910/309.html)
   posts its daily topics, exercise lists and final exam topics. <!-- check-term-links: allow: lists of assigned exercises, not the list data structure -->
 - Western Washington University's [CISS 301 *Discrete Structures for Cybersecurity*](https://morrison-lab.github.io/swc/course/CISS-301.html)
-  covers much the same discrete mathematics and automata,
+  covers much the same discrete mathematics and [automata](@dsc:def-dfa),
   with [modular arithmetic](@mcs:def-congruence) in place of [functional programming](@ifp:def-functional-programming).
 
 {{< slidebreak >}}
@@ -75,7 +75,7 @@ Each course's page linked here gives its catalog description.
   with recorded lectures, readings and problem sets.
   Its [Fall 2010 run](https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/video_galleries/video-lectures/)
   posts 25 full lectures by Tom Leighton and Marten van Dijk,
-  on proofs, [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), graphs, relations, recurrences, counting and probability.
+  on proofs, [induction](https://morrison-lab.github.io/mcs/chapters/induction.html#def-proof-by-induction), [graphs](@dsc:def-graph-vertices-edges), [relations](@dsc:def-binary-relation), [recurrences](@mcs:def-recurrence-relation), counting and probability.
 
 {{< slidebreak >}}
 
@@ -88,7 +88,7 @@ Each course's page linked here gives its catalog description.
   Its one-unit companion workshop,
   [CS 103A *Math Problem-Solving Strategies*](https://web.stanford.edu/class/cs103a/) (Winter 2020),
   posts ten sets of small-group class problems with solutions,
-  on proofs, logic, relations, functions, graphs, induction, and automata.
+  on [proofs](@mcs:def-proof), [logic](@mcs:def-propositional-logic), [relations](@dsc:def-binary-relation), [functions](@mcs:def-function), [graphs](@dsc:def-graph-vertices-edges), [induction](@mcs:def-proof-by-induction), and [automata](@dsc:def-dfa).
 - The University of Washington's [CSE 311 *Foundations of Computing I*](https://courses.cs.washington.edu/courses/cse311/),
   with lecture slides and homework from past quarters.
 
