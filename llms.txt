@@ -21,6 +21,7 @@
 - [Succeeding in CSCI 201](https://morrison-lab.github.io/csci201/chapters/how-to-succeed.llms.md)
 - [Corrections](https://morrison-lab.github.io/csci201/chapters/errata.llms.md)
 - [Calendar](https://morrison-lab.github.io/csci201/chapters/calendar.llms.md)
+- [Class Agendas](https://morrison-lab.github.io/csci201/chapters/agendas.llms.md)
 - [Connecting CSCI 201 to Other Courses](https://morrison-lab.github.io/csci201/chapters/course-connections.llms.md)
 - [Final Exam Study Guide](https://morrison-lab.github.io/csci201/chapters/final-exam-study-guide.llms.md)
 - [Labs](https://morrison-lab.github.io/csci201/chapters/labs.llms.md)

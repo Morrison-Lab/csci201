@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2027-01-01 11:32:54 (PST)
+Last modified: 2027-01-01 11:57:56 (PST)
 
 > **NOTE:**
 >
@@ -523,7 +523,7 @@ Some worksheets mark a few *core exercises*, which we work on in class and you h
 
 Your three lowest worksheet scores are dropped, so missing a few lectures for illness or a conflict does not lower your worksheet grade, and you do not need to tell me why. A missed lab is graded by the lab rules instead. The idea of a few free misses is adapted from the [participation score](https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/syllabus#grading) in the Fall 2026 CS 103 syllabus, Stanford University.
 
-Quiz 0 is a short quiz in class on Friday, January 8, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools. To prepare for it, take the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md), which is ungraded and covers the same background.
+Quiz 0 is a short quiz at the end of the first class, on Wednesday, January 6, that checks the [CSCI 145](https://catalog.wwu.edu/search_advanced.php?cur_cat_oid=23&search_database=Search&search_db=Search&cpage=1&ecpage=1&ppage=1&spage=1&tpage=1&location=3&filter%5Bkeyword%5D=CSCI%20145) and precalculus material that this course assumes. It is graded on completion and counts as one worksheet in your grade, and its main purpose is to show you (and me) what to review. Unlike a worksheet, it is closed book: no books, notes, calculators, phones, laptops or AI tools. To prepare for it, take the [prerequisite self-test](../chapters/prerequisite-self-test.llms.md), which is ungraded and covers the same background. The self-test is due before that class.
 
 When writing up your work:
 
