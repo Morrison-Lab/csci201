@@ -242,20 +242,20 @@ weeks:
     mon:
       - "*Classes begin {day:term-start}*"
     wed:
-      - title: "How do we describe functions and sets?"
+      - title: "What is in a set?"
         agenda:
           - "Puzzle: how many students have used both Python and Java?"
-          - "How votes, worksheets, and labs work"
+          - "The [syllabus][syl]: how votes, worksheets, and labs work"
           - "[Writing functions][wf] in Racket"
           - "[Sets][sets], [cardinality][card], and [set operations][setops]"
-      - {text: "[Syllabus][syl]", key: first-lecture}
+      - {key: first-lecture, show: false}
       - "[Functional programming][fp]; [writing functions][wf] in Racket [fp]{.module}"
-      - "[Sets][sets]: roster and set-builder notation; [cardinality][card]; [set operations][setops]: union, intersection, difference, complement, Venn diagrams [sets]{.module}"
+      - "[Sets][sets]; [cardinality][card]; [set operations][setops] [sets]{.module}"
       - {key: worksheet-1, show: false}
     lab:
       - "[Lab 1][lab1]: Racket basics, [pure functions][pure], and [lists][lst]"
     fri:
-      - title: "How do we build new sets from old ones?"
+      - title: "How do we build new sets?"
         agenda:
           - "[Quiz 0][q0]"
           - "Puzzle: which lamps could be on?"
@@ -270,7 +270,7 @@ weeks:
 
   - start: 2027-01-10
     mon:
-      - title: 'When is an "if" sentence false?'
+      - title: 'When is an "if" false?'
         agenda:
           - "Puzzle: four cards and a rule"
           - "[Propositions, connectives, and truth tables][prop]"
@@ -278,10 +278,10 @@ weeks:
           - 'Converses, and what "only if" means'
       - "[Propositional logic][prop] [logic]{.module}"
       - {text: "Start-of-quarter survey summary", key: survey-summary}
-      - {text: "**Lab 1 due** (Friday lab section: {day:lab-1-due-13746})", key: lab-1-due}
+      - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}
     wed:
-      - title: 'How do we say "not everyone"?'
+      - title: 'How do we say "not all"?'
         agenda:
           - "Puzzle: an island of truth-tellers and liars"
           - '["Every" and "some"][pq]'
@@ -290,9 +290,9 @@ weeks:
       - "[Predicates and quantifiers][pq]; [logical equivalence and negation][eqv] [logic]{.module}"
       - {key: worksheet-4, show: false}
     lab:
-      - "[Lab 2][lab2]: approximating pi with [recursion in Racket][recrkt], using [base cases and recursive calls][rfun]"
+      - "[Lab 2][lab2]: [recursion in Racket][recrkt], with [base cases][rfun]"
     fri:
-      - title: "How can we be sure that a claim is always true?"
+      - title: "How can we be sure?"
         agenda:
           - "Puzzle: adding three integers in a row"
           - "[Rules of inference][roi]"
@@ -306,31 +306,30 @@ weeks:
     mon:
       - {text: "**No class: Martin Luther King Jr. Day**", key: mlk-day}
     wed:
-      - title: "What else can we try when a direct proof is hard?"
-      - "[Contrapositive and contradiction][cc] [proofs]{.module}"
-      - "[Proving non-conditional statements][ncs] [proofs]{.module}"
-      - {text: "**Lab 2 due** (Friday lab section: {day:lab-2-due-13746})", key: lab-2-due}
+      - title: "What if direct proof is hard?"
+      - "[Contrapositive and contradiction][cc]; [non-conditional statements][ncs] [proofs]{.module}"
+      - {text: "**Lab 2 due**", key: lab-2-due}
       - {text: "**Homework 1 due**", key: homework-1-due}
       - {key: worksheet-6, show: false}
     lab:
       - "[Lab 3][lab3]: power sets"
     fri:
-      - title: "How do we prove that two sets are equal?"
+      - title: "When are two sets equal?"
       - "[Truth sets][tset]; [proofs with sets][setproof] [proofs]{.module}"
       - "[Functions][fun] [functions]{.module}"
       - {key: worksheet-7, show: false}
 
   - start: 2027-01-24
     mon:
-      - title: "How can one proof cover infinitely many cases?"
+      - title: "Can one proof cover every case?"
       - "[Mathematical induction][ind] [induction]{.module}"
-      - {text: "**Lab 3 due** (Friday lab section: {day:lab-3-due-13746})", key: lab-3-due}
+      - {text: "**Lab 3 due**", key: lab-3-due}
       - {key: worksheet-8, show: false}
     wed:
-      - title: "What if one earlier case is not enough?"
+      - title: "What if one case is not enough?"
       - "[Mathematical induction][ind], continued [induction]{.module}"
       - {text: "**Homework 2 due**", key: homework-2-due}
-      - "**Review** in the second half of class"
+      - "**Review** (second half)"
       - {key: worksheet-10, show: false}
     lab:
       # Labs 4 and 5 traded places (csci201#337): Midterm 1 does not cover recursion on lists,
@@ -342,19 +341,19 @@ weeks:
 
   - start: 2027-01-31
     mon:
-      - title: "How do we know that a loop is right?"
+      - title: "Is this loop right?"
       - "[Loop invariants][li] [induction]{.module}"
-      - {text: "**Lab 4 due** (Friday lab section: {day:lab-4-due-13746})", key: lab-4-due}
+      - {text: "**Lab 4 due**", key: lab-4-due}
       - {key: worksheet-9, show: false}
     wed:
-      - title: "How can a function use itself?"
+      - title: "Can a function use itself?"
       - "[Recursive functions][rec] [induction]{.module}"
       - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
       - "[Lab 5][lab5]: induction in the Natural Number Game"
     fri:
-      - title: "How long does a recursive function take?"
+      - title: "How long does recursion take?"
       - "[Recurrence relations][rr] [growth]{.module}"
       - {text: "**Homework 3 due**", key: homework-3-due}
       - {text: "**Homework 4 released**", key: homework-4-release}
@@ -367,17 +366,17 @@ weeks:
     mon:
       - title: "Which function grows faster?"
       - "[Growth rates of functions][gro]: [big-O][asy] [growth]{.module}"
-      - {text: "**Lab 5 due** (Friday lab section: {day:lab-5-due-13746})", key: lab-5-due}
+      - {text: "**Lab 5 due**", key: lab-5-due}
       - {key: worksheet-14, show: false}
     wed:
-      - title: "What does big-O leave out?"
+      - title: "What does big-O ignore?"
       - "[Asymptotic notation][asy] [growth]{.module}"
       - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
       - {key: worksheet-15, show: false}
     lab:
       - "[Lab 6][lab6]: counting the work recursion does"
     fri:
-      - title: "How much time does halving save?"
+      - title: "What does halving save?"
       - "[Recurrence relations][rr], continued [growth]{.module}"
       - {text: "**Homework 4 due**", key: homework-4-due}
       - "**Review** (second half)"
@@ -388,60 +387,60 @@ weeks:
       - {text: "**No class: Presidents' Day**", key: presidents-day}
     wed:
       - {text: "**Midterm 2**", key: midterm-2}
-      - {text: "**Lab 6 due** (Friday lab section: {day:lab-6-due-13746})", key: lab-6-due}
+      - {text: "**Lab 6 due**", key: lab-6-due}
     lab:
       - "[Lab 7][lab7]: multiplication in the Natural Number Game"
     fri:
-      - title: "What does it mean to be related?"
+      - title: "How are two things related?"
       - "[Relations][rel] and [their properties][relprop] [relations]{.module}"
       - {text: "**Homework 5 released**", key: homework-5-release}
       - {key: worksheet-16, show: false}
 
   - start: 2027-02-21
     mon:
-      - title: 'When do two things count as "the same"?'
+      - title: 'When are things "the same"?'
       - "[Equivalence relations][eqrel]; [functions][fr] and [their composition][invf]; [counting functions][cnt] [relations]{.module}"
-      - {text: "**Lab 7 due** (Friday lab section: {day:lab-7-due-13746})", key: lab-7-due}
+      - {text: "**Lab 7 due**", key: lab-7-due}
       - {key: worksheet-17, show: false}
     wed:
       - title: "Can we get there from here?"
       - "[Graphs][gr] and [their representations][sgr]; [walks and connectivity][walks] [graphs]{.module}"
       - {key: worksheet-18, show: false}
     lab:
-      - "[Lab 8][lab8]: relations as lists of pairs, with [inverses and composition of relations][relcomp]"
+      - "[Lab 8][lab8]: [inverses and composition][relcomp] of relations"
     fri:
-      - title: "How do we search a whole network?"
-      - "[Graph search][gsearch]: breadth-first and depth-first [graphs]{.module}"
+      - title: "How do we search a network?"
+      - "[Graph search][gsearch] [graphs]{.module}"
       - {text: "**Homework 6 released**", key: homework-6-release}
       - {key: worksheet-19, show: false}
 
   - start: 2027-02-28
     mon:
-      - title: "Can we cross every bridge exactly once?"
+      - title: "Can we cross each bridge once?"
       - "[Graph search][gsearch], continued; [Euler circuits and Hamiltonian cycles][euler] [graphs]{.module}"
-      - {text: "**Lab 8 due** (Friday lab section: {day:lab-8-due-13746})", key: lab-8-due}
+      - {text: "**Lab 8 due**", key: lab-8-due}
       - {key: worksheet-20, show: false}
     wed:
-      - title: "What does a graph with no cycles look like?"
+      - title: "What if there are no cycles?"
       - "[Trees][tr], [rooted trees][rtree], and [binary trees][bintree] [trees]{.module}"
       - {key: worksheet-23, show: false}
     lab:
       - "[Lab 9][lab9]: walks in graphs"
     fri:
-      - title: "In what order should we visit a tree?"
+      - title: "How do we walk through a tree?"
       - "[Tree traversal][ttrav] [trees]{.module}"
       - {text: "**Homework 5 due**", key: homework-5-due}
       - {key: worksheet-24, show: false}
-      - {text: "**Worksheet 25** given out (optional practice on binary trees and [expression trees][etree], not graded)", key: worksheet-25}
+      - {text: "Optional: **Worksheet 25**, binary and [expression trees][etree]", key: worksheet-25}
 
   - start: 2027-03-07
     mon:
-      - title: "What does a machine need to remember?"
+      - title: "What must a machine remember?"
       - "[State machines][aut] [automata]{.module}"
-      - {text: "**Lab 9 due** (Friday lab section: {day:lab-9-due-13746})", key: lab-9-due}
+      - {text: "**Lab 9 due**", key: lab-9-due}
       - {key: worksheet-21, show: false}
     wed:
-      - title: "Which strings does a machine accept?"
+      - title: "Which strings are accepted?"
       - "[Finite automata][dfa] and [state-transition tables][tt] [automata]{.module}"
       - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
       - "**Review** (second half)"
@@ -449,8 +448,8 @@ weeks:
     lab:
       # Every lab that fits this week is on Midterm 3, so the lab period is open help,
       # and the tree lab is optional practice (Ezra's card pick, 2026-12-30, csci201#337).
-      - "**Open lab**: help with any lab, and review for Midterm 3"
-      - "Optional, ungraded practice: [Lab 10][lab10], binary search trees"
+      - "**Open lab**: any lab, or Midterm 3 review"
+      - "Optional: [Lab 10][lab10], binary search trees"
     fri:
       - {text: "**Midterm 3**", key: midterm-3}
 

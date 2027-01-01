@@ -25,6 +25,7 @@ from .link_exam import link_exam
 from .long_day import long_day
 from .merged_sections import merged_sections
 from .page import page
+from .pull_modules import pull_modules
 from .row_text import row_text
 from .short_day import short_day
 from .table import table
@@ -47,6 +48,7 @@ __all__ = [
     "collect",
     "link_exam",
     "page",
+    "pull_modules",
     "coverage",
     "merged_sections",
     "compress",

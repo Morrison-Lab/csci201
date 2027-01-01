@@ -101,7 +101,8 @@ Authoritative style guides:
   The syllabus's schedule (`chapters/_subfiles/syllabus/_schedule.qmd`) is written by hand.
   The script fails when one of its weeks does not link the same notes pages as that week in the YAML.
   Never type a course date into a page: add a key in the YAML and use its variable.
-  Each lecture topic's text ends with its module tag, such as `[sets]{.module}`.
+  Each lecture topic's text ends with its module tag, such as `[sets]{.module}`,
+  which the table shows once per week, in the week's first column.
   `check-generated-files.yml` also fails when these outputs are stale.
   The script holds only `main()`.
   Each of its other functions is a module of the `tools/course_calendar/` package

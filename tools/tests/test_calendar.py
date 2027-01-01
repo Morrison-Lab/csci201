@@ -228,5 +228,24 @@ class TestCheckLabDue(unittest.TestCase):
             self.check()
 
 
+class TestPullModules(unittest.TestCase):
+    """A week's module tags leave its cells, and each is listed once."""
+
+    def test_tags_are_pulled_once_in_order(self):
+        cells = [["[Sets][sets] [sets]{.module}", "**Lab 1 due**"],
+                 [],
+                 ["[Logic][prop] [logic]{.module}",
+                  "[Subsets][subs] [sets]{.module}"]]
+        bare, modules = course_calendar.pull_modules(cells)
+        self.assertEqual(
+            bare, [["[Sets][sets]", "**Lab 1 due**"], [],
+                   ["[Logic][prop]", "[Subsets][subs]"]])
+        self.assertEqual(modules, ["[sets]{.module}", "[logic]{.module}"])
+
+    def test_no_tags_leaves_cells_alone(self):
+        cells = [["**Midterm 1**"]]
+        self.assertEqual(course_calendar.pull_modules(cells), (cells, []))
+
+
 if __name__ == "__main__":
     unittest.main()

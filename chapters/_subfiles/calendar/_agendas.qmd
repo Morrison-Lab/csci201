@@ -2,16 +2,16 @@
 
 # Wednesday, January 6 {#january-6}
 
-**How do we describe functions and sets?**
+**What is in a set?**
 
 1. Puzzle: how many students have used both Python and Java?
-2. How votes, worksheets, and labs work
+2. The [syllabus](syllabus.qmd): how votes, worksheets, and labs work
 3. [Writing functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html) in Racket
 4. [Sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [cardinality](https://morrison-lab.github.io/mcs/chapters/cardinality.html), and [set operations](https://morrison-lab.github.io/mcs/chapters/set-operations.html)
 
 # Friday, January 8 {#january-8}
 
-**How do we build new sets from old ones?**
+**How do we build new sets?**
 
 1. [Quiz 0](syllabus.qmd#quiz-0)
 2. Puzzle: which lamps could be on?
@@ -20,7 +20,7 @@
 
 # Monday, January 11 {#january-11}
 
-**When is an "if" sentence false?**
+**When is an "if" false?**
 
 1. Puzzle: four cards and a rule
 2. [Propositions, connectives, and truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)
@@ -29,7 +29,7 @@
 
 # Wednesday, January 13 {#january-13}
 
-**How do we say "not everyone"?**
+**How do we say "not all"?**
 
 1. Puzzle: an island of truth-tellers and liars
 2. ["Every" and "some"](https://morrison-lab.github.io/mcs/chapters/predicates-quantifiers.html)
@@ -38,7 +38,7 @@
 
 # Friday, January 15 {#january-15}
 
-**How can we be sure that a claim is always true?**
+**How can we be sure?**
 
 1. Puzzle: adding three integers in a row
 2. [Rules of inference](https://morrison-lab.github.io/mcs/chapters/rules-of-inference.html)

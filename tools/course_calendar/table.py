@@ -2,8 +2,9 @@
 
 import re
 
-from .config import COLUMNS, DAY_WIDTH, FIRST_WIDTH, HEADER
 from .cell_lines import cell_lines
+from .config import COLUMNS, DAY_WIDTH, FIRST_WIDTH, HEADER
+from .pull_modules import pull_modules
 from .row_text import row_text
 
 
@@ -18,6 +19,9 @@ def table(rows, links):
     for label, dates, cells in rows:
         first = [label, "", dates]
         if cells and isinstance(cells[0], list):
+            cells, modules = pull_modules(cells)
+            if modules:
+                first += ["", *cell_lines([" ".join(modules)], FIRST_WIDTH)]
             out += row_text([first] + [cell_lines(c, w) for c, w in zip(cells, widths[1:])], widths)
             out.append(rule)
         else:
