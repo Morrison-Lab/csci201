@@ -6,9 +6,9 @@ Winter 2027
 
 Published
 
-Last modified: 2027-01-01 09:51:06 (PST)
+Last modified: 2027-01-01 10:30:07 (PST)
 
-The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each class day below starts with the question that the class answers, which links to that day’s [agenda](../chapters/agendas.llms.md) once it has one. Each topic below names its module, numbered in the order the course first teaches it. The module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
+The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each class day below starts with the question that the class answers, which links to that day’s [agenda](../chapters/agendas.llms.md) once it has one. Each lab’s due date below is for the Thursday lab section. The Friday lab section’s is [one day later](#sec-due-dates). Each week below names the modules that its classes teach, numbered in the order the course first teaches them. Each module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
 [TABLE]
 
