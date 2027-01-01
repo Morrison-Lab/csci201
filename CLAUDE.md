@@ -89,6 +89,7 @@ Authoritative style guides:
   with the paths and constants in `tools/connections/config.py`
 - `data/calendar.yml`, `tools/calendar.py` --- the one place the course's dates are written.
   The script writes the Calendar page's table (`chapters/_subfiles/calendar/_table.qmd`),
+  the Agendas page's days (`chapters/_subfiles/calendar/_agendas.qmd`, from each day's `title` and `agenda`),
   `data/dates.yml` (every keyed date, which the Canvas setup in mcsg reads through teaching-tools),
   `chapters/_subfiles/syllabus/_exam-coverage.qmd`
   (what each exam covers, from the YAML's `exams`;

@@ -1,0 +1,19 @@
+---
+title: "Class Agendas"
+subtitle: "Winter 2027"
+number-sections: false
+format:
+  html: default
+  revealjs:
+    output-file: agendas-slides.html
+---
+
+Every day in lecture, we answer one question, shown in bold below.
+The steps under it say what we do, in order,
+and there is also time for that day's worksheet.
+Agendas for later days will appear here during the quarter,
+and the [calendar](calendar.qmd) gives the question for every day.
+
+{{< include _subfiles/calendar/_agendas.qmd >}}
+
+<!-- check-sources-record: allow: an agenda teaches no subject matter -->

@@ -15,6 +15,8 @@ The [syllabus](syllabus.qmd#schedule) gives the topics and readings week by week
 This calendar gives them day by day,
 so where the two differ, this calendar is the more recent plan.
 [Mapping the Topics](topic-map.qmd) shows how each topic builds on earlier ones.
+Each class day below starts with the question that the class answers,
+which links to that day's [agenda](agendas.qmd) once it has one.
 Each topic below names its module,
 numbered in the order the course first teaches it.
 The module's link opens the [module diagram](topic-map.qmd#module-by-module),
