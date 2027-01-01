@@ -6,15 +6,15 @@ Winter 2027
 
 Published
 
-Last modified: 2027-01-01 09:42:38 (PST)
+Last modified: 2027-01-01 09:51:06 (PST)
 
-Every day in lecture, we answer one question, shown in bold below. The steps under it say what we do, in order, and there is also time for that day’s worksheet. Agendas for later days will appear here during the quarter, and the [calendar](../chapters/calendar.llms.md) gives the question for every day.
+On each day below, we answer one question, shown in bold. The steps under it say what we do, in order, and there is also time for that day’s worksheet. Agendas for later days will appear here during the quarter, and the [calendar](../chapters/calendar.llms.md) gives the question for every day.
 
 # Wednesday, January 6
 
 **How do we describe functions and sets?**
 
-1.  Puzzle: how many students have used both languages?
+1.  Puzzle: how many students have used both Python and Java?
 2.  How votes, worksheets, and labs work
 3.  [Writing functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html) in Racket
 4.  [Sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [cardinality](https://morrison-lab.github.io/mcs/chapters/cardinality.html), and [set operations](https://morrison-lab.github.io/mcs/chapters/set-operations.html)
