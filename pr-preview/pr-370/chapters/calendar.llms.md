@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2027-01-01 11:01:39 (PST)
+Last modified: 2027-01-01 11:24:31 (PST)
 
 The topics and dates of future lectures may change. The [syllabus](../chapters/syllabus.llms.md#schedule) gives the topics and readings week by week. This calendar gives them day by day, so where the two differ, this calendar is the more recent plan. [Mapping the Topics](../chapters/topic-map.llms.md) shows how each topic builds on earlier ones. Each class day below starts with the question that the class answers, which links to that day’s [agenda](../chapters/agendas.llms.md) once it has one. Each lab’s due date below is for the Thursday lab section. The Friday lab section’s is [one day later](#sec-due-dates). Each week below names the modules that its classes teach, numbered in the order the course first teaches them. Each module’s link opens the [module diagram](../chapters/topic-map.llms.md#module-by-module), which shows the same numbers.
 
@@ -309,7 +309,8 @@ Canvas lists every due date and is the place to submit work.
 - Both lab sections meet at least once between the last class on a homework’s topics and its due date.
 - Homework 6 is due on Wednesday, March 10, at 10pm, with no extension. It is released on Friday, February 26.
 - Each lab is due at 10pm on the Monday after the lab for the Thursday lab section, and on that Tuesday for the Friday lab section, so both sections have four days. When that Monday is a holiday, the lab is due on Wednesday for the Thursday section and on Thursday for the Friday section.
-- [Quiz 0](../chapters/syllabus.llms.md#quiz-0) is given in class on Monday, January 11.
+- The [prerequisite self-test](../chapters/prerequisite-self-test.llms.md) is due Wednesday, January 6, before class. It is worth no points.
+- [Quiz 0](../chapters/syllabus.llms.md#quiz-0) is given at the end of class on Wednesday, January 6.
 - The syllabus quiz, on Canvas, is due Friday, January 8, at 10pm.
 
 ## Midterms
