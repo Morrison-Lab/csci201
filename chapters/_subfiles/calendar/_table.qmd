@@ -6,27 +6,27 @@
 | [**Week 1**](#week-1)    | *Classes begin Tuesday, Jan  | ***[What is in a             | [Lab 1][lab1]: Racket        | ***[How do we build new      |
 |                          | 5*                           | set?][january-6]***          | basics, [pure                | sets?][january-8]***         |
 | Jan 3 -- Jan 9           |                              |                              | functions][pure], and        |                              |
-|                          |                              | [Functional                  | [lists][lst]                 | [Subsets and power           |
-| [fp]{.module}            |                              | programming][fp]; [writing   |                              | sets][subs]; [Cartesian      |
-| [sets]{.module}          |                              | functions][wf] in Racket     |                              | products][setprod]           |
-| [logic]{.module}         |                              |                              |                              |                              |
-|                          |                              | [Sets][sets];                |                              | [Propositional logic][prop]  |
-|                          |                              | [cardinality][card]; [set    |                              |                              |
-|                          |                              | operations][setops]          |                              | **Syllabus quiz due**        |
-|                          |                              |                              |                              |                              |
+|                          |                              | [Functional                  | [lists][lst]                 | [Cardinality][card]; [set    |
+| [fp]{.module}            |                              | programming][fp]; [writing   |                              | operations][setops]          |
+| [sets]{.module}          |                              | functions][wf] in Racket     |                              |                              |
+|                          |                              |                              |                              | [Subsets and power           |
+|                          |                              | [Sets][sets]                 |                              | sets][subs]; [Cartesian      |
+|                          |                              |                              |                              | products][setprod]           |
+|                          |                              | **[Prerequisite              |                              |                              |
+|                          |                              | self-test][pst] due**        |                              | **Syllabus quiz due**        |
+|                          |                              | (ungraded)                   |                              |                              |
 |                          |                              |                              |                              | **Homework 1 released**      |
+|                          |                              | **[Quiz 0][q0]** at the end  |                              |                              |
+|                          |                              | of class                     |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 2**](#week-2)    | ***[When is an "if"          | ***[How do we say "not       | [Lab 2][lab2]: [recursion in | ***[How can we be            |
 |                          | false?][january-11]***       | all"?][january-13]***        | Racket][recrkt], with [base  | sure?][january-15]***        |
 | Jan 10 -- Jan 16         |                              |                              | cases][rfun]                 |                              |
-|                          | [Propositional logic][prop], | [Predicates and              |                              | [Rules of inference][roi];   |
-| [logic]{.module}         | continued                    | quantifiers][pq]; [logical   |                              | [divisibility][dvs]; [direct |
-| [proofs]{.module}        |                              | equivalence and              |                              | proof][dp]                   |
-|                          | **[Quiz 0][q0]** in class    | negation][eqv]               |                              |                              |
+|                          | [Propositional logic][prop]  | [Predicates and              |                              | [Rules of inference][roi];   |
+| [logic]{.module}         |                              | quantifiers][pq]; [logical   |                              | [divisibility][dvs]; [direct |
+| [proofs]{.module}        | Start-of-quarter survey      | equivalence and              |                              | proof][dp]                   |
+|                          | summary                      | negation][eqv]               |                              |                              |
 |                          |                              |                              |                              | **Homework 2 released**      |
-|                          | Start-of-quarter survey      |                              |                              |                              |
-|                          | summary                      |                              |                              |                              |
-|                          |                              |                              |                              |                              |
 |                          | **Lab 1 due**                |                              |                              |                              |
 +--------------------------+------------------------------+------------------------------+------------------------------+------------------------------+
 | [**Week 3**](#week-3)    | **No class: Martin Luther    | ***What if direct proof is   | [Lab 3][lab3]: power sets    | ***When are two sets         |
@@ -121,6 +121,7 @@
 +--------------------------+---------------------------------------------------------------------------------------------------------------------------+
 
 [q0]: syllabus.qmd#quiz-0
+[pst]: prerequisite-self-test.qmd
 [fp]: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
 [wf]: https://morrison-lab.github.io/ifp/chapters/writing-functions.html
 [pure]: https://morrison-lab.github.io/ifp/chapters/pure-functions.html

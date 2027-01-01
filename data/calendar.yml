@@ -19,7 +19,7 @@
 #   show: false to keep the item out of the table (a worksheet, say)
 #   date: only in `finals` and `dates`, where there is no day column
 #   title: the day's title, a question, on an item of its own at the top of the day
-#   agenda: with a title, the three or four things the class does, in order;
+#   agenda: with a title, the three to five things the class does, in order;
 #           chapters/agendas.qmd shows it, and the day's title links to it there
 # In text, {day} becomes the item's date as "Tuesday, Mar 16",
 # and {day:KEY} the date of another key, as "Tuesday, Jan 5".
@@ -63,6 +63,7 @@ dates:
 links:
   syl: syllabus.qmd
   q0: syllabus.qmd#quiz-0
+  pst: prerequisite-self-test.qmd
   fp: https://morrison-lab.github.io/ifp/chapters/functional-programming.html
   wf: https://morrison-lab.github.io/ifp/chapters/writing-functions.html
   # The Racket pages the labs use (csci201#270).
@@ -247,24 +248,27 @@ weeks:
           - "Puzzle: how many students have used both Python and Java?"
           - "The [syllabus][syl]: how votes, worksheets, and labs work"
           - "[Writing functions][wf] in Racket"
-          - "[Sets][sets], [cardinality][card], and [set operations][setops]"
+          - "[Sets][sets] and set-builder notation"
+          - "[Quiz 0][q0], at the end of class"
       - {key: first-lecture, show: false}
       - "[Functional programming][fp]; [writing functions][wf] in Racket [fp]{.module}"
-      - "[Sets][sets]; [cardinality][card]; [set operations][setops] [sets]{.module}"
-      - {key: worksheet-1, show: false}
+      - "[Sets][sets] [sets]{.module}"
+      - {text: "**[Prerequisite self-test][pst] due** (ungraded)", key: prereq-self-test-due}
+      - {text: "**[Quiz 0][q0]** at the end of class", key: quiz-0}
     lab:
       - "[Lab 1][lab1]: Racket basics, [pure functions][pure], and [lists][lst]"
     fri:
       - title: "How do we build new sets?"
         agenda:
           - "Puzzle: which lamps could be on?"
+          - "[Cardinality][card] and [set operations][setops]"
           - "[Subsets and power sets][subs]"
           - "[Cartesian products][setprod]"
-          - "[Propositions, connectives, and truth tables][prop]"
-      - "[Subsets and power sets][subs]; [Cartesian products][setprod] [sets]{.module}"
-      - "[Propositional logic][prop] [logic]{.module}"
+      - "[Cardinality][card]; [set operations][setops] [sets]{.module}"
+      - "[Subsets and power sets][subs]; [Cartesian products][setprod]"
       - {text: "**Syllabus quiz due**", key: syllabus-quiz}
       - {text: "**Homework 1 released**", key: homework-1-release}
+      - {key: worksheet-1, show: false}  # started on Wednesday, before Quiz 0
       - {key: worksheet-2, show: false}
       - {key: survey-due, show: false}
 
@@ -272,12 +276,11 @@ weeks:
     mon:
       - title: 'When is an "if" false?'
         agenda:
-          - "[Quiz 0][q0]"
           - "Puzzle: four cards and a rule"
-          - '[Promises][prop]: when is an "if, then" sentence false?'
+          - "[Propositions, connectives, and truth tables][prop]"
+          - 'Promises: when is an "if, then" sentence false?'
           - 'Converses, and what "only if" means'
-      - "[Propositional logic][prop], continued [logic]{.module}"
-      - {text: "**[Quiz 0][q0]** in class", key: quiz-0}
+      - "[Propositional logic][prop] [logic]{.module}"
       - {text: "Start-of-quarter survey summary", key: survey-summary}
       - {text: "**Lab 1 due**", key: lab-1-due}
       - {key: worksheet-3, show: false}
