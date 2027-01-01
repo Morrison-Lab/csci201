@@ -78,7 +78,7 @@ and [issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/abo
 {{< slidebreak >}}
 
 - [*Discrete Structures for Computing*](https://morrison-lab.github.io/dsc/),
-  the notes on [relations](@mcs:def-relation), [graphs](@dsc:def-graph-vertices-edges), [automata](@dsc:def-dfa) and [trees](@dsc:def-tree):
+  the notes on [relations](@dsc:def-binary-relation), [graphs](@dsc:def-graph-vertices-edges), [automata](@dsc:def-dfa) and [trees](@dsc:def-tree):
   [issues](https://github.com/Morrison-Lab/dsc/issues)
 - [*Data Structures and Algorithms*](https://morrison-lab.github.io/dsa/)
   and [*Automata and Formal Languages*](https://morrison-lab.github.io/afl/),

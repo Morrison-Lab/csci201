@@ -84,7 +84,7 @@ Free online:
 
 - [*Discrete Structures: Lecture Notes*](https://web.stanford.edu/class/cs103x/cs103x-notes.pdf),
   by Vladlen Koltun (Stanford University, 2008),
-  free notes on [sets](@mcs:def-set), [induction](@mcs:def-proof-by-induction), number theory, [relations](@mcs:def-relation), [functions](@mcs:def-function) and [logic](@mcs:def-propositional-logic).
+  free notes on [sets](@mcs:def-set), [induction](@mcs:def-proof-by-induction), number theory, [relations](@dsc:def-binary-relation), [functions](@mcs:def-function) and [logic](@mcs:def-propositional-logic).
 - [*Applied Combinatorics*](https://www.appliedcombinatorics.org/) is a free textbook by Mitchel Keller and William Trotter.
   It covers counting, [recurrences](@mcs:def-recurrence-relation), and [graphs](@dsc:def-graph-vertices-edges).
 
