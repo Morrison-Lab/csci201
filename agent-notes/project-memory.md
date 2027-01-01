@@ -214,12 +214,13 @@ Numbers such as "mcs PR 262" are pull requests in the named Morrison-Lab reposit
   Luvreet Sangha SCU Math 51 2024 PLShth7hrtLHOsT1pv0cvxP00rq1m6vETw;
   MIT 6.042J Fall 2010 PLB7540DEDD482705B.
 - Linked selectively (2027-01-01): TrevTutor, playlists PLDDGPdw7e6Ag1EIznZ-m-qXu4XX3A0cIz (sets to functions)
-  and PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2 (counting to graphs).
+  PLDDGPdw7e6Aj0amDsYInT_8p6xTSTGEi2 (counting to graphs)
+  and PLDDGPdw7e6Aj1mcWm3pcUo41PbmpbaRZD (theory of computation).
   Link one only where a page has no video.
   Linked so far: two on mcs divisibility, and three on dsc coloring and planar graphs.
   Candidates for pages with no video, not linked because their captions could not be fetched:
-  tree traversals (z_OwSnFY_5s), DFAs (zF3RjLpYMUE, njzrUYrCK0w), formal languages (7MBpk4gJRkk),
-  Euclidean algorithm (cOwyHTiW4KE) and inverse functions (1cvQhfZGF7Q).
+  tree traversals (z_OwSnFY_5s), DFAs (zF3RjLpYMUE, njzrUYrCK0w), formal languages (7MBpk4gJRkk)
+  and inverse functions (1cvQhfZGF7Q).
   Read a video's transcript before linking it.
 - Second tier (not linked): SawFin Mathematics PLl-gb0E4MII28GykmtuBXNUNoej-vY5Rz;
   NPTEL PL0862D1A947252D20 (has finite automata);
