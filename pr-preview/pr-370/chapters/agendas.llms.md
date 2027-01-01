@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2027-01-01 10:30:07 (PST)
+Last modified: 2027-01-01 11:01:39 (PST)
 
 On each day below, we answer one question, shown in bold. The steps under it say what we do, in order, and there is also time for that day’s worksheet. Agendas for later days will appear here during the quarter, and the [calendar](../chapters/calendar.llms.md) gives the question for every day.
 
@@ -23,18 +23,18 @@ On each day below, we answer one question, shown in bold. The steps under it say
 
 **How do we build new sets?**
 
-1.  [Quiz 0](../chapters/syllabus.llms.md#quiz-0)
-2.  Puzzle: which lamps could be on?
-3.  [Subsets and power sets](https://morrison-lab.github.io/mcs/chapters/subsets.html)
-4.  [Cartesian products](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html)
+1.  Puzzle: which lamps could be on?
+2.  [Subsets and power sets](https://morrison-lab.github.io/mcs/chapters/subsets.html)
+3.  [Cartesian products](https://morrison-lab.github.io/mcs/chapters/cartesian-products.html)
+4.  [Propositions, connectives, and truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)
 
 # Monday, January 11
 
 **When is an “if” false?**
 
-1.  Puzzle: four cards and a rule
-2.  [Propositions, connectives, and truth tables](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html)
-3.  Promises: when is an “if, then” sentence false?
+1.  [Quiz 0](../chapters/syllabus.llms.md#quiz-0)
+2.  Puzzle: four cards and a rule
+3.  [Promises](https://morrison-lab.github.io/mcs/chapters/propositional-logic.html): when is an “if, then” sentence false?
 4.  Converses, and what “only if” means
 
 # Wednesday, January 13
