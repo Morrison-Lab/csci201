@@ -54,7 +54,9 @@ class TestTitles(unittest.TestCase):
     def first_item(self, data):
         _, rows, _, taught, _, _ = course_calendar.collect(data)
         self.assertEqual([name for _, name in taught], ["sets"])
-        return rows[0][2][1][0]
+        day, (topics, due, out) = rows[0][2][0]
+        self.assertEqual((day, due, out), ("Wed, Jan 6", [], []))
+        return topics[0]
 
     def test_title_alone_is_not_a_link(self):
         self.assertEqual(self.first_item(self.data()), "***Why sets?***")
@@ -226,6 +228,36 @@ class TestCheckLabDue(unittest.TestCase):
     def test_missing_friday_date_is_an_error(self):
         with self.assertRaisesRegex(ValueError, "no lab-1-due-13746"):
             self.check()
+
+
+class TestScheduleRows(unittest.TestCase):
+    """Each class day is a row, and an item's key picks its column."""
+
+    def test_key_picks_the_column(self):
+        columns = {"lab-1-due": "due", "syllabus-quiz": "due",
+                   "mid-quarter-survey-close": "due",
+                   "homework-1-release": "out", "worksheet-25": "out",
+                   "mid-quarter-survey-open": "out",
+                   "midterm-1": "class", None: "class"}
+        for key, column in columns.items():
+            with self.subTest(key=key):
+                self.assertEqual(
+                    course_calendar.column_of({"key": key}), column)
+
+    def test_lab_label_names_both_days(self):
+        label = course_calendar.day_label
+        self.assertEqual(label(dt.date(2027, 1, 3), None), "Jan 7 or 8")
+        self.assertEqual(
+            label(dt.date(2027, 4, 25), None), "Apr 29 or 30")
+        self.assertEqual(
+            label(dt.date(2027, 3, 28), None), "Apr 1 or 2")
+        self.assertEqual(
+            label(dt.date(2027, 9, 26), None), "Sep 30 or Oct 1")
+
+    def test_items_share_one_paragraph(self):
+        self.assertEqual(
+            course_calendar.joined_lines(["one", "two"], 20),
+            ["one\\", "two"])
 
 
 class TestPullModules(unittest.TestCase):

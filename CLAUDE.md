@@ -102,7 +102,11 @@ Authoritative style guides:
   The script fails when one of its weeks does not link the same notes pages as that week in the YAML.
   Never type a course date into a page: add a key in the YAML and use its variable.
   Each lecture topic's text ends with its module tag, such as `[sets]{.module}`,
-  which the table shows once per week, in the week's first column.
+  which the table shows once per week, on the week's own line.
+  An item's key picks its column:
+  a key that ends in `-due` or `-close`, and `syllabus-quiz`, go under Due,
+  a key that ends in `-release` or `-open`, and a worksheet's, go under Handed out,
+  and everything else goes under Class.
   `check-generated-files.yml` also fails when these outputs are stale.
   The script holds only `main()`.
   Each of its other functions is a module of the `tools/course_calendar/` package

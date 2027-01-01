@@ -4,7 +4,9 @@ import datetime as dt
 
 from .as_date import as_date
 from .class_days import class_days
+from .column_of import column_of
 from .config import COLUMNS, LINK_REF
+from .day_label import day_label
 from .fill import fill
 from .items_of import items_of
 from .link_exam import link_exam
@@ -41,7 +43,7 @@ def collect(data):
         unknown = set(week) - {"start"} - {c[0] for c in COLUMNS}
         if unknown:
             raise ValueError(f"week {n}: unknown fields {sorted(unknown)}")
-        cells = []
+        days = []
         for field, _, offset in COLUMNS:
             where = f"week {n} {field}"
             items = items_of(week.get(field), where)
@@ -63,9 +65,13 @@ def collect(data):
             else:
                 taught += [(day, name) for name in names]
                 weekly.setdefault(f"w{n}", []).extend(names)
-            cells.append([(link_exam(i, exam_of), day) for i in shown])
+            if shown:
+                parts = [[(link_exam(i, exam_of), day) for i in shown
+                          if column_of(i) == column]
+                         for column in ("class", "due", "out")]
+                days.append((day_label(start, offset), parts))
         # The label links to the week's diagram below the table (week_topics).
-        rows.append((f"[**Week {n}**](#week-{n})", week_range(start), cells))
+        rows.append((f"[**Week {n}**](#week-{n})", week_range(start), days))
         spans[f"w{n}"] = class_days(start, data)
 
     finals = data.get("finals")
@@ -87,6 +93,9 @@ def collect(data):
         if label == "**Finals week**":
             rows[n] = (label, span, [fill(t, d, dates) for t, d in cells])
         else:
-            rows[n] = (label, span, [[fill(t, d, dates) for t, d in c] for c in cells])
+            rows[n] = (label, span, [
+                (day, [[fill(t, d, dates) for t, d in part]
+                       for part in parts])
+                for day, parts in cells])
     ordered = dict(sorted(dates.items(), key=lambda kv: (kv[1], kv[0])))
     return ordered, rows, spans, taught, weekly, labs

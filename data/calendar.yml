@@ -15,7 +15,9 @@
 # which meets on Thursday or Friday depending on the section, so it has no date.
 # An item is either Markdown text or a mapping:
 #   text: the Markdown shown in the cell
-#   key:  a stable name for that day's date (never reuse a key for something else)
+#   key:  a stable name for that day's date (never reuse a key for something else);
+#         it also picks the item's column (tools/course_calendar/column_of.py):
+#         -due and -close go under Due, and -release and -open under Handed out
 #   show: false to keep the item out of the table (a worksheet, say)
 #   date: only in `finals` and `dates`, where there is no day column
 #   title: the day's title, a question, on an item of its own at the top of the day
@@ -253,7 +255,7 @@ weeks:
       - {key: first-lecture, show: false}
       - "[Functional programming][fp]; [writing functions][wf] in Racket [fp]{.module}"
       - "[Sets][sets] [sets]{.module}"
-      - {text: "**[Prerequisite self-test][pst] due** (ungraded)", key: prereq-self-test-due}
+      - {text: "**[Prerequisite self-test][pst]** (ungraded)", key: prereq-self-test-due}
       - {text: "**[Quiz 0][q0]** at the end of class", key: quiz-0}
     lab:
       - "[Lab 1][lab1]: Racket basics, [pure functions][pure], and [lists][lst]"
@@ -266,8 +268,8 @@ weeks:
           - "[Cartesian products][setprod]"
       - "[Cardinality][card]; [set operations][setops] [sets]{.module}"
       - "[Subsets and power sets][subs]; [Cartesian products][setprod]"
-      - {text: "**Syllabus quiz due**", key: syllabus-quiz}
-      - {text: "**Homework 1 released**", key: homework-1-release}
+      - {text: "**Syllabus quiz**", key: syllabus-quiz}
+      - {text: "**Homework 1**", key: homework-1-release}
       - {key: worksheet-1, show: false}  # started on Wednesday, before Quiz 0
       - {key: worksheet-2, show: false}
       - {key: survey-due, show: false}
@@ -282,7 +284,7 @@ weeks:
           - 'Converses, and what "only if" means'
       - "[Propositional logic][prop] [logic]{.module}"
       - {text: "Start-of-quarter survey summary", key: survey-summary}
-      - {text: "**Lab 1 due**", key: lab-1-due}
+      - {text: "**Lab 1**", key: lab-1-due}
       - {key: worksheet-3, show: false}
     wed:
       - title: 'How do we say "not all"?'
@@ -303,7 +305,7 @@ weeks:
           - "[Divisibility][dvs]"
           - "[Direct proof][dp]"
       - "[Rules of inference][roi]; [divisibility][dvs]; [direct proof][dp] [proofs]{.module}"
-      - {text: "**Homework 2 released**", key: homework-2-release}
+      - {text: "**Homework 2**", key: homework-2-release}
       - {key: worksheet-5, show: false}
 
   - start: 2027-01-17
@@ -312,8 +314,8 @@ weeks:
     wed:
       - title: "What if direct proof is hard?"
       - "[Contrapositive and contradiction][cc]; [non-conditional statements][ncs] [proofs]{.module}"
-      - {text: "**Lab 2 due**", key: lab-2-due}
-      - {text: "**Homework 1 due**", key: homework-1-due}
+      - {text: "**Lab 2**", key: lab-2-due}
+      - {text: "**Homework 1**", key: homework-1-due}
       - {key: worksheet-6, show: false}
     lab:
       - "[Lab 3][lab3]: power sets"
@@ -327,12 +329,12 @@ weeks:
     mon:
       - title: "Can one proof cover every case?"
       - "[Mathematical induction][ind] [induction]{.module}"
-      - {text: "**Lab 3 due**", key: lab-3-due}
+      - {text: "**Lab 3**", key: lab-3-due}
       - {key: worksheet-8, show: false}
     wed:
       - title: "What if one case is not enough?"
       - "[Mathematical induction][ind], continued [induction]{.module}"
-      - {text: "**Homework 2 due**", key: homework-2-due}
+      - {text: "**Homework 2**", key: homework-2-due}
       - "**Review** (second half)"
       - {key: worksheet-10, show: false}
     lab:
@@ -341,26 +343,26 @@ weeks:
       - "[Lab 4][lab4]: recursion on [lists][lst]"
     fri:
       - {text: "**Midterm 1**", key: midterm-1}
-      - {text: "**Homework 3 released**", key: homework-3-release}
+      - {text: "**Homework 3**", key: homework-3-release}
 
   - start: 2027-01-31
     mon:
       - title: "Is this loop right?"
       - "[Loop invariants][li] [induction]{.module}"
-      - {text: "**Lab 4 due**", key: lab-4-due}
+      - {text: "**Lab 4**", key: lab-4-due}
       - {key: worksheet-9, show: false}
     wed:
       - title: "Can a function use itself?"
       - "[Recursive functions][rec] [induction]{.module}"
-      - {text: "Mid-quarter survey opens", key: mid-quarter-survey-open}
+      - {text: "Mid-quarter survey", key: mid-quarter-survey-open}
       - {key: worksheet-11, show: false}
     lab:
       - "[Lab 5][lab5]: induction in the Natural Number Game"
     fri:
       - title: "How long does recursion take?"
       - "[Recurrence relations][rr] [growth]{.module}"
-      - {text: "**Homework 3 due**", key: homework-3-due}
-      - {text: "**Homework 4 released**", key: homework-4-release}
+      - {text: "**Homework 3**", key: homework-3-due}
+      - {text: "**Homework 4**", key: homework-4-release}
       - {key: worksheet-12, show: false}
 
   - start: 2027-02-07
@@ -370,19 +372,19 @@ weeks:
     mon:
       - title: "Which function grows faster?"
       - "[Growth rates of functions][gro]: [big-O][asy] [growth]{.module}"
-      - {text: "**Lab 5 due**", key: lab-5-due}
+      - {text: "**Lab 5**", key: lab-5-due}
       - {key: worksheet-14, show: false}
     wed:
       - title: "What does big-O ignore?"
       - "[Asymptotic notation][asy] [growth]{.module}"
-      - {text: "Mid-quarter survey closes", key: mid-quarter-survey-close}
+      - {text: "Mid-quarter survey", key: mid-quarter-survey-close}
       - {key: worksheet-15, show: false}
     lab:
       - "[Lab 6][lab6]: counting the work recursion does"
     fri:
       - title: "What does halving save?"
       - "[Recurrence relations][rr], continued [growth]{.module}"
-      - {text: "**Homework 4 due**", key: homework-4-due}
+      - {text: "**Homework 4**", key: homework-4-due}
       - "**Review** (second half)"
       - {key: worksheet-13, show: false}
 
@@ -391,20 +393,20 @@ weeks:
       - {text: "**No class: Presidents' Day**", key: presidents-day}
     wed:
       - {text: "**Midterm 2**", key: midterm-2}
-      - {text: "**Lab 6 due**", key: lab-6-due}
+      - {text: "**Lab 6**", key: lab-6-due}
     lab:
       - "[Lab 7][lab7]: multiplication in the Natural Number Game"
     fri:
       - title: "How are two things related?"
       - "[Relations][rel] and [their properties][relprop] [relations]{.module}"
-      - {text: "**Homework 5 released**", key: homework-5-release}
+      - {text: "**Homework 5**", key: homework-5-release}
       - {key: worksheet-16, show: false}
 
   - start: 2027-02-21
     mon:
       - title: 'When are things "the same"?'
       - "[Equivalence relations][eqrel]; [functions][fr] and [their composition][invf]; [counting functions][cnt] [relations]{.module}"
-      - {text: "**Lab 7 due**", key: lab-7-due}
+      - {text: "**Lab 7**", key: lab-7-due}
       - {key: worksheet-17, show: false}
     wed:
       - title: "Can we get there from here?"
@@ -415,14 +417,14 @@ weeks:
     fri:
       - title: "How do we search a network?"
       - "[Graph search][gsearch] [graphs]{.module}"
-      - {text: "**Homework 6 released**", key: homework-6-release}
+      - {text: "**Homework 6**", key: homework-6-release}
       - {key: worksheet-19, show: false}
 
   - start: 2027-02-28
     mon:
       - title: "Can we cross each bridge once?"
       - "[Graph search][gsearch], continued; [Euler circuits and Hamiltonian cycles][euler] [graphs]{.module}"
-      - {text: "**Lab 8 due**", key: lab-8-due}
+      - {text: "**Lab 8**", key: lab-8-due}
       - {key: worksheet-20, show: false}
     wed:
       - title: "What if there are no cycles?"
@@ -433,7 +435,7 @@ weeks:
     fri:
       - title: "How do we walk through a tree?"
       - "[Tree traversal][ttrav] [trees]{.module}"
-      - {text: "**Homework 5 due**", key: homework-5-due}
+      - {text: "**Homework 5**", key: homework-5-due}
       - {key: worksheet-24, show: false}
       - {text: "Optional: **Worksheet 25**, binary and [expression trees][etree]", key: worksheet-25}
 
@@ -441,12 +443,12 @@ weeks:
     mon:
       - title: "What must a machine remember?"
       - "[State machines][aut] [automata]{.module}"
-      - {text: "**Lab 9 due**", key: lab-9-due}
+      - {text: "**Lab 9**", key: lab-9-due}
       - {key: worksheet-21, show: false}
     wed:
       - title: "Which strings are accepted?"
       - "[Finite automata][dfa] and [state-transition tables][tt] [automata]{.module}"
-      - {text: "**Homework 6 due** (no extension)", key: homework-6-due}
+      - {text: "**Homework 6** (no extension)", key: homework-6-due}
       - "**Review** (second half)"
       - {key: worksheet-22, show: false}
     lab:

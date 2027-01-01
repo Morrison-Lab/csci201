@@ -13,13 +13,16 @@ from .check_schedule import check_schedule
 from .class_days import class_days
 from .class_titles import class_titles
 from .collect import collect
+from .column_of import column_of
 from .compress import compress
 from .coverage import coverage
 from .dates_yaml import dates_yaml
+from .day_label import day_label
 from .fill import fill
 from .homework_readings import homework_readings
 from .items_of import items_of
 from .join_and import join_and
+from .joined_lines import joined_lines
 from .last_new_topic import last_new_topic
 from .link_exam import link_exam
 from .long_day import long_day
@@ -51,8 +54,10 @@ __all__ = [
     "pull_modules",
     "coverage",
     "merged_sections",
+    "column_of",
     "compress",
     "join_and",
+    "joined_lines",
     "check_readings",
     "week_readings",
     "homework_readings",
@@ -71,5 +76,6 @@ __all__ = [
     "check_schedule",
     "check_lab_due",
     "dates_yaml",
+    "day_label",
     "variables_yaml",
 ]
