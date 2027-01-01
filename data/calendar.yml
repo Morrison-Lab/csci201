@@ -244,7 +244,7 @@ weeks:
     wed:
       - title: "How do we describe functions and sets?"
         agenda:
-          - "Puzzle: how many students have used both languages?"
+          - "Puzzle: how many students have used both Python and Java?"
           - "How votes, worksheets, and labs work"
           - "[Writing functions][wf] in Racket"
           - "[Sets][sets], [cardinality][card], and [set operations][setops]"

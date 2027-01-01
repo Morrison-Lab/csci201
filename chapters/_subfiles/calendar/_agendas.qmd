@@ -4,7 +4,7 @@
 
 **How do we describe functions and sets?**
 
-1. Puzzle: how many students have used both languages?
+1. Puzzle: how many students have used both Python and Java?
 2. How votes, worksheets, and labs work
 3. [Writing functions](https://morrison-lab.github.io/ifp/chapters/writing-functions.html) in Racket
 4. [Sets](https://morrison-lab.github.io/mcs/chapters/sets.html), [cardinality](https://morrison-lab.github.io/mcs/chapters/cardinality.html), and [set operations](https://morrison-lab.github.io/mcs/chapters/set-operations.html)
