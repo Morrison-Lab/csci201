@@ -6,7 +6,7 @@ Winter 2027
 
 Published
 
-Last modified: 2027-01-01 12:43:20 (PST)
+Last modified: 2027-01-01 22:16:26 (PST)
 
 On each day below, we answer one question, shown in bold. The steps under it say what we do, in order, and there is also time for that day’s worksheet. Agendas for later days will appear here during the quarter, and the [calendar](../chapters/calendar.llms.md) gives the question for every day.
 
