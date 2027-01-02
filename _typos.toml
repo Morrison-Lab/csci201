@@ -1,3 +1,7 @@
+[default]
+# YouTube playlist IDs are random letters that can spell a "typo".
+extend-ignore-re = ["\\bPL[0-9A-Za-z_-]{32}\\b"]
+
 [default.extend-words]
 # Quarto theorem crossref prefix (#thm-, @thm-), as in Morrison-Lab/lds's _typos.toml.
 thm = "thm"
